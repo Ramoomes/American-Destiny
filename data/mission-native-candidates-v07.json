@@ -1,0 +1,480 @@
+{
+  "schema": 1,
+  "version": "0.7-draft",
+  "policy": "Unverified native candidates; replace v0.6 mission file, never stack. Separate colony eligibility, no USA prerequisite on colonial missions. Explicit fallbacks not complete new mechanics.",
+  "missions": [
+    {
+      "id": "ad_colonial_charter",
+      "scope": "colony",
+      "row": 1,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 5 colonial_region = colonial_eastern_america is_city = yes is_core = ROOT }",
+        "stability = 0"
+      ],
+      "prerequisites": [],
+      "rewards": [
+        {
+          "key": "add_adm_power",
+          "value": 20
+        }
+      ],
+      "title": {
+        "ru": "Колониальная хартия",
+        "en": "Colonial Charter"
+      },
+      "description": {
+        "ru": "Первые поселения нуждаются в устойчивом управлении. Закрепим пять национализированных городов и создадим основы представительства.",
+        "en": "The first settlements need durable administration. Secure five cored towns and establish the foundations of representation."
+      },
+      "history_ids": [
+        "HB-A01",
+        "HB-A02"
+      ],
+      "adaptation": "Core and city count in eastern America; representation remains narrative.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_colonial_communities",
+      "scope": "colony",
+      "row": 2,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 8 colonial_region = colonial_eastern_america is_city = yes is_core = ROOT }",
+        "capital_scope = { development = 25 }"
+      ],
+      "prerequisites": [],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 20
+        }
+      ],
+      "title": {
+        "ru": "Общины Нового Света",
+        "en": "Communities of the New World"
+      },
+      "description": {
+        "ru": "Развитые общины привлекают ремесленников и дают поселенцам возможность устраивать общественную жизнь. Сделаем столицу центром этих начинаний.",
+        "en": "Thriving communities attract artisans and allow settlers to organise public life. Develop the capital as a centre for these endeavours."
+      },
+      "history_ids": [
+        "HB-A03",
+        "HB-A04",
+        "HB-A05",
+        "HB-J01"
+      ],
+      "adaptation": "Capital development proxy for developed colonial communities, no education system yet.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_atlantic_network",
+      "scope": "colony",
+      "row": 3,
+      "conditions": [
+        "num_of_total_ports = 3",
+        "num_of_light_ship = 5"
+      ],
+      "prerequisites": [],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 25
+        }
+      ],
+      "title": {
+        "ru": "Атлантическая сеть",
+        "en": "Atlantic Network"
+      },
+      "description": {
+        "ru": "Наше хозяйство связано с атлантическими рынками. Построим торговые корабли и обеспечим доступ к трём портам.",
+        "en": "Our economy is linked to Atlantic markets. Build trade ships and secure access to three ports."
+      },
+      "history_ids": [
+        "HB-A06"
+      ],
+      "adaptation": "Native ports and light ships.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_colonial_frontier",
+      "scope": "colony",
+      "row": 4,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 8 colonial_region = colonial_eastern_america is_city = yes is_core = ROOT }",
+        "treasury = 75"
+      ],
+      "prerequisites": [],
+      "rewards": [
+        {
+          "key": "add_treasury",
+          "value": -25
+        },
+        {
+          "key": "add_mil_power",
+          "value": 25
+        }
+      ],
+      "title": {
+        "ru": "Граница колоний",
+        "en": "Colonial Frontier"
+      },
+      "description": {
+        "ru": "Расширение поселений требует снабжения и устойчивых институтов. Укрепим уже существующие города, не выдавая бесплатных притязаний на соседние земли.",
+        "en": "Expansion requires supplies and durable institutions. Strengthen existing towns without granting free claims on neighbouring lands."
+      },
+      "history_ids": [
+        "HB-A07",
+        "HB-A08",
+        "HB-A09",
+        "HB-F01"
+      ],
+      "adaptation": "No territorial transfer or free claims.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_colonial_assembly",
+      "scope": "colony",
+      "row": 5,
+      "conditions": [
+        "liberty_desire = 50",
+        "stability = 0"
+      ],
+      "prerequisites": [
+        "ad_colonial_charter",
+        "ad_colonial_communities"
+      ],
+      "rewards": [
+        {
+          "key": "add_adm_power",
+          "value": 25
+        }
+      ],
+      "title": {
+        "ru": "Колониальные ассамблеи",
+        "en": "Colonial Assemblies"
+      },
+      "description": {
+        "ru": "Местные ассамблеи требуют участия в принятии решений. Подготовим согласованную позицию колоний, не объявляя войну автоматически.",
+        "en": "Local assemblies demand a voice in government. Prepare a common colonial position without automatically declaring war."
+      },
+      "history_ids": [
+        "HB-B01",
+        "HB-B02",
+        "HB-B03"
+      ],
+      "adaptation": "Liberty desire branch only; peaceful representation alternative deferred.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_colonial_defence",
+      "scope": "colony",
+      "row": 6,
+      "conditions": [
+        "army_size_percentage = 0.75",
+        "manpower_percentage = 0.25"
+      ],
+      "prerequisites": [
+        "ad_colonial_frontier"
+      ],
+      "rewards": [
+        {
+          "key": "add_mil_power",
+          "value": 30
+        }
+      ],
+      "title": {
+        "ru": "Континентальная армия",
+        "en": "Continental Army"
+      },
+      "description": {
+        "ru": "Колонии должны обеспечивать собственную защиту. Поддержим войска и запас обученных людей, не истощая ресурсы.",
+        "en": "The colonies must provide for their defence. Maintain troops and a trained reserve without exhausting resources."
+      },
+      "history_ids": [
+        "HB-B04",
+        "HB-B07",
+        "HB-I01"
+      ],
+      "adaptation": "Native force limit and manpower fractions.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_independence_preparation",
+      "scope": "colony",
+      "row": 7,
+      "conditions": [
+        "treasury = 100",
+        "liberty_desire = 50",
+        "is_at_war = no"
+      ],
+      "prerequisites": [
+        "ad_colonial_assembly",
+        "ad_colonial_defence",
+        "ad_atlantic_network"
+      ],
+      "rewards": [
+        {
+          "key": "add_prestige",
+          "value": 5
+        }
+      ],
+      "title": {
+        "ru": "Свобода колоний",
+        "en": "Liberty of the Colonies"
+      },
+      "description": {
+        "ru": "Подготовка к самостоятельному управлению требует казны и согласия колоний. Дальнейшая независимость достигается обычными правилами игры.",
+        "en": "Preparation for self-government requires funds and colonial agreement. Independence itself follows the game's normal rules."
+      },
+      "history_ids": [
+        "HB-B06",
+        "HB-B08"
+      ],
+      "adaptation": "No forced independence or USA formation. Colonial reward flags distinct; country tag change retention must be tested.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_early_industry",
+      "scope": "usa",
+      "row": 14,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 3 OR = { has_building = textile has_building = weapons has_building = farm_estate } }",
+        "treasury = 150"
+      ],
+      "prerequisites": [
+        "ad_public_credit"
+      ],
+      "rewards": [
+        {
+          "key": "add_treasury",
+          "value": -100
+        },
+        {
+          "key": "add_adm_power",
+          "value": 30
+        }
+      ],
+      "title": {
+        "ru": "Первые мануфактуры",
+        "en": "Early Manufactories"
+      },
+      "description": {
+        "ru": "Мануфактуры становятся основой самостоятельного хозяйства. Вложим средства в текстильное производство, оружейные мастерские и сельскохозяйственные предприятия.",
+        "en": "Manufactories underpin an independent economy. Invest in textile works, arms workshops and agricultural estates."
+      },
+      "history_ids": [
+        "HB-G03",
+        "HB-G04"
+      ],
+      "adaptation": "Three supported manufactory types only, not all possible manufactories.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_inland_trade",
+      "scope": "usa",
+      "row": 15,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 5 OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }",
+        "num_of_centers_of_trade = 3"
+      ],
+      "prerequisites": [
+        "ad_early_industry"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 30
+        }
+      ],
+      "title": {
+        "ru": "Внутренние рынки",
+        "en": "Inland Markets"
+      },
+      "description": {
+        "ru": "Внутренние рынки связывают производителей с торговыми портами. Разовьём торговые здания и три центра торговли.",
+        "en": "Inland markets connect producers to trading ports. Develop commercial buildings and three centres of trade."
+      },
+      "history_ids": [
+        "HB-G05",
+        "HB-G06"
+      ],
+      "adaptation": "Counts distinct provinces with market line buildings, not number of upgrades.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_corporate_charters",
+      "scope": "usa",
+      "row": 16,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 2 OR = { has_building = textile has_building = weapons has_building = farm_estate } }",
+        "treasury = 200"
+      ],
+      "prerequisites": [
+        "ad_inland_trade"
+      ],
+      "rewards": [
+        {
+          "key": "add_treasury",
+          "value": -100
+        },
+        {
+          "key": "add_adm_power",
+          "value": 35
+        }
+      ],
+      "title": {
+        "ru": "Корпоративные хартии",
+        "en": "Corporate Charters"
+      },
+      "description": {
+        "ru": "Развитые предприятия нуждаются в понятных правилах инвестирования и конкуренции. Учредим систему хартий на основе существующих производств.",
+        "en": "Established enterprises need clear rules for investment and competition. Establish a charter framework based on existing industries."
+      },
+      "history_ids": [
+        "HB-G07"
+      ],
+      "adaptation": "Core fallback: two manufacturing provinces, no company lab required. Does not unlock actual corporation slots yet.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_financial_resilience",
+      "scope": "usa",
+      "row": 17,
+      "conditions": [
+        "treasury = 300",
+        "NOT = { num_of_loans = 2 }",
+        "stability = 1"
+      ],
+      "prerequisites": [
+        "ad_corporate_charters"
+      ],
+      "rewards": [
+        {
+          "key": "add_adm_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Устойчивые финансы",
+        "en": "Financial Resilience"
+      },
+      "description": {
+        "ru": "Устойчивые государственные финансы требуют резервов, умеренного долга и доверия к институтам.",
+        "en": "Sound public finances require reserves, moderate debt and confidence in institutions."
+      },
+      "history_ids": [
+        "HB-G08",
+        "HB-G09",
+        "HB-E05",
+        "HB-E14"
+      ],
+      "adaptation": "One loan at most, no custom credit mechanic required.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_public_education",
+      "scope": "usa",
+      "row": 18,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 3 has_building = university }",
+        "treasury = 200"
+      ],
+      "prerequisites": [
+        "ad_patent_system"
+      ],
+      "rewards": [
+        {
+          "key": "add_treasury",
+          "value": -150
+        },
+        {
+          "key": "add_adm_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Образование и исследования",
+        "en": "Education and Research"
+      },
+      "description": {
+        "ru": "Образование распространяет знания и помогает развивать производство. Поддержим три университета и выделим средства на их работу.",
+        "en": "Education spreads knowledge and supports production. Support three universities and fund their work."
+      },
+      "history_ids": [
+        "HB-J03",
+        "HB-J04"
+      ],
+      "adaptation": "Native university fallback; optional education decision system not required.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_western_expeditions",
+      "scope": "usa",
+      "row": 19,
+      "conditions": [
+        "treasury = 150",
+        "OR = { owns_core_province = 950 owns_core_province = 952 }"
+      ],
+      "prerequisites": [
+        "ad_federal_compromise"
+      ],
+      "rewards": [
+        {
+          "key": "add_treasury",
+          "value": -100
+        },
+        {
+          "key": "add_dip_power",
+          "value": 30
+        }
+      ],
+      "title": {
+        "ru": "Экспедиции на Запад",
+        "en": "Expeditions to the West"
+      },
+      "description": {
+        "ru": "Западные экспедиции помогут понять возможности внутренних территорий. Финансирование должно опираться на устойчивый восточный плацдарм.",
+        "en": "Western expeditions help assess the potential of inland territories. Funding must rest on a secure eastern foothold."
+      },
+      "history_ids": [
+        "HB-D02",
+        "HB-D03",
+        "HB-D04"
+      ],
+      "adaptation": "Core readiness/payment only; separate lab expedition not required; no actual discovery effect, avoid duplicate charging if integrated.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_continental_routes",
+      "scope": "usa",
+      "row": 20,
+      "conditions": [
+        "num_of_total_ports = 5",
+        "any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } }"
+      ],
+      "prerequisites": [
+        "ad_western_expeditions"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Пути к Тихому океану",
+        "en": "Routes to the Pacific"
+      },
+      "description": {
+        "ru": "Доступ к западному побережью открывает новые направления торговли. Закрепим национализированный порт на Тихом океане и поддержим общую портовую сеть.",
+        "en": "Access to the western coast opens new trading routes. Secure a cored Pacific port and support the wider port network."
+      },
+      "history_ids": [
+        "HB-D06",
+        "HB-D07",
+        "HB-D08"
+      ],
+      "adaptation": "Direct-owned coastal area fallback, no treaty implementation. Local area names checked separately; no historical state boundary claim.",
+      "release_enabled": false
+    }
+  ]
+}
