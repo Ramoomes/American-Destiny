@@ -37,3 +37,5 @@
 [Offline v0.5](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V05.md) — компилятор, дипломатический прототип, отзыв хартий и модель кредита.
 
 [Offline v0.6](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V06.md) — расширенный тестовый вариант на 13 миссий, два архива, проверка структуры.
+
+[Offline v0.7](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V07.md) — 27/48 миссий-кандидатов (20 USA, 7 колонии); 21 не выгружена. G2.1/G2.6 неизменны; без игрового PASS. 🟢 Можно продолжать.
