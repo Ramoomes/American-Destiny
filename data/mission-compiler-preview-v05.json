@@ -1,0 +1,925 @@
+{
+  "schema": 1,
+  "policy": "Review IR only, not installable PDXScript. Unknown conditions are never replaced by always=yes; all rows release disabled. Pilot exact conditions/rewards/event preserved; blueprint positions are not native slots.",
+  "missions": [
+    {
+      "id": "ad_colonial_charter",
+      "eligibility": "colonial_candidate",
+      "phase": 1,
+      "known_condition_preview": [
+        "stability = 0"
+      ],
+      "unresolved": [
+        "owned_cored_colonial_cities"
+      ],
+      "reward_preview": [
+        "add_adm_power = 20"
+      ],
+      "prerequisites": [],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_colonial_communities",
+      "eligibility": "colonial_candidate",
+      "phase": 1,
+      "known_condition_preview": [],
+      "unresolved": [
+        "owned_cored_colonial_cities",
+        "colonial_centres_development"
+      ],
+      "reward_preview": [
+        "add_dip_power = 20"
+      ],
+      "prerequisites": [],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_atlantic_network",
+      "eligibility": "colonial_candidate",
+      "phase": 1,
+      "known_condition_preview": [],
+      "unresolved": [
+        "owned_ports",
+        "light_ships"
+      ],
+      "reward_preview": [
+        "add_dip_power = 25"
+      ],
+      "prerequisites": [],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_colonial_frontier",
+      "eligibility": "colonial_candidate",
+      "phase": 1,
+      "known_condition_preview": [
+        "treasury = 75"
+      ],
+      "unresolved": [
+        "owned_cored_colonial_cities"
+      ],
+      "reward_preview": [
+        "add_treasury = -25",
+        "add_mil_power = 25"
+      ],
+      "prerequisites": [],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_colonial_assembly",
+      "eligibility": "colonial_candidate",
+      "phase": 1,
+      "known_condition_preview": [
+        "stability = 0"
+      ],
+      "unresolved": [
+        "liberty_desire_or_representation"
+      ],
+      "reward_preview": [
+        "add_adm_power = 25"
+      ],
+      "prerequisites": [
+        "ad_colonial_charter",
+        "ad_colonial_communities"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_colonial_defence",
+      "eligibility": "colonial_candidate",
+      "phase": 1,
+      "known_condition_preview": [],
+      "unresolved": [
+        "army_force_limit_fraction",
+        "manpower_fraction"
+      ],
+      "reward_preview": [
+        "add_mil_power = 30"
+      ],
+      "prerequisites": [
+        "ad_colonial_frontier"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_independence_preparation",
+      "eligibility": "colonial_candidate",
+      "phase": 1,
+      "known_condition_preview": [
+        "treasury = 100"
+      ],
+      "unresolved": [
+        "colonial_readiness"
+      ],
+      "reward_preview": [
+        "add_prestige = 5"
+      ],
+      "prerequisites": [
+        "ad_colonial_assembly",
+        "ad_colonial_defence",
+        "ad_atlantic_network"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_declaration",
+      "eligibility": "USA",
+      "phase": 2,
+      "known_condition_preview": [
+        "is_subject = no",
+        "is_at_war = no"
+      ],
+      "unresolved": [],
+      "reward_preview": [
+        "add_prestige = 5"
+      ],
+      "prerequisites": [],
+      "status": "FROZEN_PILOT",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_recognition",
+      "eligibility": "USA",
+      "phase": 2,
+      "known_condition_preview": [
+        "is_at_war = no"
+      ],
+      "unresolved": [
+        "independent",
+        "relations_or_recognition"
+      ],
+      "reward_preview": [
+        "add_dip_power = 25"
+      ],
+      "prerequisites": [
+        "ad_declaration"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_republic_defence",
+      "eligibility": "USA",
+      "phase": 2,
+      "known_condition_preview": [],
+      "unresolved": [
+        "army_force_limit_fraction",
+        "navy_force_limit_fraction"
+      ],
+      "reward_preview": [
+        "add_mil_power = 30"
+      ],
+      "prerequisites": [
+        "ad_declaration"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_articles",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "stability = 0"
+      ],
+      "unresolved": [],
+      "reward_preview": [
+        "add_adm_power = 15"
+      ],
+      "prerequisites": [
+        "ad_declaration"
+      ],
+      "status": "FROZEN_PILOT",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_public_credit",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "treasury = 100"
+      ],
+      "unresolved": [],
+      "reward_preview": [
+        "add_treasury = -50",
+        "add_adm_power = 25"
+      ],
+      "prerequisites": [
+        "ad_articles"
+      ],
+      "status": "FROZEN_PILOT",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_constitution",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "stability = 1"
+      ],
+      "unresolved": [],
+      "reward_preview": [
+        "add_adm_power = 20"
+      ],
+      "prerequisites": [
+        "ad_articles"
+      ],
+      "status": "FROZEN_PILOT",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_bill_of_rights",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "stability = 1"
+      ],
+      "unresolved": [],
+      "reward_preview": [
+        "add_prestige = 5"
+      ],
+      "prerequisites": [
+        "ad_constitution"
+      ],
+      "status": "FROZEN_PILOT",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_federal_compromise",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "stability = 1",
+        "is_at_war = no"
+      ],
+      "unresolved": [],
+      "reward_preview": [
+        "add_dip_power = 20"
+      ],
+      "prerequisites": [
+        "ad_bill_of_rights",
+        "ad_public_credit"
+      ],
+      "status": "FROZEN_PILOT",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_federal_district",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "treasury = 100",
+        "is_at_war = no"
+      ],
+      "unresolved": [
+        "capital_development"
+      ],
+      "reward_preview": [
+        "add_treasury = -75",
+        "add_adm_power = 30"
+      ],
+      "prerequisites": [
+        "ad_constitution"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_federal_laws",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "stability = 1"
+      ],
+      "unresolved": [
+        "republic_reform_any"
+      ],
+      "reward_preview": [
+        "add_adm_power = 25"
+      ],
+      "prerequisites": [
+        "ad_federal_compromise",
+        "ad_federal_district"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_northwest_ordinance",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [
+        "stability = 1"
+      ],
+      "unresolved": [
+        "admitted_states"
+      ],
+      "reward_preview": [
+        "add_adm_power = 30"
+      ],
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_western_expeditions",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [
+        "treasury = 150"
+      ],
+      "unresolved": [
+        "western_expedition_eligible"
+      ],
+      "reward_preview": [
+        "add_treasury = -100",
+        "add_dip_power = 30"
+      ],
+      "prerequisites": [
+        "ad_federal_compromise"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_native_relations",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [],
+      "unresolved": [
+        "frontier_treaty_or_noncoercive_settlement"
+      ],
+      "reward_preview": [
+        "add_dip_power = 30"
+      ],
+      "prerequisites": [
+        "ad_northwest_ordinance"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_continental_routes",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [],
+      "unresolved": [
+        "pacific_access_or_agreement",
+        "owned_ports"
+      ],
+      "reward_preview": [
+        "add_dip_power = 40"
+      ],
+      "prerequisites": [
+        "ad_western_expeditions"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_gold_and_settlement",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [
+        "treasury = 200"
+      ],
+      "unresolved": [
+        "western_development"
+      ],
+      "reward_preview": [
+        "add_treasury = -150",
+        "add_adm_power = 40"
+      ],
+      "prerequisites": [
+        "ad_continental_routes"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_continental_union",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [],
+      "unresolved": [
+        "admitted_states",
+        "atlantic_pacific_access"
+      ],
+      "reward_preview": [
+        "add_prestige = 10"
+      ],
+      "prerequisites": [
+        "ad_native_relations",
+        "ad_continental_routes"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_early_industry",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "treasury = 150"
+      ],
+      "unresolved": [
+        "manufactories"
+      ],
+      "reward_preview": [
+        "add_treasury = -100",
+        "add_adm_power = 30"
+      ],
+      "prerequisites": [
+        "ad_public_credit"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_inland_trade",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [],
+      "unresolved": [
+        "markets",
+        "owned_centres_of_trade"
+      ],
+      "reward_preview": [
+        "add_dip_power = 30"
+      ],
+      "prerequisites": [
+        "ad_early_industry"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_corporate_charters",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [
+        "treasury = 200"
+      ],
+      "unresolved": [
+        "eligible_investments"
+      ],
+      "reward_preview": [
+        "add_treasury = -100",
+        "add_adm_power = 35"
+      ],
+      "prerequisites": [
+        "ad_inland_trade"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_financial_resilience",
+      "eligibility": "USA",
+      "phase": 5,
+      "known_condition_preview": [
+        "treasury = 300",
+        "stability = 1"
+      ],
+      "unresolved": [
+        "loans_at_most"
+      ],
+      "reward_preview": [
+        "add_adm_power = 40"
+      ],
+      "prerequisites": [
+        "ad_corporate_charters"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_union_tensions",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [],
+      "unresolved": [
+        "admitted_states",
+        "union_crisis_resolved_or_reform_path"
+      ],
+      "reward_preview": [
+        "add_adm_power = 25"
+      ],
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_emancipation",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [],
+      "unresolved": [
+        "emancipation_policy_completed"
+      ],
+      "reward_preview": [
+        "add_prestige = 5"
+      ],
+      "prerequisites": [
+        "ad_union_tensions"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_reconstruction",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [
+        "stability = 1"
+      ],
+      "unresolved": [
+        "reconstruction_completed_or_peaceful_reform"
+      ],
+      "reward_preview": [
+        "add_adm_power = 40"
+      ],
+      "prerequisites": [
+        "ad_emancipation"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_civil_rights",
+      "eligibility": "USA",
+      "phase": 5,
+      "known_condition_preview": [
+        "stability = 1"
+      ],
+      "unresolved": [
+        "civil_rights_acts_completed"
+      ],
+      "reward_preview": [
+        "add_dip_power = 35"
+      ],
+      "prerequisites": [
+        "ad_reconstruction"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_migration_centres",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [
+        "treasury = 150"
+      ],
+      "unresolved": [
+        "integration_investments"
+      ],
+      "reward_preview": [
+        "add_treasury = -100",
+        "add_adm_power = 30"
+      ],
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_melting_pot",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [],
+      "unresolved": [
+        "integration_investments",
+        "accepted_cultures_or_institutions"
+      ],
+      "reward_preview": [
+        "add_dip_power = 35"
+      ],
+      "prerequisites": [
+        "ad_migration_centres"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_open_society",
+      "eligibility": "USA",
+      "phase": 5,
+      "known_condition_preview": [
+        "stability = 1"
+      ],
+      "unresolved": [
+        "integration_investments"
+      ],
+      "reward_preview": [
+        "add_dip_power = 40"
+      ],
+      "prerequisites": [
+        "ad_melting_pot",
+        "ad_civil_rights"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_military_academies",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "treasury = 150"
+      ],
+      "unresolved": [
+        "army_tradition"
+      ],
+      "reward_preview": [
+        "add_treasury = -100",
+        "add_mil_power = 40"
+      ],
+      "prerequisites": [
+        "ad_republic_defence"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_naval_foundations",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [],
+      "unresolved": [
+        "heavy_ships",
+        "owned_ports"
+      ],
+      "reward_preview": [
+        "add_dip_power = 30"
+      ],
+      "prerequisites": [
+        "ad_republic_defence"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_mobilization",
+      "eligibility": "USA",
+      "phase": 5,
+      "known_condition_preview": [],
+      "unresolved": [
+        "manpower_fraction",
+        "army_force_limit_fraction"
+      ],
+      "reward_preview": [
+        "add_mil_power = 40"
+      ],
+      "prerequisites": [
+        "ad_reconstruction",
+        "ad_military_academies"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_blue_water_fleet",
+      "eligibility": "USA",
+      "phase": 5,
+      "known_condition_preview": [],
+      "unresolved": [
+        "heavy_ships",
+        "atlantic_pacific_access"
+      ],
+      "reward_preview": [
+        "add_dip_power = 40"
+      ],
+      "prerequisites": [
+        "ad_continental_routes",
+        "ad_naval_foundations"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_pacific_commerce",
+      "eligibility": "USA",
+      "phase": 5,
+      "known_condition_preview": [],
+      "unresolved": [
+        "asian_trade_relationship_or_power",
+        "owned_ports"
+      ],
+      "reward_preview": [
+        "add_dip_power = 40"
+      ],
+      "prerequisites": [
+        "ad_continental_routes",
+        "ad_inland_trade"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_hemisphere_policy",
+      "eligibility": "USA",
+      "phase": 5,
+      "known_condition_preview": [
+        "is_at_war = no"
+      ],
+      "unresolved": [
+        "american_diplomatic_partners"
+      ],
+      "reward_preview": [
+        "add_dip_power = 40"
+      ],
+      "prerequisites": [
+        "ad_continental_union",
+        "ad_recognition"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_interoceanic_link",
+      "eligibility": "USA",
+      "phase": 5,
+      "known_condition_preview": [
+        "treasury = 200"
+      ],
+      "unresolved": [
+        "atlantic_pacific_access",
+        "naval_supply_investment"
+      ],
+      "reward_preview": [
+        "add_treasury = -200",
+        "add_dip_power = 40"
+      ],
+      "prerequisites": [
+        "ad_blue_water_fleet",
+        "ad_pacific_commerce"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_patent_system",
+      "eligibility": "USA",
+      "phase": 3,
+      "known_condition_preview": [
+        "treasury = 100"
+      ],
+      "unresolved": [
+        "capital_development"
+      ],
+      "reward_preview": [
+        "add_treasury = -75",
+        "add_adm_power = 30"
+      ],
+      "prerequisites": [
+        "ad_articles"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_public_education",
+      "eligibility": "USA",
+      "phase": 4,
+      "known_condition_preview": [
+        "treasury = 200"
+      ],
+      "unresolved": [
+        "universities_or_education_investments"
+      ],
+      "reward_preview": [
+        "add_treasury = -150",
+        "add_adm_power = 40"
+      ],
+      "prerequisites": [
+        "ad_patent_system"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_research_network",
+      "eligibility": "USA",
+      "phase": 5,
+      "known_condition_preview": [],
+      "unresolved": [
+        "universities_or_education_investments",
+        "institution_progress"
+      ],
+      "reward_preview": [
+        "add_adm_power = 50"
+      ],
+      "prerequisites": [
+        "ad_public_education",
+        "ad_melting_pot"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_allied_supply",
+      "eligibility": "USA",
+      "phase": 6,
+      "known_condition_preview": [
+        "treasury = 500"
+      ],
+      "unresolved": [
+        "consensual_allied_support_completed"
+      ],
+      "reward_preview": [
+        "add_treasury = -250",
+        "add_dip_power = 50"
+      ],
+      "prerequisites": [
+        "ad_mobilization",
+        "ad_blue_water_fleet"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_global_markets",
+      "eligibility": "USA",
+      "phase": 6,
+      "known_condition_preview": [
+        "treasury = 500"
+      ],
+      "unresolved": [
+        "trade_income_fraction"
+      ],
+      "reward_preview": [
+        "add_dip_power = 50"
+      ],
+      "prerequisites": [
+        "ad_financial_resilience",
+        "ad_interoceanic_link"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_strategic_partnerships",
+      "eligibility": "USA",
+      "phase": 6,
+      "known_condition_preview": [
+        "is_at_war = no"
+      ],
+      "unresolved": [
+        "active_alliances_or_partnerships"
+      ],
+      "reward_preview": [
+        "add_dip_power = 50"
+      ],
+      "prerequisites": [
+        "ad_hemisphere_policy",
+        "ad_allied_supply"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_global_competition",
+      "eligibility": "USA",
+      "phase": 6,
+      "known_condition_preview": [
+        "stability = 2",
+        "treasury = 500"
+      ],
+      "unresolved": [
+        "great_power_or_development"
+      ],
+      "reward_preview": [
+        "add_prestige = 10",
+        "add_adm_power = 30",
+        "add_dip_power = 30",
+        "add_mil_power = 30"
+      ],
+      "prerequisites": [
+        "ad_global_markets",
+        "ad_strategic_partnerships",
+        "ad_research_network",
+        "ad_open_society"
+      ],
+      "status": "BLOCKED_ADAPTER",
+      "release_enabled": false
+    }
+  ],
+  "counts": {
+    "FROZEN_PILOT": 6,
+    "BLOCKED_ADAPTER": 42,
+    "SYNTAX_CANDIDATE_ONLY": 0
+  }
+}
