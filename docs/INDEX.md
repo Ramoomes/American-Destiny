@@ -1,0 +1,16 @@
+# Карта контекста
+| ID | Модуль | Документ |
+|---|---|---|
+| M01 | Миссии, история, колониальная преемственность | [missions](../design/M01-missions.md) |
+| M02 | Баланс модификаторов | [balance](../design/M02-balance.md) |
+| M03 | Правление, реформы, идеологии | [government](../design/M03-government.md) |
+| M04 | Торговля, компании, экономика | [trade](../design/M04-trade.md) |
+| M05 | Внешняя политика, субъекты, базы | [diplomacy](../design/M05-diplomacy.md) |
+| M06 | Кредиты, финансовое влияние | [credit](../design/M06-credit.md) |
+| M07 | Шпионаж | [espionage](../design/M07-espionage.md) |
+| M08 | Альтернативная история | [alternate](../design/M08-alternate.md) |
+| M09 | Локализация, иконки, достижения | [presentation](../design/M09-presentation.md) |
+| T01 | Архитектура и упаковка | [architecture](../technical/ARCHITECTURE.md) |
+| T02 | Автоматизация, наблюдатель, тесты | [testing](../tests/TEST_PLAN.md) |
+| R01 | Исследования и внешние моды | [sources](../research/SOURCES.md) |
+Сначала читать AGENTS и STATUS. Каждый документ автономен в границах своего модуля; для общих ограничений обращаться к CHARTER. Ссылки на зависимые модули приводятся внутри файлов. Статус всех модулей: DESIGN / RESEARCH PENDING.
