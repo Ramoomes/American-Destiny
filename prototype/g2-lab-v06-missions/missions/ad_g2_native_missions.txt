@@ -1,0 +1,220 @@
+# G2.1 test only; preserve vanilla slot 1 and generic slots 2-4.
+ad_g2_native_pilot_5 = {
+    slot = 5
+    generic = no
+    ai = no
+    potential = {
+        tag = USA
+        capital_scope = { continent = north_america }
+    }
+    ad_declaration = {
+        icon = mission_assemble_an_army
+        position = 1
+        trigger = {
+            is_subject = no
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_declaration_rewarded } }
+                set_country_flag = ad_declaration_rewarded
+                add_prestige = 5
+            }
+        }
+    }
+    ad_articles = {
+        icon = mission_assemble_an_army
+        position = 2
+        required_missions = { ad_declaration }
+        trigger = {
+            stability = 0
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_articles_rewarded } }
+                set_country_flag = ad_articles_rewarded
+                add_adm_power = 15
+            }
+        }
+    }
+    ad_constitution = {
+        icon = mission_assemble_an_army
+        position = 3
+        required_missions = { ad_articles }
+        trigger = {
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_constitution_rewarded } }
+                set_country_flag = ad_constitution_rewarded
+                add_adm_power = 20
+                country_event = { id = american_destiny.1 }
+            }
+        }
+    }
+    ad_bill_of_rights = {
+        icon = mission_assemble_an_army
+        position = 4
+        required_missions = { ad_constitution }
+        trigger = {
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_bill_of_rights_rewarded } }
+                set_country_flag = ad_bill_of_rights_rewarded
+                add_prestige = 5
+            }
+        }
+    }
+    ad_public_credit = {
+        icon = mission_assemble_an_army
+        position = 5
+        required_missions = { ad_articles }
+        trigger = {
+            treasury = 100
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_public_credit_rewarded } }
+                set_country_flag = ad_public_credit_rewarded
+                add_treasury = -50
+                add_adm_power = 25
+            }
+        }
+    }
+    ad_federal_compromise = {
+        icon = mission_assemble_an_army
+        position = 6
+        required_missions = { ad_bill_of_rights ad_public_credit }
+        trigger = {
+            stability = 1
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_federal_compromise_rewarded } }
+                set_country_flag = ad_federal_compromise_rewarded
+                add_dip_power = 20
+            }
+        }
+    }
+    ad_federal_district = {
+        icon = mission_assemble_an_army
+        position = 7
+        required_missions = { ad_constitution }
+        trigger = {
+            capital_scope = { development = 20 }
+            treasury = 100
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_federal_district_rewarded } }
+                set_country_flag = ad_federal_district_rewarded
+                add_treasury = -75
+                add_adm_power = 30
+            }
+        }
+    }
+    ad_federal_laws = {
+        icon = mission_assemble_an_army
+        position = 8
+        required_missions = { ad_federal_compromise ad_federal_district }
+        trigger = {
+            OR = { has_reform = american_republic has_reform = federal_republic }
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_federal_laws_rewarded } }
+                set_country_flag = ad_federal_laws_rewarded
+                add_adm_power = 25
+            }
+        }
+    }
+    ad_patent_system = {
+        icon = mission_assemble_an_army
+        position = 9
+        required_missions = { ad_articles }
+        trigger = {
+            capital_scope = { development = 20 }
+            treasury = 100
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_patent_system_rewarded } }
+                set_country_flag = ad_patent_system_rewarded
+                add_treasury = -75
+                add_adm_power = 30
+            }
+        }
+    }
+    ad_recognition = {
+        icon = mission_assemble_an_army
+        position = 10
+        required_missions = { ad_declaration }
+        trigger = {
+            is_subject = no
+            num_of_allies = 2
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_recognition_rewarded } }
+                set_country_flag = ad_recognition_rewarded
+                add_dip_power = 25
+            }
+        }
+    }
+    ad_republic_defence = {
+        icon = mission_assemble_an_army
+        position = 11
+        required_missions = { ad_declaration }
+        trigger = {
+            army_size_percentage = 0.75
+            navy_size_percentage = 0.5
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_republic_defence_rewarded } }
+                set_country_flag = ad_republic_defence_rewarded
+                add_mil_power = 30
+            }
+        }
+    }
+    ad_military_academies = {
+        icon = mission_assemble_an_army
+        position = 12
+        required_missions = { ad_republic_defence }
+        trigger = {
+            army_tradition = 30
+            treasury = 150
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_military_academies_rewarded } }
+                set_country_flag = ad_military_academies_rewarded
+                add_treasury = -100
+                add_mil_power = 40
+            }
+        }
+    }
+    ad_naval_foundations = {
+        icon = mission_assemble_an_army
+        position = 13
+        required_missions = { ad_republic_defence }
+        trigger = {
+            num_of_heavy_ship = 5
+            num_of_total_ports = 5
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_naval_foundations_rewarded } }
+                set_country_flag = ad_naval_foundations_rewarded
+                add_dip_power = 30
+            }
+        }
+    }
+}
