@@ -1,0 +1,9 @@
+{
+  "checks": 7,
+  "counts": {
+    "FROZEN_PILOT": 6,
+    "BLOCKED_ADAPTER": 42,
+    "SYNTAX_CANDIDATE_ONLY": 0
+  },
+  "method": "pure JS connector execution, one positive and six malformed input tests; no native script emitted or executed"
+}
