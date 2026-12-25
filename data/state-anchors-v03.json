@@ -1,0 +1,1153 @@
+{
+  "schema": 1,
+  "version": "0.3-draft",
+  "source": "Owner AD_inventory_20261225_222240.json; exact IDs, land history and area presence checked with Python in local container; geographic assignments are approximate authoring candidates, not verified historical boundaries.",
+  "policy": "Anchors are a starting subset, not full state territory. No province approved. No state decision emitted. Never use unknown goods as eligibility. Goods are initial history candidates, use actual trade_goods in game. Ambiguous borders, state extent and DC mapping require later map inspection.",
+  "states": [
+    {
+      "postal": "DE",
+      "name": "Delaware",
+      "name_ru": "Делавэр",
+      "anchor_ids": [
+        957
+      ],
+      "base_goods": [
+        {
+          "id": 957,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "PA",
+      "name": "Pennsylvania",
+      "name_ru": "Пенсильвания",
+      "anchor_ids": [
+        955,
+        2556,
+        954
+      ],
+      "base_goods": [
+        {
+          "id": 955,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2556,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 954,
+          "trade_good": "fur"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "NJ",
+      "name": "New Jersey",
+      "name_ru": "Нью-Джерси",
+      "anchor_ids": [
+        2639
+      ],
+      "base_goods": [
+        {
+          "id": 2639,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "GA",
+      "name": "Georgia",
+      "name_ru": "Джорджия",
+      "anchor_ids": [
+        2537,
+        2538,
+        2540
+      ],
+      "base_goods": [
+        {
+          "id": 2537,
+          "trade_good": "cotton"
+        },
+        {
+          "id": 2538,
+          "trade_good": "cotton"
+        },
+        {
+          "id": 2540,
+          "trade_good": "tobacco"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "CT",
+      "name": "Connecticut",
+      "name_ru": "Коннектикут",
+      "anchor_ids": [
+        2010,
+        2560
+      ],
+      "base_goods": [
+        {
+          "id": 2010,
+          "trade_good": "fish"
+        },
+        {
+          "id": 2560,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "MA",
+      "name": "Massachusetts",
+      "name_ru": "Массачусетс",
+      "anchor_ids": [
+        968,
+        2561
+      ],
+      "base_goods": [
+        {
+          "id": 968,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2561,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "MD",
+      "name": "Maryland",
+      "name_ru": "Мэриленд",
+      "anchor_ids": [
+        953,
+        2554
+      ],
+      "base_goods": [
+        {
+          "id": 953,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2554,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "SC",
+      "name": "South Carolina",
+      "name_ru": "Южная Каролина",
+      "anchor_ids": [
+        932,
+        2542
+      ],
+      "base_goods": [
+        {
+          "id": 932,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2542,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "NH",
+      "name": "New Hampshire",
+      "name_ru": "Нью-Гэмпшир",
+      "anchor_ids": [
+        970
+      ],
+      "base_goods": [
+        {
+          "id": 970,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "VA",
+      "name": "Virginia",
+      "name_ru": "Вирджиния",
+      "anchor_ids": [
+        950,
+        952,
+        949,
+        2011,
+        4877
+      ],
+      "base_goods": [
+        {
+          "id": 950,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 952,
+          "trade_good": "tobacco"
+        },
+        {
+          "id": 949,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2011,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 4877,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "NY",
+      "name": "New York",
+      "name_ru": "Нью-Йорк",
+      "anchor_ids": [
+        965,
+        964,
+        959,
+        960
+      ],
+      "base_goods": [
+        {
+          "id": 965,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 964,
+          "trade_good": "fur"
+        },
+        {
+          "id": 959,
+          "trade_good": "fur"
+        },
+        {
+          "id": 960,
+          "trade_good": "fur"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "NC",
+      "name": "North Carolina",
+      "name_ru": "Северная Каролина",
+      "anchor_ids": [
+        937,
+        938,
+        2547
+      ],
+      "base_goods": [
+        {
+          "id": 937,
+          "trade_good": "tobacco"
+        },
+        {
+          "id": 938,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2547,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "RI",
+      "name": "Rhode Island",
+      "name_ru": "Род-Айленд",
+      "anchor_ids": [
+        967
+      ],
+      "base_goods": [
+        {
+          "id": 967,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "VT",
+      "name": "Vermont",
+      "name_ru": "Вермонт",
+      "anchor_ids": [
+        2563
+      ],
+      "base_goods": [
+        {
+          "id": 2563,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "KY",
+      "name": "Kentucky",
+      "name_ru": "Кентукки",
+      "anchor_ids": [
+        940,
+        941
+      ],
+      "base_goods": [
+        {
+          "id": 940,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 941,
+          "trade_good": "fur"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "TN",
+      "name": "Tennessee",
+      "name_ru": "Теннесси",
+      "anchor_ids": [
+        918,
+        2527
+      ],
+      "base_goods": [
+        {
+          "id": 918,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2527,
+          "trade_good": "fur"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "OH",
+      "name": "Ohio",
+      "name_ru": "Огайо",
+      "anchor_ids": [
+        948,
+        2525
+      ],
+      "base_goods": [
+        {
+          "id": 948,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2525,
+          "trade_good": "fur"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "LA",
+      "name": "Louisiana",
+      "name_ru": "Луизиана",
+      "anchor_ids": [
+        893,
+        2014
+      ],
+      "base_goods": [
+        {
+          "id": 893,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2014,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "IN",
+      "name": "Indiana",
+      "name_ru": "Индиана",
+      "anchor_ids": [
+        943,
+        2524
+      ],
+      "base_goods": [
+        {
+          "id": 943,
+          "trade_good": "fur"
+        },
+        {
+          "id": 2524,
+          "trade_good": "grain"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "MS",
+      "name": "Mississippi",
+      "name_ru": "Миссисипи",
+      "anchor_ids": [
+        2528,
+        2529
+      ],
+      "base_goods": [
+        {
+          "id": 2528,
+          "trade_good": "cotton"
+        },
+        {
+          "id": 2529,
+          "trade_good": "cotton"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "IL",
+      "name": "Illinois",
+      "name_ru": "Иллинойс",
+      "anchor_ids": [
+        915,
+        916,
+        917
+      ],
+      "base_goods": [
+        {
+          "id": 915,
+          "trade_good": "grain"
+        },
+        {
+          "id": 916,
+          "trade_good": "fur"
+        },
+        {
+          "id": 917,
+          "trade_good": "grain"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "AL",
+      "name": "Alabama",
+      "name_ru": "Алабама",
+      "anchor_ids": [
+        924,
+        925,
+        922
+      ],
+      "base_goods": [
+        {
+          "id": 924,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 925,
+          "trade_good": "cotton"
+        },
+        {
+          "id": 922,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "ME",
+      "name": "Maine",
+      "name_ru": "Мэн",
+      "anchor_ids": [
+        2013,
+        2565,
+        2567
+      ],
+      "base_goods": [
+        {
+          "id": 2013,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2565,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2567,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "MO",
+      "name": "Missouri",
+      "name_ru": "Миссури",
+      "anchor_ids": [
+        902,
+        899
+      ],
+      "base_goods": [
+        {
+          "id": 902,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 899,
+          "trade_good": "grain"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "AR",
+      "name": "Arkansas",
+      "name_ru": "Арканзас",
+      "anchor_ids": [
+        895,
+        897
+      ],
+      "base_goods": [
+        {
+          "id": 895,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 897,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "MI",
+      "name": "Michigan",
+      "name_ru": "Мичиган",
+      "anchor_ids": [
+        945,
+        2521
+      ],
+      "base_goods": [
+        {
+          "id": 945,
+          "trade_good": "fur"
+        },
+        {
+          "id": 2521,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "FL",
+      "name": "Florida",
+      "name_ru": "Флорида",
+      "anchor_ids": [
+        926,
+        2535,
+        2536,
+        927,
+        923
+      ],
+      "base_goods": [
+        {
+          "id": 926,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2535,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2536,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 927,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 923,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "TX",
+      "name": "Texas",
+      "name_ru": "Техас",
+      "anchor_ids": [
+        884,
+        887,
+        886,
+        2669
+      ],
+      "base_goods": [
+        {
+          "id": 884,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 887,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 886,
+          "trade_good": "grain"
+        },
+        {
+          "id": 2669,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "IA",
+      "name": "Iowa",
+      "name_ru": "Айова",
+      "anchor_ids": [
+        905,
+        4900
+      ],
+      "base_goods": [
+        {
+          "id": 905,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 4900,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "WI",
+      "name": "Wisconsin",
+      "name_ru": "Висконсин",
+      "anchor_ids": [
+        912,
+        913,
+        914
+      ],
+      "base_goods": [
+        {
+          "id": 912,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 913,
+          "trade_good": "fur"
+        },
+        {
+          "id": 914,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "CA",
+      "name": "California",
+      "name_ru": "Калифорния",
+      "anchor_ids": [
+        868,
+        869,
+        870,
+        871,
+        4637
+      ],
+      "base_goods": [
+        {
+          "id": 868,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 869,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 870,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 871,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 4637,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "MN",
+      "name": "Minnesota",
+      "name_ru": "Миннесота",
+      "anchor_ids": [
+        908,
+        2512
+      ],
+      "base_goods": [
+        {
+          "id": 908,
+          "trade_good": "fur"
+        },
+        {
+          "id": 2512,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "OR",
+      "name": "Oregon",
+      "name_ru": "Орегон",
+      "anchor_ids": [
+        872,
+        2481
+      ],
+      "base_goods": [
+        {
+          "id": 872,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2481,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "KS",
+      "name": "Kansas",
+      "name_ru": "Канзас",
+      "anchor_ids": [
+        898,
+        2672
+      ],
+      "base_goods": [
+        {
+          "id": 898,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2672,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "WV",
+      "name": "West Virginia",
+      "name_ru": "Западная Вирджиния",
+      "anchor_ids": [
+        951,
+        2551
+      ],
+      "base_goods": [
+        {
+          "id": 951,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2551,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "NV",
+      "name": "Nevada",
+      "name_ru": "Невада",
+      "anchor_ids": [
+        2489
+      ],
+      "base_goods": [
+        {
+          "id": 2489,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "NE",
+      "name": "Nebraska",
+      "name_ru": "Небраска",
+      "anchor_ids": [
+        901,
+        903
+      ],
+      "base_goods": [
+        {
+          "id": 901,
+          "trade_good": "grain"
+        },
+        {
+          "id": 903,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "CO",
+      "name": "Colorado",
+      "name_ru": "Колорадо",
+      "anchor_ids": [
+        889
+      ],
+      "base_goods": [
+        {
+          "id": 889,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "ND",
+      "name": "North Dakota",
+      "name_ru": "Северная Дакота",
+      "anchor_ids": [
+        909,
+        2510
+      ],
+      "base_goods": [
+        {
+          "id": 909,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2510,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "SD",
+      "name": "South Dakota",
+      "name_ru": "Южная Дакота",
+      "anchor_ids": [
+        907,
+        2008
+      ],
+      "base_goods": [
+        {
+          "id": 907,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2008,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "MT",
+      "name": "Montana",
+      "name_ru": "Монтана",
+      "anchor_ids": [
+        2501,
+        2006
+      ],
+      "base_goods": [
+        {
+          "id": 2501,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2006,
+          "trade_good": "fur"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "WA",
+      "name": "Washington",
+      "name_ru": "Вашингтон",
+      "anchor_ids": [
+        874,
+        2484,
+        2486
+      ],
+      "base_goods": [
+        {
+          "id": 874,
+          "trade_good": "fur"
+        },
+        {
+          "id": 2484,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2486,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "ID",
+      "name": "Idaho",
+      "name_ru": "Айдахо",
+      "anchor_ids": [
+        2019,
+        2020
+      ],
+      "base_goods": [
+        {
+          "id": 2019,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2020,
+          "trade_good": "fur"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "WY",
+      "name": "Wyoming",
+      "name_ru": "Вайоминг",
+      "anchor_ids": [
+        2504
+      ],
+      "base_goods": [
+        {
+          "id": 2504,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "UT",
+      "name": "Utah",
+      "name_ru": "Юта",
+      "anchor_ids": [
+        2490
+      ],
+      "base_goods": [
+        {
+          "id": 2490,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "OK",
+      "name": "Oklahoma",
+      "name_ru": "Оклахома",
+      "anchor_ids": [
+        892,
+        4908
+      ],
+      "base_goods": [
+        {
+          "id": 892,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 4908,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "NM",
+      "name": "New Mexico",
+      "name_ru": "Нью-Мексико",
+      "anchor_ids": [
+        880,
+        881,
+        2495
+      ],
+      "base_goods": [
+        {
+          "id": 880,
+          "trade_good": "salt"
+        },
+        {
+          "id": 881,
+          "trade_good": "grain"
+        },
+        {
+          "id": 2495,
+          "trade_good": "grain"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "AZ",
+      "name": "Arizona",
+      "name_ru": "Аризона",
+      "anchor_ids": [
+        877,
+        867,
+        876
+      ],
+      "base_goods": [
+        {
+          "id": 877,
+          "trade_good": "salt"
+        },
+        {
+          "id": 867,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 876,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "AK",
+      "name": "Alaska",
+      "name_ru": "Аляска",
+      "anchor_ids": [
+        978,
+        979,
+        2611,
+        977
+      ],
+      "base_goods": [
+        {
+          "id": 978,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 979,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 2611,
+          "trade_good": "unknown"
+        },
+        {
+          "id": 977,
+          "trade_good": "unknown"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    },
+    {
+      "postal": "HI",
+      "name": "Hawaii",
+      "name_ru": "Гавайи",
+      "anchor_ids": [
+        1240,
+        4934,
+        4935,
+        4936
+      ],
+      "base_goods": [
+        {
+          "id": 1240,
+          "trade_good": "livestock"
+        },
+        {
+          "id": 4934,
+          "trade_good": "naval_supplies"
+        },
+        {
+          "id": 4935,
+          "trade_good": "cloth"
+        },
+        {
+          "id": 4936,
+          "trade_good": "fish"
+        }
+      ],
+      "approved_province_ids": [],
+      "status": "DRAFT_ANCHORS"
+    }
+  ],
+  "district": {
+    "id": "DC",
+    "approved_province_ids": [],
+    "status": "SEPARATE_LOCAL_REVIEW"
+  }
+}
