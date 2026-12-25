@@ -1,0 +1,7 @@
+ad_v04_integration = { local_unrest = -1 }
+ad_v04_settlement = { local_unrest = -1 }
+ad_v04_union_pressure = { global_unrest = 2 }
+ad_v04_emancipation_transition = { global_unrest = 1 }
+ad_v04_reconstruction_a = { global_unrest = -1 }
+ad_v04_reconstruction_b = { global_unrest = -0.5 }
+ad_v04_rights = { global_unrest = -0.5 }
