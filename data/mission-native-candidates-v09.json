@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "version": "0.9-draft",
+  "policy": "Full experimental mission candidate; requires G2.1 support files, v04 political lab and v09 states/diplomacy lab; not final state geography, diplomacy or balance.",
+  "missions": [
+    {
+      "id": "ad_northwest_ordinance",
+      "row": 35,
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "conditions": [
+        "ad_v09_registered_3 = yes",
+        "stability = 1"
+      ],
+      "rewards": [
+        {
+          "key": "add_adm_power",
+          "value": 30
+        }
+      ],
+      "title": {
+        "ru": "Северо-Западный ордонанс",
+        "en": "Northwest Ordinance"
+      },
+      "description": {
+        "ru": "Прежде чем открыть путь к дальнейшему принятию штатов, закрепим порядок территориальной регистрации. В испытательной версии достаточно трёх начальных групп.",
+        "en": "Before opening the path to further state admission, establish a procedure for territorial registration. Three initial groups are sufficient in this test version."
+      },
+      "history_ids": [
+        "HB-D01"
+      ],
+      "adaptation": "Requires states lab. Three registered anchor groups, not approved states.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_native_relations",
+      "row": 36,
+      "prerequisites": [
+        "ad_northwest_ordinance"
+      ],
+      "conditions": [
+        "OR = { AND = { exists = POW alliance_with = POW } AND = { exists = CHE alliance_with = CHE } AND = { exists = LEN alliance_with = LEN } has_country_flag = ad_v09_frontier_invested }",
+        "is_at_war = no"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 30
+        }
+      ],
+      "title": {
+        "ru": "Договоры на границе",
+        "en": "Treaties on the Frontier"
+      },
+      "description": {
+        "ru": "Добровольное сотрудничество с коренными народами или вложения в гражданские институты уже существующих пограничных поселений помогут урегулировать отношения. Не будем считать захват земель договором.",
+        "en": "Voluntary cooperation with Indigenous nations or investment in civic institutions in existing frontier settlements can help establish peaceful relations. Conquest is not a treaty."
+      },
+      "history_ids": [
+        "HB-D05"
+      ],
+      "adaptation": "Existing alliance with one of three observed native tags, or separate paid Ohio administration decision. Not actual treaty negotiations.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_continental_union",
+      "row": 37,
+      "prerequisites": [
+        "ad_native_relations",
+        "ad_continental_routes"
+      ],
+      "conditions": [
+        "ad_v09_registered_20 = yes",
+        "any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = chesapeake_area area = maryland_area area = new_york_area area = massachusetts_bay_area area = carolinas_area area = south_carolina_area area = american_georgia_area } }",
+        "any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } }"
+      ],
+      "rewards": [
+        {
+          "key": "add_prestige",
+          "value": 10
+        }
+      ],
+      "title": {
+        "ru": "Континентальный союз",
+        "en": "Continental Union"
+      },
+      "description": {
+        "ru": "Союз должен опираться на устойчивое управление территориями и доступ к обоим океанам. Для технического испытания зарегистрируем двадцать опорных групп.",
+        "en": "The Union must rest on durable territorial administration and access to both oceans. Register twenty anchor groups for this technical test."
+      },
+      "history_ids": [
+        "HB-D11",
+        "HB-D12",
+        "HB-D13",
+        "HB-D14"
+      ],
+      "adaptation": "Requires states lab; 20 provisional groups, no claim of 20 complete states.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_hemisphere_policy",
+      "row": 38,
+      "prerequisites": [
+        "ad_continental_union",
+        "ad_recognition"
+      ],
+      "conditions": [
+        "num_of_allies = 3",
+        "any_country = { alliance_with = ROOT capital_scope = { OR = { continent = north_america continent = south_america } } }",
+        "is_at_war = no"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Политика полушария",
+        "en": "Hemisphere Policy"
+      },
+      "description": {
+        "ru": "Укрепим отношения с независимыми партнёрами. Три союза, среди которых хотя бы один с государством Америки, станут началом региональной политики.",
+        "en": "Strengthen relations with independent partners. Three alliances, including at least one with an American country, will form the basis of regional policy."
+      },
+      "history_ids": [
+        "HB-H04",
+        "HB-H06",
+        "HB-H09"
+      ],
+      "adaptation": "Narrower fallback: three allies overall, at least one American-capital ally, not three American partners. any_country scope needs runtime verification.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_allied_supply",
+      "row": 39,
+      "prerequisites": [
+        "ad_mobilization",
+        "ad_blue_water_fleet"
+      ],
+      "conditions": [
+        "has_country_flag = ad_v09_support_done"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 50
+        }
+      ],
+      "title": {
+        "ru": "Снабжение союзников",
+        "en": "Allied Supply"
+      },
+      "description": {
+        "ru": "Материальная поддержка должна быть подтверждена реальной передачей средств. Завершим согласованное перечисление помощи действующему союзнику.",
+        "en": "Material assistance must be backed by an actual transfer of funds. Complete an agreed grant to an existing ally."
+      },
+      "history_ids": [
+        "HB-K01",
+        "HB-K02"
+      ],
+      "adaptation": "Requires v09 diplomacy lab; original -250 treasury moved to accepted payment event, not charged again at claim.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_strategic_partnerships",
+      "row": 40,
+      "prerequisites": [
+        "ad_hemisphere_policy",
+        "ad_allied_supply"
+      ],
+      "conditions": [
+        "num_of_allies = 3",
+        "is_at_war = no"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 50
+        }
+      ],
+      "title": {
+        "ru": "Стратегические партнёрства",
+        "en": "Strategic Partnerships"
+      },
+      "description": {
+        "ru": "Долгосрочная безопасность опирается на добровольные союзы. Поддержим три действующих партнёрства в мирное время.",
+        "en": "Long-term security rests on voluntary alliances. Maintain three active partnerships in peacetime."
+      },
+      "history_ids": [
+        "HB-K04"
+      ],
+      "adaptation": "Native alliance fallback, not custom agreements.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_global_competition",
+      "row": 41,
+      "prerequisites": [
+        "ad_global_markets",
+        "ad_strategic_partnerships",
+        "ad_research_network",
+        "ad_open_society"
+      ],
+      "conditions": [
+        "OR = { is_great_power = yes total_development = 1000 }",
+        "stability = 2",
+        "treasury = 500"
+      ],
+      "rewards": [
+        {
+          "key": "add_prestige",
+          "value": 10
+        },
+        {
+          "key": "add_adm_power",
+          "value": 30
+        },
+        {
+          "key": "add_dip_power",
+          "value": 30
+        },
+        {
+          "key": "add_mil_power",
+          "value": 30
+        }
+      ],
+      "title": {
+        "ru": "Мировая конкуренция",
+        "en": "Global Competition"
+      },
+      "description": {
+        "ru": "Мировое влияние требует зрелых институтов, конкурентоспособной экономики и устойчивых финансов. Достигнем статуса великой державы или сопоставимого развития.",
+        "en": "Global influence requires mature institutions, a competitive economy and sound finances. Achieve great-power status or comparable development."
+      },
+      "history_ids": [
+        "HB-K05",
+        "HB-K06"
+      ],
+      "adaptation": "Provisional development threshold 1000; no automatic world victory.",
+      "release_enabled": false
+    }
+  ]
+}
