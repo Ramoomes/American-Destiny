@@ -46,3 +46,5 @@ G2.1: preflight получен и проанализирован, 4 vanilla USA 
 
 ## Offline v0.2 — по разрешению владельца
 [Результаты и следующий пакет](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V02.md). 48 mission blueprint, 62 edges, 95 historical IDs; 50 state registry (candidate areas, no approved IDs), 9 module contracts, guarded T1 and state generators, frozen pilot reproducible. G3 and G5-A–E В работе (draft/tools only); G2 remains untested; no gate waived. No changes to G2.1 archives. XLSX v1.6 exported separately, not uploaded to GitHub.
+
+Offline v0.3: [48 typed specs, state anchors and isolated law/charter lab](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V03.md); 95 conditions, 64 reward entries, 118 unique local candidate IDs (not approved boundaries), 8 experimental decisions, 256 logical slot cases. G2.1 unchanged, no game PASS; XLSX v1.7 exported separately, GitHub binary not synced. 🟢 Можно продолжать.
