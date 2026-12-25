@@ -27,3 +27,5 @@
 [Прогресс владельца](../progress/README.md) — крупные пакеты, галочки по приемке, журнал заданий; обязательное обновление при каждом рабочем промпте.
 
 [G2-Static — локальная передача](G2-STATIC-HANDOFF.md) · [прототип](../prototype/g2-static/README.md) · [манифест](../data/g2-missions.json) · [проверки](../tests/g2-static/GENERATOR_RECEIPT.md). Рабочая ветка dev/g2-static; исследования сохранены в отдельных ветках.
+
+**[Актуальный объединённый контекст G1/G2](G1-G2-INTEGRATION.md)** — сначала прочитать этот документ: G1-A/A.2, G1-B v0.11, локальный инвентарь, практический план и блокеры. Код: [dev/g2-static](https://github.com/Ramoomes/American-Destiny/tree/dev/g2-static). Не перезаписывать свежие результаты main.
