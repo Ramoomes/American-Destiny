@@ -1,0 +1,10 @@
+{
+  "new": 8,
+  "total": 63,
+  "remaining": 5,
+  "decisions": 5,
+  "modifiers": 4,
+  "negative_fixtures": 6,
+  "political_exclusivity_cases": 16,
+  "method": "JS generator/model; local area IDs from inventory; no engine test"
+}
