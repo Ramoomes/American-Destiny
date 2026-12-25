@@ -1,0 +1,477 @@
+{
+  "schema": 1,
+  "version": "0.8-draft",
+  "policy": "Core and crisis overlay are mutually exclusive mission variants. Full candidate requires v04 crisis decisions and events, not installable alone. No claimed engine verification or finished slavery/culture system.",
+  "missions": [
+    {
+      "id": "ad_gold_and_settlement",
+      "row": 21,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 5 is_city = yes is_core = ROOT development = 10 OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } }",
+        "treasury = 200"
+      ],
+      "prerequisites": [
+        "ad_continental_routes"
+      ],
+      "rewards": [
+        {
+          "key": "add_treasury",
+          "value": -150
+        },
+        {
+          "key": "add_adm_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Золото и переселение",
+        "en": "Gold and Settlement"
+      },
+      "description": {
+        "ru": "Западные поселения должны стать жизнеспособными хозяйственными центрами. Разовьём пять национализированных городов западного региона и выделим средства на их инфраструктуру.",
+        "en": "Western settlements must become viable economic centres. Develop five cored western towns and fund their infrastructure."
+      },
+      "history_ids": [
+        "HB-D09",
+        "HB-D10"
+      ],
+      "adaptation": "Five western provinces of at least 10 development each is a stricter, measurable fallback for total 50; no gold conversion.",
+      "module": "core",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_migration_centres",
+      "row": 22,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 2 is_city = yes is_core = ROOT has_port = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }",
+        "treasury = 150"
+      ],
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "rewards": [
+        {
+          "key": "add_treasury",
+          "value": -100
+        },
+        {
+          "key": "add_adm_power",
+          "value": 30
+        }
+      ],
+      "title": {
+        "ru": "Культурные центры",
+        "en": "Cultural Centres"
+      },
+      "description": {
+        "ru": "Портовые города становятся местами встречи новых общин. Выделим средства на местные институты и инфраструктуру двух торговых портов.",
+        "en": "Port cities bring new communities together. Fund local institutions and infrastructure in two commercial ports."
+      },
+      "history_ids": [
+        "HB-F02",
+        "HB-F03"
+      ],
+      "adaptation": "Paid institutional fallback; no new cultural centre, forced culture change or separate migration lab fee.",
+      "module": "core",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_melting_pot",
+      "row": 23,
+      "conditions": [
+        "num_accepted_cultures = 2",
+        "num_of_owned_provinces_with = { value = 3 has_building = university }"
+      ],
+      "prerequisites": [
+        "ad_migration_centres"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 35
+        }
+      ],
+      "title": {
+        "ru": "Плавильный котёл",
+        "en": "Melting Pot"
+      },
+      "description": {
+        "ru": "Участие общин в общественной жизни требует открытых институтов. Поддержим принятие культур и доступ к образованию.",
+        "en": "Communities need open institutions to participate in public life. Support cultural acceptance and access to education."
+      },
+      "history_ids": [
+        "HB-F04",
+        "HB-F05",
+        "HB-E11"
+      ],
+      "adaptation": "Two accepted cultures and three universities substitute for unimplemented custom integration counters; no ethnic buffs.",
+      "module": "core",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_union_tensions",
+      "row": 24,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 10 colonial_region = colonial_eastern_america is_city = yes is_core = ROOT }",
+        "has_country_flag = ad_v04_union_resolved"
+      ],
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "rewards": [
+        {
+          "key": "add_adm_power",
+          "value": 25
+        }
+      ],
+      "title": {
+        "ru": "Испытание Союза",
+        "en": "Trial of the Union"
+      },
+      "description": {
+        "ru": "Противоречия между федеральной властью и штатами требуют урегулирования. Завершим конвент или разрешим возникший кризис, сохранив устойчивость Союза.",
+        "en": "Tensions between federal authority and the states must be resolved. Complete the convention or settle the crisis to preserve the Union."
+      },
+      "history_ids": [
+        "HB-E03",
+        "HB-E04",
+        "HB-E06",
+        "HB-E07"
+      ],
+      "adaptation": "Ten cored eastern cities is temporary fallback for ten admitted states, not equivalent. Requires v04 crisis lab.",
+      "module": "crisis_lab",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_emancipation",
+      "row": 25,
+      "conditions": [
+        "has_country_flag = ad_v04_emancipation_act"
+      ],
+      "prerequisites": [
+        "ad_union_tensions"
+      ],
+      "rewards": [
+        {
+          "key": "add_prestige",
+          "value": 5
+        }
+      ],
+      "title": {
+        "ru": "Эмансипация",
+        "en": "Emancipation"
+      },
+      "description": {
+        "ru": "Примем акт об эмансипации и начнём преобразование институтов. В этом прототипе проверяется принятие акта, а не фактическая отмена рабства в движке.",
+        "en": "Adopt an emancipation act and begin institutional reform. This prototype tests adoption of the act, not actual abolition in the engine."
+      },
+      "history_ids": [
+        "HB-E08",
+        "HB-E09"
+      ],
+      "adaptation": "Requires v04 policy flag; does not abolish slavery.",
+      "module": "crisis_lab",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_reconstruction",
+      "row": 26,
+      "conditions": [
+        "has_country_flag = ad_v04_reconstruction_completed",
+        "stability = 1"
+      ],
+      "prerequisites": [
+        "ad_emancipation"
+      ],
+      "rewards": [
+        {
+          "key": "add_adm_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Реконструкция",
+        "en": "Reconstruction"
+      },
+      "description": {
+        "ru": "После политических потрясений необходимы восстановление институтов и устойчивое управление. Завершим первую стадию реконструкции.",
+        "en": "After political upheaval, institutions and stable government must be restored. Complete the first stage of reconstruction."
+      },
+      "history_ids": [
+        "HB-E10"
+      ],
+      "adaptation": "Requires v04 reconstruction event. Peaceful reform path remains reachable.",
+      "module": "crisis_lab",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_civil_rights",
+      "row": 27,
+      "conditions": [
+        "has_country_flag = ad_v04_emancipation_act",
+        "has_country_flag = ad_v04_rights_act",
+        "stability = 1"
+      ],
+      "prerequisites": [
+        "ad_reconstruction"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 35
+        }
+      ],
+      "title": {
+        "ru": "Гражданские права",
+        "en": "Civil Rights"
+      },
+      "description": {
+        "ru": "Закрепим гарантии прав и равного участия в общественной жизни. Для этого необходимо завершить оба предусмотренных правовых акта.",
+        "en": "Guarantee rights and equal participation in public life. Complete both required legal acts."
+      },
+      "history_ids": [
+        "HB-E12",
+        "HB-E13"
+      ],
+      "adaptation": "Two distinct flags, not arbitrary counter; partial legal simulation only.",
+      "module": "crisis_lab",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_open_society",
+      "row": 28,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 4 has_building = university }",
+        "num_accepted_cultures = 2",
+        "stability = 1"
+      ],
+      "prerequisites": [
+        "ad_melting_pot",
+        "ad_civil_rights"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Открытое общество",
+        "en": "Open Society"
+      },
+      "description": {
+        "ru": "Устойчивое открытое общество опирается на образование, представительство и интеграцию. Расширим сеть университетов и сохраним стабильность.",
+        "en": "A durable open society rests on education, representation and integration. Expand the university network and maintain stability."
+      },
+      "history_ids": [
+        "HB-F06"
+      ],
+      "adaptation": "Four universities instead of four custom investments; prerequisite civil_rights requires crisis lab.",
+      "module": "crisis_lab",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_mobilization",
+      "row": 29,
+      "conditions": [
+        "manpower_percentage = 0.5",
+        "army_size_percentage = 0.9"
+      ],
+      "prerequisites": [
+        "ad_reconstruction",
+        "ad_military_academies"
+      ],
+      "rewards": [
+        {
+          "key": "add_mil_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Национальная мобилизация",
+        "en": "National Mobilization"
+      },
+      "description": {
+        "ru": "Государство должно быть готово к длительным кризисам. Поддержим достаточный резерв и боеспособную армию.",
+        "en": "The state must be prepared for prolonged crises. Maintain sufficient reserves and a capable army."
+      },
+      "history_ids": [
+        "HB-I05",
+        "HB-I06"
+      ],
+      "adaptation": "Native ratios; prerequisite reconstruction requires crisis lab.",
+      "module": "crisis_lab",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_blue_water_fleet",
+      "row": 30,
+      "conditions": [
+        "num_of_heavy_ship = 15",
+        "any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = chesapeake_area area = maryland_area area = new_york_area area = massachusetts_bay_area area = carolinas_area area = south_carolina_area area = american_georgia_area } }",
+        "any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } }"
+      ],
+      "prerequisites": [
+        "ad_continental_routes",
+        "ad_naval_foundations"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Флот двух океанов",
+        "en": "Two-Ocean Fleet"
+      },
+      "description": {
+        "ru": "Флот двух океанов требует кораблей и собственных баз на обоих побережьях. Обеспечим устойчивый доступ к Атлантике и Тихому океану.",
+        "en": "A two-ocean fleet needs ships and home bases on both coasts. Secure lasting access to the Atlantic and Pacific."
+      },
+      "history_ids": [
+        "HB-I07"
+      ],
+      "adaptation": "Both coasts must be owned/cored city ports; area buckets not historical states.",
+      "module": "core",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_pacific_commerce",
+      "row": 31,
+      "conditions": [
+        "num_of_total_ports = 8",
+        "OR = { canton = { has_merchant = ROOT } nippon = { has_merchant = ROOT } philippines = { has_merchant = ROOT } }"
+      ],
+      "prerequisites": [
+        "ad_continental_routes",
+        "ad_inland_trade"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Тихоокеанская торговля",
+        "en": "Pacific Commerce"
+      },
+      "description": {
+        "ru": "Торговые связи с Азией требуют собственной портовой сети и постоянных представителей на восточных рынках. Направим торговца в один из этих узлов.",
+        "en": "Asian commerce needs a domestic port network and permanent representation in eastern markets. Place a merchant in one of these nodes."
+      },
+      "history_ids": [
+        "HB-H02",
+        "HB-H05",
+        "HB-H07"
+      ],
+      "adaptation": "Merchant in actual Canton, Nippon or Philippines node; trade-node scope runtime pending. V0 trade routes unchanged.",
+      "module": "core",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_interoceanic_link",
+      "row": 32,
+      "conditions": [
+        "any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = chesapeake_area area = maryland_area area = new_york_area area = massachusetts_bay_area area = carolinas_area area = south_carolina_area area = american_georgia_area } has_building = shipyard }",
+        "any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } has_building = shipyard }",
+        "treasury = 200"
+      ],
+      "prerequisites": [
+        "ad_blue_water_fleet",
+        "ad_pacific_commerce"
+      ],
+      "rewards": [
+        {
+          "key": "add_treasury",
+          "value": -200
+        },
+        {
+          "key": "add_dip_power",
+          "value": 40
+        }
+      ],
+      "title": {
+        "ru": "Межокеанская связь",
+        "en": "Interoceanic Link"
+      },
+      "description": {
+        "ru": "Снабжение флота в двух океанах требует инфраструктуры на обоих побережьях. Финансирование свяжет эти базы в единую систему.",
+        "en": "Supplying a two-ocean navy requires infrastructure on both coasts. Funding will link these bases into one network."
+      },
+      "history_ids": [
+        "HB-H08"
+      ],
+      "adaptation": "Native shipyards on both coasts, not Panama canal construction.",
+      "module": "core",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_research_network",
+      "row": 33,
+      "conditions": [
+        "num_of_owned_provinces_with = { value = 5 has_building = university }",
+        "has_institution = enlightenment"
+      ],
+      "prerequisites": [
+        "ad_public_education",
+        "ad_melting_pot"
+      ],
+      "rewards": [
+        {
+          "key": "add_adm_power",
+          "value": 50
+        }
+      ],
+      "title": {
+        "ru": "Научная сеть",
+        "en": "Research Network"
+      },
+      "description": {
+        "ru": "Сеть университетов и распространение новых знаний укрепляют развитие страны. Создадим пять образовательных центров и примем Просвещение.",
+        "en": "A network of universities and the spread of new knowledge strengthen the country. Establish five centres of education and embrace the Enlightenment."
+      },
+      "history_ids": [
+        "HB-J05",
+        "HB-J06"
+      ],
+      "adaptation": "Five universities plus native Enlightenment institution; may need pacing revision for early starts.",
+      "module": "core",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_global_markets",
+      "row": 34,
+      "conditions": [
+        "trade_income_percentage = 0.25",
+        "treasury = 500"
+      ],
+      "prerequisites": [
+        "ad_financial_resilience",
+        "ad_interoceanic_link"
+      ],
+      "rewards": [
+        {
+          "key": "add_dip_power",
+          "value": 50
+        }
+      ],
+      "title": {
+        "ru": "Глобальные рынки",
+        "en": "Global Markets"
+      },
+      "description": {
+        "ru": "Мировая торговля должна стать устойчивой частью экономики. Поддержим достаточные резервы и добьёмся четверти доходов от торговли.",
+        "en": "Global commerce must become a durable part of the economy. Maintain reserves and derive a quarter of income from trade."
+      },
+      "history_ids": [
+        "HB-K03",
+        "HB-E15"
+      ],
+      "adaptation": "Native trade income ratio; denominator semantics and balance require runtime check.",
+      "module": "core",
+      "release_enabled": false
+    }
+  ]
+}
