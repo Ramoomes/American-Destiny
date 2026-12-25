@@ -31,7 +31,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Делавэр",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "PA",
@@ -62,7 +64,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Пенсильвания",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "NJ",
@@ -92,7 +96,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Нью-Джерси",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "GA",
@@ -122,7 +128,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Джорджия",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "CT",
@@ -152,7 +160,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Коннектикут",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "MA",
@@ -182,7 +192,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Массачусетс",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "MD",
@@ -211,7 +223,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Мэриленд",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "SC",
@@ -242,7 +256,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Южная Каролина",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "NH",
@@ -272,7 +288,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Нью-Гэмпшир",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "VA",
@@ -302,7 +320,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Вирджиния",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "NY",
@@ -333,7 +353,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Нью-Йорк",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "NC",
@@ -364,7 +386,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Северная Каролина",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "RI",
@@ -393,7 +417,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Род-Айленд",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "VT",
@@ -423,7 +449,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Вермонт",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "KY",
@@ -453,7 +481,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Кентукки",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "TN",
@@ -484,7 +514,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Теннесси",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "OH",
@@ -513,7 +545,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Огайо",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "LA",
@@ -543,7 +577,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Луизиана",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "IN",
@@ -572,7 +608,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Индиана",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "MS",
@@ -602,7 +640,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Миссисипи",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "IL",
@@ -632,7 +672,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Иллинойс",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "AL",
@@ -662,7 +704,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Алабама",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "ME",
@@ -692,7 +736,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Мэн",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "MO",
@@ -722,7 +768,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Миссури",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "AR",
@@ -752,7 +800,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Арканзас",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "MI",
@@ -782,7 +832,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Мичиган",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "FL",
@@ -813,7 +865,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Флорида",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "TX",
@@ -847,7 +901,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Техас",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "IA",
@@ -876,7 +932,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Айова",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "WI",
@@ -906,7 +964,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Висконсин",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "CA",
@@ -937,7 +997,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Калифорния",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "MN",
@@ -967,7 +1029,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Миннесота",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "OR",
@@ -997,7 +1061,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Орегон",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "KS",
@@ -1027,7 +1093,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Канзас",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "WV",
@@ -1057,7 +1125,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Западная Вирджиния",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "NV",
@@ -1088,7 +1158,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Невада",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "NE",
@@ -1118,7 +1190,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Небраска",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "CO",
@@ -1149,7 +1223,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Колорадо",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "ND",
@@ -1179,7 +1255,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Северная Дакота",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "SD",
@@ -1209,7 +1287,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Южная Дакота",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "MT",
@@ -1239,7 +1319,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Монтана",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "WA",
@@ -1269,7 +1351,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Вашингтон",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "ID",
@@ -1299,7 +1383,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Айдахо",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "WY",
@@ -1331,7 +1417,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Вайоминг",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "UT",
@@ -1361,7 +1449,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Юта",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "OK",
@@ -1392,7 +1482,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Оклахома",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "NM",
@@ -1423,7 +1515,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Нью-Мексико",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "AZ",
@@ -1455,7 +1549,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Аризона",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "AK",
@@ -1485,7 +1581,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Аляска",
+      "mapping_status": "DRAFT"
     },
     {
       "postal": "HI",
@@ -1514,7 +1612,9 @@
           "matching current trade good or building"
         ],
         "cleanup": "on ownership loss; no admission reward on regain"
-      }
+      },
+      "name_ru": "Гавайи",
+      "mapping_status": "DRAFT"
     }
   ],
   "district": {
