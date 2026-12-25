@@ -17,3 +17,6 @@ Replace example path with real Steam install (Steam Library > EU4 > Properties >
 4. Only then optional T1 test vs V0, observer. No new research unless a concrete blocker appears.
 ## Acceptance
 G2-Static is preliminary code, not G2 pass. No full tree before successful native slice and historical/balance design gate. Any script not tested on real data stays candidate.
+
+## Подтверждённая конфигурация владельца
+EU4 1.37.5.0 Inca (491d) по скриншоту, все DLC по сообщению владельца, GEKS LITE 31.10.2024 Open Beta №77 включён по скриншоту. Повторно не запрашивать эти сведения. Следующий шаг — read-only inventory. Расширенный AD_inventory.py в чате собирает derived province IDs/areas/regions, base province history, trade nodes, USA mission grid, selected reform keys, hashes; 8 synthetic assertions passed, not yet tested on installed EU4. Не публиковать исходные игровые файлы. Предыдущий tools/inventory_eu4.py сохраняется как базовый вариант.
