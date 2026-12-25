@@ -39,3 +39,5 @@
 [Offline v0.6](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V06.md) — расширенный тестовый вариант на 13 миссий, два архива, проверка структуры.
 
 [Offline v0.7](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V07.md) — 27/48 миссий-кандидатов (20 USA, 7 колонии); 21 не выгружена. G2.1/G2.6 неизменны; без игрового PASS. 🟢 Можно продолжать.
+
+[Offline v0.8](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V08.md) — 35 базовых миссий-кандидатов, 41 с политическим модулем, 7 остаются. Границы штатов не утверждены; G2.1/G2.6 неизменны; без игрового PASS. 🟢 Можно продолжать.
