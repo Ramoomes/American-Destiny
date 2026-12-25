@@ -1,0 +1,14 @@
+{
+  "usa": 20,
+  "colony": 7,
+  "total": 27,
+  "new": 14,
+  "previous_usa_preserved": true,
+  "source_refs": [
+    "https://github.com/vawser/EU4-Documentation/blob/master/triggers.txt",
+    "https://github.com/tianyix033/eu4-modding-reference/blob/master/Triggers.md",
+    "Owner preflight: usa_nation allow; owner inventory area keys"
+  ],
+  "runtime": "NOT TESTED",
+  "method": "JS generation with prerequisites, eligibility, cost guards and old prefix checks; no engine validation"
+}
