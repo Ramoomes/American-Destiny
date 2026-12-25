@@ -1,0 +1,16 @@
+{
+  "errors": [],
+  "missions": 48,
+  "history": 95,
+  "edges": 62,
+  "phases": {
+    "1": 7,
+    "2": 3,
+    "3": 11,
+    "4": 14,
+    "5": 9,
+    "6": 4
+  },
+  "method": "pure JS validator executed in connector isolate; not Node CLI or EU4",
+  "release_enabled": false
+}
