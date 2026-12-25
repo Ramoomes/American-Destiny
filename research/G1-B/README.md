@@ -1,0 +1,40 @@
+# American Destiny — G1-B, историко-балансовый реестр v0.1
+
+25.12.2026. Частичное выполнение: историческая база A–K первого прохода, 95 контрольных точек, 50 штатов, 8 корпоративных профилей, 16 профилей общин, 6 кандидатов CSA, 78 числовых записей по национальным идеям. Не окончательный дизайн миссий и не игровой код. D018 имеет приоритет. Источники прочитаны/найдены через веб, обзорные источники не заменяют точечную проверку каждой записи. Даты штатов — CRS R47747; специализации предварительные, не EU4 goods. Версия EU4/DLC не установлена.
+
+## Навигация
+- [ARMY_AND_NAVY.md](ARMY_AND_NAVY.md)
+- [BALANCE_RECOMMENDATIONS.md](BALANCE_RECOMMENDATIONS.md)
+- [CIVIL_WAR_AND_CONFEDERACY.md](CIVIL_WAR_AND_CONFEDERACY.md)
+- [COLONIAL_AMERICA.md](COLONIAL_AMERICA.md)
+- [ECONOMY_AND_CORPORATIONS.md](ECONOMY_AND_CORPORATIONS.md)
+- [GLOBAL_HEGEMONY.md](GLOBAL_HEGEMONY.md)
+- [HISTORICAL_TIMELINE.csv](HISTORICAL_TIMELINE.csv)
+- [IMMIGRATION.md](IMMIGRATION.md)
+- [INTERNAL_POLITICS.md](INTERNAL_POLITICS.md)
+- [REVOLUTION_AND_FEDERATION.md](REVOLUTION_AND_FEDERATION.md)
+- [SCIENCE_AND_EDUCATION.md](SCIENCE_AND_EDUCATION.md)
+- [STATES_AND_FRONTIER.md](STATES_AND_FRONTIER.md)
+- [STATES_REFERENCE.csv](STATES_REFERENCE.csv)
+- [TRADE_AND_FOREIGN_POLICY.md](TRADE_AND_FOREIGN_POLICY.md)
+- [VANILLA_BALANCE_REFERENCE.csv](VANILLA_BALANCE_REFERENCE.csv)
+- [PROGRESS_REPORT.md](PROGRESS_REPORT.md)
+- [FINAL_REPORT.md](FINAL_REPORT.md)
+
+## Источники и права
+- L: https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/
+- C: https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/colonial-settlement-1600-1763/
+- R: https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/american-revolution-1763-1783/
+- N: https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/new-nation-1783-1815/
+- A: https://www.archives.gov/milestone-documents/list
+- F: https://history.state.gov/milestones/all
+- I: https://www.loc.gov/classroom-materials/immigration/
+- D: https://www.loc.gov/classroom-materials/immigration/native-american/removing-native-americans-from-their-land/
+- E: https://www.loc.gov/classroom-materials/industrial-revolution-in-the-united-states/
+- B: https://www.federalreservehistory.org/essays/panic-of-1907
+- V: https://www.navy.mil/Navy-250/Get-Involved/Navy-History-Fact/
+- P: https://www.uspto.gov/patents/milestones
+- M: https://history.state.gov/milestones/1801-1829/monroe
+- W: https://history.state.gov/milestones/1937-1945/bretton-woods
+- T: https://www.everycrsreport.com/reports/R47747.html
+Краткие авторские пересказы, ссылки, без копирования игровых файлов и длинных цитат. Дата доступа 2026-12-25; права на оригинальные материалы принадлежат их владельцам; лицензии для переиспользования кода/иллюстраций не проверены, ничего не заимствуется. Уровень источника: архивы, LOC, Office of the Historian, CRS, ведомства; баланс — неофициальный справочник и исторические patch notes. Не подтверждённую локальную проверку не выдавать за завершённую.
