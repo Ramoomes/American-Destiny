@@ -1,0 +1,170 @@
+# Experimental v0.7: colonial subject only; separate from USA series.
+ad_g27_colonial_5 = {
+    slot = 5
+    generic = no
+    ai = no
+    potential = {
+        is_colonial_nation = yes
+        capital_scope = { colonial_region = colonial_eastern_america }
+    }
+    ad_colonial_charter = {
+        icon = mission_assemble_an_army
+        position = 1
+        trigger = {
+            num_of_owned_provinces_with = { value = 5 colonial_region = colonial_eastern_america is_city = yes is_core = ROOT }
+            stability = 0
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_colonial_charter_rewarded } }
+                set_country_flag = ad_colonial_charter_rewarded
+                add_adm_power = 20
+            }
+        }
+    }
+    ad_colonial_communities = {
+        icon = mission_assemble_an_army
+        position = 2
+        trigger = {
+            num_of_owned_provinces_with = { value = 8 colonial_region = colonial_eastern_america is_city = yes is_core = ROOT }
+            capital_scope = { development = 25 }
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_colonial_communities_rewarded } }
+                set_country_flag = ad_colonial_communities_rewarded
+                add_dip_power = 20
+            }
+        }
+    }
+    ad_atlantic_network = {
+        icon = mission_assemble_an_army
+        position = 3
+        trigger = {
+            num_of_total_ports = 3
+            num_of_light_ship = 5
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_atlantic_network_rewarded } }
+                set_country_flag = ad_atlantic_network_rewarded
+                add_dip_power = 25
+            }
+        }
+    }
+    ad_colonial_frontier = {
+        icon = mission_assemble_an_army
+        position = 4
+        trigger = {
+            num_of_owned_provinces_with = { value = 8 colonial_region = colonial_eastern_america is_city = yes is_core = ROOT }
+            treasury = 75
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_colonial_frontier_rewarded } }
+                set_country_flag = ad_colonial_frontier_rewarded
+                add_treasury = -25
+                add_mil_power = 25
+            }
+        }
+    }
+    ad_colonial_assembly = {
+        icon = mission_assemble_an_army
+        position = 5
+        required_missions = { ad_colonial_charter ad_colonial_communities }
+        trigger = {
+            liberty_desire = 50
+            stability = 0
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_colonial_assembly_rewarded } }
+                set_country_flag = ad_colonial_assembly_rewarded
+                add_adm_power = 25
+            }
+        }
+    }
+    ad_colonial_defence = {
+        icon = mission_assemble_an_army
+        position = 6
+        required_missions = { ad_colonial_frontier }
+        trigger = {
+            army_size_percentage = 0.75
+            manpower_percentage = 0.25
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_colonial_defence_rewarded } }
+                set_country_flag = ad_colonial_defence_rewarded
+                add_mil_power = 30
+            }
+        }
+    }
+    ad_independence_preparation = {
+        icon = mission_assemble_an_army
+        position = 7
+        required_missions = { ad_colonial_assembly ad_colonial_defence ad_atlantic_network }
+        trigger = {
+            treasury = 100
+            liberty_desire = 50
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_independence_preparation_rewarded } }
+                set_country_flag = ad_independence_preparation_rewarded
+                add_prestige = 5
+            }
+        }
+    }
+    ad_ext_harbour_defences = {
+        icon = mission_assemble_an_army
+        position = 8
+        required_missions = { ad_atlantic_network }
+        trigger = {
+            num_of_owned_provinces_with = { value = 3 is_city = yes is_core = ROOT has_port = yes OR = { has_building = shipyard has_building = fort_15th } }
+            treasury = 75
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_harbour_defences_rewarded } }
+                set_country_flag = ad_ext_harbour_defences_rewarded
+                add_treasury = -75
+                add_country_modifier = { name = ad_ext_harbour_defences_bonus duration = 1825 }
+            }
+        }
+    }
+    ad_ext_colonial_colleges = {
+        icon = mission_assemble_an_army
+        position = 9
+        required_missions = { ad_colonial_communities }
+        trigger = {
+            capital_scope = { development = 25 }
+            has_country_flag = ad_v12_college_funded
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_colonial_colleges_rewarded } }
+                set_country_flag = ad_ext_colonial_colleges_rewarded
+                add_country_modifier = { name = ad_ext_colonial_colleges_bonus duration = 1825 }
+            }
+        }
+    }
+    ad_ext_freedom_of_conscience = {
+        icon = mission_assemble_an_army
+        position = 10
+        required_missions = { ad_colonial_communities }
+        trigger = {
+            stability = 1
+            is_at_war = no
+            has_country_flag = ad_v12_conscience_act
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_freedom_of_conscience_rewarded } }
+                set_country_flag = ad_ext_freedom_of_conscience_rewarded
+                add_country_modifier = { name = ad_ext_freedom_of_conscience_bonus duration = 730 }
+            }
+        }
+    }
+}
