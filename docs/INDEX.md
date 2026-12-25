@@ -27,3 +27,5 @@
 [Прогресс владельца](../progress/README.md) — крупные пакеты, галочки по приемке, журнал заданий; обязательное обновление при каждом рабочем промпте.
 
 **[Актуальный объединённый контекст G1/G2](G1-G2-INTEGRATION.md)** — сначала прочитать этот документ: G1-A/A.2, G1-B v0.11, локальный инвентарь, практический план и блокеры. Код: [dev/g2-static](https://github.com/Ramoomes/American-Destiny/tree/dev/g2-static). Не перезаписывать свежие результаты main.
+
+[Offline development v0.2](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V02.md) — актуальное развитие без запуска игры: проектный граф, реестр штатов, контракты и инструменты.
