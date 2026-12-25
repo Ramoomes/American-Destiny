@@ -81,3 +81,13 @@ G1-B, 2026-12-25. Рабочая историческая база; наград
 
 ## v0.8 — подтверждение отдельных волн
 LOC: https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/rise-of-industrial-america-1876-1900/immigration-to-united-states-1851-1900/ ; NPS: https://www.nps.gov/articles/000/1880svancouverchinese.htm ; National Archives: https://www.archives.gov/milestone-documents/chinese-exclusion-act . Подтверждены общий приток европейцев, роль китайских рабочих, правовые ограничения и изменения квот. Индивидуальные профили всех 16 общин не перепроверены построчно. Игровые преимущества привязать к учреждениям и профессиям, не происхождению.
+
+
+## v0.10 — точечные источники
+- Германская: LOC подтверждает длительную историю расселения и вклад в институты; подробная география и профессии требуют источников подразделов. https://www.loc.gov/classroom-materials/immigration/german/
+- Мексиканская / испаноязычная: LOC подтверждает как население до изменения границ, так и миграцию XX–XXI вв.; не считать всех испаноязычных иммигрантами. https://www.loc.gov/classroom-materials/immigration/mexican/
+- Афроамериканская: Принудительное перемещение и более раннее присутствие в испанской Флориде; отдельно внутренняя миграция v0.9. https://www.loc.gov/classroom-materials/immigration/african/beginnings/
+- Шотландская / Highland Scots: Вербовка шотландских горцев и пограничное поселение Джорджии; не подтверждает весь Scots-Irish профиль, не объединять эти группы. https://www.georgiaencyclopedia.org/articles/history-archaeology/trustee-georgia-1732-1752/
+- Английская и квакерские общины: Миграция по религиозным мотивам, разные модели веротерпимости; не единая характеристика всех англичан. https://loc.gov/exhibits/religion/rel01-2.html
+- Поздние миграционные волны: Изменение системы квот и доли потоков из Азии и Латинской Америки; не индивидуальная проверка карибских и южноазиатских профилей. https://prologue.blogs.archives.gov/2013/11/13/records-of-rights-vote-the-immigration-act/
+Часть страниц LOC не загрузилась; 16 профилей не считать полностью верифицированными. Не связывать свойства с происхождением, не смешивать вынужденное перемещение, миграцию и смену границ.

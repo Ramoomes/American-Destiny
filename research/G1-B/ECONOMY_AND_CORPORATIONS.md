@@ -94,3 +94,7 @@ D018/CHARTER: максимум 3 действующие, открытие сло
 
 ## v0.8 — точечные источники компаний
 - American Fur Company: фактории и речная торговля https://www.nps.gov/fous/learn/historyculture/fort-union-origins.htm ; DuPont организация 1801 и инкорпорация 1802, первая продажа 1804 https://www.hagley.org/research/digital-exhibits/company-chronology-1801-1834 ; J.P. Morgan переименование 1895 и первичные финансовые книги https://www.themorgan.org/morgan-syndicate-books ; Standard Oil 1870 https://guides.loc.gov/this-month-in-business-history/january/standard-oil-established ; U.S. Steel 1901 корпоративная история https://www.ussteel.com/about-us/history ; United Fruit 1899, логистика https://www.library.hbs.edu/hc/pc/large/united-fruit.html и независимый контекст монополии, труда и политического влияния https://peabody.harvard.edu/united-fruit-company-0 . Ford и GE в этом проходе не проверялись повторно; оставить предварительными. Компания не даёт автоматического суверенитета над территориями партнёра.
+
+
+## v0.10 — консолидация
+Ford/GE источники и адаптация находятся в [v0.9](HISTORICAL_V09_EVIDENCE.md); Buttonwood https://www.nyse.com/history-of-nyse; Standard Oil 1911 https://www.justice.gov/atr/legacy-antitrust-judgment-standard-oil-company-of-new-jersey-et-al; регулирование 1933–1934 https://www.sec.gov/rules-regulations/statutes-regulations. Источники компаний остаются историческим обоснованием, не доказательством чисел.
