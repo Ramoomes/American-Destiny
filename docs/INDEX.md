@@ -10,7 +10,10 @@
 | M07 | Шпионаж | [espionage](../design/M07-espionage.md) |
 | M08 | Альтернативная история | [alternate](../design/M08-alternate.md) |
 | M09 | Локализация, иконки, достижения | [presentation](../design/M09-presentation.md) |
+| M10 | Melting Pot, миграция и интеграция | [melting pot](../design/M10-melting-pot.md) |
+| M11 | Дополнительные здания (низкий приоритет) | [buildings](../design/M11-buildings.md) |
 | T01 | Архитектура и упаковка | [architecture](../technical/ARCHITECTURE.md) |
 | T02 | Автоматизация, наблюдатель, тесты | [testing](../tests/TEST_PLAN.md) |
 | R01 | Исследования и внешние моды | [sources](../research/SOURCES.md) |
+| R02 | Независимый AI-перевод EU4 | [localization](../research/R02-localization.md) |
 Сначала читать AGENTS и STATUS. Каждый документ автономен в границах своего модуля; для общих ограничений обращаться к CHARTER. Ссылки на зависимые модули приводятся внутри файлов. Статус всех модулей: DESIGN / RESEARCH PENDING.
