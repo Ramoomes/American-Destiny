@@ -1,0 +1,101 @@
+# Experimental v0.4: no runtime validation, requires frozen federal act flag.
+country_decisions = {
+    ad_v04_union_convention = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v04_union_convention }
+        }
+        allow = {
+            is_at_war = no
+            treasury = 100
+            stability = 1
+        }
+        effect = {
+            set_country_flag = ad_v04_union_convention
+            add_treasury = -100
+            country_event = { id = ad_lab_v04.3 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v04_union_settlement = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v04_union_resolved }
+            NOT = { has_country_flag = ad_v04_union_resolved }
+            has_country_flag = ad_v04_union_crisis
+        }
+        allow = {
+            is_at_war = no
+            treasury = 150
+            stability = 1
+            NOT = { has_country_modifier = ad_v04_union_pressure }
+        }
+        effect = {
+            set_country_flag = ad_v04_union_resolved
+            add_treasury = -150
+            clr_country_flag = ad_v04_union_crisis
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v04_emancipation = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v04_emancipation_act }
+            has_country_flag = ad_v04_union_resolved
+        }
+        allow = {
+            is_at_war = no
+            treasury = 100
+            stability = 1
+        }
+        effect = {
+            set_country_flag = ad_v04_emancipation_act
+            add_treasury = -100
+            add_country_modifier = { name = ad_v04_emancipation_transition duration = 730 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v04_reconstruction = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v04_reconstruction_started }
+            has_country_flag = ad_v04_emancipation_act
+        }
+        allow = {
+            is_at_war = no
+            treasury = 150
+            stability = 1
+            NOT = { has_country_modifier = ad_v04_emancipation_transition }
+        }
+        effect = {
+            set_country_flag = ad_v04_reconstruction_started
+            add_treasury = -150
+            add_country_modifier = { name = ad_v04_reconstruction_a duration = 730 }
+            country_event = { id = ad_lab_v04.4 days = 730 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v04_rights = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v04_rights_act }
+            has_country_flag = ad_v04_reconstruction_completed
+        }
+        allow = {
+            is_at_war = no
+            treasury = 75
+            stability = 1
+        }
+        effect = {
+            set_country_flag = ad_v04_rights_act
+            add_treasury = -75
+            add_country_modifier = { name = ad_v04_rights duration = 730 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

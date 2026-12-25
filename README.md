@@ -1,20 +1,3 @@
-# American Destiny
+# American Destiny — G2.9 integrated lab (UNTESTED)
 
-Национальное расширение Europa Universalis IV для США. Состояние: G0 — концепция согласована, переход к G1, 2026-12-25. Игровой мод ещё не реализован.
-
-## Навигация
-- [AGENTS.md](AGENTS.md) — обязательные инструкции для ИИ.
-- [docs/STATUS.md](docs/STATUS.md) — состояние, ближайшие задачи.
-- [docs/INDEX.md](docs/INDEX.md) — маршрутизация по модулям.
-- [docs/CHARTER.md](docs/CHARTER.md) — требования и границы.
-- [docs/GATES.md](docs/GATES.md) — контрольные точки.
-- [docs/DECISIONS.md](docs/DECISIONS.md) — решения и открытые вопросы.
-- [research/SOURCES.md](research/SOURCES.md) — источники и кандидаты на изучение.
-
-Начните с AGENTS и STATUS, затем выберите нужный модуль по INDEX. Репозиторий — документация, исходники и история; пользовательская установка через единый ZIP. Идеи, кроме явно зафиксированных требований, являются гипотезами.
-
-## Генеральный план
-[ROADMAP.md](docs/ROADMAP.md) — технический план v1.0 (G1–G7), ограничения D018 и порядок разработки. Предметная концепция согласована, следующий этап — исследование G1. Игрового кода и тестов еще нет.
-
-## Прогресс для владельца
-[Панель и правила ведения](progress/README.md) · [Таблица пакетов (Excel-совместимый CSV)](progress/PROGRESS.csv) · [Журнал изменений](progress/CHANGE_LOG.csv). Целевая книга — progress/American_Destiny_Progress.xlsx; бинарная загрузка пока не подтверждена. Обновлять при каждом задании.
+48 missions (41 USA + 7 colonial). Choose **one** language folder: EN or RU. When the owner is ready to test, first test original G2.1. Then disable all earlier American Destiny versions. Copy the .mod and matching directory inside one language folder to EU4's user mod directory. Enable with only the desired GEKS localisation if using RU. RU display not verified; EN is diagnostic fallback. New non-Ironman campaign only. This branch is a static package, not a release. No T1 trade change, optional corporate/law lab or French pact v05 included. State registration is provisional, actual abolition/CSA absent, full aid branch can be blocked if no partner consents. No vanilla overrides. Source commit ef12f295a7e5e91c55e5d3e2e8782d6dc6a52c5a; file hashes in MANIFEST.json. Do not install both languages. No gameplay acceptance yet.

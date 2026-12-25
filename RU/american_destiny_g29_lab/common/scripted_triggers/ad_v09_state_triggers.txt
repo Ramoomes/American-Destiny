@@ -1,0 +1,73 @@
+ad_v09_registered_3 = {
+    calc_true_if = {
+        amount = 3
+        AND = { has_country_flag = ad_v09_anchor_de owns_core_province = 957 }
+        AND = { has_country_flag = ad_v09_anchor_pa owns_core_province = 955 owns_core_province = 2556 owns_core_province = 954 }
+        AND = { has_country_flag = ad_v09_anchor_nj owns_core_province = 2639 }
+        AND = { has_country_flag = ad_v09_anchor_ga owns_core_province = 2537 owns_core_province = 2538 owns_core_province = 2540 }
+        AND = { has_country_flag = ad_v09_anchor_ct owns_core_province = 2010 owns_core_province = 2560 }
+        AND = { has_country_flag = ad_v09_anchor_ma owns_core_province = 968 owns_core_province = 2561 }
+        AND = { has_country_flag = ad_v09_anchor_md owns_core_province = 953 owns_core_province = 2554 }
+        AND = { has_country_flag = ad_v09_anchor_sc owns_core_province = 932 owns_core_province = 2542 }
+        AND = { has_country_flag = ad_v09_anchor_nh owns_core_province = 970 }
+        AND = { has_country_flag = ad_v09_anchor_va owns_core_province = 950 owns_core_province = 952 owns_core_province = 949 owns_core_province = 2011 owns_core_province = 4877 }
+        AND = { has_country_flag = ad_v09_anchor_ny owns_core_province = 965 owns_core_province = 964 owns_core_province = 959 owns_core_province = 960 }
+        AND = { has_country_flag = ad_v09_anchor_nc owns_core_province = 937 owns_core_province = 938 owns_core_province = 2547 }
+        AND = { has_country_flag = ad_v09_anchor_ri owns_core_province = 967 }
+    }
+}
+ad_v09_registered_20 = {
+    calc_true_if = {
+        amount = 20
+        AND = { has_country_flag = ad_v09_anchor_de owns_core_province = 957 }
+        AND = { has_country_flag = ad_v09_anchor_pa owns_core_province = 955 owns_core_province = 2556 owns_core_province = 954 }
+        AND = { has_country_flag = ad_v09_anchor_nj owns_core_province = 2639 }
+        AND = { has_country_flag = ad_v09_anchor_ga owns_core_province = 2537 owns_core_province = 2538 owns_core_province = 2540 }
+        AND = { has_country_flag = ad_v09_anchor_ct owns_core_province = 2010 owns_core_province = 2560 }
+        AND = { has_country_flag = ad_v09_anchor_ma owns_core_province = 968 owns_core_province = 2561 }
+        AND = { has_country_flag = ad_v09_anchor_md owns_core_province = 953 owns_core_province = 2554 }
+        AND = { has_country_flag = ad_v09_anchor_sc owns_core_province = 932 owns_core_province = 2542 }
+        AND = { has_country_flag = ad_v09_anchor_nh owns_core_province = 970 }
+        AND = { has_country_flag = ad_v09_anchor_va owns_core_province = 950 owns_core_province = 952 owns_core_province = 949 owns_core_province = 2011 owns_core_province = 4877 }
+        AND = { has_country_flag = ad_v09_anchor_ny owns_core_province = 965 owns_core_province = 964 owns_core_province = 959 owns_core_province = 960 }
+        AND = { has_country_flag = ad_v09_anchor_nc owns_core_province = 937 owns_core_province = 938 owns_core_province = 2547 }
+        AND = { has_country_flag = ad_v09_anchor_ri owns_core_province = 967 }
+        AND = { has_country_flag = ad_v09_anchor_vt owns_core_province = 2563 }
+        AND = { has_country_flag = ad_v09_anchor_ky owns_core_province = 940 owns_core_province = 941 }
+        AND = { has_country_flag = ad_v09_anchor_tn owns_core_province = 918 owns_core_province = 2527 }
+        AND = { has_country_flag = ad_v09_anchor_oh owns_core_province = 948 owns_core_province = 2525 }
+        AND = { has_country_flag = ad_v09_anchor_la owns_core_province = 893 owns_core_province = 2014 }
+        AND = { has_country_flag = ad_v09_anchor_in owns_core_province = 943 owns_core_province = 2524 }
+        AND = { has_country_flag = ad_v09_anchor_ms owns_core_province = 2528 owns_core_province = 2529 }
+        AND = { has_country_flag = ad_v09_anchor_il owns_core_province = 915 owns_core_province = 916 owns_core_province = 917 }
+        AND = { has_country_flag = ad_v09_anchor_al owns_core_province = 924 owns_core_province = 925 owns_core_province = 922 }
+        AND = { has_country_flag = ad_v09_anchor_me owns_core_province = 2013 owns_core_province = 2565 owns_core_province = 2567 }
+        AND = { has_country_flag = ad_v09_anchor_mo owns_core_province = 902 owns_core_province = 899 }
+        AND = { has_country_flag = ad_v09_anchor_ar owns_core_province = 895 owns_core_province = 897 }
+        AND = { has_country_flag = ad_v09_anchor_mi owns_core_province = 945 owns_core_province = 2521 }
+        AND = { has_country_flag = ad_v09_anchor_fl owns_core_province = 926 owns_core_province = 2535 owns_core_province = 2536 owns_core_province = 927 owns_core_province = 923 }
+        AND = { has_country_flag = ad_v09_anchor_tx owns_core_province = 884 owns_core_province = 887 owns_core_province = 886 owns_core_province = 2669 }
+        AND = { has_country_flag = ad_v09_anchor_ia owns_core_province = 905 owns_core_province = 4900 }
+        AND = { has_country_flag = ad_v09_anchor_wi owns_core_province = 912 owns_core_province = 913 owns_core_province = 914 }
+        AND = { has_country_flag = ad_v09_anchor_ca owns_core_province = 868 owns_core_province = 869 owns_core_province = 870 owns_core_province = 871 owns_core_province = 4637 }
+        AND = { has_country_flag = ad_v09_anchor_mn owns_core_province = 908 owns_core_province = 2512 }
+        AND = { has_country_flag = ad_v09_anchor_or owns_core_province = 872 owns_core_province = 2481 }
+        AND = { has_country_flag = ad_v09_anchor_ks owns_core_province = 898 owns_core_province = 2672 }
+        AND = { has_country_flag = ad_v09_anchor_wv owns_core_province = 951 owns_core_province = 2551 }
+        AND = { has_country_flag = ad_v09_anchor_nv owns_core_province = 2489 }
+        AND = { has_country_flag = ad_v09_anchor_ne owns_core_province = 901 owns_core_province = 903 }
+        AND = { has_country_flag = ad_v09_anchor_co owns_core_province = 889 }
+        AND = { has_country_flag = ad_v09_anchor_nd owns_core_province = 909 owns_core_province = 2510 }
+        AND = { has_country_flag = ad_v09_anchor_sd owns_core_province = 907 owns_core_province = 2008 }
+        AND = { has_country_flag = ad_v09_anchor_mt owns_core_province = 2501 owns_core_province = 2006 }
+        AND = { has_country_flag = ad_v09_anchor_wa owns_core_province = 874 owns_core_province = 2484 owns_core_province = 2486 }
+        AND = { has_country_flag = ad_v09_anchor_id owns_core_province = 2019 owns_core_province = 2020 }
+        AND = { has_country_flag = ad_v09_anchor_wy owns_core_province = 2504 }
+        AND = { has_country_flag = ad_v09_anchor_ut owns_core_province = 2490 }
+        AND = { has_country_flag = ad_v09_anchor_ok owns_core_province = 892 owns_core_province = 4908 }
+        AND = { has_country_flag = ad_v09_anchor_nm owns_core_province = 880 owns_core_province = 881 owns_core_province = 2495 }
+        AND = { has_country_flag = ad_v09_anchor_az owns_core_province = 877 owns_core_province = 867 owns_core_province = 876 }
+        AND = { has_country_flag = ad_v09_anchor_ak owns_core_province = 978 owns_core_province = 979 owns_core_province = 2611 owns_core_province = 977 }
+        AND = { has_country_flag = ad_v09_anchor_hi owns_core_province = 1240 owns_core_province = 4934 owns_core_province = 4935 owns_core_province = 4936 }
+    }
+}

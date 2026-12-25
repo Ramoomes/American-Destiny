@@ -1,0 +1,76 @@
+# Country events called only by lab decisions. No global on_action.
+namespace = ad_lab_v04
+country_event = {
+    id = ad_lab_v04.1
+    title = ad_v04_migration_t
+    desc = ad_v04_migration_d
+    is_triggered_only = yes
+    trigger = { tag = USA has_country_flag = ad_v04_migration_funded NOT = { has_country_flag = ad_v04_migration_resolved } }
+    option = {
+        name = ad_v04_migration_existing
+        trigger = {
+            owns_core_province = 965
+            965 = { culture = irish NOT = { has_province_flag = ad_v04_irish_centre } }
+        }
+        set_country_flag = ad_v04_migration_resolved
+        set_country_flag = ad_v04_migration_investment
+        set_country_flag = ad_v04_migration_centre_created
+        965 = { set_province_flag = ad_v04_irish_centre add_province_modifier = { name = ad_v04_integration duration = 730 } }
+    }
+    option = {
+        name = ad_v04_migration_fallback
+        set_country_flag = ad_v04_migration_resolved
+        set_country_flag = ad_v04_migration_investment
+        if = { limit = { owns_core_province = 965 } 965 = { add_province_modifier = { name = ad_v04_integration duration = 365 } } }
+    }
+}
+country_event = {
+    id = ad_lab_v04.2
+    title = ad_v04_expedition_t
+    desc = ad_v04_expedition_d
+    is_triggered_only = yes
+    trigger = { tag = USA has_country_flag = ad_v04_expedition_funded NOT = { has_country_flag = ad_v04_expedition_resolved } }
+    option = {
+        name = ad_v04_expedition_success
+        trigger = { OR = { owns_core_province = 950 owns_core_province = 952 } }
+        set_country_flag = ad_v04_expedition_resolved
+        set_country_flag = ad_v04_expedition_completed
+        add_prestige = 3
+    }
+    option = {
+        name = ad_v04_expedition_cancel
+        trigger = { NOT = { OR = { owns_core_province = 950 owns_core_province = 952 } } }
+        set_country_flag = ad_v04_expedition_resolved
+    }
+}
+country_event = {
+    id = ad_lab_v04.3
+    title = ad_v04_union_t
+    desc = ad_v04_union_d
+    is_triggered_only = yes
+    trigger = { tag = USA has_country_flag = ad_v04_union_convention NOT = { has_country_flag = ad_v04_union_choice } }
+    option = {
+        name = ad_v04_union_peace
+        set_country_flag = ad_v04_union_choice
+        set_country_flag = ad_v04_union_resolved
+    }
+    option = {
+        name = ad_v04_union_crisis_choice
+        set_country_flag = ad_v04_union_choice
+        set_country_flag = ad_v04_union_crisis
+        add_country_modifier = { name = ad_v04_union_pressure duration = 730 }
+    }
+}
+country_event = {
+    id = ad_lab_v04.4
+    title = ad_v04_reconstruction_t
+    desc = ad_v04_reconstruction_d
+    is_triggered_only = yes
+    trigger = { tag = USA has_country_flag = ad_v04_reconstruction_started NOT = { has_country_flag = ad_v04_reconstruction_completed } }
+    option = {
+        name = ad_v04_reconstruction_finish
+        set_country_flag = ad_v04_reconstruction_completed
+        remove_country_modifier = ad_v04_reconstruction_a
+        add_country_modifier = { name = ad_v04_reconstruction_b duration = 730 }
+    }
+}

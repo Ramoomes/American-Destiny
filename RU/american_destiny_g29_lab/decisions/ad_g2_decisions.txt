@@ -1,0 +1,37 @@
+# Pilot area, not the complete historical state of Virginia.
+country_decisions = {
+    ad_g2_federal_act = {
+        potential = { tag = USA NOT = { has_country_flag = ad_g2_federal_act_done } }
+        allow = {
+            is_at_war = no
+            has_country_flag = ad_constitution_rewarded
+            OR = { has_reform = american_republic has_reform = federal_republic }
+        }
+        effect = {
+            set_country_flag = ad_g2_federal_act_done
+            add_prestige = 2
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_g2_virginia_pilot = {
+        potential = { tag = USA NOT = { has_country_flag = ad_g2_virginia_pilot_done } }
+        allow = {
+            stability = 1
+            owns_core_province = 950
+            owns_core_province = 952
+            owns_core_province = 2549
+            owns_core_province = 2550
+            owns_core_province = 4877
+        }
+        effect = {
+            set_country_flag = ad_g2_virginia_pilot_done
+            add_prestige = 3
+            950 = { add_province_modifier = { name = ad_g2_chesapeake_integration duration = 365 } }
+            952 = { add_province_modifier = { name = ad_g2_chesapeake_integration duration = 365 } }
+            2549 = { add_province_modifier = { name = ad_g2_chesapeake_integration duration = 365 } }
+            2550 = { add_province_modifier = { name = ad_g2_chesapeake_integration duration = 365 } }
+            4877 = { add_province_modifier = { name = ad_g2_chesapeake_integration duration = 365 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
