@@ -1,0 +1,34 @@
+# A · Торговая сеть (приоритет)
+25.12.2026 · G1-A.2 · Только исследование. Игровые проверки открыты; D018 действует.
+
+## Новое доказательство
+Повторно прочитан только ранее зафиксированный извлечённый граф EU4 1.37.5.0 [S01](https://github.com/rdavislee/eu4-per-good-trade/blob/b54d922afcfd5634a22b16e01b1a427be06e9af4/docs/v4-owner-agnostic/scripts/nodes.json) (тот же blob e0ce7e4a9dfd0de6d6faf0817e4db60c5cdc2fd3). Это не локальный файл владельца. Выполнена другая проверка: пары, нарушившие исходный порядок объявления, стабильная топологическая сортировка с приоритетом первоначального порядка, кратчайшее расстояние от колониальных узлов до европейских торговых столиц. Расстояние — число дуг, не доход и не реальный маршрут корабля.
+| Вариант | Рёбра | DAG | Нарушения старого порядка | Число позиций, изменённых стабильным Kahn |
+|---|---:|---:|---|---:|
+| V0 | 159 | 80/80 | 0 | 0 |
+| T1 Ches end | 157 | 80/80 | 0 | 0 |
+| T2 one end with Philippines→CA | 158 | 80/80 | philippines→california | 11 |
+| T3 two ends Pol→CA | 154 | 80/80 | polynesia_node→california | 14 |
+| T4 one end Pol→CA (remove two arcs) | 156 | 80/80 | polynesia_node→california | 14 |
+**T2/T3/T4 требуют перестановки блоков**, раньше были доказаны DAG, но не свойство исходного порядка после мутации. Моддеры сообщают об обязательности объявления upstream до downstream [R03](https://www.reddit.com/r/EU4mods/comments/q2sezt/) · [R04](https://steamcommunity.com/sharedfiles/filedetails/comments/1360931026). Kahn без проверки порядка реально сериализованного файла недостаточен; order alone тоже не proof.
+| Колониальный узел → типичная европейская цель | V0 | T1 | T2 | T3 | T4 |
+|---|---:|---:|---:|---:|---:|
+| chesapeake_bay → english_channel | 1 | — | — | — | — |
+| chesapeake_bay → champagne | 3 | — | — | — | — |
+| chesapeake_bay → bordeaux | 2 | — | — | — | — |
+| carribean_trade → english_channel | 2 | 3 | 3 | 3 | 3 |
+| california → english_channel | 4 | 5 | 5 | — | 5 |
+| california → sevilla | 3 | 3 | 3 | — | 3 |
+| mexico → english_channel | 3 | 4 | 4 | 4 | 4 |
+| st_lawrence → bordeaux | 1 | 1 | 1 | 1 | 1 |
+— = нет достижимости. English Channel — типичная ENG/GB/NED цель, Champagne/Bordeaux — FRA, Sevilla — CAS/SPA/POR, не гарантия торговой столицы.
+## Скрытые риски
+- **Порядок и синтаксис:** моддер сообщил CTD при добавлении без известного цикла; причиной оказалась незакрытая скобка [R01](https://www.reddit.com/r/EU4mods/comments/1cn3plp/). Не выдавать это за hardcoded запрет DAG. Проверять parse, unique membership, location в собственной группе, target существует, end/outgoing mutually exclusive по [S18](https://www.eu4cn.com/wiki/%E8%B4%B8%E6%98%93%E8%8A%82%E7%82%B9%E4%BF%AE%E6%94%B9), Kahn и order. T1: удалить обе дуги, явно end=yes; проверить внутренний объект, отсутствие стрелки и перенаправления. Не предполагать end автоматически при пустом outgoing.
+- **Стрелки отдельно:** пользователь с работающим графом обнаружил географически неверные линии и вылет Nudge (старый 1.31.x) [R02](https://www.reddit.com/r/eu4/comments/oa3028/). Path/control не равны графовой корректности; Nudge может писать overrides в Documents [R03](https://www.reddit.com/r/EU4mods/comments/q2sezt/). T1 удаляет линии, T2–4 требуют визуального контроля. Изолировать профиль, не трогать геометрию.
+- **ИИ:** автор Trade Flow Reversed описывает ~1000 лет наблюдения без CTD, но прекращение европейской колонизации после полного обращения графа [M01](https://steamcommunity.com/sharedfiles/filedetails/?id=2261541197). В Half Reversed восстановлены пути колоний, включая Polynesia для Азии [M02](https://steamcommunity.com/sharedfiles/filedetails/?id=2908902921) · [M23](https://steamcommunity.com/workshop/filedetails/?id=2377624960); это один автор, не два независимых эксперимента. Позднее обсуждение повторяет наблюдение [R25](https://www.reddit.com/r/eu4/comments/1wexxs8/); не доказано универсальное hardcoded правило. T1 обрывает всю исходящую достижимость Chesapeake (не всех Америк); T3 дополнительно California. Другие пути Caribbean→Europe остаются, но мотивация по регионам, merchant/main city, флот, treasure fleet, CN и войны требуют теста. Поле ai_will_propagate_through_trade найдено только в Philippines/Polynesia/Moluccas/Malacca в извлечении; [S18](https://www.eu4cn.com/wiki/%E8%B4%B8%E6%98%93%E8%8A%82%E7%82%B9%E4%BF%AE%E6%94%B9) описывает религиозную propagation, не AI colonization override. Сохранить поля как есть.
+- **Псевдоконец V0:** коллекция в home trade node + увеличение собственной доли trade power и steering upstream, рынки/CoT, лёгкие корабли, mercantilism, transfer trade power с согласием. Удержанная доля value и доля power не одно и то же; downstream competition и local collection меняют доход. Нельзя обещать 99% по модификатору; наращивать при инвестициях, измерять [S03](https://github.com/vawser/EU4-Documentation/blob/master/triggers.txt) · [P11](https://forumcontent.paradoxplaza.com/public/79250/EuropaUniversalisIV_Manual.pdf#page=39). No DLL/session rewire [T12](https://github.com/rdavislee/eu4-per-good-trade/tree/b54d922afcfd5634a22b16e01b1a427be06e9af4) · [T13](https://github.com/paulxiep/eu4_dynamic_trade).
+- **Американские конечные узлы:** A House Divided автор заявляет 4 ends и 80 узлов внутри USA на другой карте [M03](https://steamcommunity.com/sharedfiles/filedetails/?id=3358452249); прецедент не доказывает совместимость с Европой. Отдельный минимальный 1.37.5 Chesapeake-only мод с проверенным AI observer не найден.
+## Решение
+V0 default release; T1 первый опциональный прототип. Если T1 требует менять AI/колониальные регионы для сохранения кампании, V0 fallback. T2 только после T1; T4 сложнее; T3 теряет две прямые глобальные связности и отдельный collector — отложить. T1-lite (сохранить Chesapeake→St Lawrence, убрать direct Channel) гипотеза, НЕ end — возможный контроль, но сохраняет утечки, поэтому не создавать шестой вариант без измеримого преимущества.
+## G2 native acceptance
+V0/T1 одинаковая версия/DLC/GEKS, новый 1444 сейв; минимум 3 наблюдения на вариант с одинаковыми стартовыми конфигурациями, не требовать identical RNG. Snapshot 1500/1550/1600/1700: количество колоний/CN, время первой Chesapeake colony и доля завершённых колоний региона, trade values/удержание и домашняя точка ENG/GB, FRA, CAS/SPA, POR, NED (если существует), корабли/merchants, total monthly income/treasury, CTD и скорость. Контроль Caribbean/Mexico/Canada. Direct USA: merchant transfer/collect, trade fleet; переход месяца и reload. Если исчезает колонизация в большинстве опытов или существенное систематическое ухудшение европейской торговли, не выпускать add-on; пороги согласовать по разбросу V0, не придумывать процент. Отрицательные контроли cycle/order errors только статические. Сохранять derived metrics, не game assets. [Квитанция](TRADE_ORDER_RECEIPT.json).

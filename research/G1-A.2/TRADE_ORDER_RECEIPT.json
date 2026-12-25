@@ -1,0 +1,403 @@
+{
+  "schema": "ad-g1a2-trade-order/1",
+  "source": "https://github.com/rdavislee/eu4-per-good-trade/blob/b54d922afcfd5634a22b16e01b1a427be06e9af4/docs/v4-owner-agnostic/scripts/nodes.json",
+  "sourceBlob": "e0ce7e4a9dfd0de6d6faf0817e4db60c5cdc2fd3",
+  "method": "Kahn choosing first eligible node by original declaration index; BFS edge count; exact prior mutations; not game tests",
+  "variants": [
+    {
+      "variant": "V0",
+      "edges": 159,
+      "originalOrderViolations": [],
+      "sortedCount": 80,
+      "changedPositions": 0,
+      "newOrderForAffected": [
+        "california",
+        "girin",
+        "mississippi_river",
+        "mexico",
+        "philippines",
+        "polynesia_node",
+        "nippon",
+        "panama",
+        "chesapeake_bay"
+      ],
+      "distances": {
+        "california": {
+          "english_channel": 4,
+          "champagne": 4,
+          "bordeaux": 3,
+          "sevilla": 3,
+          "genua": 5,
+          "venice": 7
+        },
+        "chesapeake_bay": {
+          "english_channel": 1,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": null,
+          "genua": 4,
+          "venice": null
+        },
+        "carribean_trade": {
+          "english_channel": 2,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": 1,
+          "genua": 3,
+          "venice": null
+        },
+        "st_lawrence": {
+          "english_channel": 2,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": null,
+          "genua": 3,
+          "venice": null
+        },
+        "mexico": {
+          "english_channel": 3,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": 9
+        },
+        "mississippi_river": {
+          "english_channel": 3,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": null
+        },
+        "polynesia_node": {
+          "english_channel": 4,
+          "champagne": 4,
+          "bordeaux": 3,
+          "sevilla": 3,
+          "genua": 5,
+          "venice": 8
+        }
+      }
+    },
+    {
+      "variant": "T1 Ches end",
+      "edges": 157,
+      "originalOrderViolations": [],
+      "sortedCount": 80,
+      "changedPositions": 0,
+      "newOrderForAffected": [
+        "california",
+        "girin",
+        "mississippi_river",
+        "mexico",
+        "philippines",
+        "polynesia_node",
+        "nippon",
+        "panama",
+        "chesapeake_bay"
+      ],
+      "distances": {
+        "california": {
+          "english_channel": 5,
+          "champagne": 4,
+          "bordeaux": 3,
+          "sevilla": 3,
+          "genua": 5,
+          "venice": 7
+        },
+        "chesapeake_bay": {
+          "english_channel": null,
+          "champagne": null,
+          "bordeaux": null,
+          "sevilla": null,
+          "genua": null,
+          "venice": null
+        },
+        "carribean_trade": {
+          "english_channel": 3,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": 1,
+          "genua": 3,
+          "venice": null
+        },
+        "st_lawrence": {
+          "english_channel": 2,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": null,
+          "genua": 3,
+          "venice": null
+        },
+        "mexico": {
+          "english_channel": 4,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": 9
+        },
+        "mississippi_river": {
+          "english_channel": 4,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": null
+        },
+        "polynesia_node": {
+          "english_channel": 5,
+          "champagne": 4,
+          "bordeaux": 3,
+          "sevilla": 3,
+          "genua": 5,
+          "venice": 8
+        }
+      }
+    },
+    {
+      "variant": "T2 one end with Philippines→CA",
+      "edges": 158,
+      "originalOrderViolations": [
+        [
+          "philippines",
+          "california"
+        ]
+      ],
+      "sortedCount": 80,
+      "changedPositions": 11,
+      "newOrderForAffected": [
+        "philippines",
+        "california",
+        "girin",
+        "mississippi_river",
+        "mexico",
+        "polynesia_node",
+        "nippon",
+        "panama",
+        "chesapeake_bay"
+      ],
+      "distances": {
+        "california": {
+          "english_channel": 5,
+          "champagne": 4,
+          "bordeaux": 3,
+          "sevilla": 3,
+          "genua": 5,
+          "venice": 7
+        },
+        "chesapeake_bay": {
+          "english_channel": null,
+          "champagne": null,
+          "bordeaux": null,
+          "sevilla": null,
+          "genua": null,
+          "venice": null
+        },
+        "carribean_trade": {
+          "english_channel": 3,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": 1,
+          "genua": 3,
+          "venice": null
+        },
+        "st_lawrence": {
+          "english_channel": 2,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": null,
+          "genua": 3,
+          "venice": null
+        },
+        "mexico": {
+          "english_channel": 4,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": 9
+        },
+        "mississippi_river": {
+          "english_channel": 4,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": null
+        },
+        "polynesia_node": {
+          "english_channel": 5,
+          "champagne": 4,
+          "bordeaux": 3,
+          "sevilla": 3,
+          "genua": 5,
+          "venice": 8
+        }
+      }
+    },
+    {
+      "variant": "T3 two ends Pol→CA",
+      "edges": 154,
+      "originalOrderViolations": [
+        [
+          "polynesia_node",
+          "california"
+        ]
+      ],
+      "sortedCount": 80,
+      "changedPositions": 14,
+      "newOrderForAffected": [
+        "girin",
+        "mississippi_river",
+        "mexico",
+        "philippines",
+        "polynesia_node",
+        "california",
+        "nippon",
+        "panama",
+        "chesapeake_bay"
+      ],
+      "distances": {
+        "california": {
+          "english_channel": null,
+          "champagne": null,
+          "bordeaux": null,
+          "sevilla": null,
+          "genua": null,
+          "venice": null
+        },
+        "chesapeake_bay": {
+          "english_channel": null,
+          "champagne": null,
+          "bordeaux": null,
+          "sevilla": null,
+          "genua": null,
+          "venice": null
+        },
+        "carribean_trade": {
+          "english_channel": 3,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": 1,
+          "genua": 3,
+          "venice": null
+        },
+        "st_lawrence": {
+          "english_channel": 2,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": null,
+          "genua": 3,
+          "venice": null
+        },
+        "mexico": {
+          "english_channel": 4,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": 9
+        },
+        "mississippi_river": {
+          "english_channel": 4,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": null
+        },
+        "polynesia_node": {
+          "english_channel": 5,
+          "champagne": 4,
+          "bordeaux": 3,
+          "sevilla": 3,
+          "genua": 5,
+          "venice": 8
+        }
+      }
+    },
+    {
+      "variant": "T4 one end Pol→CA (remove two arcs)",
+      "edges": 156,
+      "originalOrderViolations": [
+        [
+          "polynesia_node",
+          "california"
+        ]
+      ],
+      "sortedCount": 80,
+      "changedPositions": 14,
+      "newOrderForAffected": [
+        "mexico",
+        "philippines",
+        "polynesia_node",
+        "california",
+        "girin",
+        "mississippi_river",
+        "nippon",
+        "panama",
+        "chesapeake_bay"
+      ],
+      "distances": {
+        "california": {
+          "english_channel": 5,
+          "champagne": 4,
+          "bordeaux": 3,
+          "sevilla": 3,
+          "genua": 5,
+          "venice": 7
+        },
+        "chesapeake_bay": {
+          "english_channel": null,
+          "champagne": null,
+          "bordeaux": null,
+          "sevilla": null,
+          "genua": null,
+          "venice": null
+        },
+        "carribean_trade": {
+          "english_channel": 3,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": 1,
+          "genua": 3,
+          "venice": null
+        },
+        "st_lawrence": {
+          "english_channel": 2,
+          "champagne": 2,
+          "bordeaux": 1,
+          "sevilla": null,
+          "genua": 3,
+          "venice": null
+        },
+        "mexico": {
+          "english_channel": 4,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": 9
+        },
+        "mississippi_river": {
+          "english_channel": 4,
+          "champagne": 3,
+          "bordeaux": 2,
+          "sevilla": 2,
+          "genua": 4,
+          "venice": null
+        },
+        "polynesia_node": {
+          "english_channel": 5,
+          "champagne": 4,
+          "bordeaux": 3,
+          "sevilla": 3,
+          "genua": 5,
+          "venice": 8
+        }
+      }
+    }
+  ]
+}

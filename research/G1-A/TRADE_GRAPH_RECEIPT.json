@@ -1,0 +1,655 @@
+{
+  "schema": "ad-g1a-trade-graph-receipt/1",
+  "date": "2026-12-25",
+  "source": {
+    "url": "https://github.com/rdavislee/eu4-per-good-trade/blob/b54d922afcfd5634a22b16e01b1a427be06e9af4/docs/v4-owner-agnostic/scripts/nodes.json",
+    "blobSha": "e0ce7e4a9dfd0de6d6faf0817e4db60c5cdc2fd3",
+    "sourceExtractor": "https://github.com/rdavislee/eu4-per-good-trade/blob/b54d922afcfd5634a22b16e01b1a427be06e9af4/docs/v4-owner-agnostic/scripts/nodes.py",
+    "versionClaim": "EU4 1.37.5.0 Inca; published extraction; user's installation unknown"
+  },
+  "method": "Independent JavaScript Kahn topological elimination + BFS reachability and shortest-path witness. Source downloaded as public text, not redistributed. All hypothetical mutations in memory; no game, mod, map, DLL or CI.",
+  "sourceDeclarationOrderViolations": 0,
+  "nodes": 80,
+  "edges": 159,
+  "results": [
+    {
+      "n": "V0",
+      "rm": [],
+      "add": [],
+      "nodes": 80,
+      "edges": 159,
+      "topological": 80,
+      "ends": [
+        "genua",
+        "venice",
+        "english_channel"
+      ],
+      "ancestors": {
+        "california": 2,
+        "chesapeake_bay": 43,
+        "english_channel": 73,
+        "genua": 71,
+        "venice": 48
+      },
+      "noEurope": [],
+      "paths": {
+        "the_moluccas": [
+          "the_moluccas",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "malacca": [
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "cape_of_good_hope": [
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "brazil": [
+          "brazil",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "philippines": [
+          "philippines",
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "polynesia_node": [
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "nippon": [
+          "nippon",
+          "hangzhou",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "california": [
+          "california",
+          "mexico",
+          "carribean_trade",
+          "chesapeake_bay"
+        ]
+      }
+    },
+    {
+      "n": "T1 Ches end",
+      "rm": [
+        [
+          "chesapeake_bay",
+          "st_lawrence"
+        ],
+        [
+          "chesapeake_bay",
+          "english_channel"
+        ]
+      ],
+      "add": [],
+      "nodes": 80,
+      "edges": 157,
+      "topological": 80,
+      "ends": [
+        "chesapeake_bay",
+        "genua",
+        "venice",
+        "english_channel"
+      ],
+      "ancestors": {
+        "california": 2,
+        "chesapeake_bay": 43,
+        "english_channel": 72,
+        "genua": 70,
+        "venice": 48
+      },
+      "noEurope": [
+        "chesapeake_bay"
+      ],
+      "paths": {
+        "the_moluccas": [
+          "the_moluccas",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "malacca": [
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "cape_of_good_hope": [
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "brazil": [
+          "brazil",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "philippines": [
+          "philippines",
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "polynesia_node": [
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "nippon": [
+          "nippon",
+          "hangzhou",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "california": [
+          "california",
+          "mexico",
+          "carribean_trade",
+          "chesapeake_bay"
+        ]
+      }
+    },
+    {
+      "n": "T2 one end with Philippines→CA",
+      "rm": [
+        [
+          "chesapeake_bay",
+          "st_lawrence"
+        ],
+        [
+          "chesapeake_bay",
+          "english_channel"
+        ]
+      ],
+      "add": [
+        [
+          "philippines",
+          "california"
+        ]
+      ],
+      "nodes": 80,
+      "edges": 158,
+      "topological": 80,
+      "ends": [
+        "chesapeake_bay",
+        "genua",
+        "venice",
+        "english_channel"
+      ],
+      "ancestors": {
+        "california": 8,
+        "chesapeake_bay": 43,
+        "english_channel": 72,
+        "genua": 70,
+        "venice": 48
+      },
+      "noEurope": [
+        "chesapeake_bay"
+      ],
+      "paths": {
+        "the_moluccas": [
+          "the_moluccas",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "malacca": [
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "cape_of_good_hope": [
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "brazil": [
+          "brazil",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "philippines": [
+          "philippines",
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "polynesia_node": [
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "nippon": [
+          "nippon",
+          "hangzhou",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "california": [
+          "california",
+          "mexico",
+          "carribean_trade",
+          "chesapeake_bay"
+        ]
+      }
+    },
+    {
+      "n": "T3 two ends Pol→CA",
+      "rm": [
+        [
+          "chesapeake_bay",
+          "st_lawrence"
+        ],
+        [
+          "chesapeake_bay",
+          "english_channel"
+        ],
+        [
+          "california",
+          "mexico"
+        ],
+        [
+          "california",
+          "mississippi_river"
+        ],
+        [
+          "california",
+          "girin"
+        ],
+        [
+          "california",
+          "polynesia_node"
+        ]
+      ],
+      "add": [
+        [
+          "polynesia_node",
+          "california"
+        ]
+      ],
+      "nodes": 80,
+      "edges": 154,
+      "topological": 80,
+      "ends": [
+        "california",
+        "chesapeake_bay",
+        "genua",
+        "venice",
+        "english_channel"
+      ],
+      "ancestors": {
+        "california": 14,
+        "chesapeake_bay": 41,
+        "english_channel": 71,
+        "genua": 69,
+        "venice": 46
+      },
+      "noEurope": [
+        "california",
+        "chesapeake_bay"
+      ],
+      "paths": {
+        "the_moluccas": [
+          "the_moluccas",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "malacca": [
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "cape_of_good_hope": [
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "brazil": [
+          "brazil",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "philippines": [
+          "philippines",
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "polynesia_node": [
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "nippon": [
+          "nippon",
+          "hangzhou",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "california": null
+      }
+    },
+    {
+      "n": "T4 one end Pol→CA (remove two arcs)",
+      "rm": [
+        [
+          "chesapeake_bay",
+          "st_lawrence"
+        ],
+        [
+          "chesapeake_bay",
+          "english_channel"
+        ],
+        [
+          "california",
+          "mexico"
+        ],
+        [
+          "california",
+          "polynesia_node"
+        ]
+      ],
+      "add": [
+        [
+          "polynesia_node",
+          "california"
+        ]
+      ],
+      "nodes": 80,
+      "edges": 156,
+      "topological": 80,
+      "ends": [
+        "chesapeake_bay",
+        "genua",
+        "venice",
+        "english_channel"
+      ],
+      "ancestors": {
+        "california": 14,
+        "chesapeake_bay": 43,
+        "english_channel": 72,
+        "genua": 70,
+        "venice": 48
+      },
+      "noEurope": [
+        "chesapeake_bay"
+      ],
+      "paths": {
+        "the_moluccas": [
+          "the_moluccas",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "malacca": [
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "cape_of_good_hope": [
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "brazil": [
+          "brazil",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "philippines": [
+          "philippines",
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "polynesia_node": [
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "nippon": [
+          "nippon",
+          "hangzhou",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "california": [
+          "california",
+          "mississippi_river",
+          "carribean_trade",
+          "chesapeake_bay"
+        ]
+      }
+    },
+    {
+      "n": "Negative control Pol→CA raw",
+      "rm": [],
+      "add": [
+        [
+          "polynesia_node",
+          "california"
+        ]
+      ],
+      "nodes": 80,
+      "edges": 160,
+      "topological": 22,
+      "ends": [
+        "genua",
+        "venice",
+        "english_channel"
+      ],
+      "ancestors": {
+        "california": 14,
+        "chesapeake_bay": 43,
+        "english_channel": 73,
+        "genua": 71,
+        "venice": 48
+      },
+      "noEurope": [],
+      "paths": {
+        "the_moluccas": [
+          "the_moluccas",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "malacca": [
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "cape_of_good_hope": [
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "brazil": [
+          "brazil",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "philippines": [
+          "philippines",
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "polynesia_node": [
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "nippon": [
+          "nippon",
+          "hangzhou",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "california": [
+          "california",
+          "mexico",
+          "carribean_trade",
+          "chesapeake_bay"
+        ]
+      }
+    },
+    {
+      "n": "Negative control Nippon→CA raw",
+      "rm": [],
+      "add": [
+        [
+          "nippon",
+          "california"
+        ]
+      ],
+      "nodes": 80,
+      "edges": 160,
+      "topological": 22,
+      "ends": [
+        "genua",
+        "venice",
+        "english_channel"
+      ],
+      "ancestors": {
+        "california": 16,
+        "chesapeake_bay": 43,
+        "english_channel": 73,
+        "genua": 71,
+        "venice": 48
+      },
+      "noEurope": [],
+      "paths": {
+        "the_moluccas": [
+          "the_moluccas",
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "malacca": [
+          "malacca",
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "cape_of_good_hope": [
+          "cape_of_good_hope",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "brazil": [
+          "brazil",
+          "ivory_coast",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "philippines": [
+          "philippines",
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "polynesia_node": [
+          "polynesia_node",
+          "panama",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "nippon": [
+          "nippon",
+          "california",
+          "mexico",
+          "carribean_trade",
+          "chesapeake_bay"
+        ],
+        "california": [
+          "california",
+          "mexico",
+          "carribean_trade",
+          "chesapeake_bay"
+        ]
+      }
+    }
+  ],
+  "guard": "DAG success does not prove EU4 load, geography of routes, economics or colonization"
+}
