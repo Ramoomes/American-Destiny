@@ -35,3 +35,5 @@
 [Offline v0.4](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V04.md) — экспериментальные миграция, фронтир, кризис Союза, каталог адаптеров миссий.
 
 [Offline v0.5](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V05.md) — компилятор, дипломатический прототип, отзыв хартий и модель кредита.
+
+[Offline v0.6](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V06.md) — расширенный тестовый вариант на 13 миссий, два архива, проверка структуры.
