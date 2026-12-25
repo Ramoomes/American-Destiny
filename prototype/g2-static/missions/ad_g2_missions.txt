@@ -1,0 +1,113 @@
+# G2 STATIC CANDIDATE - NOT GAME TESTED
+ad_g2_republic_1 = {
+    slot = 1
+    generic = no
+    ai = no
+    potential = { tag = USA }
+    # HB-B05; numbers are provisional
+    ad_declaration = {
+        icon = mission_assemble_an_army
+        position = 1
+        required_missions = {  }
+        trigger = {
+            is_subject = no
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_declaration_rewarded } }
+                set_country_flag = ad_declaration_rewarded
+                add_prestige = 5
+            }
+        }
+    }
+    # HB-C01; numbers are provisional
+    ad_articles = {
+        icon = mission_assemble_an_army
+        position = 2
+        required_missions = { ad_declaration }
+        trigger = {
+            stability = 0
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_articles_rewarded } }
+                set_country_flag = ad_articles_rewarded
+                add_adm_power = 15
+            }
+        }
+    }
+    # HB-C03; numbers are provisional
+    ad_constitution = {
+        icon = mission_assemble_an_army
+        position = 3
+        required_missions = { ad_articles }
+        trigger = {
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_constitution_rewarded } }
+                set_country_flag = ad_constitution_rewarded
+                add_adm_power = 20
+                country_event = { id = american_destiny.1 }
+            }
+        }
+    }
+    # HB-C04; numbers are provisional
+    ad_bill_of_rights = {
+        icon = mission_assemble_an_army
+        position = 4
+        required_missions = { ad_constitution }
+        trigger = {
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_bill_of_rights_rewarded } }
+                set_country_flag = ad_bill_of_rights_rewarded
+                add_prestige = 5
+            }
+        }
+    }
+}
+ad_g2_republic_2 = {
+    slot = 2
+    generic = no
+    ai = no
+    potential = { tag = USA }
+    # HB-C06; numbers are provisional
+    ad_public_credit = {
+        icon = mission_assemble_an_army
+        position = 3
+        required_missions = { ad_articles }
+        trigger = {
+            treasury = 100
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_public_credit_rewarded } }
+                set_country_flag = ad_public_credit_rewarded
+                add_treasury = -50
+                add_adm_power = 25
+            }
+        }
+    }
+    # HB-C06; numbers are provisional
+    ad_federal_compromise = {
+        icon = mission_assemble_an_army
+        position = 5
+        required_missions = { ad_bill_of_rights ad_public_credit }
+        trigger = {
+            stability = 1
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_federal_compromise_rewarded } }
+                set_country_flag = ad_federal_compromise_rewarded
+                add_dip_power = 20
+            }
+        }
+    }
+}
