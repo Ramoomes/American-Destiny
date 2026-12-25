@@ -10,3 +10,7 @@
 "2026-12-25","G1-B / v0.8 balance","+8 строк, 658 проверок структуры, 17 бюджетных гипотез","В работе (частично)","https://github.com/Ramoomes/American-Destiny/blob/main/research/G1-B/BALANCE_V08_AUDIT.md","Историческая детализация и локальная сверка"
 "2026-12-25","G1-B / v0.8 history","50 дат CRS, 15 точечных исторических источников, корпоративные и миграционные дополнения","В работе (частично)","https://github.com/Ramoomes/American-Destiny/blob/main/research/G1-B/HISTORICAL_SOURCE_AUDIT.md","Исторические профили и локальная проверка G1-A"
 "2026-12-25","G1-B / v0.9","48 точечных источников, 11 профилей штатов частично, Ford/GE, миграция","В работе (частично)","https://github.com/Ramoomes/American-Destiny/blob/main/research/G1-B/HISTORICAL_V09_EVIDENCE.md","Исторические пробелы и локальная сверка G1-A"
+
+"2026-12-25","G1-A / web","69 технических карточек и математический торговый граф","На проверке","https://github.com/Ramoomes/American-Destiny/blob/research/g1-a/research/G1-A/FINAL_REPORT.md","Локальная сверка"
+"2026-12-25","G1-A.2 / audit","69 карточек, 24 риска, 102 ссылки","На проверке","https://github.com/Ramoomes/American-Destiny/blob/research/g1-a-deep-audit/research/G1-A.2/FINAL_REPORT.md","Локальная сверка"
+"2026-12-25","G2-Static","6 миссий, событие, генератор, 10 статических проверок, черновики инвентаря и ZIP","В работе — без GAME PASS","https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/G2-STATIC-HANDOFF.md","Инвентаризация установленной игры"
