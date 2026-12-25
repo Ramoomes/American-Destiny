@@ -56,3 +56,5 @@ Offline v0.5: [compiler, diplomacy and charter lifecycle](https://github.com/Ram
 Offline v0.6: [G2.6 expanded candidate](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V06.md). 13 missions, 7 new, 35 remaining un-emitted; EN/RU mission-only ZIPs locally built and hash/CRC checked. G2.1 frozen. No native pass; integrated lab not built. 🟢 Можно продолжать.
 
 [Offline v0.7](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V07.md) — 27/48 миссий-кандидатов (20 USA, 7 колонии); 21 не выгружена, G2.1/G2.6 неизменны. Нет игрового PASS. 🟢 Можно продолжать.
+
+[Offline v0.8](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V08.md) — 35 базовых миссий-кандидатов, 41 с политическим модулем, 7 остаются. Границы штатов не утверждены; G2.1/G2.6 неизменны; без игрового PASS. 🟢 Можно продолжать.
