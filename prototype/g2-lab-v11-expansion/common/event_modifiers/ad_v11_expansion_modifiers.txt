@@ -1,0 +1,7 @@
+ad_ext_harbour_defences_bonus = { naval_morale = 0.05 }
+ad_ext_valley_forge_bonus = { manpower_recovery_speed = 0.1 }
+ad_ext_industrial_standards_bonus = { global_trade_goods_size_modifier = 0.05 }
+ad_ext_land_grant_colleges_bonus = { development_cost = -0.05 }
+ad_ext_naval_supply_network_bonus = { naval_forcelimit_modifier = 0.1 }
+ad_ext_open_door_bonus = { trade_efficiency = 0.05 }
+ad_ext_recovery_partnership_bonus = { diplomatic_reputation = 0.5 }
