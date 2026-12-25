@@ -31,3 +31,5 @@
 [Offline development v0.2](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V02.md) — актуальное развитие без запуска игры: проектный граф, реестр штатов, контракты и инструменты.
 
 [Offline development v0.3](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V03.md) — конкретные миссии, опорные ID штатов, экспериментальные законы и корпоративные хартии.
+
+[Offline v0.4](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V04.md) — экспериментальные миграция, фронтир, кризис Союза, каталог адаптеров миссий.
