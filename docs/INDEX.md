@@ -35,3 +35,5 @@
 [Offline development v0.3](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V03.md) — конкретные миссии, опорные ID штатов, экспериментальные законы и корпоративные хартии.
 
 [Offline v0.4](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V04.md) — экспериментальные миграция, фронтир, кризис Союза, каталог адаптеров миссий.
+
+[Offline v0.5](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V05.md) — компилятор, дипломатический прототип, отзыв хартий и модель кредита.
