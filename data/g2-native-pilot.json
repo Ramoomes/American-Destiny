@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "series": "ad_g2_native_pilot",
+  "icon": "mission_assemble_an_army",
+  "missions": [
+    {
+      "id": "ad_declaration",
+      "slot": 5,
+      "row": 1,
+      "prereq": [],
+      "history": "HB-B05",
+      "title": {
+        "en": "Declaration of Independence",
+        "ru": "Декларация независимости"
+      },
+      "desc": {
+        "en": "Establish the legitimacy of the independent republic.",
+        "ru": "Укрепить легитимность независимой республики."
+      },
+      "conditions": {
+        "is_subject": false,
+        "is_at_war": false
+      },
+      "rewards": {
+        "add_prestige": 5
+      }
+    },
+    {
+      "id": "ad_articles",
+      "slot": 5,
+      "row": 2,
+      "prereq": [
+        "ad_declaration"
+      ],
+      "history": "HB-C01",
+      "title": {
+        "en": "Articles of Confederation",
+        "ru": "Статьи Конфедерации"
+      },
+      "desc": {
+        "en": "Coordinate the states before building federal institutions.",
+        "ru": "Наладить взаимодействие штатов перед созданием федеральных институтов."
+      },
+      "conditions": {
+        "stability": 0
+      },
+      "rewards": {
+        "add_adm_power": 15
+      }
+    },
+    {
+      "id": "ad_constitution",
+      "slot": 5,
+      "row": 3,
+      "prereq": [
+        "ad_articles"
+      ],
+      "history": "HB-C03",
+      "title": {
+        "en": "Constitutional Convention",
+        "ru": "Конституционный конвент"
+      },
+      "desc": {
+        "en": "Agree on a durable constitutional framework.",
+        "ru": "Согласовать устойчивое конституционное устройство."
+      },
+      "conditions": {
+        "stability": 1
+      },
+      "rewards": {
+        "add_adm_power": 20
+      },
+      "event": "american_destiny.1"
+    },
+    {
+      "id": "ad_bill_of_rights",
+      "slot": 5,
+      "row": 4,
+      "prereq": [
+        "ad_constitution"
+      ],
+      "history": "HB-C04",
+      "title": {
+        "en": "Bill of Rights",
+        "ru": "Билль о правах"
+      },
+      "desc": {
+        "en": "Establish safeguards for civil liberties.",
+        "ru": "Закрепить гарантии гражданских свобод."
+      },
+      "conditions": {
+        "stability": 1
+      },
+      "rewards": {
+        "add_prestige": 5
+      }
+    },
+    {
+      "id": "ad_public_credit",
+      "slot": 5,
+      "row": 5,
+      "prereq": [
+        "ad_articles"
+      ],
+      "history": "HB-C06",
+      "title": {
+        "en": "Establish Public Credit",
+        "ru": "Укрепление государственного кредита"
+      },
+      "desc": {
+        "en": "Fund the new government's fiscal institutions.",
+        "ru": "Профинансировать финансовые учреждения нового государства."
+      },
+      "conditions": {
+        "treasury": 100
+      },
+      "rewards": {
+        "add_treasury": -50,
+        "add_adm_power": 25
+      }
+    },
+    {
+      "id": "ad_federal_compromise",
+      "slot": 5,
+      "row": 6,
+      "prereq": [
+        "ad_bill_of_rights",
+        "ad_public_credit"
+      ],
+      "history": "HB-C06",
+      "title": {
+        "en": "Federal Compromise",
+        "ru": "Федеральный компромисс"
+      },
+      "desc": {
+        "en": "Balance the competing interests of the new republic.",
+        "ru": "Согласовать противоречивые интересы молодой республики."
+      },
+      "conditions": {
+        "stability": 1,
+        "is_at_war": false
+      },
+      "rewards": {
+        "add_dip_power": 20
+      }
+    }
+  ]
+}
