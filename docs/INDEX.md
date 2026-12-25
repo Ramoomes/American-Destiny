@@ -47,3 +47,5 @@
 [Offline v1.0](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V10.md) — G2.9 единая лаборатория в GitHub, 48 миссий-кандидатов и 20 новых проектов (68 всего). Статические проверки ссылок пройдены; исправлены скобки дипломатического события. Локальный ZIP не создан, игрового PASS нет. 🟢 Можно продолжать.
 
 [Offline v1.1](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V11.md) — проектная пятиколоночная схема 68 миссий; 55 кандидатов с кодом и 7 новыми модификаторами. G2.9 неизменён; игровой интерфейс и награды не проверены. 🟢 Можно продолжать.
+
+[Offline v1.2](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V12.md) — 63/68 миссий-кандидатов, 5 платных решений, 4 новых модификатора. Территориальные условия по областям; исторические границы и сделки не реализованы. G2.9 неизменён; без игрового PASS. 🟢 Можно продолжать.
