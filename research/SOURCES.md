@@ -14,3 +14,15 @@
 - https://www.archives.gov/milestone-documents/list ; https://history.state.gov/milestones/all — исторические документы/дипломатия.
 Дополнительный поиск: Mare Liberum (DLL — не core), Dynamic Trade Generator, Reworked Trade Routes, Economy Reimagined, Trade Goods Expanded, Espionage Revamped, компания/организация/кредиты. Проверить ссылки, авторов, версию, лицензии, отзывы, реальный код и совместимость. Без разрешения не копировать.
 G1: локальный список ванильных файлов (missions/USA_Missions.txt, English_Missions.txt, RB_English_Missions.txt; decisions/USANation.txt, ColonialNations.txt; events/AmericanRevolution.txt, USADLC.txt; common/government_reforms, government_mechanics, new_diplomatic_actions, subject_types, tradenodes, ideas, event_modifiers, localisation); точные пути подтвердить. Не публиковать оригинальные файлы игры.
+
+## Дополнительные источники 2026-12-25
+- https://github.com/khoeos/paradox-translation-toolkit — управление локализацией Paradox; проверить AI, провайдеры и лицензию.
+- https://github.com/chomobi/recodenc — кодирование кириллицы и bitmap-шрифты EU4/CK2.
+- https://steamcommunity.com/workshop/filedetails/?id=266053242 — GEKS LITE.
+- https://steamcommunity.com/sharedfiles/filedetails/?id=3724622773 — Way More Buildings, сообщения о несовместимости/крашах; доступность проверить.
+- https://github.com/sandsevenone/eu4-modding-skill/blob/main/docs/Building_modding.md — здания, технологии, интерфейс и AI.
+- https://github.com/sandsevenone/eu4-modding-skill/blob/main/docs/Trade_goods_modding.md — товары и глобальные цены.
+- https://github.com/tianyix033/eu4-modding-reference/blob/master/Triggers.md — условия культур.
+- https://github.com/vawser/EU4-Documentation/blob/master/effects.txt — эффекты и модификаторы.
+- https://www.fandomspot.com/eu4-trade-guide/ — сбор торговли в домашнем узле.
+Кандидаты, не интегрированы и не проверены в игре.
