@@ -1,0 +1,24 @@
+namespace = ad_lab_v09
+country_event = {
+    id = ad_lab_v09.1
+    title = ad_v09_support_title
+    desc = ad_v09_support_desc
+    is_triggered_only = yes
+    trigger = { exists = USA USA = { has_country_flag = ad_v09_support_pending } OR = { AND = { tag = FRA USA = { has_country_flag = ad_v09_support_fra_pending } } } AND = { tag = ENG USA = { has_country_flag = ad_v09_support_eng_pending } } } AND = { tag = CAS USA = { has_country_flag = ad_v09_support_cas_pending } } } AND = { tag = POR USA = { has_country_flag = ad_v09_support_por_pending } } } AND = { tag = SWE USA = { has_country_flag = ad_v09_support_swe_pending } } } AND = { tag = DAN USA = { has_country_flag = ad_v09_support_dan_pending } } } AND = { tag = GBR USA = { has_country_flag = ad_v09_support_gbr_pending } } } AND = { tag = SPA USA = { has_country_flag = ad_v09_support_spa_pending } } } AND = { tag = NED USA = { has_country_flag = ad_v09_support_ned_pending } } } } }
+    option = {
+        name = ad_v09_support_accept
+        trigger = { alliance_with = USA USA = { treasury = 500 has_country_flag = ad_v09_support_pending NOT = { has_country_flag = ad_v09_support_done } } OR = { AND = { tag = FRA USA = { has_country_flag = ad_v09_support_fra_pending } } } AND = { tag = ENG USA = { has_country_flag = ad_v09_support_eng_pending } } } AND = { tag = CAS USA = { has_country_flag = ad_v09_support_cas_pending } } } AND = { tag = POR USA = { has_country_flag = ad_v09_support_por_pending } } } AND = { tag = SWE USA = { has_country_flag = ad_v09_support_swe_pending } } } AND = { tag = DAN USA = { has_country_flag = ad_v09_support_dan_pending } } } AND = { tag = GBR USA = { has_country_flag = ad_v09_support_gbr_pending } } } AND = { tag = SPA USA = { has_country_flag = ad_v09_support_spa_pending } } } AND = { tag = NED USA = { has_country_flag = ad_v09_support_ned_pending } } } } }
+        if = {
+            limit = { alliance_with = USA USA = { treasury = 500 has_country_flag = ad_v09_support_pending NOT = { has_country_flag = ad_v09_support_done } } OR = { AND = { tag = FRA USA = { has_country_flag = ad_v09_support_fra_pending } } } AND = { tag = ENG USA = { has_country_flag = ad_v09_support_eng_pending } } } AND = { tag = CAS USA = { has_country_flag = ad_v09_support_cas_pending } } } AND = { tag = POR USA = { has_country_flag = ad_v09_support_por_pending } } } AND = { tag = SWE USA = { has_country_flag = ad_v09_support_swe_pending } } } AND = { tag = DAN USA = { has_country_flag = ad_v09_support_dan_pending } } } AND = { tag = GBR USA = { has_country_flag = ad_v09_support_gbr_pending } } } AND = { tag = SPA USA = { has_country_flag = ad_v09_support_spa_pending } } } AND = { tag = NED USA = { has_country_flag = ad_v09_support_ned_pending } } } } }
+            USA = { add_treasury = -250 set_country_flag = ad_v09_support_done }
+            add_treasury = 250
+            USA = { clr_country_flag = ad_v09_support_pending clr_country_flag = ad_v09_support_fra_pending clr_country_flag = ad_v09_support_eng_pending clr_country_flag = ad_v09_support_cas_pending clr_country_flag = ad_v09_support_por_pending clr_country_flag = ad_v09_support_swe_pending clr_country_flag = ad_v09_support_dan_pending clr_country_flag = ad_v09_support_gbr_pending clr_country_flag = ad_v09_support_spa_pending clr_country_flag = ad_v09_support_ned_pending }
+        }
+        ai_chance = { factor = 80 }
+    }
+    option = {
+        name = ad_v09_support_decline
+        if = { limit = { OR = { AND = { tag = FRA USA = { has_country_flag = ad_v09_support_fra_pending } } } AND = { tag = ENG USA = { has_country_flag = ad_v09_support_eng_pending } } } AND = { tag = CAS USA = { has_country_flag = ad_v09_support_cas_pending } } } AND = { tag = POR USA = { has_country_flag = ad_v09_support_por_pending } } } AND = { tag = SWE USA = { has_country_flag = ad_v09_support_swe_pending } } } AND = { tag = DAN USA = { has_country_flag = ad_v09_support_dan_pending } } } AND = { tag = GBR USA = { has_country_flag = ad_v09_support_gbr_pending } } } AND = { tag = SPA USA = { has_country_flag = ad_v09_support_spa_pending } } } AND = { tag = NED USA = { has_country_flag = ad_v09_support_ned_pending } } } } } USA = { clr_country_flag = ad_v09_support_pending clr_country_flag = ad_v09_support_fra_pending clr_country_flag = ad_v09_support_eng_pending clr_country_flag = ad_v09_support_cas_pending clr_country_flag = ad_v09_support_por_pending clr_country_flag = ad_v09_support_swe_pending clr_country_flag = ad_v09_support_dan_pending clr_country_flag = ad_v09_support_gbr_pending clr_country_flag = ad_v09_support_spa_pending clr_country_flag = ad_v09_support_ned_pending } }
+        ai_chance = { factor = 20 }
+    }
+}
