@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "version": "1.2-draft",
+  "policy": "8 optional missions, 5 paid institutional decisions. Area ownership fallbacks only. No new treaty/territorial acquisition, no approved state boundaries. Decisions charge once, mission claim does not double-charge. Requires v11 modifiers and full G2.9 support. All provisional.",
+  "groups": {
+    "lower_louisiana_area": [
+      893,
+      2014,
+      2516
+    ],
+    "florida_area": [
+      926,
+      2535,
+      2536,
+      4626,
+      4625
+    ],
+    "north_florida_area": [
+      927,
+      928,
+      2534
+    ],
+    "oregon_area": [
+      872,
+      2481,
+      2482,
+      2483
+    ],
+    "erie_route_candidate": [
+      965,
+      964,
+      958
+    ]
+  },
+  "missions": [
+    {
+      "id": "ad_ext_colonial_colleges",
+      "scope": "COLONY",
+      "prerequisites": [
+        "ad_colonial_communities"
+      ],
+      "conditions": [
+        "capital_scope = { development = 25 }",
+        "has_country_flag = ad_v12_college_funded"
+      ],
+      "cost": 0,
+      "reward": {
+        "kind": "temporary",
+        "key": "advisor_cost",
+        "value": -0.05,
+        "duration_days": 1825,
+        "scope": "country",
+        "approved": false
+      },
+      "title": {
+        "ru": "Колониальные колледжи",
+        "en": "Colonial Colleges"
+      },
+      "description": {
+        "ru": "Местное образование помогает готовить управленцев и служителей общины. Финансирование колониального фонда уже внесено.",
+        "en": "Local education helps train administrators and community leaders. The colonial education fund has already been financed."
+      },
+      "note": "Paid education decision; no new building or university in early era.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_ext_freedom_of_conscience",
+      "scope": "COLONY",
+      "prerequisites": [
+        "ad_colonial_communities"
+      ],
+      "conditions": [
+        "stability = 1",
+        "is_at_war = no",
+        "has_country_flag = ad_v12_conscience_act"
+      ],
+      "cost": 0,
+      "reward": {
+        "kind": "temporary",
+        "key": "global_unrest",
+        "value": -0.5,
+        "duration_days": 730,
+        "scope": "country",
+        "approved": false
+      },
+      "title": {
+        "ru": "Свобода совести",
+        "en": "Freedom of Conscience"
+      },
+      "description": {
+        "ru": "Закрепим принцип свободы совести в местных учреждениях и поддержим мирное сосуществование общин.",
+        "en": "Establish a principle of freedom of conscience in local institutions and support peaceful coexistence."
+      },
+      "note": "Paid policy prototype; no religion conversion or native law interface.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_ext_federalist_debate",
+      "scope": "USA",
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "conditions": [
+        "is_at_war = no",
+        "OR = { has_country_flag = ad_v12_federalist_program has_country_flag = ad_v12_republican_program }"
+      ],
+      "cost": 0,
+      "reward": {
+        "kind": "temporary",
+        "key": "diplomatic_reputation",
+        "value": 0.5,
+        "duration_days": 1825,
+        "scope": "country",
+        "approved": false
+      },
+      "title": {
+        "ru": "Федералисты и республиканцы",
+        "en": "Federalists and Republicans"
+      },
+      "description": {
+        "ru": "Федералисты и республиканцы предлагают разные пути развития Союза. Выберем программу, не меняя автоматически государственную реформу.",
+        "en": "Federalists and Republicans propose different paths for the Union. Choose a programme without automatically changing the government reform."
+      },
+      "note": "Two mutually exclusive paid choices; temporary common diplomacy reward; no faction simulation.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_ext_whiskey_compromise",
+      "scope": "USA",
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "conditions": [
+        "stability = 1",
+        "is_at_war = no",
+        "has_country_flag = ad_v12_excise_settlement"
+      ],
+      "cost": 0,
+      "reward": {
+        "kind": "one_time",
+        "key": "ADM",
+        "value": 30,
+        "duration_days": 0,
+        "scope": "country",
+        "approved": false
+      },
+      "title": {
+        "ru": "Акцизный компромисс",
+        "en": "Excise Compromise"
+      },
+      "description": {
+        "ru": "Споры об акцизах требуют согласования интересов казны и местных общин. Завершим оплаченный административный компромисс.",
+        "en": "Excise disputes require balancing public revenue and local interests. Complete the funded administrative compromise."
+      },
+      "note": "Paid compromise decision, not an actual rebellion; no suppression reward.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_ext_louisiana_agreement",
+      "scope": "USA",
+      "prerequisites": [
+        "ad_western_expeditions"
+      ],
+      "conditions": [
+        "owns_core_province = 893",
+        "owns_core_province = 2014",
+        "owns_core_province = 2516"
+      ],
+      "cost": 0,
+      "reward": {
+        "kind": "one_time",
+        "key": "DIP",
+        "value": 40,
+        "duration_days": 0,
+        "scope": "country",
+        "approved": false
+      },
+      "title": {
+        "ru": "Луизианское соглашение",
+        "en": "Louisiana Agreement"
+      },
+      "description": {
+        "ru": "Устойчивое управление нижней Луизианой укрепит связи вдоль Миссисипи. В этой версии требуется национализировать всю ванильную область Нижней Луизианы.",
+        "en": "Durable administration of Lower Louisiana strengthens connections along the Mississippi. This version requires cores on every province in the vanilla Lower Louisiana area."
+      },
+      "note": "Territorial integration fallback only; not entire Louisiana Purchase or treaty.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_ext_florida_settlement",
+      "scope": "USA",
+      "prerequisites": [
+        "ad_western_expeditions"
+      ],
+      "conditions": [
+        "owns_core_province = 926",
+        "owns_core_province = 2535",
+        "owns_core_province = 2536",
+        "owns_core_province = 4626",
+        "owns_core_province = 4625",
+        "owns_core_province = 927",
+        "owns_core_province = 928",
+        "owns_core_province = 2534"
+      ],
+      "cost": 0,
+      "reward": {
+        "kind": "one_time",
+        "key": "DIP",
+        "value": 30,
+        "duration_days": 0,
+        "scope": "country",
+        "approved": false
+      },
+      "title": {
+        "ru": "Флоридское урегулирование",
+        "en": "Florida Settlement"
+      },
+      "description": {
+        "ru": "Южный полуостров и северная Флорида должны быть связаны с федеральным управлением. Национализируем две ванильные области; западная Флорида остаётся отдельным вопросом.",
+        "en": "The southern peninsula and northern Florida must be linked with federal administration. Core the two vanilla areas; West Florida remains a separate question."
+      },
+      "note": "Two actual game areas, not historical Florida boundaries or diplomatic acquisition.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_ext_oregon_boundary",
+      "scope": "USA",
+      "prerequisites": [
+        "ad_continental_routes"
+      ],
+      "conditions": [
+        "owns_core_province = 872",
+        "owns_core_province = 2481",
+        "owns_core_province = 2482",
+        "owns_core_province = 2483"
+      ],
+      "cost": 0,
+      "reward": {
+        "kind": "one_time",
+        "key": "DIP",
+        "value": 35,
+        "duration_days": 0,
+        "scope": "country",
+        "approved": false
+      },
+      "title": {
+        "ru": "Орегонская граница",
+        "en": "Oregon Boundary"
+      },
+      "description": {
+        "ru": "Урегулирование северо-западной границы откроет путь к устойчивому управлению регионом. В испытании требуется контроль и национализация ванильной области Орегон.",
+        "en": "Settlement of the northwestern frontier opens the way to durable regional administration. The test requires ownership and cores in the vanilla Oregon area."
+      },
+      "note": "Vanilla Oregon area ownership fallback, no actual treaty or entire Oregon Country.",
+      "release_enabled": false
+    },
+    {
+      "id": "ad_ext_erie_link",
+      "scope": "USA",
+      "prerequisites": [
+        "ad_inland_trade"
+      ],
+      "conditions": [
+        "owns_core_province = 965",
+        "965 = { OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }",
+        "owns_core_province = 964",
+        "964 = { OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }",
+        "owns_core_province = 958",
+        "958 = { OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }",
+        "treasury = 150"
+      ],
+      "cost": 150,
+      "reward": {
+        "kind": "sustained",
+        "key": "global_trade_power",
+        "value": 0.05,
+        "duration_days": -1,
+        "scope": "country",
+        "approved": false
+      },
+      "title": {
+        "ru": "Связь Великих озёр",
+        "en": "Great Lakes Link"
+      },
+      "description": {
+        "ru": "Рынки Гудзона и северных внутренних территорий должны работать как единая торговая сеть. Вложим средства в три опорных торговых центра.",
+        "en": "Markets along the Hudson and in the northern interior must work as an integrated trading network. Invest in three commercial anchor provinces."
+      },
+      "note": "Three cored route candidates with market buildings; no literal Erie Canal or route geometry.",
+      "release_enabled": false
+    }
+  ],
+  "decisions": [
+    {
+      "id": "college_fund",
+      "scope": "COLONY",
+      "cost": 75,
+      "flag": "ad_v12_college_funded",
+      "pre": "ad_colonial_communities_rewarded",
+      "conditions": [
+        "capital_scope = { development = 25 }",
+        "num_of_owned_provinces_with = { value = 2 is_city = yes is_core = ROOT colonial_region = colonial_eastern_america }"
+      ],
+      "exclude": [],
+      "ru": "Финансировать колониальное образование",
+      "en": "Fund colonial education"
+    },
+    {
+      "id": "conscience_act",
+      "scope": "COLONY",
+      "cost": 50,
+      "flag": "ad_v12_conscience_act",
+      "pre": "ad_colonial_communities_rewarded",
+      "conditions": [
+        "stability = 1"
+      ],
+      "exclude": [],
+      "ru": "Принять акт о свободе совести",
+      "en": "Adopt a freedom of conscience act"
+    },
+    {
+      "id": "federalist_program",
+      "scope": "USA",
+      "cost": 75,
+      "flag": "ad_v12_federalist_program",
+      "pre": "ad_federal_laws_rewarded",
+      "conditions": [
+        "stability = 1"
+      ],
+      "exclude": [
+        "ad_v12_republican_program"
+      ],
+      "ru": "Выбрать программу федералистов",
+      "en": "Choose the Federalist programme"
+    },
+    {
+      "id": "republican_program",
+      "scope": "USA",
+      "cost": 75,
+      "flag": "ad_v12_republican_program",
+      "pre": "ad_federal_laws_rewarded",
+      "conditions": [
+        "stability = 1"
+      ],
+      "exclude": [
+        "ad_v12_federalist_program"
+      ],
+      "ru": "Выбрать программу республиканцев",
+      "en": "Choose the Republican programme"
+    },
+    {
+      "id": "excise_settlement",
+      "scope": "USA",
+      "cost": 75,
+      "flag": "ad_v12_excise_settlement",
+      "pre": "ad_federal_laws_rewarded",
+      "conditions": [
+        "stability = 1"
+      ],
+      "exclude": [],
+      "ru": "Согласовать акцизный компромисс",
+      "en": "Settle the excise dispute"
+    }
+  ]
+}
