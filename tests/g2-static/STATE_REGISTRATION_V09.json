@@ -1,0 +1,13 @@
+{
+  "states": 50,
+  "anchor_ids": 118,
+  "first_gate": 13,
+  "thresholds": [
+    3,
+    20
+  ],
+  "logical_cases": 40,
+  "approved_full_boundaries": 0,
+  "source": "state-anchors-v03; no new geographic assignments",
+  "runtime": "NOT TESTED"
+}
