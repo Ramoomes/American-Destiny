@@ -54,3 +54,5 @@ Offline v0.4: [migration/frontier/Union lab and adapter catalog](https://github.
 Offline v0.5: [compiler, diplomacy and charter lifecycle](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V05.md). 6 frozen pilot missions, 42 blocked adapters; 7 compiler assertions, 352 independent credit model assertions. Native loan not implemented; lab builder written, actual archive not built. G2.1 unchanged. XLSX v1.9 separate, GitHub binary not synced. 🟢 Можно продолжать.
 
 Offline v0.6: [G2.6 expanded candidate](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V06.md). 13 missions, 7 new, 35 remaining un-emitted; EN/RU mission-only ZIPs locally built and hash/CRC checked. G2.1 frozen. No native pass; integrated lab not built. 🟢 Можно продолжать.
+
+[Offline v0.7](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/OFFLINE-DEVELOPMENT-V07.md) — 27/48 миссий-кандидатов (20 USA, 7 колонии); 21 не выгружена. G2.1/G2.6 неизменны; без игрового PASS. 🟢 Можно продолжать.
