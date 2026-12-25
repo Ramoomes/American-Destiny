@@ -1,0 +1,7 @@
+# Draft native modifier keys and values; local semantics not verified.
+ad_exp_law_federal = { global_unrest = -0.5 }
+ad_exp_law_commercial = { trade_efficiency = 0.025 }
+ad_exp_company_fur = { global_trade_power = 0.025 }
+ad_exp_company_steel = { production_efficiency = 0.025 }
+ad_exp_company_ford = { production_efficiency = 0.025 }
+ad_exp_company_standard = { trade_efficiency = 0.025 }
