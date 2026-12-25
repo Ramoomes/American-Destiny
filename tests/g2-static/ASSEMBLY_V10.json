@@ -1,0 +1,17 @@
+{
+  "files": 14,
+  "missions": 48,
+  "decisions": 72,
+  "events": 6,
+  "modifiers": 8,
+  "scriptedTriggers": 2,
+  "flagProducers": 139,
+  "flagReaders": 137,
+  "missing": {
+    "flags": [],
+    "events": [],
+    "modifiers": [],
+    "scriptedTriggers": []
+  },
+  "method": "pinned EN assembly source re-fetched, exact Git blob SHA, braces, explicit custom flags/events/modifiers/trigger references; static only"
+}
