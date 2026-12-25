@@ -34,3 +34,5 @@ G1-B v0.8: 657 числовых строк, риск-регистр, фазов�
 G1-B v0.8 history: 50/50 дат штатов сверены с CRS, 15/95 исторических точек получили точечные источники, [отчёт](../research/G1-B/HISTORICAL_SOURCE_AUDIT.md). В работе: оставшиеся исторические профили и локальная сверка. G1-A без изменения, XLSX не синхронизирован.
 
 G1-B v0.9: 56/95 основных исторических сюжетов имеют точечное подтверждение, 7 частично; 50 дат ранее проверены, 11 штатов получили уточнения отдельных аспектов, Ford/GE дополнены. [Источники](../research/G1-B/HISTORICAL_V09_EVIDENCE.md). Баланс 657 числовых строк без изменений. В работе; G1-A не затронут, XLSX не синхронизирован.
+
+G2-Static (dev/g2-static): 6 миссий, событие, JSON manifest, JS generator (10 self-tests in tool isolate), EN/RU source, inventory and ZIP scripts; T1 delta and state/reform contracts. G1-A web accepted but local verification pending; G1-B v0.9 remains В работе. No EU4/CWT runtime, no mod release; no main merge. Next [local handoff](G2-STATIC-HANDOFF.md). XLSX v1.3 exported in chat; GitHub binary upload not confirmed. CSV updated on this branch.
