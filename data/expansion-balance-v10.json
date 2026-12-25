@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "source": "G1-B USA_PHASE_BUDGET_HYPOTHESES.csv + installed USA ideas baseline; no final balancing",
+  "policy": "Candidate incremental expansion effects only; all numbers provisional; no emission. Permanent bonuses stack once; temporary windows counted at worst overlap unless an explicit exclusive gate is later implemented. Existing vanilla missions, reforms and labs still need full inventory/stack verification. Do not infer final balance from this ledger.",
+  "permanent_additions": {
+    "global_trade_power": 0.05,
+    "global_trade_goods_size_modifier": 0.05,
+    "naval_forcelimit_modifier": 0.1,
+    "trade_efficiency": 0.05,
+    "diplomatic_reputation": 0.5,
+    "governing_capacity": 50
+  },
+  "late_phase_candidate_limits": {
+    "global_trade_power": 0.25,
+    "global_trade_goods_size_modifier": 0.2,
+    "naval_forcelimit_modifier": 0.4,
+    "trade_efficiency": 0.25,
+    "diplomatic_reputation": 2,
+    "governing_capacity": 250
+  },
+  "examples": [
+    {
+      "key": "global_trade_goods_size_modifier",
+      "vanilla_ideas": 0.15,
+      "new_sustained": 0.05,
+      "subtotal": 0.2,
+      "unknown_other_sources": true
+    },
+    {
+      "key": "global_trade_power",
+      "new_sustained": 0.05,
+      "optional_fur_company": 0.025,
+      "subtotal": 0.075,
+      "unknown_other_sources": true
+    },
+    {
+      "key": "trade_efficiency",
+      "new_sustained": 0.05,
+      "optional_company": 0.025,
+      "optional_law": 0.025,
+      "subtotal": 0.1,
+      "unknown_other_sources": true
+    },
+    {
+      "key": "diplomatic_reputation",
+      "federal_republic": 1,
+      "new_sustained": 0.5,
+      "optional_pact": 0.5,
+      "temporary_debate": 0.5,
+      "subtotal": 2.5,
+      "unknown_other_sources": true
+    }
+  ],
+  "alerts": [
+    "Do not emit interest until unit and floor verified; two candidate windows mutually exclusive.",
+    "Global unrest already stacks from USA ideas and political/law labs; no additional permanent unrest reward.",
+    "governing_capacity key/value and flat semantics require local evidence.",
+    "Temporary local modifier must stop benefiting new owner after ownership loss; do not emit until lifecycle verified.",
+    "Colonial timed rewards may carry over after USA formation; check phase transition."
+  ]
+}
