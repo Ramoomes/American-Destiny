@@ -1,0 +1,992 @@
+{
+  "schema": 1,
+  "version": "1.1-layout",
+  "policy": "Conceptual 5-column layout only. No game mission series replacements, no vanilla collisions evaluated. Preserve original 48 cells; optional missions fill free cells after prerequisite. Existing one-column lab remains baseline until native test. Colonial and USA grids are separate.",
+  "nodes": [
+    {
+      "id": "ad_colonial_charter",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Колониальная хартия",
+        "en": "Colonial Charter"
+      },
+      "slot": 1,
+      "row": 1,
+      "prerequisites": [],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_colonial_communities",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Общины Нового Света",
+        "en": "Communities of the New World"
+      },
+      "slot": 2,
+      "row": 1,
+      "prerequisites": [],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_atlantic_network",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Атлантическая сеть",
+        "en": "Atlantic Network"
+      },
+      "slot": 3,
+      "row": 1,
+      "prerequisites": [],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_colonial_frontier",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Граница колоний",
+        "en": "Colonial Frontier"
+      },
+      "slot": 4,
+      "row": 1,
+      "prerequisites": [],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_colonial_assembly",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Колониальные ассамблеи",
+        "en": "Colonial Assemblies"
+      },
+      "slot": 1,
+      "row": 2,
+      "prerequisites": [
+        "ad_colonial_charter",
+        "ad_colonial_communities"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_colonial_defence",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Континентальная армия",
+        "en": "Continental Army"
+      },
+      "slot": 4,
+      "row": 2,
+      "prerequisites": [
+        "ad_colonial_frontier"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_independence_preparation",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Свобода колоний",
+        "en": "Liberty of the Colonies"
+      },
+      "slot": 2,
+      "row": 3,
+      "prerequisites": [
+        "ad_colonial_assembly",
+        "ad_colonial_defence",
+        "ad_atlantic_network"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_declaration",
+      "scope": "USA",
+      "title": {
+        "ru": "Декларация независимости",
+        "en": "Declaration of Independence"
+      },
+      "slot": 1,
+      "row": 4,
+      "prerequisites": [],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_recognition",
+      "scope": "USA",
+      "title": {
+        "ru": "Признание республики",
+        "en": "Recognition of the Republic"
+      },
+      "slot": 3,
+      "row": 5,
+      "prerequisites": [
+        "ad_declaration"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_republic_defence",
+      "scope": "USA",
+      "title": {
+        "ru": "Защитники республики",
+        "en": "Defenders of the Republic"
+      },
+      "slot": 4,
+      "row": 5,
+      "prerequisites": [
+        "ad_declaration"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_articles",
+      "scope": "USA",
+      "title": {
+        "ru": "Статьи Конфедерации",
+        "en": "Articles of Confederation"
+      },
+      "slot": 1,
+      "row": 5,
+      "prerequisites": [
+        "ad_declaration"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_public_credit",
+      "scope": "USA",
+      "title": {
+        "ru": "Укрепление государственного кредита",
+        "en": "Establish Public Credit"
+      },
+      "slot": 2,
+      "row": 6,
+      "prerequisites": [
+        "ad_articles"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_constitution",
+      "scope": "USA",
+      "title": {
+        "ru": "Конституционный конвент",
+        "en": "Constitutional Convention"
+      },
+      "slot": 1,
+      "row": 6,
+      "prerequisites": [
+        "ad_articles"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_bill_of_rights",
+      "scope": "USA",
+      "title": {
+        "ru": "Билль о правах",
+        "en": "Bill of Rights"
+      },
+      "slot": 1,
+      "row": 7,
+      "prerequisites": [
+        "ad_constitution"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_federal_compromise",
+      "scope": "USA",
+      "title": {
+        "ru": "Федеральный компромисс",
+        "en": "Federal Compromise"
+      },
+      "slot": 2,
+      "row": 8,
+      "prerequisites": [
+        "ad_bill_of_rights",
+        "ad_public_credit"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_federal_district",
+      "scope": "USA",
+      "title": {
+        "ru": "Федеральный округ",
+        "en": "Federal District"
+      },
+      "slot": 1,
+      "row": 8,
+      "prerequisites": [
+        "ad_constitution"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_federal_laws",
+      "scope": "USA",
+      "title": {
+        "ru": "Верховенство закона",
+        "en": "Rule of Law"
+      },
+      "slot": 1,
+      "row": 9,
+      "prerequisites": [
+        "ad_federal_compromise",
+        "ad_federal_district"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_northwest_ordinance",
+      "scope": "USA",
+      "title": {
+        "ru": "Северо-Западный ордонанс",
+        "en": "Northwest Ordinance"
+      },
+      "slot": 1,
+      "row": 10,
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_western_expeditions",
+      "scope": "USA",
+      "title": {
+        "ru": "Экспедиции на Запад",
+        "en": "Expeditions to the West"
+      },
+      "slot": 2,
+      "row": 10,
+      "prerequisites": [
+        "ad_federal_compromise"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_native_relations",
+      "scope": "USA",
+      "title": {
+        "ru": "Договоры на границе",
+        "en": "Treaties on the Frontier"
+      },
+      "slot": 1,
+      "row": 11,
+      "prerequisites": [
+        "ad_northwest_ordinance"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_continental_routes",
+      "scope": "USA",
+      "title": {
+        "ru": "Пути к Тихому океану",
+        "en": "Routes to the Pacific"
+      },
+      "slot": 2,
+      "row": 11,
+      "prerequisites": [
+        "ad_western_expeditions"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_gold_and_settlement",
+      "scope": "USA",
+      "title": {
+        "ru": "Золото и переселение",
+        "en": "Gold and Settlement"
+      },
+      "slot": 2,
+      "row": 12,
+      "prerequisites": [
+        "ad_continental_routes"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_continental_union",
+      "scope": "USA",
+      "title": {
+        "ru": "Континентальный союз",
+        "en": "Continental Union"
+      },
+      "slot": 1,
+      "row": 13,
+      "prerequisites": [
+        "ad_native_relations",
+        "ad_continental_routes"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_early_industry",
+      "scope": "USA",
+      "title": {
+        "ru": "Первые мануфактуры",
+        "en": "Early Manufactories"
+      },
+      "slot": 3,
+      "row": 7,
+      "prerequisites": [
+        "ad_public_credit"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_inland_trade",
+      "scope": "USA",
+      "title": {
+        "ru": "Внутренние рынки",
+        "en": "Inland Markets"
+      },
+      "slot": 3,
+      "row": 10,
+      "prerequisites": [
+        "ad_early_industry"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_corporate_charters",
+      "scope": "USA",
+      "title": {
+        "ru": "Корпоративные хартии",
+        "en": "Corporate Charters"
+      },
+      "slot": 3,
+      "row": 12,
+      "prerequisites": [
+        "ad_inland_trade"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_financial_resilience",
+      "scope": "USA",
+      "title": {
+        "ru": "Устойчивые финансы",
+        "en": "Financial Resilience"
+      },
+      "slot": 3,
+      "row": 15,
+      "prerequisites": [
+        "ad_corporate_charters"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_union_tensions",
+      "scope": "USA",
+      "title": {
+        "ru": "Испытание Союза",
+        "en": "Trial of the Union"
+      },
+      "slot": 4,
+      "row": 10,
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_emancipation",
+      "scope": "USA",
+      "title": {
+        "ru": "Эмансипация",
+        "en": "Emancipation"
+      },
+      "slot": 4,
+      "row": 11,
+      "prerequisites": [
+        "ad_union_tensions"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_reconstruction",
+      "scope": "USA",
+      "title": {
+        "ru": "Реконструкция",
+        "en": "Reconstruction"
+      },
+      "slot": 4,
+      "row": 12,
+      "prerequisites": [
+        "ad_emancipation"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_civil_rights",
+      "scope": "USA",
+      "title": {
+        "ru": "Гражданские права",
+        "en": "Civil Rights"
+      },
+      "slot": 4,
+      "row": 15,
+      "prerequisites": [
+        "ad_reconstruction"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_migration_centres",
+      "scope": "USA",
+      "title": {
+        "ru": "Культурные центры",
+        "en": "Cultural Centres"
+      },
+      "slot": 5,
+      "row": 10,
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_melting_pot",
+      "scope": "USA",
+      "title": {
+        "ru": "Плавильный котёл",
+        "en": "Melting Pot"
+      },
+      "slot": 5,
+      "row": 12,
+      "prerequisites": [
+        "ad_migration_centres"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_open_society",
+      "scope": "USA",
+      "title": {
+        "ru": "Открытое общество",
+        "en": "Open Society"
+      },
+      "slot": 5,
+      "row": 16,
+      "prerequisites": [
+        "ad_melting_pot",
+        "ad_civil_rights"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_military_academies",
+      "scope": "USA",
+      "title": {
+        "ru": "Военные академии",
+        "en": "Military Academies"
+      },
+      "slot": 4,
+      "row": 7,
+      "prerequisites": [
+        "ad_republic_defence"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_naval_foundations",
+      "scope": "USA",
+      "title": {
+        "ru": "Океанский флот",
+        "en": "Ocean-going Navy"
+      },
+      "slot": 5,
+      "row": 7,
+      "prerequisites": [
+        "ad_republic_defence"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_mobilization",
+      "scope": "USA",
+      "title": {
+        "ru": "Национальная мобилизация",
+        "en": "National Mobilization"
+      },
+      "slot": 4,
+      "row": 14,
+      "prerequisites": [
+        "ad_reconstruction",
+        "ad_military_academies"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_blue_water_fleet",
+      "scope": "USA",
+      "title": {
+        "ru": "Флот двух океанов",
+        "en": "Two-Ocean Fleet"
+      },
+      "slot": 2,
+      "row": 14,
+      "prerequisites": [
+        "ad_continental_routes",
+        "ad_naval_foundations"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_pacific_commerce",
+      "scope": "USA",
+      "title": {
+        "ru": "Тихоокеанская торговля",
+        "en": "Pacific Commerce"
+      },
+      "slot": 3,
+      "row": 14,
+      "prerequisites": [
+        "ad_continental_routes",
+        "ad_inland_trade"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_hemisphere_policy",
+      "scope": "USA",
+      "title": {
+        "ru": "Политика полушария",
+        "en": "Hemisphere Policy"
+      },
+      "slot": 1,
+      "row": 15,
+      "prerequisites": [
+        "ad_continental_union",
+        "ad_recognition"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_interoceanic_link",
+      "scope": "USA",
+      "title": {
+        "ru": "Межокеанская связь",
+        "en": "Interoceanic Link"
+      },
+      "slot": 2,
+      "row": 16,
+      "prerequisites": [
+        "ad_blue_water_fleet",
+        "ad_pacific_commerce"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_patent_system",
+      "scope": "USA",
+      "title": {
+        "ru": "Патентная система",
+        "en": "Patent System"
+      },
+      "slot": 5,
+      "row": 6,
+      "prerequisites": [
+        "ad_articles"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_public_education",
+      "scope": "USA",
+      "title": {
+        "ru": "Образование и исследования",
+        "en": "Education and Research"
+      },
+      "slot": 5,
+      "row": 11,
+      "prerequisites": [
+        "ad_patent_system"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_research_network",
+      "scope": "USA",
+      "title": {
+        "ru": "Научная сеть",
+        "en": "Research Network"
+      },
+      "slot": 5,
+      "row": 14,
+      "prerequisites": [
+        "ad_public_education",
+        "ad_melting_pot"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_allied_supply",
+      "scope": "USA",
+      "title": {
+        "ru": "Снабжение союзников",
+        "en": "Allied Supply"
+      },
+      "slot": 4,
+      "row": 17,
+      "prerequisites": [
+        "ad_mobilization",
+        "ad_blue_water_fleet"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_global_markets",
+      "scope": "USA",
+      "title": {
+        "ru": "Глобальные рынки",
+        "en": "Global Markets"
+      },
+      "slot": 3,
+      "row": 17,
+      "prerequisites": [
+        "ad_financial_resilience",
+        "ad_interoceanic_link"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_strategic_partnerships",
+      "scope": "USA",
+      "title": {
+        "ru": "Стратегические партнёрства",
+        "en": "Strategic Partnerships"
+      },
+      "slot": 1,
+      "row": 18,
+      "prerequisites": [
+        "ad_hemisphere_policy",
+        "ad_allied_supply"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_global_competition",
+      "scope": "USA",
+      "title": {
+        "ru": "Мировая конкуренция",
+        "en": "Global Competition"
+      },
+      "slot": 2,
+      "row": 19,
+      "prerequisites": [
+        "ad_global_markets",
+        "ad_strategic_partnerships",
+        "ad_research_network",
+        "ad_open_society"
+      ],
+      "kind": "backbone"
+    },
+    {
+      "id": "ad_ext_colonial_colleges",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Колониальные колледжи",
+        "en": "Colonial Colleges"
+      },
+      "slot": 5,
+      "row": 2,
+      "prerequisites": [
+        "ad_colonial_communities"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_freedom_of_conscience",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Свобода совести",
+        "en": "Freedom of Conscience"
+      },
+      "slot": 3,
+      "row": 2,
+      "prerequisites": [
+        "ad_colonial_communities"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_harbour_defences",
+      "scope": "COLONY",
+      "title": {
+        "ru": "Защита атлантических гаваней",
+        "en": "Atlantic Harbour Defences"
+      },
+      "slot": 4,
+      "row": 3,
+      "prerequisites": [
+        "ad_atlantic_network"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_valley_forge",
+      "scope": "USA",
+      "title": {
+        "ru": "Уроки Вэлли-Фордж",
+        "en": "Lessons of Valley Forge"
+      },
+      "slot": 4,
+      "row": 6,
+      "prerequisites": [
+        "ad_republic_defence"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_federal_revenue",
+      "scope": "USA",
+      "title": {
+        "ru": "Федеральные доходы",
+        "en": "Federal Revenue"
+      },
+      "slot": 2,
+      "row": 7,
+      "prerequisites": [
+        "ad_public_credit"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_buttonwood_exchange",
+      "scope": "USA",
+      "title": {
+        "ru": "Соглашение Buttonwood",
+        "en": "Buttonwood Agreement"
+      },
+      "slot": 3,
+      "row": 8,
+      "prerequisites": [
+        "ad_public_credit"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_federalist_debate",
+      "scope": "USA",
+      "title": {
+        "ru": "Федералисты и республиканцы",
+        "en": "Federalists and Republicans"
+      },
+      "slot": 1,
+      "row": 12,
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_whiskey_compromise",
+      "scope": "USA",
+      "title": {
+        "ru": "Акцизный компромисс",
+        "en": "Excise Compromise"
+      },
+      "slot": 4,
+      "row": 13,
+      "prerequisites": [
+        "ad_federal_laws"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_louisiana_agreement",
+      "scope": "USA",
+      "title": {
+        "ru": "Луизианское соглашение",
+        "en": "Louisiana Agreement"
+      },
+      "slot": 2,
+      "row": 13,
+      "prerequisites": [
+        "ad_western_expeditions"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_florida_settlement",
+      "scope": "USA",
+      "title": {
+        "ru": "Флоридское урегулирование",
+        "en": "Florida Settlement"
+      },
+      "slot": 2,
+      "row": 15,
+      "prerequisites": [
+        "ad_western_expeditions"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_oregon_boundary",
+      "scope": "USA",
+      "title": {
+        "ru": "Орегонская граница",
+        "en": "Oregon Boundary"
+      },
+      "slot": 2,
+      "row": 17,
+      "prerequisites": [
+        "ad_continental_routes"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_california_prospecting",
+      "scope": "USA",
+      "title": {
+        "ru": "Калифорнийские прииски",
+        "en": "California Prospecting"
+      },
+      "slot": 2,
+      "row": 18,
+      "prerequisites": [
+        "ad_gold_and_settlement"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_erie_link",
+      "scope": "USA",
+      "title": {
+        "ru": "Связь Великих озёр",
+        "en": "Great Lakes Link"
+      },
+      "slot": 3,
+      "row": 11,
+      "prerequisites": [
+        "ad_inland_trade"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_industrial_standards",
+      "scope": "USA",
+      "title": {
+        "ru": "Промышленные стандарты",
+        "en": "Industrial Standards"
+      },
+      "slot": 3,
+      "row": 13,
+      "prerequisites": [
+        "ad_corporate_charters"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_bank_reserves",
+      "scope": "USA",
+      "title": {
+        "ru": "Банковские резервы",
+        "en": "Bank Reserves"
+      },
+      "slot": 3,
+      "row": 16,
+      "prerequisites": [
+        "ad_financial_resilience"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_land_grant_colleges",
+      "scope": "USA",
+      "title": {
+        "ru": "Прикладные колледжи",
+        "en": "Land-grant Colleges"
+      },
+      "slot": 5,
+      "row": 13,
+      "prerequisites": [
+        "ad_public_education"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_naval_supply_network",
+      "scope": "USA",
+      "title": {
+        "ru": "Сеть военно-морских баз",
+        "en": "Naval Supply Network"
+      },
+      "slot": 2,
+      "row": 20,
+      "prerequisites": [
+        "ad_blue_water_fleet"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_open_door",
+      "scope": "USA",
+      "title": {
+        "ru": "Открытые торговые двери",
+        "en": "Open Trading Doors"
+      },
+      "slot": 3,
+      "row": 18,
+      "prerequisites": [
+        "ad_pacific_commerce"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_recovery_partnership",
+      "scope": "USA",
+      "title": {
+        "ru": "Партнёрство восстановления",
+        "en": "Recovery Partnership"
+      },
+      "slot": 1,
+      "row": 19,
+      "prerequisites": [
+        "ad_strategic_partnerships"
+      ],
+      "kind": "optional"
+    },
+    {
+      "id": "ad_ext_federal_administration",
+      "scope": "USA",
+      "title": {
+        "ru": "Управление мировой державой",
+        "en": "Administration of a Global Power"
+      },
+      "slot": 1,
+      "row": 20,
+      "prerequisites": [
+        "ad_global_competition"
+      ],
+      "kind": "optional"
+    }
+  ],
+  "stats": {
+    "COLONY": {
+      "missions": 10,
+      "rows": 3,
+      "columns": [
+        2,
+        2,
+        2,
+        3,
+        1
+      ]
+    },
+    "USA": {
+      "missions": 58,
+      "rows": 20,
+      "columns": [
+        14,
+        14,
+        12,
+        10,
+        8
+      ]
+    }
+  }
+}
