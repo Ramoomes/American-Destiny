@@ -1,4 +1,8 @@
-# Ветка full-dlc-v2
+# feature/v22-integrated
+
+## 2.2
+
+[Тест на ПК](../v22/helper/START.md) · [Сборка](../v22/README.md) · [Реестр](../v22/visual.csv) · [Связи систем](../v22/links.py)
  
 ## 2.1
 
