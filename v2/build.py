@@ -75,6 +75,8 @@ files['decisions/ad_refresh.txt']=read(HERE/'refresh.txt')
 label('ad_v2_refresh_title','Recall the mission assembly','Обновить дерево миссий США')
 label('ad_v2_refresh_desc','Use once only if the American tree is missing after formation.','Используйте один раз, если после образования США дерево не сменилось.')
 # MODULES
+import domestic
+domestic.apply(files,label,en,ru,bonus,count,market,work,diverse)
 files['common/event_modifiers/ad_v2.txt']=''.join(f'{k} = {{ {v} }}\n' for k,v in mods.items())
 def package(lang,strings):
     assert en.keys()==ru.keys()

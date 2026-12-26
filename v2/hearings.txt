@@ -1,0 +1,51 @@
+de|Millers on the Brandywine want water rights during the summer low flow. Downstream farms object.|Мельники Брендивайна требуют воду даже в летнюю межень. Фермеры ниже по течению возражают.
+pa|Hopewell needs another charcoal contract. The woodcutters want a rotation to let the forest recover.|Печам Хоупвелла нужен древесный уголь. Лесорубы требуют чередовать делянки для восстановления леса.
+nj|A ferry monopoly has left farmers waiting on the bank while wagons of paying merchants cross first.|Извозчики купцов переправляются без очереди. Фермеры требуют пересмотреть монополию на паром.
+ga|Rice fields are flooding upstream farms. The labourers who maintain the ditches have no say over drainage.|Рисовые поля затапливают соседние фермы. Рабочие, которые чистят канавы, лишены голоса при распределении воды.
+ct|Surveyors complain that two compasses from the same shop disagree. Apprentices ask for common gauges.|Два компаса из одной мастерской показывают разные направления. Ученики просят единые эталоны.
+ma|The cod fleet wants lighter schooners. Shipwrights will risk the new hull only with guaranteed orders.|Рыбакам нужны лёгкие шхуны для промысла трески. Верфи возьмутся за новый корпус под гарантии заказов.
+md|Buyers reject whole tobacco barrels over damp leaves. Small growers demand an independent inspection.|Из-за отсыревших листьев покупатели бракуют целые бочки табака. Мелкие хозяйства требуют независимой проверки.
+sc|Dyers want uniform indigo grades. Families near the vats object to waste entering their wells.|Красильщикам нужны единые сорта индиго. Соседи жалуются на стоки из чанов в колодцах.
+nh|Shipyards mark the tallest pines for masts before villagers can cut winter timber.|Верфи пометили лучшие сосны для мачт прежде, чем жители успели заготовить лес на зиму.
+va|Shallow wharves force grain boats to wait for the tide. Two counties dispute the cost of dredging.|Зерновозы ждут прилива у мелких пристаней. Два округа спорят, кому платить за углубление дна.
+ny|Trappers cannot check prices behind closed auction doors. Brokers propose a public exchange.|Охотники не знают цен на закрытых торгах мехом. Посредники предлагают открытую биржу.
+nc|A fire in the pitch stores has threatened the waterfront. Captains want separate naval depots.|Пожар на складе смолы едва не уничтожил набережную. Капитаны требуют отдельных флотских складов.
+ri|Spinning frames draw water from a stream shared with grain mills. Both demand the morning flow.|Прядильня и мельницы делят один ручей. Обе стороны требуют утреннюю воду.
+vt|Maple growers want to pool the spring boiling harvest. Neighbours dispute access to the groves.|Сборщики кленового сока предлагают общую варку. Соседи спорят о доступе в рощи.
+ky|Cavalry buyers have pushed up the price of pasture. Small breeders want reserved grazing rights.|Армейские закупки лошадей подняли цену пастбищ. Мелкие заводчики требуют закрепить право выпаса.
+tn|Drovers lose cattle at a mountain ford. The valley towns disagree on the route of a safer road.|Погонщики теряют скот на горном броде. Посёлки в долинах спорят о маршруте новой дороги.
+oh|The Ohio rises before all the grain can be loaded. River towns petition for raised granaries.|Огайо выходит из берегов до окончания погрузки зерна. Города просят поднять амбары на сваи.
+la|Sugar barrels crowd the levee. Refiners and boatmen disagree over when title passes to the buyer.|Бочки сахара загромоздили дамбу. Заводчики и лодочники спорят, когда за груз начинает отвечать покупатель.
+in|Meat spoils on the journey to the river. Packers seek a concession to salt it at the landing.|Мясо портится по дороге к реке. Заготовители хотят солить его прямо на пристани.
+ms|Rafts block the public landing while sawyers sort their logs. Boatmen want a separate slip.|Плоты перекрыли пристань на время сортировки брёвен. Лодочники требуют отдельный спуск.
+il|Farmers challenge the grain weights quoted by a single elevator operator.|Фермеры оспаривают результаты взвешивания зерна у единственного владельца элеватора.
+al|Foundries need coal delivered through farmland. Residents demand compensation for cart damage.|К литейным дворам везут уголь через поля. Жители требуют возмещения ущерба от тяжёлых телег.
+me|Coastal builders can turn pine into hulls locally if timber merchants release their best stock.|Корабелы готовы строить корпуса из местной сосны, если торговцы уступят им лучший лес.
+mo|Fur traders want a permanent depot at the river bend. Local communities dispute the proposed lease.|Торговцы мехом хотят склад на излучине реки. Местные общины оспаривают договор аренды.
+ar|A new levee saves one bank by pushing floodwater toward the other.|Новая дамба спасает один берег от паводка за счёт другого.
+mi|Lake storms strand copper shipments. Smelters ask to process ore closer to the mines.|Штормы на озере задерживают медь. Плавильщики хотят перерабатывать руду у шахт.
+fl|Citrus rots while carriers wait for full holds. Growers offer to guarantee a weekly packet.|Цитрусовые гниют, пока суда ждут полной загрузки. Садоводы готовы оплачивать еженедельный рейс.
+tx|Longhorn herds cross planted fields. Ranchers offer to maintain a fenced corridor.|Стада длиннорогого скота вытаптывают посевы. Скотоводы готовы содержать огороженный прогон.
+ia|Autumn rain has ruined exposed maize. Settlers petition for ventilated cribs.|Осенние дожди погубили кукурузу под открытым небом. Поселенцы просят амбары с вентиляцией.
+wi|Dairies want a common cheese mark. Smaller farms fear exclusion from the cooperative.|Сыровары предлагают единую марку. Малые фермы опасаются, что их исключат из кооператива.
+ca|Ships carrying miners are queuing offshore. Fishing crews risk losing their berths to supply vessels.|Суда со старателями ждут на рейде. Рыбаки рискуют уступить причалы транспортам снабжения.
+mn|A second flour mill would employ newcomers but divert power from the first waterwheel.|Вторая мельница даст работу переселенцам, но отведёт воду от первого колеса.
+or|Timber rafts descending the Columbia damage fishing nets at narrow crossings.|Плоты на Колумбии рвут рыбацкие сети в узких протоках.
+ks|After two dry summers growers offer land for experimental wheat plots.|После двух засушливых лет фермеры предлагают землю для опытных посевов пшеницы.
+wv|Salt boilers consume wood faster than neighbouring hills can regrow it.|Солеварни расходуют дрова быстрее, чем восстанавливается лес на склонах.
+nv|Silver buyers quote different values for the same ingot. Miners demand a public assay.|Скупщики по-разному оценивают один слиток серебра. Горняки требуют государственной пробы.
+ne|Herds churn the Platte crossings into mud. Wagon trains want a separate ford.|Стада разбили переправы через Платт. Переселенцам нужен отдельный брод для повозок.
+co|Two prospectors hold deeds to the same vein. Surveyors offer to mark every claim.|У двух старателей документы на одну жилу. Землемеры предлагают разметить все участки.
+nd|An early frost has consumed next spring’s seed. Villages propose a shared reserve.|Ранний заморозок уничтожил семенное зерно. Деревни предлагают общий резерв.
+sd|Hail has ruined some farms and spared others. Growers debate a mutual insurance pool.|Град выбил посевы лишь у части хозяйств. Фермеры обсуждают взаимное страхование.
+mt|Ore carts cost more than the copper they carry. Miners want a local refinery.|Доставка руды дороже самой меди. Горняки просят построить местный завод.
+wa|Fishing boats return to the Sound together at high tide. Crews quarrel over unloading rights.|Рыбаки возвращаются в залив с приливом. Команды спорят об очереди на разгрузку.
+id|Scales at the silver mines disagree with those at the smelter. Carriers are paying the difference.|Весы серебряных рудников расходятся с заводскими. Разницу оплачивают возчики.
+wy|A winter storm has cut the trail. Ranchers want sheltered grazing held in reserve.|Метель отрезала тропу. Скотоводы хотят сохранить укрытые пастбища на зиму.
+ut|Upstream farms widened their ditches. The last fields on the canal now stand dry.|Верхние хозяйства расширили канавы. До последних полей вода больше не доходит.
+ok|Traders drive unfamiliar cattle through local herds. Settlers ask for a quarantine station.|Торговцы проводят чужой скот через местные стада. Жители просят карантинную станцию.
+nm|The acequia needs clearing. Families dispute how labour days should translate into water rights.|Оросительную канаву пора чистить. Семьи спорят, сколько воды полагается за день работы.
+az|A copper workshop needs the same spring that supplies the town.|Медной мастерской нужна вода из источника, который питает весь город.
+ak|Long voyages leave fish unsold before spoilage. Coastal villages propose a common salting station.|За время долгих рейсов рыба портится. Прибрежные селения предлагают общую засолочную станцию.
+hi|Sugar waits on open quays during the rains. Island merchants demand covered warehouses.|Во время дождей сахар остаётся на открытых пристанях. Островные торговцы требуют крытых складов.
+dc|Congressional papers are scattered among rented rooms. A public archive would let citizens trace appropriations.|Бумаги Конгресса разбросаны по съёмным комнатам. Общий архив позволит гражданам проследить расходы.
