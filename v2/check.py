@@ -71,3 +71,11 @@ for i,(region,p,price,*_) in enumerate(DEALS,2010):
 assert len(set(scan(r'set_country_flag = ad_v2_integrated_(\w+)')))==50
 assert len(scan(r'has_country_flag = ad_v2_integrated_\w+'))==50
 print('balanced transfer paths',cash)
+from decimal import Decimal
+caps={'global_trade_power':.075,'global_trade_goods_size_modifier':.20,'trade_efficiency':.1,'production_efficiency':.05,'manpower_recovery_speed':.25,'diplomatic_reputation':2,'global_tax_modifier':.18,'governing_capacity':25}
+floors={'build_cost':-.175,'advisor_cost':-.1,'development_cost':-.05,'technology_cost':-.025,'global_unrest':-4,'stability_cost_modifier':-.20}
+for scope,key,_,_,low,high,*rest in budget.calculate(files):
+    if scope!='country':continue
+    if key in caps:assert high<=Decimal(str(caps[key])),(key,high)
+    if key in floors:assert low>=Decimal(str(floors[key])),(key,low)
+    assert key not in ('administrative_efficiency','core_creation')

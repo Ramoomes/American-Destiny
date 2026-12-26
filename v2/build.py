@@ -80,6 +80,16 @@ domestic.apply(files,label,en,ru,bonus,count,market,work,diverse)
 import foreign
 foreign.apply(files,label,SAFE)
 files['common/event_modifiers/ad_v2.txt']=''.join(f'{k} = {{ {v} }}\n' for k,v in mods.items())
+import budget
+budget.tune(files)
+label('ad_g2_virginia_pilot_title','Chesapeake county compact','Договор округов Чесапика')
+label('ad_g2_virginia_pilot_desc','Coordinate local courts across the five listed districts for one year.','Согласуйте работу местных судов пяти указанных округов на год.')
+label('ad_v2_treasury_reform','Treasury-led federation','Федерация казначейства')
+label('ad_v2_treasury_reform_desc','Congress directs federal collectors. Revenue rises but disputes over assessments make stability harder to restore. Requires the Federalist programme.','Конгресс управляет сбором налогов. Доходы растут, но налоговые споры затрудняют восстановление стабильности. Нужна программа федералистов.')
+label('ad_v2_county_reform','County conventions','Съезды округов')
+label('ad_v2_county_reform_desc','Local assemblies keep part of the revenue and provide mediators for the diplomatic service. Requires the Republican programme.','Местные собрания сохраняют часть доходов и направляют посредников на дипломатическую службу. Нужна программа республиканцев.')
+import art
+assets=art.bind(files,sys.argv[sys.argv.index('--art')+1] if '--art' in sys.argv else None)
 def package(lang,strings):
     assert en.keys()==ru.keys()
     for path,s in files.items():
@@ -93,6 +103,7 @@ def package(lang,strings):
     mod='american_destiny_v2'
     descriptor=f'name="American Destiny 2.0 EXP {lang}"\nversion="2.0-exp"\nsupported_version="1.37.5"\n'
     payload={mod+'/'+p:s.encode() for p,s in files.items()}
+    payload.update({mod+'/'+p:data for p,data in assets.items()})
     payload[mod+'/descriptor.mod']=descriptor.encode()
     payload[mod+'.mod']=(descriptor+f'path="mod/{mod}"\n').encode()
     payload[mod+'/localisation/ad_v2_l_english.yml']=text.encode('utf-8-sig')

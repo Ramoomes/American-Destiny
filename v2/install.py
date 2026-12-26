@@ -17,20 +17,126 @@ def isolate(data):
             return data[:start]+b'# American Destiny v2'+data[index+1:]
     raise ValueError('Unclosed USA series')
 
-def install(root,game,mods,overlay=False):
+def blocks(data):
+    """Return (key, opening offset, closing offset, parent) for Clausewitz blocks."""
+    clean=re.sub(rb'#[^\r\n]*|"(?:[^"\\]|\\.)*"',lambda m:b' '*len(m[0]),data)
+    found=[]
+    stack=[]
+    for m in re.finditer(rb'(?:(\w+)\s*=\s*)?\{|\}',clean):
+        if m[0]==b'}':
+            if not stack:raise ValueError('Closing brace outside block')
+            found[stack.pop()][2]=m.start()
+        else:
+            found.append([m[1],m.end()-1,None,stack[-1] if stack else None])
+            stack.append(len(found)-1)
+    if stack:raise ValueError('Unclosed block')
+    return clean,found
+
+def direct(clean,items,i):
+    _,a,b,_=items[i]
+    view=bytearray(clean[a+1:b])
+    for _,start,end,parent in items:
+        if parent==i:view[start-a-1:end-a]=b' '*(end-start+1)
+    return bytes(view)
+
+def patch(data,kind):
+    clean,items=blocks(data)
+    inserts=[]
+    for i,(key,a,b,parent) in enumerate(items):
+        if kind=='missions' and parent is None:
+            if not re.search(rb'\bgeneric\s*=\s*yes\b',direct(clean,items,i)):continue
+            potential=[x for k,x,y,p in items if p==i and k==b'potential']
+            if len(potential)>1:raise ValueError('Repeated generic potential')
+            if potential: inserts.append((potential[0]+1,b' NOT = { tag = USA } '))
+            else: inserts.append((a+1,b' potential = { NOT = { tag = USA } } '))
+        elif kind=='decisions' and key==b'effect' and parent is not None:
+            if items[parent][3] is None or items[items[parent][3]][0]!=b'country_decisions':continue
+            body=direct(clean,items,i)
+            if not re.search(rb'\bchange_tag\s*=\s*USA\b',body):continue
+            if re.search(rb'\bswap_non_generic_missions\s*=\s*yes',body.split(b'change_tag')[-1]):continue
+            inserts.append((b,b'\n    if = { limit = { tag = USA } swap_non_generic_missions = yes }\n'))
+    for at,fragment in sorted(inserts,reverse=True):
+        data=data[:at]+fragment+data[at:]
+    return data,len(inserts)
+
+def adapt(stage,game):
+    counts={'missions':0,'decisions':0}
+    for kind in counts:
+        for src in (game/kind).glob('*.txt'):
+            data=src.read_bytes()
+            target=stage/kind/src.name
+            is_us=kind=='missions' and src.name.lower()=='usa_missions.txt'
+            if is_us:data=isolate(data)
+            token=rb'\bgeneric\s*=\s*yes' if kind=='missions' else rb'\bchange_tag\s*=\s*USA\b'
+            if not is_us and not re.search(token,data):continue
+            updated,n=patch(data,kind)
+            if n or is_us:
+                if target.exists():raise FileExistsError(target)
+                target.write_bytes(updated)
+                counts[kind]+=n
+    if not (stage/'missions/USA_Missions.txt').is_file():raise FileNotFoundError('missions/USA_Missions.txt')
+    print('USA exclusions, formation refreshes inserted:',counts)
+
+REFORM_STATS=[('treasury','federalist','global_tax_modifier = 0.05 stability_cost_modifier = 0.05'),('county','republican','global_tax_modifier = -0.03 improve_relation_modifier = 0.1')]
+
+def reforms(stage,game):
+    """Opt-in. Add alternatives to the second existing republican tier only."""
+    matches=[]
+    for src in (game/'common/governments').glob('*.txt'):
+        raw=src.read_bytes()
+        if not re.search(rb'\brepublic\s*=\s*\{',raw):continue
+        clean,items=blocks(raw)
+        for i,(key,a,b,parent) in enumerate(items):
+            if key!=b'reform_levels' or parent is None or items[parent][0]!=b'republic':continue
+            tiers=[j for j,v in enumerate(items) if v[3]==i]
+            if len(tiers)<2:continue
+            for name,start,end,p in items:
+                if p==tiers[1] and name==b'reforms' and re.fullmatch(rb'[\s\w]+',clean[start+1:end]):
+                    matches.append((src,raw,end,clean[start+1:end].split()))
+    if len(matches)!=1:raise ValueError('Cannot identify republican tier 2. Retry without --reforms.')
+    src,raw,end,existing=matches[0]
+    icon=None
+    for ref in (game/'common/government_reforms').glob('*.txt'):
+        content=ref.read_bytes()
+        if not any(k in content for k in existing):continue
+        clean,items=blocks(content)
+        for i,(k,a,b,parent) in enumerate(items):
+            if parent is None and k in existing:
+                art=re.search(rb'\bicon\s*=\s*(\w+)',direct(clean,items,i))
+                if art:
+                    icon=art[1].decode('ascii')
+                    break
+        if icon:break
+    if not icon:raise ValueError('Cannot verify tier icon. Retry without --reforms.')
+    target=stage/'common/governments'/src.name
+    target.parent.mkdir(exist_ok=True)
+    target.write_bytes(raw[:end]+b' ad_v2_treasury_reform ad_v2_county_reform '+raw[end:])
+    location=stage/'common/government_reforms/ad_v2.txt'
+    location.parent.mkdir(exist_ok=True)
+    definitions=''
+    for k,party,stats in REFORM_STATS:
+        definitions+=f'''ad_v2_{k}_reform = {{
+    icon = {icon}
+    potential = {{ tag = USA }}
+    trigger = {{ has_country_flag = ad_v12_{party}_program }}
+    modifiers = {{ {stats} }}
+}}
+'''
+    location.write_text(definitions,encoding='ascii')
+
+def install(root,game,mods,overlay=False,with_reforms=False):
     mods=mods.resolve()
     if mods.is_relative_to(game.resolve()) or mods.name.lower()!='mod': raise ValueError('Select user mod folder outside game')
     src=root/'american_destiny_v2'
     out=mods/src.name
     descriptor=mods/(src.name+'.mod')
     if out.exists() or descriptor.exists(): raise FileExistsError('Move previous v2 out first')
-    path=Path('missions/USA_Missions.txt')
-    shadow=None if overlay else isolate((game/path).read_bytes())
     mods.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=mods) as tmp:
         stage=Path(tmp)/src.name
         shutil.copytree(src,stage)
-        if shadow is not None: (stage/path).write_bytes(shadow)
+        if not overlay: adapt(stage,game)
+        if with_reforms: reforms(stage,game)
         launcher=Path(tmp)/descriptor.name
         shutil.copyfile(root/descriptor.name,launcher)
         stage.rename(out)
@@ -43,5 +149,6 @@ if __name__=='__main__':
     parser.add_argument('game',type=Path)
     parser.add_argument('mods',type=Path)
     parser.add_argument('--overlay',action='store_true',help='Diagnostic only: allow vanilla USA overlap')
+    parser.add_argument("--reforms",action="store_true",help="Experimental republican tier 2 integration")
     args=parser.parse_args()
-    install(Path(__file__).resolve().parent,args.game,args.mods,args.overlay)
+    install(Path(__file__).resolve().parent,args.game,args.mods,args.overlay,args.reforms)
