@@ -1,10 +1,10 @@
-# American Destiny v1.3-pre · dev/g2-static
-Подтверждённый HEAD перед записью пакета [b189ad89b2ca6bed18d827d18c9ffebfa870fa03](https://github.com/Ramoomes/American-Destiny/commit/b189ad89b2ca6bed18d827d18c9ffebfa870fa03). SHA самого пакета и список изменений, включая трекеры и STATUS, получить через git log -1 --name-status -- docs/WORK-CHECKPOINT.md (без фильтра пути для всех файлов). Сначала сверить с origin/dev/g2-static.
+# American Destiny v1.3-A · dev/g2-static
+Подтверждённый HEAD перед записью пакета [2b58aadad48e93a8c0375c8e90c6db26ba45192d](https://github.com/Ramoomes/American-Destiny/commit/2b58aadad48e93a8c0375c8e90c6db26ba45192d). SHA самого пакета и список изменений, включая трекеры и STATUS, получить через git log -1 --name-status -- docs/WORK-CHECKPOINT.md (без фильтра пути для всех файлов). Сначала сверить с origin/dev/g2-static.
 
-Завершено (G2) — Сверены v1.2 и G2.9, 63/68.
+Завершено (G2/G3) — A. 68/68 с кодом в tools/ad_content.py и v12.
 
-В работе, следующий шаг — A. Добавить пять миссий, затем B сборка, C штаты, D механики, E история, F баланс.
+В работе, следующий шаг — B. Собрать ZIP из fd6fab4 и v11–13, затем C–F.
 
-Проверка — HEAD b189ad8 и lab fd6fab4, исходные данные и зависимости.
+Проверка — 5 миссий, 13 пар строк, однократные расходы. Общее окно 0.05 инфляции в год, 40 ADM вместо лимита. Проверить CoT, смену владельца и ставку в игре.
 
 Ограничения — EU4 1.37.5 и GEKS не запускались. Сначала G2.1, затем отдельная лаборатория. Проверить error.log, дерево и ванильные коллизии, локализацию, смену тега и владельца, сохранение, ИИ и баланс. Границы не утверждены. G2.9 заморожена. Источник v1.2 в prototype/g2-lab-v12-expansion, новые пакеты в tools и data. Не переносить код в main.
