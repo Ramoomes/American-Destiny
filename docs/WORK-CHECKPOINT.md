@@ -1,3 +1,9 @@
+# American Destiny v1.8 QOL LAB — current checkpoint, 2026-12-26
+Source branch dev/g2-static; experimental package [lab/v18-qol](https://github.com/Ramoomes/American-Destiny/tree/lab/v18-qol), pinned 4db40725f3840c24e5084f0da8e30778a0b7aaaa.
+G2.1 partial runtime PASS: six missions and constitutional event confirmed, flags persist after save/reload. Two decisions visible; execution pending. GEKS corrected translation observed readable in existing save (mission/tooltip/decision). [Evidence](G2.1-RUNTIME-20261226.md), [codec](GEKS-CODEC-20261226.md).
+v1.8 package: 78 missions, 154 decisions, 64 events, 95 modifiers, 867 RU/EN loc keys. Added 122 highlight blocks (111 decisions, 11 missions), 41,566 letters recoded in RU. Original 1.7 and G2.1 archives preserved. [Instructions](LAB-18-QOL.md), [receipt](../tests/g2-static/QOL_V18.json). Full v1.8 engine test pending. Visual branch independent; exact vanilla DDS sample profiles recorded there. No new graphics installed.
+Next: test v1.8 RU with GEKS LITE only, new non-Ironman USA save, check native highlight for state and territory conditions, event/decision execution, then collect error.log. No repeat G2.1 chain required unless diagnosing. Do not claim all mechanics passed. Continue after new evidence.
+## Previous checkpoint (historical, superseded)
 # American Destiny v1.7-LAB · dev/g2-static
 Последний подтверждённый коммит игровой сборки [5d11f4d0f1819b4f0a63b9b77df4e36c9f289c30](https://github.com/Ramoomes/American-Destiny/commit/5d11f4d0f1819b4f0a63b9b77df4e36c9f289c30). SHA самого пакета и список изменений, включая трекеры и STATUS, получить через git log -1 --name-status -- docs/WORK-CHECKPOINT.md (без фильтра пути для всех файлов). Сначала сверить с origin/dev/g2-static.
 
