@@ -44,7 +44,7 @@ def act(id,title,desc,pre,allow,action,hint='',repeat=False):
     }}
 ''')
 def call(num,days=0):return 'country_event = { id = american_destiny.'+str(num)+(f' days = {days}' if days else '')+' }'
-def event(num,title,desc,options,pre='',immediate=''):
+def event(num,title,desc,options,pre="",immediate="",recipient="tag = USA"):
     k='ad_21_e'+str(num)
     tr(k+'_t',title);tr(k+'_d',desc)
     optionscript=''
@@ -58,7 +58,7 @@ def event(num,title,desc,options,pre='',immediate=''):
     title = {k}_t
     desc = {k}_d
     is_triggered_only = yes
-    trigger = {{ tag = USA {pre} }}
+    trigger = {{ {recipient} {pre} }}
     {start}
 {optionscript}}}
 ''')
@@ -75,6 +75,9 @@ def init():
     communities.apply(sys.modules[__name__])
     import states
     states.apply(sys.modules[__name__])
+    import enterprise,west
+    enterprise.apply(sys.modules[__name__])
+    west.apply(sys.modules[__name__])
     # EXTENSIONS
     files['events/ad_21.txt']='namespace = american_destiny\n'+''.join(events21)
     files['decisions/ad_21.txt']='country_decisions = {\n'+''.join(acts)+'}\n'

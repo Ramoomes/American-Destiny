@@ -110,3 +110,20 @@ if 'communities' not in off:
         assert joined.count('set_country_flag = '+k+'_done ')==1
         assert 'NOT = { has_country_flag = '+k+'_done }' in joined
     assert 'clr_province_flag = ad_21_centre' not in joined
+if 'west' not in off and 'treaties' not in off and not SAFE:
+    from west import regions
+    for i,(provs,amount) in enumerate(regions):
+        event='american_destiny.'+str(2500+i)
+        assert cash[event]==amount
+        block=joined.split('    id = '+event+'\n')[1].split('\n}')[0]
+        assert 'trigger = { exists = USA  }' in block
+        assert block.count('alliance_with = USA')==2
+        for prov in provs:
+            assert block.count('owns = '+str(prov)+' ')==2
+            assert block.count(str(prov)+' = { secede_province = USA }')==1
+        assert block.count('is_capital = no')==2*len(provs)
+else:assert 'ad_21_treaty_' not in joined
+if 'enterprise' not in off:
+    for i,firm in enumerate(('fur','steel','ford','standard')):
+        assert joined.count('id = american_destiny.'+str(2400+i)+' days = 270')==1
+        assert 'remove_country_modifier = ad_21_works_'+firm in files['decisions/ad_institutions.txt']
