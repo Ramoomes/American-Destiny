@@ -6,8 +6,9 @@ import argparse,subprocess,re,zipfile,io,hashlib
 from graphlib import TopologicalSorter
 
 BASE='fd6fab4b76aa53809835b4e21d2d16ef78ca7082'
-VERSION='1.3'
-MODULES={}
+VERSION='1.4'
+from ad_states import states
+MODULES={'states':states}
 def git(*args):
     return subprocess.check_output(['git',*args])
 

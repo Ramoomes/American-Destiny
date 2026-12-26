@@ -88,3 +88,33 @@ if __name__=='__main__':
         assert ('has_country_modifier = ad_fiscal_window' in s)==('name = ad_fiscal_window' in s)
     assert len(c.loc)==13 and sum('name = ad_fiscal_window' in s for s in c.nodes.values())==2
     print(*c.nodes)
+
+def decision(c,key,title,desc,potential,allow,effect):
+    c.label(key+'_title',*title)
+    c.label(key+'_desc',*desc)
+    c.decisions[key]=f'''    {key} = {{
+        potential = {{ tag = USA ai = no NOT = {{ has_country_flag = {key}_done }} {potential} }}
+        allow = {{ is_at_war = no {allow} }}
+        effect = {{
+            set_country_flag = {key}_done
+            {effect}
+        }}
+        ai_will_do = {{ factor = 0 }}
+    }}'''
+
+def event(c,num,title,desc,options):
+    key=f'ad_lab_{num}'
+    eid=f'american_destiny.{num}'
+    c.label(key+'_title',*title)
+    c.label(key+'_desc',*desc)
+    lines=[]
+    for i,(en,ru,body) in enumerate(options):
+        c.label(key+f'_opt{i}',en,ru)
+        lines.append(f'    option = {{ name = {key}_opt{i} {body} }}')
+    c.events[eid]=f'''country_event = {{
+    id = {eid}
+    title = {key}_title
+    desc = {key}_desc
+    is_triggered_only = yes
+'''+'\n'.join(lines)+'\n}'
+    return 'country_event = { id = '+eid+' }'
