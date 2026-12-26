@@ -1,5 +1,0 @@
-{
-  "checks": 352,
-  "method": "JS reference ledger tested in connector isolate; principal and fee conserved between two ledgers; no EU4 cash effects",
-  "scope": "one offer, one loan, fixed max 100 and fee max 5 for fixture only"
-}

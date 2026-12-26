@@ -1,20 +1,2 @@
-# American Destiny
-
-Национальное расширение Europa Universalis IV для США. Состояние: G0 — концепция согласована, переход к G1, 2026-12-25. Игровой мод ещё не реализован.
-
-## Навигация
-- [AGENTS.md](AGENTS.md) — обязательные инструкции для ИИ.
-- [docs/STATUS.md](docs/STATUS.md) — состояние, ближайшие задачи.
-- [docs/INDEX.md](docs/INDEX.md) — маршрутизация по модулям.
-- [docs/CHARTER.md](docs/CHARTER.md) — требования и границы.
-- [docs/GATES.md](docs/GATES.md) — контрольные точки.
-- [docs/DECISIONS.md](docs/DECISIONS.md) — решения и открытые вопросы.
-- [research/SOURCES.md](research/SOURCES.md) — источники и кандидаты на изучение.
-
-Начните с AGENTS и STATUS, затем выберите нужный модуль по INDEX. Репозиторий — документация, исходники и история; пользовательская установка через единый ZIP. Идеи, кроме явно зафиксированных требований, являются гипотезами.
-
-## Генеральный план
-[ROADMAP.md](docs/ROADMAP.md) — технический план v1.0 (G1–G7), ограничения D018 и порядок разработки. Предметная концепция согласована, следующий этап — исследование G1. Игрового кода и тестов еще нет.
-
-## Прогресс для владельца
-[Панель и правила ведения](progress/README.md) · [Таблица пакетов (Excel-совместимый CSV)](progress/PROGRESS.csv) · [Журнал изменений](progress/CHANGE_LOG.csv). Целевая книга — progress/American_Destiny_Progress.xlsx; бинарная загрузка пока не подтверждена. Обновлять при каждом задании.
+# American Destiny 1.8 QOL LAB
+Experimental package; choose one language folder. Install the .mod and sibling folder from RU (GEKS LITE) or EN into EU4 user mod directory. Disable all earlier American Destiny mods. New non-Ironman save recommended. 78 missions, 154 decisions, 64 events, 95 modifiers; 867 localisation keys each. RU now uses the owner's G2.1-tested GEKS map. Added province highlights: 11 missions, 111 decisions. No gameplay conditions/rewards changed. All state borders still provisional. Package not launched in EU4. No graphic assets added. Source converter and receipt are on dev/g2-static.

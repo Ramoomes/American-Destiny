@@ -1,7 +1,0 @@
-# Handoff G1-B → G1-A/G2
-25.12.2026. 657 числовых публичных ориентиров, 95 исторических точек, 50 штатов. Это чек-лист, не результат G1-A.
-- Зафиксировать точную версию, checksum, DLC, GEKS. По каждой строке каталога проверить raw key, файл, scope, значение, единицу, срок, DLC, условия, получателя, снятие, несовместимость. Сначала P0/P1. Не выгружать проприетарные файлы целиком. Отмечать found/changed/not found/inapplicable/verified. 
-- USA colonial→independence, American/Federal Republic, American Dream и generic mission overlap; no double claims, tag switch, late start, loss/reacquisition. CSA только после дешёвого прототипа; иначе disaster/rebels. 
-- 50 штатов: существующие ID, границы, товары, исключения, локальные эффекты; не менять геометрию. M04 trade DAG, существующие маршруты и узлы; M05 partner trigger/recipient/cancel; M06 interest floor/credit exploit; M10 культурные центры и институты, ограничения стека. Fallback по D018. 
-- G2/G6: vanilla USA vs candidate в одной версии, одинаковые dev/tech/ideas/institutions; P1–P6, мир/война, ранний/поздний USA, 0/1/3 companies, максимум M10, кризис и реконструкция, потеря порта/альянса. Измерить чистый годовой доход, очки, ставки, GC, manpower/sailors, боевую эффективность. Не считать модельную арифметику тестом. G3 только после G1-A/G2. 
-- Бюджет гипотез не утверждён. Вклад постоянных, условных, временных, локальных эффектов отдельно; не суммировать взаимоисключающие реформы. 

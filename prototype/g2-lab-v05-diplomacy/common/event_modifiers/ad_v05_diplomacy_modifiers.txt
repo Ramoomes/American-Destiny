@@ -1,2 +1,0 @@
-ad_v05_french_pact = { diplomatic_reputation = 0.5 }
-ad_v05_credit_reserve = { global_unrest = -0.5 }

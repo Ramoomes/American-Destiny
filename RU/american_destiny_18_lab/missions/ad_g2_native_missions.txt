@@ -1,0 +1,1184 @@
+# G2.1 test only; preserve vanilla slot 1 and generic slots 2-4.
+ad_g2_native_pilot_5 = {
+    slot = 5
+    generic = no
+    ai = no
+    potential = {
+        tag = USA
+        capital_scope = { continent = north_america }
+    }
+    ad_declaration = {
+        icon = mission_assemble_an_army
+        position = 1
+        trigger = {
+            is_subject = no
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_declaration_rewarded } }
+                set_country_flag = ad_declaration_rewarded
+                add_prestige = 5
+            }
+        }
+    }
+    ad_articles = {
+        icon = mission_assemble_an_army
+        position = 2
+        required_missions = { ad_declaration }
+        trigger = {
+            stability = 0
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_articles_rewarded } }
+                set_country_flag = ad_articles_rewarded
+                add_adm_power = 15
+            }
+        }
+    }
+    ad_constitution = {
+        icon = mission_assemble_an_army
+        position = 3
+        required_missions = { ad_articles }
+        trigger = {
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_constitution_rewarded } }
+                set_country_flag = ad_constitution_rewarded
+                add_adm_power = 20
+                country_event = { id = american_destiny.1 }
+            }
+        }
+    }
+    ad_bill_of_rights = {
+        icon = mission_assemble_an_army
+        position = 4
+        required_missions = { ad_constitution }
+        trigger = {
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_bill_of_rights_rewarded } }
+                set_country_flag = ad_bill_of_rights_rewarded
+                add_prestige = 5
+            }
+        }
+    }
+    ad_public_credit = {
+        icon = mission_assemble_an_army
+        position = 5
+        required_missions = { ad_articles }
+        trigger = {
+            treasury = 100
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_public_credit_rewarded } }
+                set_country_flag = ad_public_credit_rewarded
+                add_treasury = -50
+                add_adm_power = 25
+            }
+        }
+    }
+    ad_federal_compromise = {
+        icon = mission_assemble_an_army
+        position = 6
+        required_missions = { ad_bill_of_rights ad_public_credit }
+        trigger = {
+            stability = 1
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_federal_compromise_rewarded } }
+                set_country_flag = ad_federal_compromise_rewarded
+                add_dip_power = 20
+            }
+        }
+    }
+    ad_federal_district = {
+        icon = mission_assemble_an_army
+        position = 7
+        required_missions = { ad_constitution }
+        provinces_to_highlight = { OR = { AND = { is_capital_of = ROOT NOT = { AND = { development = 20 } } } } }
+        trigger = {
+            capital_scope = { development = 20 }
+            treasury = 100
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_federal_district_rewarded } }
+                set_country_flag = ad_federal_district_rewarded
+                add_treasury = -75
+                add_adm_power = 30
+            }
+        }
+    }
+    ad_federal_laws = {
+        icon = mission_assemble_an_army
+        position = 8
+        required_missions = { ad_federal_compromise ad_federal_district }
+        trigger = {
+            OR = { has_reform = american_republic has_reform = federal_republic }
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_federal_laws_rewarded } }
+                set_country_flag = ad_federal_laws_rewarded
+                add_adm_power = 25
+            }
+        }
+    }
+    ad_patent_system = {
+        icon = mission_assemble_an_army
+        position = 9
+        required_missions = { ad_articles }
+        provinces_to_highlight = { OR = { AND = { is_capital_of = ROOT NOT = { AND = { development = 20 } } } } }
+        trigger = {
+            capital_scope = { development = 20 }
+            treasury = 100
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_patent_system_rewarded } }
+                set_country_flag = ad_patent_system_rewarded
+                add_treasury = -75
+                add_adm_power = 30
+            }
+        }
+    }
+    ad_recognition = {
+        icon = mission_assemble_an_army
+        position = 10
+        required_missions = { ad_declaration }
+        trigger = {
+            is_subject = no
+            num_of_allies = 2
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_recognition_rewarded } }
+                set_country_flag = ad_recognition_rewarded
+                add_dip_power = 25
+            }
+        }
+    }
+    ad_republic_defence = {
+        icon = mission_assemble_an_army
+        position = 11
+        required_missions = { ad_declaration }
+        trigger = {
+            army_size_percentage = 0.75
+            navy_size_percentage = 0.5
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_republic_defence_rewarded } }
+                set_country_flag = ad_republic_defence_rewarded
+                add_mil_power = 30
+            }
+        }
+    }
+    ad_military_academies = {
+        icon = mission_assemble_an_army
+        position = 12
+        required_missions = { ad_republic_defence }
+        trigger = {
+            army_tradition = 30
+            treasury = 150
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_military_academies_rewarded } }
+                set_country_flag = ad_military_academies_rewarded
+                add_treasury = -100
+                add_mil_power = 40
+            }
+        }
+    }
+    ad_naval_foundations = {
+        icon = mission_assemble_an_army
+        position = 13
+        required_missions = { ad_republic_defence }
+        trigger = {
+            num_of_heavy_ship = 5
+            num_of_total_ports = 5
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_naval_foundations_rewarded } }
+                set_country_flag = ad_naval_foundations_rewarded
+                add_dip_power = 30
+            }
+        }
+    }
+    ad_early_industry = {
+        icon = mission_assemble_an_army
+        position = 14
+        required_missions = { ad_public_credit }
+        trigger = {
+            num_of_owned_provinces_with = { value = 3 OR = { has_building = textile has_building = weapons has_building = farm_estate } }
+            treasury = 150
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_early_industry_rewarded } }
+                set_country_flag = ad_early_industry_rewarded
+                add_treasury = -100
+                add_adm_power = 30
+            }
+        }
+    }
+    ad_inland_trade = {
+        icon = mission_assemble_an_army
+        position = 15
+        required_missions = { ad_early_industry }
+        trigger = {
+            num_of_owned_provinces_with = { value = 5 OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }
+            num_of_centers_of_trade = 3
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_inland_trade_rewarded } }
+                set_country_flag = ad_inland_trade_rewarded
+                add_dip_power = 30
+            }
+        }
+    }
+    ad_corporate_charters = {
+        icon = mission_assemble_an_army
+        position = 16
+        required_missions = { ad_inland_trade }
+        trigger = {
+            num_of_owned_provinces_with = { value = 2 OR = { has_building = textile has_building = weapons has_building = farm_estate } }
+            treasury = 200
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_corporate_charters_rewarded } }
+                set_country_flag = ad_corporate_charters_rewarded
+                add_treasury = -100
+                add_adm_power = 35
+            }
+        }
+    }
+    ad_financial_resilience = {
+        icon = mission_assemble_an_army
+        position = 17
+        required_missions = { ad_corporate_charters }
+        trigger = {
+            treasury = 300
+            NOT = { num_of_loans = 2 }
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_financial_resilience_rewarded } }
+                set_country_flag = ad_financial_resilience_rewarded
+                add_adm_power = 40
+            }
+        }
+    }
+    ad_public_education = {
+        icon = mission_assemble_an_army
+        position = 18
+        required_missions = { ad_patent_system }
+        trigger = {
+            num_of_owned_provinces_with = { value = 3 has_building = university }
+            treasury = 200
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_public_education_rewarded } }
+                set_country_flag = ad_public_education_rewarded
+                add_treasury = -150
+                add_adm_power = 40
+            }
+        }
+    }
+    ad_western_expeditions = {
+        icon = mission_assemble_an_army
+        position = 19
+        required_missions = { ad_federal_compromise }
+        trigger = {
+            treasury = 150
+            OR = { owns_core_province = 950 owns_core_province = 952 }
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_western_expeditions_rewarded } }
+                set_country_flag = ad_western_expeditions_rewarded
+                add_treasury = -100
+                add_dip_power = 30
+            }
+        }
+    }
+    ad_continental_routes = {
+        icon = mission_assemble_an_army
+        position = 20
+        required_missions = { ad_western_expeditions }
+        trigger = {
+            num_of_total_ports = 5
+            any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } }
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_continental_routes_rewarded } }
+                set_country_flag = ad_continental_routes_rewarded
+                add_dip_power = 40
+            }
+        }
+    }
+    ad_gold_and_settlement = {
+        icon = mission_assemble_an_army
+        position = 21
+        required_missions = { ad_continental_routes }
+        trigger = {
+            num_of_owned_provinces_with = { value = 5 is_city = yes is_core = ROOT development = 10 OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } }
+            treasury = 200
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_gold_and_settlement_rewarded } }
+                set_country_flag = ad_gold_and_settlement_rewarded
+                add_treasury = -150
+                add_adm_power = 40
+            }
+        }
+    }
+    ad_migration_centres = {
+        icon = mission_assemble_an_army
+        position = 22
+        required_missions = { ad_federal_laws }
+        trigger = {
+            num_of_owned_provinces_with = { value = 2 is_city = yes is_core = ROOT has_port = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }
+            treasury = 150
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_migration_centres_rewarded } }
+                set_country_flag = ad_migration_centres_rewarded
+                add_treasury = -100
+                add_adm_power = 30
+            }
+        }
+    }
+    ad_melting_pot = {
+        icon = mission_assemble_an_army
+        position = 23
+        required_missions = { ad_migration_centres }
+        trigger = {
+            num_accepted_cultures = 2
+            num_of_owned_provinces_with = { value = 3 has_building = university }
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_melting_pot_rewarded } }
+                set_country_flag = ad_melting_pot_rewarded
+                add_dip_power = 35
+            }
+        }
+    }
+    ad_union_tensions = {
+        icon = mission_assemble_an_army
+        position = 24
+        required_missions = { ad_federal_laws }
+        trigger = {
+            num_of_owned_provinces_with = { value = 10 colonial_region = colonial_eastern_america is_city = yes is_core = ROOT }
+            has_country_flag = ad_v04_union_resolved
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_union_tensions_rewarded } }
+                set_country_flag = ad_union_tensions_rewarded
+                add_adm_power = 25
+            }
+        }
+    }
+    ad_emancipation = {
+        icon = mission_assemble_an_army
+        position = 25
+        required_missions = { ad_union_tensions }
+        trigger = {
+            has_country_flag = ad_v04_emancipation_act
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_emancipation_rewarded } }
+                set_country_flag = ad_emancipation_rewarded
+                add_prestige = 5
+            }
+        }
+    }
+    ad_reconstruction = {
+        icon = mission_assemble_an_army
+        position = 26
+        required_missions = { ad_emancipation }
+        trigger = {
+            has_country_flag = ad_v04_reconstruction_completed
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_reconstruction_rewarded } }
+                set_country_flag = ad_reconstruction_rewarded
+                add_adm_power = 40
+            }
+        }
+    }
+    ad_civil_rights = {
+        icon = mission_assemble_an_army
+        position = 27
+        required_missions = { ad_reconstruction }
+        trigger = {
+            has_country_flag = ad_v04_emancipation_act
+            has_country_flag = ad_v04_rights_act
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_civil_rights_rewarded } }
+                set_country_flag = ad_civil_rights_rewarded
+                add_dip_power = 35
+            }
+        }
+    }
+    ad_open_society = {
+        icon = mission_assemble_an_army
+        position = 28
+        required_missions = { ad_melting_pot ad_civil_rights }
+        trigger = {
+            num_of_owned_provinces_with = { value = 4 has_building = university }
+            num_accepted_cultures = 2
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_open_society_rewarded } }
+                set_country_flag = ad_open_society_rewarded
+                add_dip_power = 40
+            }
+        }
+    }
+    ad_mobilization = {
+        icon = mission_assemble_an_army
+        position = 29
+        required_missions = { ad_reconstruction ad_military_academies }
+        trigger = {
+            manpower_percentage = 0.5
+            army_size_percentage = 0.9
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_mobilization_rewarded } }
+                set_country_flag = ad_mobilization_rewarded
+                add_mil_power = 40
+            }
+        }
+    }
+    ad_blue_water_fleet = {
+        icon = mission_assemble_an_army
+        position = 30
+        required_missions = { ad_continental_routes ad_naval_foundations }
+        trigger = {
+            num_of_heavy_ship = 15
+            any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = chesapeake_area area = maryland_area area = new_york_area area = massachusetts_bay_area area = carolinas_area area = south_carolina_area area = american_georgia_area } }
+            any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } }
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_blue_water_fleet_rewarded } }
+                set_country_flag = ad_blue_water_fleet_rewarded
+                add_dip_power = 40
+            }
+        }
+    }
+    ad_pacific_commerce = {
+        icon = mission_assemble_an_army
+        position = 31
+        required_missions = { ad_continental_routes ad_inland_trade }
+        trigger = {
+            num_of_total_ports = 8
+            OR = { canton = { has_merchant = ROOT } nippon = { has_merchant = ROOT } philippines = { has_merchant = ROOT } }
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_pacific_commerce_rewarded } }
+                set_country_flag = ad_pacific_commerce_rewarded
+                add_dip_power = 40
+            }
+        }
+    }
+    ad_interoceanic_link = {
+        icon = mission_assemble_an_army
+        position = 32
+        required_missions = { ad_blue_water_fleet ad_pacific_commerce }
+        trigger = {
+            any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = chesapeake_area area = maryland_area area = new_york_area area = massachusetts_bay_area area = carolinas_area area = south_carolina_area area = american_georgia_area } has_building = shipyard }
+            any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } has_building = shipyard }
+            treasury = 200
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_interoceanic_link_rewarded } }
+                set_country_flag = ad_interoceanic_link_rewarded
+                add_treasury = -200
+                add_dip_power = 40
+            }
+        }
+    }
+    ad_research_network = {
+        icon = mission_assemble_an_army
+        position = 33
+        required_missions = { ad_public_education ad_melting_pot }
+        trigger = {
+            num_of_owned_provinces_with = { value = 5 has_building = university }
+            has_institution = enlightenment
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_research_network_rewarded } }
+                set_country_flag = ad_research_network_rewarded
+                add_adm_power = 50
+            }
+        }
+    }
+    ad_global_markets = {
+        icon = mission_assemble_an_army
+        position = 34
+        required_missions = { ad_financial_resilience ad_interoceanic_link }
+        trigger = {
+            trade_income_percentage = 0.25
+            treasury = 500
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_global_markets_rewarded } }
+                set_country_flag = ad_global_markets_rewarded
+                add_dip_power = 50
+            }
+        }
+    }
+    ad_northwest_ordinance = {
+        icon = mission_assemble_an_army
+        position = 35
+        required_missions = { ad_federal_laws }
+        trigger = {
+            ad_v09_registered_3 = yes
+            stability = 1
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_northwest_ordinance_rewarded } }
+                set_country_flag = ad_northwest_ordinance_rewarded
+                add_adm_power = 30
+            }
+        }
+    }
+    ad_native_relations = {
+        icon = mission_assemble_an_army
+        position = 36
+        required_missions = { ad_northwest_ordinance }
+        trigger = {
+            OR = { AND = { exists = POW alliance_with = POW } AND = { exists = CHE alliance_with = CHE } AND = { exists = LEN alliance_with = LEN } has_country_flag = ad_v09_frontier_invested }
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_native_relations_rewarded } }
+                set_country_flag = ad_native_relations_rewarded
+                add_dip_power = 30
+            }
+        }
+    }
+    ad_continental_union = {
+        icon = mission_assemble_an_army
+        position = 37
+        required_missions = { ad_native_relations ad_continental_routes }
+        trigger = {
+            ad_v09_registered_20 = yes
+            any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = chesapeake_area area = maryland_area area = new_york_area area = massachusetts_bay_area area = carolinas_area area = south_carolina_area area = american_georgia_area } }
+            any_owned_province = { is_city = yes is_core = ROOT has_port = yes OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } }
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_continental_union_rewarded } }
+                set_country_flag = ad_continental_union_rewarded
+                add_prestige = 10
+            }
+        }
+    }
+    ad_hemisphere_policy = {
+        icon = mission_assemble_an_army
+        position = 38
+        required_missions = { ad_continental_union ad_recognition }
+        trigger = {
+            num_of_allies = 3
+            any_country = { alliance_with = ROOT capital_scope = { OR = { continent = north_america continent = south_america } } }
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_hemisphere_policy_rewarded } }
+                set_country_flag = ad_hemisphere_policy_rewarded
+                add_dip_power = 40
+            }
+        }
+    }
+    ad_allied_supply = {
+        icon = mission_assemble_an_army
+        position = 39
+        required_missions = { ad_mobilization ad_blue_water_fleet }
+        trigger = {
+            has_country_flag = ad_v09_support_done
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_allied_supply_rewarded } }
+                set_country_flag = ad_allied_supply_rewarded
+                add_dip_power = 50
+            }
+        }
+    }
+    ad_strategic_partnerships = {
+        icon = mission_assemble_an_army
+        position = 40
+        required_missions = { ad_hemisphere_policy ad_allied_supply }
+        trigger = {
+            num_of_allies = 3
+            is_at_war = no
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_strategic_partnerships_rewarded } }
+                set_country_flag = ad_strategic_partnerships_rewarded
+                add_dip_power = 50
+            }
+        }
+    }
+    ad_global_competition = {
+        icon = mission_assemble_an_army
+        position = 41
+        required_missions = { ad_global_markets ad_strategic_partnerships ad_research_network ad_open_society }
+        trigger = {
+            OR = { is_great_power = yes total_development = 1000 }
+            stability = 2
+            treasury = 500
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_global_competition_rewarded } }
+                set_country_flag = ad_global_competition_rewarded
+                add_prestige = 10
+                add_adm_power = 30
+                add_dip_power = 30
+                add_mil_power = 30
+            }
+        }
+    }
+    ad_ext_valley_forge = {
+        icon = mission_assemble_an_army
+        position = 42
+        required_missions = { ad_republic_defence }
+        trigger = {
+            army_tradition = 30
+            manpower_percentage = 0.25
+            treasury = 100
+            treasury = 75
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_valley_forge_rewarded } }
+                set_country_flag = ad_ext_valley_forge_rewarded
+                add_treasury = -75
+                add_country_modifier = { name = ad_ext_valley_forge_bonus duration = 1825 }
+            }
+        }
+    }
+    ad_ext_industrial_standards = {
+        icon = mission_assemble_an_army
+        position = 43
+        required_missions = { ad_corporate_charters }
+        trigger = {
+            num_of_owned_provinces_with = { value = 5 OR = { has_building = textile has_building = weapons has_building = farm_estate } }
+            treasury = 200
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_industrial_standards_rewarded } }
+                set_country_flag = ad_ext_industrial_standards_rewarded
+                add_treasury = -200
+                add_country_modifier = { name = ad_ext_industrial_standards_bonus duration = -1 }
+            }
+        }
+    }
+    ad_ext_land_grant_colleges = {
+        icon = mission_assemble_an_army
+        position = 44
+        required_missions = { ad_public_education }
+        trigger = {
+            num_of_owned_provinces_with = { value = 3 has_building = university }
+            num_of_owned_provinces_with = { value = 5 OR = { has_building = textile has_building = weapons has_building = farm_estate } }
+            treasury = 200
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_land_grant_colleges_rewarded } }
+                set_country_flag = ad_ext_land_grant_colleges_rewarded
+                add_treasury = -200
+                add_country_modifier = { name = ad_ext_land_grant_colleges_bonus duration = 1825 }
+            }
+        }
+    }
+    ad_ext_naval_supply_network = {
+        icon = mission_assemble_an_army
+        position = 45
+        required_missions = { ad_blue_water_fleet }
+        trigger = {
+            num_of_heavy_ship = 15
+            any_owned_province = { is_city = yes is_core = ROOT has_port = yes has_building = shipyard OR = { area = chesapeake_area area = maryland_area area = new_york_area area = massachusetts_bay_area area = carolinas_area area = south_carolina_area area = american_georgia_area } }
+            any_owned_province = { is_city = yes is_core = ROOT has_port = yes has_building = shipyard OR = { area = california_area area = northern_california_area area = oregon_area area = salish_sea_area } }
+            treasury = 200
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_naval_supply_network_rewarded } }
+                set_country_flag = ad_ext_naval_supply_network_rewarded
+                add_treasury = -200
+                add_country_modifier = { name = ad_ext_naval_supply_network_bonus duration = -1 }
+            }
+        }
+    }
+    ad_ext_open_door = {
+        icon = mission_assemble_an_army
+        position = 46
+        required_missions = { ad_pacific_commerce }
+        trigger = {
+            OR = { canton = { has_merchant = ROOT } nippon = { has_merchant = ROOT } philippines = { has_merchant = ROOT } }
+            is_at_war = no
+            num_of_centers_of_trade = 3
+            treasury = 150
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_open_door_rewarded } }
+                set_country_flag = ad_ext_open_door_rewarded
+                add_treasury = -150
+                add_country_modifier = { name = ad_ext_open_door_bonus duration = -1 }
+            }
+        }
+    }
+    ad_ext_recovery_partnership = {
+        icon = mission_assemble_an_army
+        position = 47
+        required_missions = { ad_strategic_partnerships }
+        trigger = {
+            has_country_flag = ad_v09_support_done
+            is_at_war = no
+            treasury = 250
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_recovery_partnership_rewarded } }
+                set_country_flag = ad_ext_recovery_partnership_rewarded
+                add_treasury = -250
+                add_country_modifier = { name = ad_ext_recovery_partnership_bonus duration = -1 }
+            }
+        }
+    }
+    ad_ext_federalist_debate = {
+        icon = mission_assemble_an_army
+        position = 48
+        required_missions = { ad_federal_laws }
+        trigger = {
+            is_at_war = no
+            OR = { has_country_flag = ad_v12_federalist_program has_country_flag = ad_v12_republican_program }
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_federalist_debate_rewarded } }
+                set_country_flag = ad_ext_federalist_debate_rewarded
+                add_country_modifier = { name = ad_ext_federalist_debate_bonus duration = 1825 }
+            }
+        }
+    }
+    ad_ext_whiskey_compromise = {
+        icon = mission_assemble_an_army
+        position = 49
+        required_missions = { ad_federal_laws }
+        trigger = {
+            stability = 1
+            is_at_war = no
+            has_country_flag = ad_v12_excise_settlement
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_whiskey_compromise_rewarded } }
+                set_country_flag = ad_ext_whiskey_compromise_rewarded
+                add_adm_power = 30
+            }
+        }
+    }
+    ad_ext_louisiana_agreement = {
+        icon = mission_assemble_an_army
+        position = 50
+        required_missions = { ad_western_expeditions }
+        provinces_to_highlight = { OR = { AND = { province_id = 893 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2014 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2516 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        trigger = {
+            owns_core_province = 893
+            owns_core_province = 2014
+            owns_core_province = 2516
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_louisiana_agreement_rewarded } }
+                set_country_flag = ad_ext_louisiana_agreement_rewarded
+                add_dip_power = 40
+            }
+        }
+    }
+    ad_ext_florida_settlement = {
+        icon = mission_assemble_an_army
+        position = 51
+        required_missions = { ad_western_expeditions }
+        provinces_to_highlight = { OR = { AND = { province_id = 926 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2535 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2536 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4626 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4625 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 927 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 928 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2534 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        trigger = {
+            owns_core_province = 926
+            owns_core_province = 2535
+            owns_core_province = 2536
+            owns_core_province = 4626
+            owns_core_province = 4625
+            owns_core_province = 927
+            owns_core_province = 928
+            owns_core_province = 2534
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_florida_settlement_rewarded } }
+                set_country_flag = ad_ext_florida_settlement_rewarded
+                add_dip_power = 30
+            }
+        }
+    }
+    ad_ext_oregon_boundary = {
+        icon = mission_assemble_an_army
+        position = 52
+        required_missions = { ad_continental_routes }
+        provinces_to_highlight = { OR = { AND = { province_id = 872 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2481 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2482 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2483 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        trigger = {
+            owns_core_province = 872
+            owns_core_province = 2481
+            owns_core_province = 2482
+            owns_core_province = 2483
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_oregon_boundary_rewarded } }
+                set_country_flag = ad_ext_oregon_boundary_rewarded
+                add_dip_power = 35
+            }
+        }
+    }
+    ad_ext_erie_link = {
+        icon = mission_assemble_an_army
+        position = 53
+        required_missions = { ad_inland_trade }
+        provinces_to_highlight = { OR = { AND = { province_id = 965 NOT = { AND = { owned_by = ROOT is_core = ROOT OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 964 NOT = { AND = { owned_by = ROOT is_core = ROOT OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 958 NOT = { AND = { owned_by = ROOT is_core = ROOT OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+        trigger = {
+            owns_core_province = 965
+            965 = { OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }
+            owns_core_province = 964
+            964 = { OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }
+            owns_core_province = 958
+            958 = { OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }
+            treasury = 150
+        }
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = ad_ext_erie_link_rewarded } }
+                set_country_flag = ad_ext_erie_link_rewarded
+                add_treasury = -150
+                add_country_modifier = { name = ad_ext_erie_link_bonus duration = -1 }
+            }
+        }
+    }
+    ad_ext_federal_revenue = {
+        icon = mission_assemble_an_army
+        position = 54
+        required_missions = { ad_public_credit }
+        trigger = {
+            tag = USA treasury = 200
+            NOT = { num_of_loans = 3 } NOT = { has_country_modifier = ad_fiscal_window }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 100 NOT = { has_country_flag = ad_ext_federal_revenue_rewarded } }
+                set_country_flag = ad_ext_federal_revenue_rewarded
+                add_treasury = -100
+                add_country_modifier = { name = ad_fiscal_window duration = 1825 }
+            }
+        }
+    }
+    ad_ext_buttonwood_exchange = {
+        icon = mission_assemble_an_army
+        position = 55
+        required_missions = { ad_public_credit }
+        provinces_to_highlight = { OR = { AND = { province_id = 965 NOT = { AND = { owned_by = ROOT is_core = ROOT province_has_center_of_trade_of_level = 1 OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+        trigger = {
+            tag = USA treasury = 100
+            owns_core_province = 965 965 = { province_has_center_of_trade_of_level = 1 OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 100 NOT = { has_country_flag = ad_ext_buttonwood_exchange_rewarded } }
+                set_country_flag = ad_ext_buttonwood_exchange_rewarded
+                add_treasury = -100
+                965 = { add_province_modifier = { name = ad_broker_network duration = 3650 } }
+            }
+        }
+    }
+    ad_ext_california_prospecting = {
+        icon = mission_assemble_an_army
+        position = 56
+        required_missions = { ad_gold_and_settlement }
+        provinces_to_highlight = { OR = { AND = { OR = { province_id = 868 province_id = 869 province_id = 870 province_id = 871 province_id = 4637 } trade_goods = gold is_city = yes } } }
+        trigger = {
+            tag = USA treasury = 150
+            OR = { 868 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } 869 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } 870 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } 871 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } 4637 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 150 NOT = { has_country_flag = ad_ext_california_prospecting_rewarded } }
+                set_country_flag = ad_ext_california_prospecting_rewarded
+                add_treasury = -150
+                if = { limit = { 868 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } } 868 = { add_province_modifier = { name = ad_mine_circuit duration = 1825 } } }
+                else_if = { limit = { 869 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } } 869 = { add_province_modifier = { name = ad_mine_circuit duration = 1825 } } }
+                else_if = { limit = { 870 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } } 870 = { add_province_modifier = { name = ad_mine_circuit duration = 1825 } } }
+                else_if = { limit = { 871 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } } 871 = { add_province_modifier = { name = ad_mine_circuit duration = 1825 } } }
+                else_if = { limit = { 4637 = { owned_by = ROOT is_core = ROOT trade_goods = gold is_city = yes } } 4637 = { add_province_modifier = { name = ad_mine_circuit duration = 1825 } } }
+            }
+        }
+    }
+    ad_ext_bank_reserves = {
+        icon = mission_assemble_an_army
+        position = 57
+        required_missions = { ad_financial_resilience }
+        trigger = {
+            tag = USA treasury = 500
+            stability = 1 NOT = { num_of_loans = 2 } NOT = { has_country_modifier = ad_fiscal_window }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 150 NOT = { has_country_flag = ad_ext_bank_reserves_rewarded } }
+                set_country_flag = ad_ext_bank_reserves_rewarded
+                add_treasury = -150
+                add_country_modifier = { name = ad_fiscal_window duration = 1825 }
+            }
+        }
+    }
+    ad_ext_federal_administration = {
+        icon = mission_assemble_an_army
+        position = 58
+        required_missions = { ad_global_competition }
+        trigger = {
+            tag = USA treasury = 500
+            total_development = 1000 stability = 2 treasury = 500
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 250 NOT = { has_country_flag = ad_ext_federal_administration_rewarded } }
+                set_country_flag = ad_ext_federal_administration_rewarded
+                add_treasury = -250
+                add_adm_power = 40
+            }
+        }
+    }
+    ad_hist_convoys = {
+        # HB-I04
+        icon = mission_assemble_an_army
+        position = 59
+        required_missions = { ad_naval_foundations ad_recognition }
+        trigger = {
+            tag = USA treasury = 60
+            num_of_light_ship = 10 num_of_owned_provinces_with = { value = 3 is_core = ROOT has_port = yes development = 10 }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 60 NOT = { has_country_flag = ad_hist_convoys_rewarded } }
+                set_country_flag = ad_hist_convoys_rewarded
+                add_treasury = -60
+                add_navy_tradition = 5
+            }
+        }
+    }
+    ad_hist_neutrality = {
+        # HB-H03
+        icon = mission_assemble_an_army
+        position = 60
+        required_missions = { ad_hist_convoys }
+        trigger = {
+            tag = USA treasury = 75
+            OR = { AND = { is_at_war = no num_of_allies = 2 prestige = 25 } AND = { is_at_war = yes navy_tradition = 30 NOT = { war_exhaustion = 3 } } }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 75 NOT = { has_country_flag = ad_hist_neutrality_rewarded } }
+                set_country_flag = ad_hist_neutrality_rewarded
+                add_treasury = -75
+                if = { limit = { is_at_war = yes } add_war_exhaustion = -1 } else = { add_dip_power = 20 }
+            }
+        }
+    }
+    ad_hist_smithsonian = {
+        # HB-J03
+        icon = mission_assemble_an_army
+        position = 61
+        required_missions = { ad_public_education ad_patent_system }
+        provinces_to_highlight = { OR = { AND = { is_capital_of = ROOT NOT = { AND = { development = 20 has_building = university } } } } }
+        trigger = {
+            tag = USA treasury = 100
+            capital_scope = { development = 20 has_building = university } prestige = 20
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 100 NOT = { has_country_flag = ad_hist_smithsonian_rewarded } }
+                set_country_flag = ad_hist_smithsonian_rewarded
+                add_treasury = -100
+                country_event = { id = american_destiny.31 }
+            }
+        }
+    }
+    ad_hist_guard = {
+        # HB-I06
+        icon = mission_assemble_an_army
+        position = 62
+        required_missions = { ad_military_academies }
+        trigger = {
+            tag = USA treasury = 80
+            manpower_percentage = 0.6 army_tradition = 25 num_of_owned_provinces_with = { value = 4 is_core = ROOT OR = { has_building = barracks has_building = training_fields } }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 80 NOT = { has_country_flag = ad_hist_guard_rewarded } }
+                set_country_flag = ad_hist_guard_rewarded
+                add_treasury = -80
+                add_mil_power = 25
+            }
+        }
+    }
+    ad_hist_banknotes = {
+        # HB-G06
+        icon = mission_assemble_an_army
+        position = 63
+        required_missions = { ad_ext_federal_revenue ad_corporate_charters }
+        trigger = {
+            tag = USA treasury = 100
+            NOT = { inflation = 3 } NOT = { num_of_loans = 2 } num_of_owned_provinces_with = { value = 3 is_core = ROOT has_building = stock_exchange }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 100 NOT = { has_country_flag = ad_hist_banknotes_rewarded } }
+                set_country_flag = ad_hist_banknotes_rewarded
+                add_treasury = -100
+                add_inflation = -1
+            }
+        }
+    }
+    ad_hist_trusts = {
+        # HB-G07
+        icon = mission_assemble_an_army
+        position = 64
+        required_missions = { ad_ext_industrial_standards ad_hist_banknotes }
+        trigger = {
+            tag = USA treasury = 120
+            num_of_owned_provinces_with = { value = 4 is_core = ROOT base_production = 6 OR = { has_building = weapons has_building = textile has_building = farm_estate } }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 120 NOT = { has_country_flag = ad_hist_trusts_rewarded } }
+                set_country_flag = ad_hist_trusts_rewarded
+                add_treasury = -120
+                country_event = { id = american_destiny.32 }
+            }
+        }
+    }
+    ad_hist_ballot = {
+        # HB-E13
+        icon = mission_assemble_an_army
+        position = 65
+        required_missions = { ad_civil_rights }
+        trigger = {
+            tag = USA treasury = 90
+            government = republic republican_tradition = 65 stability = 2 NOT = { num_of_rebel_controlled_provinces = 1 }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 90 NOT = { has_country_flag = ad_hist_ballot_rewarded } }
+                set_country_flag = ad_hist_ballot_rewarded
+                add_treasury = -90
+                add_republican_tradition = 3
+            }
+        }
+    }
+    ad_hist_cities = {
+        # HB-F05
+        icon = mission_assemble_an_army
+        position = 66
+        required_missions = { ad_civil_rights ad_melting_pot }
+        trigger = {
+            tag = USA treasury = 100
+            num_of_owned_provinces_with = { value = 4 is_core = ROOT continent = north_america development = 20 base_production = 6 }
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 100 NOT = { has_country_flag = ad_hist_cities_rewarded } }
+                set_country_flag = ad_hist_cities_rewarded
+                add_treasury = -100
+                add_country_modifier = { name = ad_housing duration = 1095 }
+            }
+        }
+    }
+    ad_hist_fellows = {
+        # HB-J06
+        icon = mission_assemble_an_army
+        position = 67
+        required_missions = { ad_hist_smithsonian ad_research_network ad_open_society }
+        trigger = {
+            tag = USA treasury = 150
+            num_of_owned_provinces_with = { value = 6 is_core = ROOT has_building = university development = 15 } num_of_allies = 3
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 150 NOT = { has_country_flag = ad_hist_fellows_rewarded } }
+                set_country_flag = ad_hist_fellows_rewarded
+                add_treasury = -150
+                add_adm_power = 15 add_dip_power = 15
+            }
+        }
+    }
+    ad_hist_cruise = {
+        # HB-I07
+        icon = mission_assemble_an_army
+        position = 68
+        required_missions = { ad_blue_water_fleet ad_hist_neutrality }
+        trigger = {
+            tag = USA treasury = 125
+            is_at_war = no num_of_heavy_ship = 20 navy_tradition = 35 num_of_total_ports = 12
+        }
+        effect = {
+            if = {
+                limit = { tag = USA treasury = 125 NOT = { has_country_flag = ad_hist_cruise_rewarded } }
+                set_country_flag = ad_hist_cruise_rewarded
+                add_treasury = -125
+                add_prestige = 8
+            }
+        }
+    }
+}

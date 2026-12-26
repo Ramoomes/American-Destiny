@@ -1,5 +1,0 @@
-# T01 — Архитектура
-План, не реализация. docs/ — решения и навигация; research/ — доказательства; design/ — контракты модулей; mod/american_destiny/ — игровой исходник после G2; tools/ — офлайн валидаторы/сборка; tests/ — сценарии и результаты; releases/ — manifest релизов и инструкции. 
-Минимальный комплект установки: american_destiny.mod + каталог american_destiny/ с descriptor.mod; итоговый ZIP без тестовых cheats, исходных ванильных файлов и секретов. Ручная распаковка в Documents/Paradox Interactive/Europa Universalis IV/mod; проверка пути launcher, supported_version и DLC. 
-Принципы: отдельные файлы с префиксом ad_, namespace, source registry, минимальные overrides; идентификаторы стабильны; UI/локализация отдельно; изменения торговой сети опционально. Версия EU4 и DLC пока неизвестны, 1.37.5 только кандидат. Не добавлять пустые папки и фиктивный код. 
-Рассмотреть CWTools + EU4-Automated-Modding (см. research/SOURCES.md), но не внедрять без проверки лицензии/совместимости. Проверки статические отделить от runtime. Не включать CI с затратами без согласия. Сборка воспроизводима; manifest checksum, version, список файлов, known issues.

@@ -1,0 +1,642 @@
+country_decisions = {
+    ad_project_de = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_de_done } has_country_flag = ad_v09_anchor_de }
+        provinces_to_highlight = { OR = { AND = { province_id = 957 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 957 957 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_de_done
+            add_treasury = -35 country_event = { id = american_destiny.182 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_pa = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_pa_done } has_country_flag = ad_v09_anchor_pa }
+        provinces_to_highlight = { OR = { AND = { province_id = 955 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 4 } } } AND = { province_id = 2556 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 954 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 45 owns_core_province = 955 owns_core_province = 2556 owns_core_province = 954 955 = { is_city = yes base_production = 4 } }
+        effect = {
+            set_country_flag = ad_project_pa_done
+            add_treasury = -45 country_event = { id = american_destiny.490 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_nj = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_nj_done } has_country_flag = ad_v09_anchor_nj }
+        provinces_to_highlight = { OR = { AND = { province_id = 2639 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 2639 2639 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_nj_done
+            add_treasury = -40 country_event = { id = american_destiny.447 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ga = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ga_done } has_country_flag = ad_v09_anchor_ga }
+        provinces_to_highlight = { OR = { AND = { province_id = 2537 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 2 } } } AND = { province_id = 2538 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2540 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 2537 owns_core_province = 2538 owns_core_province = 2540 2537 = { is_city = yes base_production = 2 } }
+        effect = {
+            set_country_flag = ad_project_ga_done
+            add_treasury = -30 country_event = { id = american_destiny.256 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ct = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ct_done } has_country_flag = ad_v09_anchor_ct }
+        provinces_to_highlight = { OR = { AND = { province_id = 2010 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 4 } } } AND = { province_id = 2560 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 45 owns_core_province = 2010 owns_core_province = 2560 2010 = { is_city = yes base_production = 4 } }
+        effect = {
+            set_country_flag = ad_project_ct_done
+            add_treasury = -45 country_event = { id = american_destiny.171 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ma = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ma_done } has_country_flag = ad_v09_anchor_ma }
+        provinces_to_highlight = { OR = { AND = { province_id = 968 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 2561 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 968 owns_core_province = 2561 968 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_ma_done
+            add_treasury = -35 country_event = { id = american_destiny.412 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_md = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_md_done } has_country_flag = ad_v09_anchor_md }
+        provinces_to_highlight = { OR = { AND = { province_id = 953 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 2554 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 953 owns_core_province = 2554 953 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_md_done
+            add_treasury = -40 country_event = { id = american_destiny.415 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_sc = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_sc_done } has_country_flag = ad_v09_anchor_sc }
+        provinces_to_highlight = { OR = { AND = { province_id = 932 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 2542 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 932 owns_core_province = 2542 932 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_sc_done
+            add_treasury = -35 country_event = { id = american_destiny.570 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_nh = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_nh_done } has_country_flag = ad_v09_anchor_nh }
+        provinces_to_highlight = { OR = { AND = { province_id = 970 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 970 970 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_nh_done
+            add_treasury = -35 country_event = { id = american_destiny.445 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_va = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_va_done } has_country_flag = ad_v09_anchor_va }
+        provinces_to_highlight = { OR = { AND = { province_id = 950 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 952 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 949 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2011 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4877 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 950 owns_core_province = 952 owns_core_province = 949 owns_core_province = 2011 owns_core_province = 4877 950 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_va_done
+            add_treasury = -40 country_event = { id = american_destiny.646 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ny = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ny_done } has_country_flag = ad_v09_anchor_ny }
+        provinces_to_highlight = { OR = { AND = { province_id = 965 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 964 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 959 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 960 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 965 owns_core_province = 964 owns_core_province = 959 owns_core_province = 960 965 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_ny_done
+            add_treasury = -40 country_event = { id = american_destiny.462 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_nc = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_nc_done } has_country_flag = ad_v09_anchor_nc }
+        provinces_to_highlight = { OR = { AND = { province_id = 937 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 938 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2547 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 937 owns_core_province = 938 owns_core_province = 2547 937 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_nc_done
+            add_treasury = -35 country_event = { id = american_destiny.440 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ri = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ri_done } has_country_flag = ad_v09_anchor_ri }
+        provinces_to_highlight = { OR = { AND = { province_id = 967 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 967 967 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_ri_done
+            add_treasury = -35 country_event = { id = american_destiny.550 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_vt = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_vt_done } has_country_flag = ad_v09_anchor_vt }
+        provinces_to_highlight = { OR = { AND = { province_id = 2563 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 2 } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 2563 2563 = { is_city = yes base_production = 2 } }
+        effect = {
+            set_country_flag = ad_project_vt_done
+            add_treasury = -30 country_event = { id = american_destiny.665 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ky = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ky_done } has_country_flag = ad_v09_anchor_ky }
+        provinces_to_highlight = { OR = { AND = { province_id = 940 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_manpower = 2 } } } AND = { province_id = 941 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 940 owns_core_province = 941 940 = { is_city = yes base_manpower = 2 } }
+        effect = {
+            set_country_flag = ad_project_ky_done
+            add_treasury = -30 country_event = { id = american_destiny.384 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_tn = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_tn_done } has_country_flag = ad_v09_anchor_tn }
+        provinces_to_highlight = { OR = { AND = { province_id = 918 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_manpower = 2 } } } AND = { province_id = 2527 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 918 owns_core_province = 2527 918 = { is_city = yes base_manpower = 2 } }
+        effect = {
+            set_country_flag = ad_project_tn_done
+            add_treasury = -30 country_event = { id = american_destiny.607 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_oh = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_oh_done } has_country_flag = ad_v09_anchor_oh }
+        provinces_to_highlight = { OR = { AND = { province_id = 948 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 2525 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 948 owns_core_province = 2525 948 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_oh_done
+            add_treasury = -40 country_event = { id = american_destiny.471 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_la = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_la_done } has_country_flag = ad_v09_anchor_la }
+        provinces_to_highlight = { OR = { AND = { province_id = 893 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 2014 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 893 owns_core_province = 2014 893 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_la_done
+            add_treasury = -40 country_event = { id = american_destiny.386 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_in = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_in_done } has_country_flag = ad_v09_anchor_in }
+        provinces_to_highlight = { OR = { AND = { province_id = 943 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 2524 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 943 owns_core_province = 2524 943 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_in_done
+            add_treasury = -35 country_event = { id = american_destiny.321 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ms = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ms_done } has_country_flag = ad_v09_anchor_ms }
+        provinces_to_highlight = { OR = { AND = { province_id = 2528 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 2529 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 2528 owns_core_province = 2529 2528 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_ms_done
+            add_treasury = -35 country_event = { id = american_destiny.430 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_il = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_il_done } has_country_flag = ad_v09_anchor_il }
+        provinces_to_highlight = { OR = { AND = { province_id = 915 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 916 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 917 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 915 owns_core_province = 916 owns_core_province = 917 915 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_il_done
+            add_treasury = -35 country_event = { id = american_destiny.319 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_al = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_al_done } has_country_flag = ad_v09_anchor_al }
+        provinces_to_highlight = { OR = { AND = { province_id = 924 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 4 } } } AND = { province_id = 925 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 922 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 45 owns_core_province = 924 owns_core_province = 925 owns_core_province = 922 924 = { is_city = yes base_production = 4 } }
+        effect = {
+            set_country_flag = ad_project_al_done
+            add_treasury = -45 country_event = { id = american_destiny.111 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_me = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_me_done } has_country_flag = ad_v09_anchor_me }
+        provinces_to_highlight = { OR = { AND = { province_id = 2013 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 2565 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2567 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 2013 owns_core_province = 2565 owns_core_province = 2567 2013 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_me_done
+            add_treasury = -35 country_event = { id = american_destiny.416 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_mo = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_mo_done } has_country_flag = ad_v09_anchor_mo }
+        provinces_to_highlight = { OR = { AND = { province_id = 902 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 899 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 902 owns_core_province = 899 902 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_mo_done
+            add_treasury = -40 country_event = { id = american_destiny.426 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ar = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ar_done } has_country_flag = ad_v09_anchor_ar }
+        provinces_to_highlight = { OR = { AND = { province_id = 895 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 2 } } } AND = { province_id = 897 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 895 owns_core_province = 897 895 = { is_city = yes base_production = 2 } }
+        effect = {
+            set_country_flag = ad_project_ar_done
+            add_treasury = -30 country_event = { id = american_destiny.117 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_mi = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_mi_done } has_country_flag = ad_v09_anchor_mi }
+        provinces_to_highlight = { OR = { AND = { province_id = 945 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 4 } } } AND = { province_id = 2521 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 45 owns_core_province = 945 owns_core_province = 2521 945 = { is_city = yes base_production = 4 } }
+        effect = {
+            set_country_flag = ad_project_mi_done
+            add_treasury = -45 country_event = { id = american_destiny.420 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_fl = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_fl_done } has_country_flag = ad_v09_anchor_fl }
+        provinces_to_highlight = { OR = { AND = { province_id = 926 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 2535 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2536 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 927 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 923 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 926 owns_core_province = 2535 owns_core_province = 2536 owns_core_province = 927 owns_core_province = 923 926 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_fl_done
+            add_treasury = -40 country_event = { id = american_destiny.241 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_tx = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_tx_done } has_country_flag = ad_v09_anchor_tx }
+        provinces_to_highlight = { OR = { AND = { province_id = 884 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_manpower = 2 } } } AND = { province_id = 887 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 886 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2669 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 884 owns_core_province = 887 owns_core_province = 886 owns_core_province = 2669 884 = { is_city = yes base_manpower = 2 } }
+        effect = {
+            set_country_flag = ad_project_tx_done
+            add_treasury = -30 country_event = { id = american_destiny.617 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ia = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ia_done } has_country_flag = ad_v09_anchor_ia }
+        provinces_to_highlight = { OR = { AND = { province_id = 905 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 2 } } } AND = { province_id = 4900 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 905 owns_core_province = 4900 905 = { is_city = yes base_production = 2 } }
+        effect = {
+            set_country_flag = ad_project_ia_done
+            add_treasury = -30 country_event = { id = american_destiny.308 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_wi = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_wi_done } has_country_flag = ad_v09_anchor_wi }
+        provinces_to_highlight = { OR = { AND = { province_id = 912 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 913 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 914 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 912 owns_core_province = 913 owns_core_province = 914 912 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_wi_done
+            add_treasury = -35 country_event = { id = american_destiny.680 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ca = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ca_done } has_country_flag = ad_v09_anchor_ca }
+        provinces_to_highlight = { OR = { AND = { province_id = 868 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 869 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 870 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 871 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4637 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 868 owns_core_province = 869 owns_core_province = 870 owns_core_province = 871 owns_core_province = 4637 868 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_ca_done
+            add_treasury = -40 country_event = { id = american_destiny.152 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_mn = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_mn_done } has_country_flag = ad_v09_anchor_mn }
+        provinces_to_highlight = { OR = { AND = { province_id = 908 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 2512 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 908 owns_core_province = 2512 908 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_mn_done
+            add_treasury = -35 country_event = { id = american_destiny.425 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_or = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_or_done } has_country_flag = ad_v09_anchor_or }
+        provinces_to_highlight = { OR = { AND = { province_id = 872 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 2481 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 872 owns_core_province = 2481 872 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_or_done
+            add_treasury = -35 country_event = { id = american_destiny.481 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ks = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ks_done } has_country_flag = ad_v09_anchor_ks }
+        provinces_to_highlight = { OR = { AND = { province_id = 898 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 2 } } } AND = { province_id = 2672 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 898 owns_core_province = 2672 898 = { is_city = yes base_production = 2 } }
+        effect = {
+            set_country_flag = ad_project_ks_done
+            add_treasury = -30 country_event = { id = american_destiny.378 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_wv = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_wv_done } has_country_flag = ad_v09_anchor_wv }
+        provinces_to_highlight = { OR = { AND = { province_id = 951 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 4 } } } AND = { province_id = 2551 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 45 owns_core_province = 951 owns_core_province = 2551 951 = { is_city = yes base_production = 4 } }
+        effect = {
+            set_country_flag = ad_project_wv_done
+            add_treasury = -45 country_event = { id = american_destiny.693 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_nv = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_nv_done } has_country_flag = ad_v09_anchor_nv }
+        provinces_to_highlight = { OR = { AND = { province_id = 2489 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes development = 6 } } } } }
+        allow = { is_at_war = no treasury = 25 owns_core_province = 2489 2489 = { is_city = yes development = 6 } }
+        effect = {
+            set_country_flag = ad_project_nv_done
+            add_treasury = -25 country_event = { id = american_destiny.459 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ne = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ne_done } has_country_flag = ad_v09_anchor_ne }
+        provinces_to_highlight = { OR = { AND = { province_id = 901 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_manpower = 2 } } } AND = { province_id = 903 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 901 owns_core_province = 903 901 = { is_city = yes base_manpower = 2 } }
+        effect = {
+            set_country_flag = ad_project_ne_done
+            add_treasury = -30 country_event = { id = american_destiny.442 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_co = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_co_done } has_country_flag = ad_v09_anchor_co }
+        provinces_to_highlight = { OR = { AND = { province_id = 889 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes development = 6 } } } } }
+        allow = { is_at_war = no treasury = 25 owns_core_province = 889 889 = { is_city = yes development = 6 } }
+        effect = {
+            set_country_flag = ad_project_co_done
+            add_treasury = -25 country_event = { id = american_destiny.166 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_nd = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_nd_done } has_country_flag = ad_v09_anchor_nd }
+        provinces_to_highlight = { OR = { AND = { province_id = 909 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 2 } } } AND = { province_id = 2510 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 909 owns_core_province = 2510 909 = { is_city = yes base_production = 2 } }
+        effect = {
+            set_country_flag = ad_project_nd_done
+            add_treasury = -30 country_event = { id = american_destiny.441 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_sd = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_sd_done } has_country_flag = ad_v09_anchor_sd }
+        provinces_to_highlight = { OR = { AND = { province_id = 907 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 2 } } } AND = { province_id = 2008 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 907 owns_core_province = 2008 907 = { is_city = yes base_production = 2 } }
+        effect = {
+            set_country_flag = ad_project_sd_done
+            add_treasury = -30 country_event = { id = american_destiny.571 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_mt = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_mt_done } has_country_flag = ad_v09_anchor_mt }
+        provinces_to_highlight = { OR = { AND = { province_id = 2501 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 4 } } } AND = { province_id = 2006 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 45 owns_core_province = 2501 owns_core_province = 2006 2501 = { is_city = yes base_production = 4 } }
+        effect = {
+            set_country_flag = ad_project_mt_done
+            add_treasury = -45 country_event = { id = american_destiny.431 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_wa = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_wa_done } has_country_flag = ad_v09_anchor_wa }
+        provinces_to_highlight = { OR = { AND = { province_id = 874 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 3 } } } AND = { province_id = 2484 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2486 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 35 owns_core_province = 874 owns_core_province = 2484 owns_core_province = 2486 874 = { is_city = yes base_production = 3 } }
+        effect = {
+            set_country_flag = ad_project_wa_done
+            add_treasury = -35 country_event = { id = american_destiny.672 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_id = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_id_done } has_country_flag = ad_v09_anchor_id }
+        provinces_to_highlight = { OR = { AND = { province_id = 2019 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes development = 6 } } } AND = { province_id = 2020 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 25 owns_core_province = 2019 owns_core_province = 2020 2019 = { is_city = yes development = 6 } }
+        effect = {
+            set_country_flag = ad_project_id_done
+            add_treasury = -25 country_event = { id = american_destiny.311 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_wy = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_wy_done } has_country_flag = ad_v09_anchor_wy }
+        provinces_to_highlight = { OR = { AND = { province_id = 2504 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_manpower = 2 } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 2504 2504 = { is_city = yes base_manpower = 2 } }
+        effect = {
+            set_country_flag = ad_project_wy_done
+            add_treasury = -30 country_event = { id = american_destiny.696 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ut = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ut_done } has_country_flag = ad_v09_anchor_ut }
+        provinces_to_highlight = { OR = { AND = { province_id = 2490 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 2 } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 2490 2490 = { is_city = yes base_production = 2 } }
+        effect = {
+            set_country_flag = ad_project_ut_done
+            add_treasury = -30 country_event = { id = american_destiny.639 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ok = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ok_done } has_country_flag = ad_v09_anchor_ok }
+        provinces_to_highlight = { OR = { AND = { province_id = 892 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_manpower = 2 } } } AND = { province_id = 4908 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 892 owns_core_province = 4908 892 = { is_city = yes base_manpower = 2 } }
+        effect = {
+            set_country_flag = ad_project_ok_done
+            add_treasury = -30 country_event = { id = american_destiny.474 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_nm = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_nm_done } has_country_flag = ad_v09_anchor_nm }
+        provinces_to_highlight = { OR = { AND = { province_id = 880 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 2 } } } AND = { province_id = 881 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2495 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 30 owns_core_province = 880 owns_core_province = 881 owns_core_province = 2495 880 = { is_city = yes base_production = 2 } }
+        effect = {
+            set_country_flag = ad_project_nm_done
+            add_treasury = -30 country_event = { id = american_destiny.450 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_az = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_az_done } has_country_flag = ad_v09_anchor_az }
+        provinces_to_highlight = { OR = { AND = { province_id = 877 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes base_production = 4 } } } AND = { province_id = 867 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 876 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 45 owns_core_province = 877 owns_core_province = 867 owns_core_province = 876 877 = { is_city = yes base_production = 4 } }
+        effect = {
+            set_country_flag = ad_project_az_done
+            add_treasury = -45 country_event = { id = american_destiny.125 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_ak = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_ak_done } has_country_flag = ad_v09_anchor_ak }
+        provinces_to_highlight = { OR = { AND = { province_id = 978 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 979 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2611 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 977 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 978 owns_core_province = 979 owns_core_province = 2611 owns_core_province = 977 978 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_ak_done
+            add_treasury = -40 country_event = { id = american_destiny.110 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_hi = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_hi_done } has_country_flag = ad_v09_anchor_hi }
+        provinces_to_highlight = { OR = { AND = { province_id = 1240 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } AND = { province_id = 4934 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4935 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4936 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 40 owns_core_province = 1240 owns_core_province = 4934 owns_core_province = 4935 owns_core_province = 4936 1240 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } }
+        effect = {
+            set_country_flag = ad_project_hi_done
+            add_treasury = -40 country_event = { id = american_destiny.290 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_project_dc = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_project_dc_done } has_country_flag = ad_federal_laws_rewarded }
+        provinces_to_highlight = { OR = { AND = { is_capital_of = ROOT NOT = { AND = { continent = north_america is_core = ROOT development = 15 } } } } }
+        allow = { is_at_war = no treasury = 75  capital_scope = { continent = north_america is_core = ROOT development = 15 } }
+        effect = {
+            set_country_flag = ad_project_dc_done
+            add_treasury = -75 country_event = { id = american_destiny.180 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_coordinate = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_coordinate_done } has_country_flag = ad_project_network }
+        allow = { is_at_war = no treasury = 25 stability = 1 }
+        effect = {
+            set_country_flag = ad_coordinate_done
+            add_treasury = -25 add_adm_power = 10
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_circuit = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_circuit_done } has_country_flag = ad_v12_federalist_program has_country_flag = ad_federal_laws_rewarded }
+        allow = { is_at_war = no treasury = 60 stability = 1 NOT = { has_country_flag = ad_appropriated } }
+        effect = {
+            set_country_flag = ad_circuit_done
+            add_treasury = -60 set_country_flag = ad_appropriated add_country_modifier = { name = ad_circuit_term duration = 1825 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_county = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_county_done } has_country_flag = ad_v12_republican_program has_country_flag = ad_federal_laws_rewarded }
+        allow = { is_at_war = no treasury = 60 stability = 1 NOT = { has_country_flag = ad_appropriated } }
+        effect = {
+            set_country_flag = ad_county_done
+            add_treasury = -60 set_country_flag = ad_appropriated add_country_modifier = { name = ad_county_term duration = 1825 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_inspection = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_inspection_done } has_country_flag = ad_exp_slots_2 }
+        allow = { is_at_war = no treasury = 30 OR = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_steel has_country_modifier = ad_exp_company_ford has_country_modifier = ad_exp_company_standard } }
+        effect = {
+            set_country_flag = ad_inspection_done
+            add_treasury = -30 add_adm_power = 15
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_german = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_german_done } has_country_flag = ad_v04_migration_centre_created has_country_flag = ad_migration_centres_rewarded }
+        provinces_to_highlight = { OR = { AND = { province_id = 955 NOT = { AND = { owned_by = ROOT is_core = ROOT development = 8 } } } } }
+        allow = { is_at_war = no treasury = 60 owns_core_province = 955 955 = { development = 8 } }
+        effect = {
+            set_country_flag = ad_german_done
+            add_treasury = -60 country_event = { id = american_destiny.21 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_pacific = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_pacific_done } has_country_flag = ad_german_done has_country_flag = ad_migration_centres_rewarded }
+        provinces_to_highlight = { OR = { AND = { province_id = 868 NOT = { AND = { owned_by = ROOT is_core = ROOT development = 8 } } } } }
+        allow = { is_at_war = no treasury = 60 owns_core_province = 868 868 = { development = 8 } }
+        effect = {
+            set_country_flag = ad_pacific_done
+            add_treasury = -60 country_event = { id = american_destiny.22 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_survey = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_survey_done } has_country_flag = ad_v04_expedition_completed has_country_flag = ad_western_expeditions_rewarded }
+        provinces_to_highlight = { OR = { AND = { province_id = 872 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 45 owns_core_province = 872 }
+        effect = {
+            set_country_flag = ad_survey_done
+            add_treasury = -45 872 = { add_province_modifier = { name = ad_route_depot duration = 1825 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_boundary = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_boundary_done } has_country_flag = ad_survey_done has_country_flag = ad_ext_oregon_boundary_rewarded }
+        provinces_to_highlight = { OR = { AND = { province_id = 872 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2481 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2482 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2483 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no treasury = 50 owns_core_province = 872 owns_core_province = 2481 owns_core_province = 2482 owns_core_province = 2483 }
+        effect = {
+            set_country_flag = ad_boundary_done
+            add_treasury = -50 add_dip_power = 20
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_mediation = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_mediation_done } has_country_flag = ad_v04_union_crisis }
+        allow = { is_at_war = no treasury = 65 NOT = { has_country_flag = ad_v04_union_resolved } }
+        effect = {
+            set_country_flag = ad_mediation_done
+            add_treasury = -65 add_country_modifier = { name = ad_mediators duration = 730 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_freedmen = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_freedmen_done } has_country_flag = ad_v04_emancipation_act }
+        allow = { is_at_war = no treasury = 80 stability = 0 }
+        effect = {
+            set_country_flag = ad_freedmen_done
+            add_treasury = -80 add_country_modifier = { name = ad_legal_aid duration = 1095 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_schools = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_schools_done } has_country_flag = ad_freedmen_done has_country_flag = ad_v04_reconstruction_completed }
+        allow = { is_at_war = no treasury = 100 stability = 1 }
+        effect = {
+            set_country_flag = ad_schools_done
+            add_treasury = -100 add_adm_power = 25
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_paris_offer = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_paris_offer_done } has_country_flag = ad_recognition_rewarded }
+        allow = { is_at_war = no exists = FRA alliance_with = FRA treasury = 400 FRA = { is_at_war = no } }
+        effect = {
+            set_country_flag = ad_paris_offer_done
+            FRA = { country_event = { id = american_destiny.24 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_close_note = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_close_note_done } has_country_flag = ad_receivable }
+        allow = { is_at_war = no NOT = { exists = FRA } }
+        effect = {
+            set_country_flag = ad_close_note_done
+            clr_country_flag = ad_receivable
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_priority = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_priority_done } has_country_flag = ad_public_education_rewarded has_country_flag = ad_mobilization_rewarded }
+        allow = { is_at_war = no treasury = 150 total_development = 500 stability = 1 }
+        effect = {
+            set_country_flag = ad_priority_done
+            add_treasury = -150 country_event = { id = american_destiny.23 }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

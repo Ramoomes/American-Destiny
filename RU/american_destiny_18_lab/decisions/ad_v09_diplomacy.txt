@@ -1,0 +1,192 @@
+# v0.9 lab: fixed-tag consensual support; no global hooks.
+country_decisions = {
+    ad_v09_support_fra = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v09_support_done }
+            NOT = { has_country_flag = ad_v09_support_pending }
+            NOT = { has_country_flag = ad_v09_support_fra_asked }
+        }
+        allow = { exists = FRA alliance_with = FRA treasury = 500 }
+        effect = {
+            set_country_flag = ad_v09_support_fra_asked
+            set_country_flag = ad_v09_support_pending
+            set_country_flag = ad_v09_support_fra_pending
+            FRA = { country_event = { id = ad_lab_v09.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_support_eng = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v09_support_done }
+            NOT = { has_country_flag = ad_v09_support_pending }
+            NOT = { has_country_flag = ad_v09_support_eng_asked }
+        }
+        allow = { exists = ENG alliance_with = ENG treasury = 500 }
+        effect = {
+            set_country_flag = ad_v09_support_eng_asked
+            set_country_flag = ad_v09_support_pending
+            set_country_flag = ad_v09_support_eng_pending
+            ENG = { country_event = { id = ad_lab_v09.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_support_cas = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v09_support_done }
+            NOT = { has_country_flag = ad_v09_support_pending }
+            NOT = { has_country_flag = ad_v09_support_cas_asked }
+        }
+        allow = { exists = CAS alliance_with = CAS treasury = 500 }
+        effect = {
+            set_country_flag = ad_v09_support_cas_asked
+            set_country_flag = ad_v09_support_pending
+            set_country_flag = ad_v09_support_cas_pending
+            CAS = { country_event = { id = ad_lab_v09.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_support_por = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v09_support_done }
+            NOT = { has_country_flag = ad_v09_support_pending }
+            NOT = { has_country_flag = ad_v09_support_por_asked }
+        }
+        allow = { exists = POR alliance_with = POR treasury = 500 }
+        effect = {
+            set_country_flag = ad_v09_support_por_asked
+            set_country_flag = ad_v09_support_pending
+            set_country_flag = ad_v09_support_por_pending
+            POR = { country_event = { id = ad_lab_v09.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_support_swe = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v09_support_done }
+            NOT = { has_country_flag = ad_v09_support_pending }
+            NOT = { has_country_flag = ad_v09_support_swe_asked }
+        }
+        allow = { exists = SWE alliance_with = SWE treasury = 500 }
+        effect = {
+            set_country_flag = ad_v09_support_swe_asked
+            set_country_flag = ad_v09_support_pending
+            set_country_flag = ad_v09_support_swe_pending
+            SWE = { country_event = { id = ad_lab_v09.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_support_dan = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v09_support_done }
+            NOT = { has_country_flag = ad_v09_support_pending }
+            NOT = { has_country_flag = ad_v09_support_dan_asked }
+        }
+        allow = { exists = DAN alliance_with = DAN treasury = 500 }
+        effect = {
+            set_country_flag = ad_v09_support_dan_asked
+            set_country_flag = ad_v09_support_pending
+            set_country_flag = ad_v09_support_dan_pending
+            DAN = { country_event = { id = ad_lab_v09.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_support_gbr = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v09_support_done }
+            NOT = { has_country_flag = ad_v09_support_pending }
+            NOT = { has_country_flag = ad_v09_support_gbr_asked }
+        }
+        allow = { exists = GBR alliance_with = GBR treasury = 500 }
+        effect = {
+            set_country_flag = ad_v09_support_gbr_asked
+            set_country_flag = ad_v09_support_pending
+            set_country_flag = ad_v09_support_gbr_pending
+            GBR = { country_event = { id = ad_lab_v09.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_support_spa = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v09_support_done }
+            NOT = { has_country_flag = ad_v09_support_pending }
+            NOT = { has_country_flag = ad_v09_support_spa_asked }
+        }
+        allow = { exists = SPA alliance_with = SPA treasury = 500 }
+        effect = {
+            set_country_flag = ad_v09_support_spa_asked
+            set_country_flag = ad_v09_support_pending
+            set_country_flag = ad_v09_support_spa_pending
+            SPA = { country_event = { id = ad_lab_v09.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_support_ned = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_g2_federal_act_done
+            NOT = { has_country_flag = ad_v09_support_done }
+            NOT = { has_country_flag = ad_v09_support_pending }
+            NOT = { has_country_flag = ad_v09_support_ned_asked }
+        }
+        allow = { exists = NED alliance_with = NED treasury = 500 }
+        effect = {
+            set_country_flag = ad_v09_support_ned_asked
+            set_country_flag = ad_v09_support_pending
+            set_country_flag = ad_v09_support_ned_pending
+            NED = { country_event = { id = ad_lab_v09.1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_frontier_investment = {
+        potential = {
+            tag = USA
+            has_country_flag = ad_northwest_ordinance_rewarded
+            NOT = { has_country_flag = ad_v09_frontier_invested }
+        }
+        provinces_to_highlight = { OR = { AND = { province_id = 948 NOT = { AND = { owned_by = ROOT is_core = ROOT is_city = yes OR = { has_building = courthouse has_building = town_hall } } } } } }
+        allow = {
+            is_at_war = no
+            treasury = 75
+            owns_core_province = 948
+            948 = { is_city = yes OR = { has_building = courthouse has_building = town_hall } }
+        }
+        effect = {
+            add_treasury = -50
+            set_country_flag = ad_v09_frontier_invested
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_support_clear_stale = {
+        potential = { tag = USA has_country_flag = ad_v09_support_pending NOT = { has_country_flag = ad_v09_support_done } }
+        allow = { had_country_flag = { flag = ad_v09_support_pending days = 365 } }
+        effect = {
+            clr_country_flag = ad_v09_support_pending
+            clr_country_flag = ad_v09_support_fra_pending
+            clr_country_flag = ad_v09_support_eng_pending
+            clr_country_flag = ad_v09_support_cas_pending
+            clr_country_flag = ad_v09_support_por_pending
+            clr_country_flag = ad_v09_support_swe_pending
+            clr_country_flag = ad_v09_support_dan_pending
+            clr_country_flag = ad_v09_support_gbr_pending
+            clr_country_flag = ad_v09_support_spa_pending
+            clr_country_flag = ad_v09_support_ned_pending
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
