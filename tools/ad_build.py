@@ -6,9 +6,10 @@ import argparse,subprocess,re,zipfile,io,hashlib
 from graphlib import TopologicalSorter
 
 BASE='fd6fab4b76aa53809835b4e21d2d16ef78ca7082'
-VERSION='1.4'
+VERSION='1.5'
 from ad_states import states
-MODULES={'states':states}
+from ad_programmes import programmes,institutions
+MODULES={'states':states,'programmes':programmes}
 def git(*args):
     return subprocess.check_output(['git',*args])
 
@@ -43,6 +44,7 @@ def assemble(lang,wide,skip):
                 if (lang=='RU')!=k.startswith('geks-source/'):continue
                 k='localisation/'+p.name
             files[k]=p.read_text(encoding='utf8')
+    if 'programmes' not in skip:institutions(files,lang)
     c=Content()
     finance(c)
     for name,fn in MODULES.items():
