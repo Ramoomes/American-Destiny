@@ -6,7 +6,7 @@ import argparse,subprocess,re,zipfile,io,hashlib
 from graphlib import TopologicalSorter
 
 BASE='fd6fab4b76aa53809835b4e21d2d16ef78ca7082'
-VERSION='1.6'
+VERSION='1.7'
 from ad_states import states
 from ad_programmes import programmes,institutions
 from ad_history import history
@@ -65,6 +65,10 @@ def assemble(lang,wide,skip):
     if c.decisions:files['decisions/ad_lab.txt']='country_decisions = {\n'+'\n'.join(c.decisions.values())+'\n}\n'
     if c.events:files['events/ad_lab.txt']='namespace = american_destiny\n'+'\n'.join(c.events.values())+'\n'
     files['descriptor.mod']=f'name="American Destiny {VERSION} LAB {lang} (UNTESTED)"\nversion="{VERSION}-lab"\nsupported_version="1.37.5"\n'
+    # Limit simultaneous relief to 2 points including reconstruction.
+    for k in files:
+        if k.startswith('common/event_modifiers/'):
+            files[k]=files[k].replace('global_unrest = -0.5 ', 'global_unrest = -0.25 ').replace('global_unrest = -1 ', 'global_unrest = -0.5 ')
     return files
 
 def unique(items):
@@ -106,6 +110,9 @@ def check(files):
     refs(r'add_(?:country|province)_modifier\s*=\s*\{\s*name\s*=\s*(\w+)',mods)
     refs(r'country_event\s*=\s*\{\s*id\s*=\s*([\w.]+)',events)
     refs(r'has_country_flag = (ad_\w+)',set(re.findall('set_country_flag = (ad_\\w+)',script)))
+    refs(r'has_country_modifier = (ad_\w+)',mods)
+    refs(r'(ad_\w+) = yes',unique(re.findall(r'^(ad_\w+) =',group('common/scripted_triggers'),re.M)))
+    unique(list(graph)+list(decisions))
     needed={k+s for k in set(graph)|decisions for s in ('_title','_desc')}|mods
     needed.update(re.findall(r'(?:title|desc|name) = (ad_\w+)',group('events')))
     assert not needed-loc,needed-loc

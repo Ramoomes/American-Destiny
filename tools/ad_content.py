@@ -25,12 +25,15 @@ class Content:
     def mission(self,key,parents,trigger,effect,cost,title,desc):
         self.label(key+'_title',*title)
         self.label(key+'_desc',*desc)
+        import re
+        minimum=max([cost]+[int(n) for n in re.findall('treasury = ([0-9]+)',trigger)])
+        trigger=re.sub('treasury = [0-9]+ ','',trigger)
         self.nodes[key]=f'''    {key} = {{
         icon = mission_assemble_an_army
         position = {54+len(self.nodes)}
         required_missions = {{ {' '.join(parents)} }}
         trigger = {{
-            tag = USA treasury = {cost}
+            tag = USA treasury = {minimum}
             {trigger}
         }}
         effect = {{

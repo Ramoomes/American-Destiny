@@ -1,0 +1,46 @@
+scope,key,unit,ideas_min,ideas_max,reform_min,reform_max,vanilla_min,vanilla_max,permanent_min,permanent_max,window_min,window_max,floor,ceiling
+country,Construction time,ratio,0,0,0,0,-0.25,0,0,0,0,0,-0.25,0
+country,Foreign spy detection,ratio,0,0,0,0.1,0,0,0,0,0,0,0,0.1
+country,Global settler increase,settlers/year,0,0,0,0,0,25,0,0,0,0,0,25
+country,Harsh treatment cost,ratio,0,0,0,0,-0.33,0,0,0,0,0,-0.33,0
+country,Idea cost,ratio,0,0,0,0,-0.2,0,0,0,0,0,-0.2,0
+country,Land maintenance,ratio,0,0,0,0,-0.05,0,0,0,0,0,-0.05,0
+country,Max absolutism,points,0,0,0,20,0,0,0,0,0,0,0,20
+country,Monthly war exhaustion,points/month,0,0,-0.04,0,0,0,0,0,0,0,-0.04,0
+country,Settler chance,percentage points,0,0,0,0,0,5,0,0,0,0,0,5
+country,Stability cost,ratio,0,0,-0.1,0,0,0,0,0,0,0,-0.1,0
+country,advisor_cost,ratio,0,0,0,0,0,0,0,0,-0.10,0,-0.10,0
+country,allowed_marine_fraction,ratio,0,0.5,0,0,0,0,0,0,0,0,0,0.5
+country,build_cost,ratio,0,0,0,0,-0.1,0,0,0,-0.075,0,-0.175,0
+country,colonists,count,0,1,0,0,0,0,0,0,0,0,0,1
+country,development_cost,ratio,0,0,0,0,0,0,0,0,-0.05,0,-0.05,0
+country,devotion,points/year,0,1,0,0,0,0,0,0,0,0,0,1
+country,diplomatic_reputation,points,0,0,0,1,0,0,0,0.5,0,0.5,0,2.0
+country,global_autonomy,points/month,-0.025,0,0,0,0,0,0,0,0,0,-0.025,0
+country,global_trade_goods_size_modifier,ratio,0,0.15,0,0,0,0,0,0.05,0,0,0,0.20
+country,global_trade_power,ratio,0,0,0,0,0,0,0,0.05,0,0.025,0,0.075
+country,global_unrest,points,-2,0,0,0,0,0,0,0,-2.00,3,-4.00,3
+country,horde_unity,points/year,0,1,0,0,0,0,0,0,0,0,0,1
+country,inflation_reduction,points/year,0,0,0,0,0,0.1,0,0,0,0.05,0,0.15
+country,land_morale,ratio,0,0.1,0,0,0,0.05,0,0,0,0,0,0.15
+country,legitimacy,points/year,0,1,0,0,0,0,0,0,0,0,0,1
+country,manpower_recovery_speed,ratio,0,0,0,0,0,0.1,0,0,0,0.15,0,0.25
+country,merchants,count,0,1,0,0,0,0,0,0,0,0,0,1
+country,meritocracy,points/year,0,1,0,0,0,0,0,0,0,0,0,1
+country,min_autonomy_in_territories,ratio,-0.1,0,0,0,0,0,0,0,0,0,-0.1,0
+country,naval_forcelimit_modifier,ratio,0,0,0,0,0,0,0,0.1,0,0,0,0.1
+country,naval_morale,ratio,0,0,0,0,0,0,0,0,0,0.05,0,0.05
+country,prestige,points/year,0,1,0,0,0,1,0,0,0,0,0,2
+country,production_efficiency,ratio,0,0,0,0,0,0,0,0,0,0.050,0,0.050
+country,republican_tradition,points/year,0,0.3,0,0,0,0,0,0,0,0,0,0.3
+country,state_maintenance_modifier,ratio,0,0,0,0,-0.25,0,0,0,-0.05,0,-0.30,0
+country,tolerance_heretic,points,0,5,0,0,0,0,0,0,0,0,0,5
+country,trade_efficiency,ratio,0,0,0,0,0,0,0,0.05,0,0.050,0,0.100
+province,local_build_cost,ratio,0,0,0,0,-0.1,0,0,0,0,0,-0.1,0
+province,local_defensiveness,ratio,0,0,0,0,0,0,0,0,0,0.10,0,0.10
+province,local_development_cost,ratio,0,0,0,0,-0.1,0,0,0,-0.05,0,-0.15,0
+province,local_manpower_modifier,ratio,0,0,0,0,0,0,0,0,0,0.15,0,0.15
+province,local_production_efficiency,ratio,0,0,0,0,0,0,0,0,0,0.30,0,0.30
+province,local_tax_modifier,ratio,0,0,0,0,0,0,0,0,0,0.30,0,0.30
+province,local_unrest,points,0,0,0,0,0,0,0,0,-5,0,-5,0
+province,province_trade_power_modifier,ratio,0,0,0,0,0,0,0,0,0,0.30,0,0.30
