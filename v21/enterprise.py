@@ -18,7 +18,7 @@ def apply(m):
         upgrade='21_scale_'+firm+'_done'
         service='if = { limit = { '+m.flag(upgrade)+' NOT = { num_of_loans = 3 } } '+effect+' }'
         mark='add_country_modifier = { name = '+k+' duration = 365 }'
-        audit='if = { limit = { '+m.notf('21_audit_'+firm)+' } '+m.setf('21_audit_'+firm)+' '+m.call(2400+i,270)+' }'
+        audit=m.call(2400+i,270)
         m.change(p,mark,mark+' '+audit+' '+service)
         cancel='remove_country_modifier = '+k+'\n'
         m.change(p,cancel,cancel+'            remove_country_modifier = ad_21_works_'+firm+'\n')
@@ -29,5 +29,4 @@ def apply(m):
           (('Restructure the liabilities','Пересмотреть обязательства'),'if = { limit = { treasury = 70 '+live+' } add_treasury = -70 '+delay+' remove_country_modifier = ad_21_works_'+firm+' }','treasury = 70 '+live+' '+supplier),
           (('Liquidate and suspend the charter','Ликвидировать и приостановить хартию'),'if = { limit = { '+live+' } '+close+' }','')],live+' '+crisis)
         # Audit each annual charter. Cancellation prevents re-entry for longer than the delay.
-        m.files[p]=m.files[p].replace(audit,m.call(2400+i,270))
         m.label(k+'_charter_desc',f'Annual prepaid dues: {rate}. On day 270, three loans or a lost supplier can force restructuring. No automatic renewal.',f'Годовая предоплата — {rate}. На 270-й день три займа или потеря поставщика грозят внешним управлением. Продление вручную.')

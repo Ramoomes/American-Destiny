@@ -27,8 +27,8 @@ def apply(m):
         place='set_province_flag = ad_21_hub_'+k+' '
         outcomes=[]
         for mode,caption,stat,step in [
-          ('trade',('Adopt common commercial standards','Установить общие правила торговли'),dict(port='province_trade_power_modifier = 0.05',river='local_tax_modifier = 0.05',mill='local_production_efficiency = 0.04',grain='local_production_efficiency = 0.04')[industry],1),
-          ('county',('Seat a joint county tribunal','Созвать межокружной суд'),'local_unrest = -1',-1)]:
+          ('trade',('Adopt common commercial standards','Установить общие правила торговли'),dict(port='local_defensiveness = 0.05',river='local_tax_modifier = 0.05',mill='local_production_efficiency = 0.04',grain='local_production_efficiency = 0.04')[industry],1),
+          ('county',('Seat a joint county tribunal','Созвать межокружной суд'),'local_unrest = -0.5',-1)]:
             effect='random_owned_province = { limit = { '+cond+' } '+place+m.mod(k+'_'+mode,title,stat,3650,True)+' } '+m.setf('21_signed_'+k)+' '+m.move('house',step)
             outcomes.append((caption,'if = { limit = { '+eligible+' } '+effect+' }',eligible))
         outcomes.append((('Dissolve the commission','Распустить комиссию'),'','NOT = { '+eligible+' }'))

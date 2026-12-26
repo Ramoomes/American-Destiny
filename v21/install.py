@@ -79,6 +79,7 @@ def adapt(stage,game):
 
 REFORM_STATS=[('treasury','federalist','global_tax_modifier = 0.05 stability_cost_modifier = 0.05'),('county','republican','global_tax_modifier = -0.03 improve_relation_modifier = 0.1')]
 
+REFORM_STATS.append(('joint','joint','improve_relation_modifier = 0.05 global_tax_modifier = -0.015'))
 def reforms(stage,game):
     """Opt-in. Add alternatives to the second existing republican tier only."""
     matches=[]
@@ -110,15 +111,21 @@ def reforms(stage,game):
     if not icon:raise ValueError('Cannot verify tier icon. Retry without --reforms.')
     target=stage/'common/governments'/src.name
     target.parent.mkdir(exist_ok=True)
-    target.write_bytes(raw[:end]+b' ad_v2_treasury_reform ad_v2_county_reform '+raw[end:])
+    target.write_bytes(raw[:end]+b' ad_v2_treasury_reform ad_v2_county_reform ad_v2_joint_reform '+raw[end:])
     location=stage/'common/government_reforms/ad_v2.txt'
     location.parent.mkdir(exist_ok=True)
     definitions=''
     for k,party,stats in REFORM_STATS:
+        threshold='check_variable = { which = ad_21_house value = 3 }'
+        if party=='joint':
+            requirement='has_country_flag = ad_federal_laws_rewarded check_variable = { which = ad_21_house value = 2 } NOT = { '+threshold+' }'
+        else:
+            side=threshold if party=='federalist' else 'NOT = { check_variable = { which = ad_21_house value = 2 } }'
+            requirement='has_country_flag = ad_ext_federalist_debate_rewarded '+side
         definitions+=f'''ad_v2_{k}_reform = {{
     icon = {icon}
     potential = {{ tag = USA }}
-    trigger = {{ has_country_flag = ad_v12_{party}_program }}
+    trigger = {{ {requirement} }}
     modifiers = {{ {stats} }}
 }}
 '''
@@ -167,6 +174,12 @@ def install(root,game,mods,overlay=False,with_reforms=False):
     mods=mods.resolve()
     if mods.is_relative_to(game.resolve()) or mods.name.lower()!='mod': raise ValueError('Select user mod folder outside game')
     src=root/'american_destiny_v21'
+    if (src/'common/country_tags/ad_21.txt').exists():
+        if any(re.search(rb'(?m)^\s*ADS\s*=',f.read_bytes()) for f in (game/'common/country_tags').glob('*.txt')):
+            raise ValueError('ADS already registered')
+        if not (src/'gfx/flags/ADS.tga').exists():raise ValueError('Lab only: add the approved ADS.tga before testing secession')
+    if with_reforms and 'american_destiny.2100' not in (src/'events/ad_21.txt').read_text():
+        raise ValueError('Reforms require Congress')
     out=mods/src.name
     descriptor=mods/(src.name+'.mod')
     if out.exists() or descriptor.exists(): raise FileExistsError('Move previous v2.1 out first')

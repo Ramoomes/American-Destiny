@@ -62,3 +62,25 @@ def apply(m):
       (('Register through schools','Провести регистрацию через школы'),setf('21_rolls')+' '+local+' '+mod('schools',('School registers','Школьные реестры'),'advisor_cost = 0.03',3650),flag('v2_community_schools'))],flag('v04_reconstruction_completed')+' '+notf('21_rolls'))
     m.change(p,'has_country_flag = ad_v04_reconstruction_completed\n        }','has_country_flag = ad_v04_reconstruction_completed\n            has_country_flag = ad_21_rolls\n        }')
     m.label('ad_v04_rights_desc','After three years of readmission hearings, protect equal rights for 75 ducats.','Спустя три года после выбора курса реконструкции закрепите равноправие за 75 дукатов.')
+
+def sessions(m):
+    if 'congress' in m.off:return
+    # Rotate business instead of awarding the same economic act every two years.
+    for i,s in enumerate(m.events21):
+        if '    id = american_destiny.2100\n' in s:
+            m.events21[i]=s.replace(m.call(2100,730),m.call(2101,730))
+    def step(n):return m.move('house',n)
+    def option(a,b,x,test=''):return ((a,b),x,test)
+    check=m.has
+    pressure='if = { limit = { OR = { '+check('house',4)+' NOT = { '+check('house',1)+' } } } add_country_modifier = { name = ad_21_impasse duration = 730 } if = { limit = { '+m.notf('v04_union_resolved')+' } '+m.move('rift',1)+' } }'
+    m.event(2101,('Who pays for the customs service?','Кто платит за таможню?'),('Importers want uniform tariffs. Inland districts threaten to withhold their share unless Congress audits the collectors.','Импортёры требуют единых пошлин. Внутренние округа грозят задержать платежи, пока Конгресс не проверит сборщиков.'),[
+      option('Appoint a federal inspector','Назначить федерального ревизора',step(1)+' '+m.mod('inspector',('Customs inspection','Таможенная ревизия'),'interest = -0.05 global_tax_modifier = -0.015')),
+      option('Leave collection to port councils','Передать сбор портовым советам',step(-1)+' '+m.mod('tolls',('Port councils','Портовые советы'),'trade_steering = 0.015 state_maintenance_modifier = 0.03')),
+      option('Publish a joint report','Опубликовать общий отчёт',m.put('house',2)+' '+m.move('rift',-1),m.flag('coordinate_done'))],m.flag('g2_federal_act_done'),pressure+' '+m.call(2102,730))
+    m.event(2102,('A petition from the counties','Петиция округов'),('The counties dispute recruitment quotas. Local command satisfies governors but makes a general muster harder.','Округа оспаривают нормы набора. Местное командование устроит губернаторов, но затруднит общий сбор.'),[
+      option('Maintain the national roll','Сохранить федеральный список',step(1)+' '+m.mod('roll',('Federal muster','Общий сбор'),'land_maintenance_modifier = 0.03 army_tradition = 0.15')),
+      option('Let governors set the quotas','Разрешить губернаторам назначать квоты',step(-1)+' '+m.mod('quota',('County quotas','Окружные квоты'),'manpower_recovery_speed = -0.03 improve_relation_modifier = 0.04')),
+      option('Hear appeals before a jury','Передать жалобы присяжным',m.put('house',2)+' '+m.move('rift',-1),m.flag('v2_appeals_done'))],m.flag('g2_federal_act_done'),pressure+' '+m.call(2100,730))
+    for n,(a,b) in enumerate([('County veto','Вето округов'),('Republican majority','Большинство республиканцев'),('Divided chambers','Равновесие палат'),('Federalist majority','Большинство федералистов'),('Executive overreach','Превышение полномочий')]):
+        cond=(check('house',n) if n else '')+' NOT = { '+check('house',n+1)+' }'
+        m.act('caucus_'+str(n),(f'Congress {n}/4 — '+a,f'Конгресс {n}/4 — '+b),('Call an early conference for 60 ducats. Influence returns to 2, tension falls by one. Available once every five years when divided or under strain.','За 60 дукатов созовите конференцию. Влияние вернётся к 2, напряжённость уменьшится на один пункт. Доступно раз в пять лет при перевесе или напряжённости.'),m.flag('g2_federal_act_done')+' '+cond,'treasury = 60 is_at_war = no NOT = { has_country_modifier = ad_21_conference } '+(check('rift',1) if n==2 else ''),'add_treasury = -60 '+m.put('house',2)+' '+m.move('rift',-1)+' '+m.mod('conference',('Joint conference','Совместная конференция'),'global_tax_modifier = -0.01',1825),repeat=True)

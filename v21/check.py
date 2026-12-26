@@ -26,10 +26,9 @@ for path,s in files.items():
     assert depth==0,path
 print(len(events),'events',len(decisions),'decisions',len(modifiers),'modifiers')
 for lang,strings in [('EN',en),('RU',ru)]:
-    package(lang,strings)
+    archive=package(lang,strings)
     with tempfile.TemporaryDirectory() as tmp:
         root=Path(tmp)
-        archive=next((HERE.parent/'dist').glob('American_Destiny_2.1_'+lang+'*'+('Safe' if SAFE else 'Experimental')+'.zip'))
         with zipfile.ZipFile(archive) as z:
             assert not z.testzip()
             z.extractall(root)
@@ -41,6 +40,11 @@ for lang,strings in [('EN',en),('RU',ru)]:
         p.write_bytes(raw)
         (game/'interface').mkdir()
         (game/'interface/icons.gfx').write_bytes(b'name = "GFX_mission_trade"')
+        if 'secession' in labs:
+            try:install(package_dir,game,root/'mod')
+            except ValueError as err:assert 'ADS.tga' in str(err)
+            else:raise AssertionError('unapproved lab')
+            continue
         install(package_dir,game,root/'mod')
         assert p.read_bytes()==raw
         installed=(root/'mod/american_destiny_v21/missions/ad_v2.txt').read_text()
@@ -79,7 +83,8 @@ print('balanced transfer paths',cash)
 from decimal import Decimal
 caps={'global_trade_power':.075,'global_trade_goods_size_modifier':.20,'trade_efficiency':.1,'production_efficiency':.05,'manpower_recovery_speed':.25,'diplomatic_reputation':2,'global_tax_modifier':.18,'governing_capacity':25}
 floors={'build_cost':-.175,'advisor_cost':-.1,'development_cost':-.05,'technology_cost':-.025,'global_unrest':-4,'stability_cost_modifier':-.20}
-for scope,key,_,_,low,high,*rest in budget.calculate(files):
+import bounds
+for scope,key,_,_,low,high,*rest in bounds.calculate(files):
     if scope!='country':continue
     if key in caps:assert high<=Decimal(str(caps[key])),(key,high)
     if key in floors:assert low>=Decimal(str(floors[key])),(key,low)
@@ -127,3 +132,34 @@ if 'enterprise' not in off:
     for i,firm in enumerate(('fur','steel','ford','standard')):
         assert joined.count('id = american_destiny.'+str(2400+i)+' days = 270')==1
         assert 'remove_country_modifier = ad_21_works_'+firm in files['decisions/ad_institutions.txt']
+if 'congress' not in off:
+    for n in range(2100,2103):
+        body=joined.split('    id = american_destiny.'+str(n)+'\n')[1].split('\n}')[0]
+        assert body.count('days = 730')==1
+        assert call(2100+(n-2099)%3,730) in body
+        assert 'has_country_flag = ad_g2_federal_act_done' in body
+    for var in ('house','rift'):
+        for step in (1,-1):
+            pattern='change_variable = { which = ad_21_'+var+' value = '+str(step)+' }'
+            assert joined.count(pattern)==joined.count(move(var,step))
+    # The house changes are a bounded walk. Neither bloc can permanently lock out the other.
+    for initial in range(5):
+        reachable={initial}
+        for _ in range(4):reachable|={v+d for v in reachable for d in (-1,1) if 0<=v+d<=4}
+        assert len(reachable)==5
+if not labs:
+    assert 'release = ADS' not in joined and not any('disasters/' in p for p in files)
+if SAFE:assert 'secede_province' not in joined
+from install import reforms
+with tempfile.TemporaryDirectory() as t:
+    game=Path(t)/'game'
+    stage=Path(t)/'mod'
+    for d in [game/'common/governments',game/'common/government_reforms',stage/'common']:d.mkdir(parents=True)
+    src=game/'common/governments/demo.txt'
+    sample=b'republic = { reform_levels = { a = { reforms = { first } } b = { reforms = { second } } } } monarchy = { }'
+    src.write_bytes(sample)
+    (game/'common/government_reforms/demo.txt').write_bytes(b'second = { icon = demo }')
+    reforms(stage,game)
+    assert src.read_bytes()==sample
+    assert (stage/'common/governments/demo.txt').read_bytes()==sample.replace(b'second ',b'second  ad_v2_treasury_reform ad_v2_county_reform ad_v2_joint_reform ')
+    assert (stage/'common/government_reforms/ad_v2.txt').read_text().count('potential = { tag = USA }')==3

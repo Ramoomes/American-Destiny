@@ -3,8 +3,12 @@ import sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 sys.path.append(str(ROOT.parent/'v2'))
+saved_args=sys.argv[:]
+if "--art" in sys.argv:sys.argv=sys.argv[:sys.argv.index("--art")]+sys.argv[sys.argv.index("--art")+2:]
 from build import *
+sys.argv=saved_args
 HERE=ROOT
+labs={a[6:] for a in sys.argv if a.startswith("--lab-")}
 off=set(a[5:] for a in sys.argv if a.startswith('--no-'))
 events21=[]
 acts=[]
@@ -71,6 +75,7 @@ def mission(key,effect):after('missions/ad_v2.txt',key+'_rewarded',effect)
 def init():
     import congress
     congress.apply(sys.modules[__name__])
+    congress.sessions(sys.modules[__name__])
     import communities
     communities.apply(sys.modules[__name__])
     import states
@@ -78,12 +83,20 @@ def init():
     import enterprise,west
     enterprise.apply(sys.modules[__name__])
     west.apply(sys.modules[__name__])
-    # EXTENSIONS
+    import lab
+    lab.apply(sys.modules[__name__])
     files['events/ad_21.txt']='namespace = american_destiny\n'+''.join(events21)
     files['decisions/ad_21.txt']='country_decisions = {\n'+''.join(acts)+'}\n'
     files['common/event_modifiers/ad_21.txt']=''.join(f'{k} = {{ {v} }}\n' for k,v in stats.items())
     if procedures:files['common/scripted_effects/ad_21.txt']='\n'.join(procedures)
 init()
+label('ad_v2_joint_reform','Joint appropriations committee','Согласительная бюджетная комиссия')
+label('ad_v2_joint_reform_desc','At equal strength the chambers can share oversight of federal receipts.','При равновесии сил палаты могут совместно контролировать федеральные сборы.')
+label('ad_v2_county_reform_desc','A local majority after the party debate may delegate revenue to county conventions.','После партийных дебатов местное большинство может передать часть сборов округам.')
+label('ad_v2_treasury_reform_desc','A central majority after the party debate may place collectors under the Treasury.','После партийных дебатов сторонники центра могут подчинить сборщиков казначейству.')
+if "--art" in sys.argv:
+    art.root=ROOT
+    assets=art.bind(files,sys.argv[sys.argv.index("--art")+1])
 def package(lang,strings):
     assert en.keys()==ru.keys()
     for path,s in files.items():
@@ -94,6 +107,7 @@ def package(lang,strings):
         assert convert(encoded,mapping(),'decode')==text
         text=encoded
     name='American_Destiny_2.1_'+lang+('_GEKS' if lang=='RU' else '')+('_Safe' if SAFE else '_Experimental')
+    if labs or off:name+='_'+'_'.join(sorted(labs)+['no-'+k for k in sorted(off)])
     mod='american_destiny_v21'
     descriptor=f'name="American Destiny 2.1 EXP {lang}"\nversion="2.1-exp"\nsupported_version="1.37.5"\n'
     payload={mod+'/'+p:s.encode() for p,s in files.items()}
@@ -103,12 +117,13 @@ def package(lang,strings):
     payload[mod+'/localisation/ad_v2_l_english.yml']=text.encode('utf-8-sig')
     payload['install.py']=(HERE/'install.py').read_bytes()
     if (HERE/'README.md').exists():payload['README.md']=(HERE/'README.md').read_bytes()
-    target=HERE.parent/'dist'
+    target=HERE.parent/('isolated' if labs or off else 'dist')
     target.mkdir(exist_ok=True)
     with zipfile.ZipFile(target/(name+'.zip'),'w') as z:
         for p,data in sorted(payload.items()):
             z.writestr(zipfile.ZipInfo(name+'/'+p),data,compress_type=zipfile.ZIP_DEFLATED)
     print(name,len(strings),len(payload))
+    return target/(name+".zip")
 if __name__=='__main__':
     package('EN',en)
     package('RU',ru)
