@@ -124,6 +124,45 @@ def reforms(stage,game):
 '''
     location.write_text(definitions,encoding='ascii')
 
+def stock_icons(stage,game):
+    """Bind only symbols declared in the installed interface. Never bundle stock art."""
+    available=set()
+    for p in (game/'interface').glob('*.gfx'):
+        raw=p.read_bytes()
+        if b'GFX_mission_' not in raw:continue
+        available.update(x.decode('ascii') for x in re.findall(rb'\bname\s*=\s*"?GFX_(mission_\w+)',re.sub(rb'#[^\r\n]*',b'',raw)))
+    candidates={
+        0:'colon build develop discover explor',
+        1:'explor colon frontier conquistador discover',
+        2:'trade manufactor build wealth econom',
+        3:'reform govern parliament stability administr',
+        4:'universit develop innovat cultur humanist',
+        5:'navy fleet diplomat alliance trade'}
+    path=stage/'missions/ad_v2.txt'
+    text=path.read_text(encoding='utf-8')
+    total=0
+    for i,terms in candidates.items():
+        marker='ad_v2_series_'+str(i)+' = {'
+        before,sep,after=text.partition(marker)
+        if not sep:continue
+        section,nextmarker,tail=after.partition('\nad_v2_series_')
+        def select(match):
+            nonlocal total
+            name=match[1]
+            custom=''
+            for tokens,words in [('military|defence|guard|mobilization|valley','army regiment'),('naval|fleet|convoy|cruise|harbour','navy fleet ship'),('trade|markets|exchange|commerce','trade merchant'),('college|education|research|smithsonian','universit innovat develop'),('allied|partnership|recognition','alliance diplomat')]:
+                if re.search(tokens,name):custom=words+' '
+            for term in (custom+terms).split():
+                matches=sorted((s for s in available if term in s),key=lambda s:(len(s),s))
+                if matches:
+                    total+=1
+                    return match[0].replace('mission_assemble_an_army',matches[0])
+            return match[0]
+        section=re.sub(r'^    (ad_\w+) = \{\s*position = \d+\s*required_missions = \{[^}]*\}\s*icon = mission_assemble_an_army\b',select,section,flags=re.M)
+        text=before+sep+section+nextmarker+tail
+    if total:path.write_bytes(text.encode('utf-8'))
+    print('Theme-based local mission icon references:',total)
+
 def install(root,game,mods,overlay=False,with_reforms=False):
     mods=mods.resolve()
     if mods.is_relative_to(game.resolve()) or mods.name.lower()!='mod': raise ValueError('Select user mod folder outside game')
@@ -136,6 +175,7 @@ def install(root,game,mods,overlay=False,with_reforms=False):
         stage=Path(tmp)/src.name
         shutil.copytree(src,stage)
         if not overlay: adapt(stage,game)
+        stock_icons(stage,game)
         if with_reforms: reforms(stage,game)
         launcher=Path(tmp)/descriptor.name
         shutil.copyfile(root/descriptor.name,launcher)

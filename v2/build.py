@@ -79,6 +79,10 @@ import domestic
 domestic.apply(files,label,en,ru,bonus,count,market,work,diverse)
 import foreign
 foreign.apply(files,label,SAFE)
+import guidance
+guidance.apply(files,label,names,SAFE)
+import continuity
+continuity.apply(files,label,names,bonus,count)
 files['common/event_modifiers/ad_v2.txt']=''.join(f'{k} = {{ {v} }}\n' for k,v in mods.items())
 import budget
 budget.tune(files)

@@ -12,7 +12,7 @@ events=unique(scan(r'^    id = ([\w.]+)'))
 decisions=unique([k for p,s in files.items() if p.startswith('decisions/') for k in scan(r'^    (ad_\w+) = \{',s)])
 modifiers=unique([k for p,s in files.items() if 'event_modifiers' in p for k in scan(r'^(ad_\w+) = \{',s)])
 assert not set(scan(r'country_event = \{\s*id = ([\w.]+)'))-events
-refs=set(scan(r'\b(?:name|title|desc|custom_tooltip) = (ad_[\w.]+)'))
+refs=set(scan(r'\b(?:name|title|desc|custom_tooltip|tooltip) = (ad_[\w.]+)'))
 for k in decisions|set(names[1:]):refs.update([k+'_title',k+'_desc'])
 assert not refs-en.keys(),refs-en.keys()
 assert not set(scan(r'add_(?:country|province)_modifier = \{\s*name = (ad_\w+)'))-modifiers
@@ -39,8 +39,13 @@ for lang,strings in [('EN',en),('RU',ru)]:
         p.parent.mkdir(parents=True)
         raw=b'usa_missions_main = { potential = { tag = USA } }'
         p.write_bytes(raw)
+        (game/'interface').mkdir()
+        (game/'interface/icons.gfx').write_bytes(b'name = "GFX_mission_trade"')
         install(package_dir,game,root/'mod')
         assert p.read_bytes()==raw
+        installed=(root/'mod/american_destiny_v2/missions/ad_v2.txt').read_text()
+        if not assets:assert 'icon = mission_trade' in installed
+        assert installed.count('required_missions')==78
         assert (root/'mod/american_destiny_v2/missions/USA_Missions.txt').read_bytes()==b'# American Destiny v2'
         try:install(package_dir,game,root/'mod')
         except FileExistsError:pass
@@ -79,3 +84,5 @@ for scope,key,_,_,low,high,*rest in budget.calculate(files):
     if key in caps:assert high<=Decimal(str(caps[key])),(key,high)
     if key in floors:assert low>=Decimal(str(floors[key])),(key,low)
     assert key not in ('administrative_efficiency','core_creation')
+import routes
+routes.proof(files,names)
