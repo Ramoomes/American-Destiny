@@ -74,7 +74,7 @@ for i,(region,p,price,*_) in enumerate(DEALS,2010):
             assert block.split('add_treasury')[0].count(guard)==2,(k,guard)
         assert block.count('secede_province = USA')==1
 assert len(set(scan(r'set_country_flag = ad_v2_integrated_(\w+)')))==50
-assert len(scan(r'has_country_flag = ad_v2_integrated_\w+'))==50
+assert len(scan(r'has_country_flag = ad_v2_integrated_\w+',files['decisions/ad_v2_domestic.txt']))==50
 print('balanced transfer paths',cash)
 from decimal import Decimal
 caps={'global_trade_power':.075,'global_trade_goods_size_modifier':.20,'trade_efficiency':.1,'production_efficiency':.05,'manpower_recovery_speed':.25,'diplomatic_reputation':2,'global_tax_modifier':.18,'governing_capacity':25}
@@ -98,3 +98,15 @@ else:
     assert contract.count('treasury = 210 has_country_flag = ad_v2_import_due USA = { has_country_flag = ad_v2_export_due }')==2
     assert 'days = 1185' in contract and 'days = 1095' in contract
     assert 'add_treasury' not in contract.split('    id = american_destiny.2032\n')[1]
+if 'states' not in off:
+    regional=files['common/scripted_triggers/ad_21_states.txt']
+    assert len(set(scan(r'has_country_flag = ad_v2_integrated_(\w+)',regional)))==50
+    for state,cores in scan(r'AND = \{ has_country_flag = ad_v09_anchor_(\w+) (owns_core_province = [^}]+)\}',files['common/scripted_triggers/ad_v09_state_triggers.txt']):
+        assert 'ad_21_member_'+state+' = { has_country_flag = ad_v2_integrated_'+state+' '+cores in regional
+    assert regional.count('any_owned_province = { is_core = ROOT has_province_flag = ad_21_hub_')==12
+if 'communities' not in off:
+    assert len([x for x in decisions if 'ad_21_petition_' in x])==16
+    for k in [x for x in decisions if 'ad_21_petition_' in x]:
+        assert joined.count('set_country_flag = '+k+'_done ')==1
+        assert 'NOT = { has_country_flag = '+k+'_done }' in joined
+    assert 'clr_province_flag = ad_21_centre' not in joined

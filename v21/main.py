@@ -71,6 +71,10 @@ def mission(key,effect):after('missions/ad_v2.txt',key+'_rewarded',effect)
 def init():
     import congress
     congress.apply(sys.modules[__name__])
+    import communities
+    communities.apply(sys.modules[__name__])
+    import states
+    states.apply(sys.modules[__name__])
     # EXTENSIONS
     files['events/ad_21.txt']='namespace = american_destiny\n'+''.join(events21)
     files['decisions/ad_21.txt']='country_decisions = {\n'+''.join(acts)+'}\n'
