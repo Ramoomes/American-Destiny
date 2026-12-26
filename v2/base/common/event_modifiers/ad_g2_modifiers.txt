@@ -1,0 +1,4 @@
+# Test-only temporary local modifier.
+ad_g2_chesapeake_integration = {
+    local_unrest = -1
+}

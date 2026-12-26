@@ -1,0 +1,353 @@
+# Lab only: registrations of incomplete anchor groups, not historical state admission.
+country_decisions = {
+    ad_v09_anchor_de_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_de } }
+        provinces_to_highlight = { OR = { AND = { province_id = 957 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 957 }
+        effect = { set_country_flag = ad_v09_anchor_de }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_pa_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_pa } }
+        provinces_to_highlight = { OR = { AND = { province_id = 955 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2556 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 954 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 955 owns_core_province = 2556 owns_core_province = 954 }
+        effect = { set_country_flag = ad_v09_anchor_pa }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_nj_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_nj } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2639 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2639 }
+        effect = { set_country_flag = ad_v09_anchor_nj }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ga_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_ga } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2537 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2538 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2540 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2537 owns_core_province = 2538 owns_core_province = 2540 }
+        effect = { set_country_flag = ad_v09_anchor_ga }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ct_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_ct } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2010 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2560 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2010 owns_core_province = 2560 }
+        effect = { set_country_flag = ad_v09_anchor_ct }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ma_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_ma } }
+        provinces_to_highlight = { OR = { AND = { province_id = 968 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2561 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 968 owns_core_province = 2561 }
+        effect = { set_country_flag = ad_v09_anchor_ma }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_md_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_md } }
+        provinces_to_highlight = { OR = { AND = { province_id = 953 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2554 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 953 owns_core_province = 2554 }
+        effect = { set_country_flag = ad_v09_anchor_md }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_sc_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_sc } }
+        provinces_to_highlight = { OR = { AND = { province_id = 932 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2542 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 932 owns_core_province = 2542 }
+        effect = { set_country_flag = ad_v09_anchor_sc }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_nh_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_nh } }
+        provinces_to_highlight = { OR = { AND = { province_id = 970 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 970 }
+        effect = { set_country_flag = ad_v09_anchor_nh }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_va_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_va } }
+        provinces_to_highlight = { OR = { AND = { province_id = 950 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 952 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 949 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2011 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4877 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 950 owns_core_province = 952 owns_core_province = 949 owns_core_province = 2011 owns_core_province = 4877 }
+        effect = { set_country_flag = ad_v09_anchor_va }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ny_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_ny } }
+        provinces_to_highlight = { OR = { AND = { province_id = 965 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 964 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 959 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 960 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 965 owns_core_province = 964 owns_core_province = 959 owns_core_province = 960 }
+        effect = { set_country_flag = ad_v09_anchor_ny }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_nc_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_nc } }
+        provinces_to_highlight = { OR = { AND = { province_id = 937 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 938 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2547 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 937 owns_core_province = 938 owns_core_province = 2547 }
+        effect = { set_country_flag = ad_v09_anchor_nc }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ri_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_v09_anchor_ri } }
+        provinces_to_highlight = { OR = { AND = { province_id = 967 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 967 }
+        effect = { set_country_flag = ad_v09_anchor_ri }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_vt_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_vt } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2563 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2563 }
+        effect = { set_country_flag = ad_v09_anchor_vt }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ky_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ky } }
+        provinces_to_highlight = { OR = { AND = { province_id = 940 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 941 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 940 owns_core_province = 941 }
+        effect = { set_country_flag = ad_v09_anchor_ky }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_tn_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_tn } }
+        provinces_to_highlight = { OR = { AND = { province_id = 918 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2527 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 918 owns_core_province = 2527 }
+        effect = { set_country_flag = ad_v09_anchor_tn }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_oh_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_oh } }
+        provinces_to_highlight = { OR = { AND = { province_id = 948 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2525 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 948 owns_core_province = 2525 }
+        effect = { set_country_flag = ad_v09_anchor_oh }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_la_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_la } }
+        provinces_to_highlight = { OR = { AND = { province_id = 893 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2014 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 893 owns_core_province = 2014 }
+        effect = { set_country_flag = ad_v09_anchor_la }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_in_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_in } }
+        provinces_to_highlight = { OR = { AND = { province_id = 943 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2524 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 943 owns_core_province = 2524 }
+        effect = { set_country_flag = ad_v09_anchor_in }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ms_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ms } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2528 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2529 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2528 owns_core_province = 2529 }
+        effect = { set_country_flag = ad_v09_anchor_ms }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_il_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_il } }
+        provinces_to_highlight = { OR = { AND = { province_id = 915 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 916 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 917 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 915 owns_core_province = 916 owns_core_province = 917 }
+        effect = { set_country_flag = ad_v09_anchor_il }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_al_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_al } }
+        provinces_to_highlight = { OR = { AND = { province_id = 924 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 925 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 922 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 924 owns_core_province = 925 owns_core_province = 922 }
+        effect = { set_country_flag = ad_v09_anchor_al }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_me_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_me } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2013 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2565 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2567 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2013 owns_core_province = 2565 owns_core_province = 2567 }
+        effect = { set_country_flag = ad_v09_anchor_me }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_mo_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_mo } }
+        provinces_to_highlight = { OR = { AND = { province_id = 902 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 899 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 902 owns_core_province = 899 }
+        effect = { set_country_flag = ad_v09_anchor_mo }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ar_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ar } }
+        provinces_to_highlight = { OR = { AND = { province_id = 895 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 897 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 895 owns_core_province = 897 }
+        effect = { set_country_flag = ad_v09_anchor_ar }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_mi_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_mi } }
+        provinces_to_highlight = { OR = { AND = { province_id = 945 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2521 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 945 owns_core_province = 2521 }
+        effect = { set_country_flag = ad_v09_anchor_mi }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_fl_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_fl } }
+        provinces_to_highlight = { OR = { AND = { province_id = 926 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2535 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2536 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 927 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 923 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 926 owns_core_province = 2535 owns_core_province = 2536 owns_core_province = 927 owns_core_province = 923 }
+        effect = { set_country_flag = ad_v09_anchor_fl }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_tx_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_tx } }
+        provinces_to_highlight = { OR = { AND = { province_id = 884 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 887 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 886 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2669 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 884 owns_core_province = 887 owns_core_province = 886 owns_core_province = 2669 }
+        effect = { set_country_flag = ad_v09_anchor_tx }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ia_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ia } }
+        provinces_to_highlight = { OR = { AND = { province_id = 905 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4900 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 905 owns_core_province = 4900 }
+        effect = { set_country_flag = ad_v09_anchor_ia }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_wi_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_wi } }
+        provinces_to_highlight = { OR = { AND = { province_id = 912 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 913 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 914 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 912 owns_core_province = 913 owns_core_province = 914 }
+        effect = { set_country_flag = ad_v09_anchor_wi }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ca_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ca } }
+        provinces_to_highlight = { OR = { AND = { province_id = 868 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 869 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 870 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 871 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4637 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 868 owns_core_province = 869 owns_core_province = 870 owns_core_province = 871 owns_core_province = 4637 }
+        effect = { set_country_flag = ad_v09_anchor_ca }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_mn_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_mn } }
+        provinces_to_highlight = { OR = { AND = { province_id = 908 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2512 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 908 owns_core_province = 2512 }
+        effect = { set_country_flag = ad_v09_anchor_mn }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_or_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_or } }
+        provinces_to_highlight = { OR = { AND = { province_id = 872 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2481 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 872 owns_core_province = 2481 }
+        effect = { set_country_flag = ad_v09_anchor_or }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ks_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ks } }
+        provinces_to_highlight = { OR = { AND = { province_id = 898 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2672 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 898 owns_core_province = 2672 }
+        effect = { set_country_flag = ad_v09_anchor_ks }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_wv_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_wv } }
+        provinces_to_highlight = { OR = { AND = { province_id = 951 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2551 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 951 owns_core_province = 2551 }
+        effect = { set_country_flag = ad_v09_anchor_wv }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_nv_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_nv } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2489 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2489 }
+        effect = { set_country_flag = ad_v09_anchor_nv }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ne_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ne } }
+        provinces_to_highlight = { OR = { AND = { province_id = 901 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 903 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 901 owns_core_province = 903 }
+        effect = { set_country_flag = ad_v09_anchor_ne }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_co_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_co } }
+        provinces_to_highlight = { OR = { AND = { province_id = 889 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 889 }
+        effect = { set_country_flag = ad_v09_anchor_co }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_nd_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_nd } }
+        provinces_to_highlight = { OR = { AND = { province_id = 909 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2510 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 909 owns_core_province = 2510 }
+        effect = { set_country_flag = ad_v09_anchor_nd }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_sd_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_sd } }
+        provinces_to_highlight = { OR = { AND = { province_id = 907 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2008 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 907 owns_core_province = 2008 }
+        effect = { set_country_flag = ad_v09_anchor_sd }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_mt_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_mt } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2501 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2006 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2501 owns_core_province = 2006 }
+        effect = { set_country_flag = ad_v09_anchor_mt }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_wa_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_wa } }
+        provinces_to_highlight = { OR = { AND = { province_id = 874 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2484 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2486 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 874 owns_core_province = 2484 owns_core_province = 2486 }
+        effect = { set_country_flag = ad_v09_anchor_wa }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_id_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_id } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2019 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2020 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2019 owns_core_province = 2020 }
+        effect = { set_country_flag = ad_v09_anchor_id }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_wy_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_wy } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2504 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2504 }
+        effect = { set_country_flag = ad_v09_anchor_wy }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ut_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ut } }
+        provinces_to_highlight = { OR = { AND = { province_id = 2490 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 2490 }
+        effect = { set_country_flag = ad_v09_anchor_ut }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ok_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ok } }
+        provinces_to_highlight = { OR = { AND = { province_id = 892 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4908 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 892 owns_core_province = 4908 }
+        effect = { set_country_flag = ad_v09_anchor_ok }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_nm_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_nm } }
+        provinces_to_highlight = { OR = { AND = { province_id = 880 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 881 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2495 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 880 owns_core_province = 881 owns_core_province = 2495 }
+        effect = { set_country_flag = ad_v09_anchor_nm }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_az_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_az } }
+        provinces_to_highlight = { OR = { AND = { province_id = 877 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 867 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 876 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 877 owns_core_province = 867 owns_core_province = 876 }
+        effect = { set_country_flag = ad_v09_anchor_az }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_ak_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_ak } }
+        provinces_to_highlight = { OR = { AND = { province_id = 978 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 979 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 2611 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 977 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 978 owns_core_province = 979 owns_core_province = 2611 owns_core_province = 977 }
+        effect = { set_country_flag = ad_v09_anchor_ak }
+        ai_will_do = { factor = 0 }
+    }
+    ad_v09_anchor_hi_register = {
+        potential = { tag = USA has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_northwest_ordinance_rewarded NOT = { has_country_flag = ad_v09_anchor_hi } }
+        provinces_to_highlight = { OR = { AND = { province_id = 1240 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4934 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4935 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } AND = { province_id = 4936 NOT = { AND = { owned_by = ROOT is_core = ROOT } } } } }
+        allow = { is_at_war = no owns_core_province = 1240 owns_core_province = 4934 owns_core_province = 4935 owns_core_province = 4936 }
+        effect = { set_country_flag = ad_v09_anchor_hi }
+        ai_will_do = { factor = 0 }
+    }
+}

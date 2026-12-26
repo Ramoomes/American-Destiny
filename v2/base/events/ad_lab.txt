@@ -1,0 +1,517 @@
+namespace = american_destiny
+country_event = {
+    id = american_destiny.182
+    title = ad_lab_182_title
+    desc = ad_lab_182_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_182_opt0 trigger = { tag = USA owns_core_province = 957 957 = { is_city = yes base_production = 3 } } 957 = { add_province_modifier = { name = ad_project_de_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_182_opt1 trigger = { tag = USA owns_core_province = 957 957 = { is_city = yes base_production = 3 } } 957 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_182_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 957 957 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.490
+    title = ad_lab_490_title
+    desc = ad_lab_490_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_490_opt0 trigger = { tag = USA owns_core_province = 955 owns_core_province = 2556 owns_core_province = 954 955 = { is_city = yes base_production = 4 } } 955 = { add_province_modifier = { name = ad_project_pa_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_490_opt1 trigger = { tag = USA owns_core_province = 955 owns_core_province = 2556 owns_core_province = 954 955 = { is_city = yes base_production = 4 } } 955 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_490_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 955 owns_core_province = 2556 owns_core_province = 954 955 = { is_city = yes base_production = 4 } } } } }
+}
+country_event = {
+    id = american_destiny.447
+    title = ad_lab_447_title
+    desc = ad_lab_447_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_447_opt0 trigger = { tag = USA owns_core_province = 2639 2639 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 2639 = { add_province_modifier = { name = ad_project_nj_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_447_opt1 trigger = { tag = USA owns_core_province = 2639 2639 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 2639 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_447_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2639 2639 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.256
+    title = ad_lab_256_title
+    desc = ad_lab_256_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_256_opt0 trigger = { tag = USA owns_core_province = 2537 owns_core_province = 2538 owns_core_province = 2540 2537 = { is_city = yes base_production = 2 } } 2537 = { add_province_modifier = { name = ad_project_ga_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_256_opt1 trigger = { tag = USA owns_core_province = 2537 owns_core_province = 2538 owns_core_province = 2540 2537 = { is_city = yes base_production = 2 } } 2537 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_256_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2537 owns_core_province = 2538 owns_core_province = 2540 2537 = { is_city = yes base_production = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.171
+    title = ad_lab_171_title
+    desc = ad_lab_171_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_171_opt0 trigger = { tag = USA owns_core_province = 2010 owns_core_province = 2560 2010 = { is_city = yes base_production = 4 } } 2010 = { add_province_modifier = { name = ad_project_ct_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_171_opt1 trigger = { tag = USA owns_core_province = 2010 owns_core_province = 2560 2010 = { is_city = yes base_production = 4 } } 2010 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_171_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2010 owns_core_province = 2560 2010 = { is_city = yes base_production = 4 } } } } }
+}
+country_event = {
+    id = american_destiny.412
+    title = ad_lab_412_title
+    desc = ad_lab_412_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_412_opt0 trigger = { tag = USA owns_core_province = 968 owns_core_province = 2561 968 = { is_city = yes base_production = 3 } } 968 = { add_province_modifier = { name = ad_project_ma_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_412_opt1 trigger = { tag = USA owns_core_province = 968 owns_core_province = 2561 968 = { is_city = yes base_production = 3 } } 968 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_412_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 968 owns_core_province = 2561 968 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.415
+    title = ad_lab_415_title
+    desc = ad_lab_415_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_415_opt0 trigger = { tag = USA owns_core_province = 953 owns_core_province = 2554 953 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 953 = { add_province_modifier = { name = ad_project_md_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_415_opt1 trigger = { tag = USA owns_core_province = 953 owns_core_province = 2554 953 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 953 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_415_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 953 owns_core_province = 2554 953 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.570
+    title = ad_lab_570_title
+    desc = ad_lab_570_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_570_opt0 trigger = { tag = USA owns_core_province = 932 owns_core_province = 2542 932 = { is_city = yes base_production = 3 } } 932 = { add_province_modifier = { name = ad_project_sc_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_570_opt1 trigger = { tag = USA owns_core_province = 932 owns_core_province = 2542 932 = { is_city = yes base_production = 3 } } 932 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_570_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 932 owns_core_province = 2542 932 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.445
+    title = ad_lab_445_title
+    desc = ad_lab_445_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_445_opt0 trigger = { tag = USA owns_core_province = 970 970 = { is_city = yes base_production = 3 } } 970 = { add_province_modifier = { name = ad_project_nh_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_445_opt1 trigger = { tag = USA owns_core_province = 970 970 = { is_city = yes base_production = 3 } } 970 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_445_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 970 970 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.646
+    title = ad_lab_646_title
+    desc = ad_lab_646_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_646_opt0 trigger = { tag = USA owns_core_province = 950 owns_core_province = 952 owns_core_province = 949 owns_core_province = 2011 owns_core_province = 4877 950 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 950 = { add_province_modifier = { name = ad_project_va_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_646_opt1 trigger = { tag = USA owns_core_province = 950 owns_core_province = 952 owns_core_province = 949 owns_core_province = 2011 owns_core_province = 4877 950 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 950 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_646_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 950 owns_core_province = 952 owns_core_province = 949 owns_core_province = 2011 owns_core_province = 4877 950 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.462
+    title = ad_lab_462_title
+    desc = ad_lab_462_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_462_opt0 trigger = { tag = USA owns_core_province = 965 owns_core_province = 964 owns_core_province = 959 owns_core_province = 960 965 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 965 = { add_province_modifier = { name = ad_project_ny_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_462_opt1 trigger = { tag = USA owns_core_province = 965 owns_core_province = 964 owns_core_province = 959 owns_core_province = 960 965 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 965 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_462_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 965 owns_core_province = 964 owns_core_province = 959 owns_core_province = 960 965 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.440
+    title = ad_lab_440_title
+    desc = ad_lab_440_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_440_opt0 trigger = { tag = USA owns_core_province = 937 owns_core_province = 938 owns_core_province = 2547 937 = { is_city = yes base_production = 3 } } 937 = { add_province_modifier = { name = ad_project_nc_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_440_opt1 trigger = { tag = USA owns_core_province = 937 owns_core_province = 938 owns_core_province = 2547 937 = { is_city = yes base_production = 3 } } 937 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_440_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 937 owns_core_province = 938 owns_core_province = 2547 937 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.550
+    title = ad_lab_550_title
+    desc = ad_lab_550_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_550_opt0 trigger = { tag = USA owns_core_province = 967 967 = { is_city = yes base_production = 3 } } 967 = { add_province_modifier = { name = ad_project_ri_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_550_opt1 trigger = { tag = USA owns_core_province = 967 967 = { is_city = yes base_production = 3 } } 967 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_550_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 967 967 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.665
+    title = ad_lab_665_title
+    desc = ad_lab_665_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_665_opt0 trigger = { tag = USA owns_core_province = 2563 2563 = { is_city = yes base_production = 2 } } 2563 = { add_province_modifier = { name = ad_project_vt_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_665_opt1 trigger = { tag = USA owns_core_province = 2563 2563 = { is_city = yes base_production = 2 } } 2563 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_665_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2563 2563 = { is_city = yes base_production = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.384
+    title = ad_lab_384_title
+    desc = ad_lab_384_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_384_opt0 trigger = { tag = USA owns_core_province = 940 owns_core_province = 941 940 = { is_city = yes base_manpower = 2 } } 940 = { add_province_modifier = { name = ad_project_ky_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_384_opt1 trigger = { tag = USA owns_core_province = 940 owns_core_province = 941 940 = { is_city = yes base_manpower = 2 } } 940 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_384_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 940 owns_core_province = 941 940 = { is_city = yes base_manpower = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.607
+    title = ad_lab_607_title
+    desc = ad_lab_607_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_607_opt0 trigger = { tag = USA owns_core_province = 918 owns_core_province = 2527 918 = { is_city = yes base_manpower = 2 } } 918 = { add_province_modifier = { name = ad_project_tn_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_607_opt1 trigger = { tag = USA owns_core_province = 918 owns_core_province = 2527 918 = { is_city = yes base_manpower = 2 } } 918 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_607_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 918 owns_core_province = 2527 918 = { is_city = yes base_manpower = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.471
+    title = ad_lab_471_title
+    desc = ad_lab_471_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_471_opt0 trigger = { tag = USA owns_core_province = 948 owns_core_province = 2525 948 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 948 = { add_province_modifier = { name = ad_project_oh_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_471_opt1 trigger = { tag = USA owns_core_province = 948 owns_core_province = 2525 948 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 948 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_471_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 948 owns_core_province = 2525 948 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.386
+    title = ad_lab_386_title
+    desc = ad_lab_386_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_386_opt0 trigger = { tag = USA owns_core_province = 893 owns_core_province = 2014 893 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 893 = { add_province_modifier = { name = ad_project_la_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_386_opt1 trigger = { tag = USA owns_core_province = 893 owns_core_province = 2014 893 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 893 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_386_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 893 owns_core_province = 2014 893 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.321
+    title = ad_lab_321_title
+    desc = ad_lab_321_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_321_opt0 trigger = { tag = USA owns_core_province = 943 owns_core_province = 2524 943 = { is_city = yes base_production = 3 } } 943 = { add_province_modifier = { name = ad_project_in_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_321_opt1 trigger = { tag = USA owns_core_province = 943 owns_core_province = 2524 943 = { is_city = yes base_production = 3 } } 943 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_321_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 943 owns_core_province = 2524 943 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.430
+    title = ad_lab_430_title
+    desc = ad_lab_430_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_430_opt0 trigger = { tag = USA owns_core_province = 2528 owns_core_province = 2529 2528 = { is_city = yes base_production = 3 } } 2528 = { add_province_modifier = { name = ad_project_ms_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_430_opt1 trigger = { tag = USA owns_core_province = 2528 owns_core_province = 2529 2528 = { is_city = yes base_production = 3 } } 2528 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_430_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2528 owns_core_province = 2529 2528 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.319
+    title = ad_lab_319_title
+    desc = ad_lab_319_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_319_opt0 trigger = { tag = USA owns_core_province = 915 owns_core_province = 916 owns_core_province = 917 915 = { is_city = yes base_production = 3 } } 915 = { add_province_modifier = { name = ad_project_il_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_319_opt1 trigger = { tag = USA owns_core_province = 915 owns_core_province = 916 owns_core_province = 917 915 = { is_city = yes base_production = 3 } } 915 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_319_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 915 owns_core_province = 916 owns_core_province = 917 915 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.111
+    title = ad_lab_111_title
+    desc = ad_lab_111_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_111_opt0 trigger = { tag = USA owns_core_province = 924 owns_core_province = 925 owns_core_province = 922 924 = { is_city = yes base_production = 4 } } 924 = { add_province_modifier = { name = ad_project_al_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_111_opt1 trigger = { tag = USA owns_core_province = 924 owns_core_province = 925 owns_core_province = 922 924 = { is_city = yes base_production = 4 } } 924 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_111_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 924 owns_core_province = 925 owns_core_province = 922 924 = { is_city = yes base_production = 4 } } } } }
+}
+country_event = {
+    id = american_destiny.416
+    title = ad_lab_416_title
+    desc = ad_lab_416_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_416_opt0 trigger = { tag = USA owns_core_province = 2013 owns_core_province = 2565 owns_core_province = 2567 2013 = { is_city = yes base_production = 3 } } 2013 = { add_province_modifier = { name = ad_project_me_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_416_opt1 trigger = { tag = USA owns_core_province = 2013 owns_core_province = 2565 owns_core_province = 2567 2013 = { is_city = yes base_production = 3 } } 2013 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_416_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2013 owns_core_province = 2565 owns_core_province = 2567 2013 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.426
+    title = ad_lab_426_title
+    desc = ad_lab_426_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_426_opt0 trigger = { tag = USA owns_core_province = 902 owns_core_province = 899 902 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 902 = { add_province_modifier = { name = ad_project_mo_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_426_opt1 trigger = { tag = USA owns_core_province = 902 owns_core_province = 899 902 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 902 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_426_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 902 owns_core_province = 899 902 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.117
+    title = ad_lab_117_title
+    desc = ad_lab_117_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_117_opt0 trigger = { tag = USA owns_core_province = 895 owns_core_province = 897 895 = { is_city = yes base_production = 2 } } 895 = { add_province_modifier = { name = ad_project_ar_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_117_opt1 trigger = { tag = USA owns_core_province = 895 owns_core_province = 897 895 = { is_city = yes base_production = 2 } } 895 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_117_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 895 owns_core_province = 897 895 = { is_city = yes base_production = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.420
+    title = ad_lab_420_title
+    desc = ad_lab_420_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_420_opt0 trigger = { tag = USA owns_core_province = 945 owns_core_province = 2521 945 = { is_city = yes base_production = 4 } } 945 = { add_province_modifier = { name = ad_project_mi_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_420_opt1 trigger = { tag = USA owns_core_province = 945 owns_core_province = 2521 945 = { is_city = yes base_production = 4 } } 945 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_420_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 945 owns_core_province = 2521 945 = { is_city = yes base_production = 4 } } } } }
+}
+country_event = {
+    id = american_destiny.241
+    title = ad_lab_241_title
+    desc = ad_lab_241_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_241_opt0 trigger = { tag = USA owns_core_province = 926 owns_core_province = 2535 owns_core_province = 2536 owns_core_province = 927 owns_core_province = 923 926 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 926 = { add_province_modifier = { name = ad_project_fl_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_241_opt1 trigger = { tag = USA owns_core_province = 926 owns_core_province = 2535 owns_core_province = 2536 owns_core_province = 927 owns_core_province = 923 926 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 926 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_241_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 926 owns_core_province = 2535 owns_core_province = 2536 owns_core_province = 927 owns_core_province = 923 926 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.617
+    title = ad_lab_617_title
+    desc = ad_lab_617_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_617_opt0 trigger = { tag = USA owns_core_province = 884 owns_core_province = 887 owns_core_province = 886 owns_core_province = 2669 884 = { is_city = yes base_manpower = 2 } } 884 = { add_province_modifier = { name = ad_project_tx_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_617_opt1 trigger = { tag = USA owns_core_province = 884 owns_core_province = 887 owns_core_province = 886 owns_core_province = 2669 884 = { is_city = yes base_manpower = 2 } } 884 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_617_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 884 owns_core_province = 887 owns_core_province = 886 owns_core_province = 2669 884 = { is_city = yes base_manpower = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.308
+    title = ad_lab_308_title
+    desc = ad_lab_308_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_308_opt0 trigger = { tag = USA owns_core_province = 905 owns_core_province = 4900 905 = { is_city = yes base_production = 2 } } 905 = { add_province_modifier = { name = ad_project_ia_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_308_opt1 trigger = { tag = USA owns_core_province = 905 owns_core_province = 4900 905 = { is_city = yes base_production = 2 } } 905 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_308_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 905 owns_core_province = 4900 905 = { is_city = yes base_production = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.680
+    title = ad_lab_680_title
+    desc = ad_lab_680_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_680_opt0 trigger = { tag = USA owns_core_province = 912 owns_core_province = 913 owns_core_province = 914 912 = { is_city = yes base_production = 3 } } 912 = { add_province_modifier = { name = ad_project_wi_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_680_opt1 trigger = { tag = USA owns_core_province = 912 owns_core_province = 913 owns_core_province = 914 912 = { is_city = yes base_production = 3 } } 912 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_680_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 912 owns_core_province = 913 owns_core_province = 914 912 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.152
+    title = ad_lab_152_title
+    desc = ad_lab_152_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_152_opt0 trigger = { tag = USA owns_core_province = 868 owns_core_province = 869 owns_core_province = 870 owns_core_province = 871 owns_core_province = 4637 868 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 868 = { add_province_modifier = { name = ad_project_ca_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_152_opt1 trigger = { tag = USA owns_core_province = 868 owns_core_province = 869 owns_core_province = 870 owns_core_province = 871 owns_core_province = 4637 868 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 868 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_152_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 868 owns_core_province = 869 owns_core_province = 870 owns_core_province = 871 owns_core_province = 4637 868 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.425
+    title = ad_lab_425_title
+    desc = ad_lab_425_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_425_opt0 trigger = { tag = USA owns_core_province = 908 owns_core_province = 2512 908 = { is_city = yes base_production = 3 } } 908 = { add_province_modifier = { name = ad_project_mn_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_425_opt1 trigger = { tag = USA owns_core_province = 908 owns_core_province = 2512 908 = { is_city = yes base_production = 3 } } 908 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_425_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 908 owns_core_province = 2512 908 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.481
+    title = ad_lab_481_title
+    desc = ad_lab_481_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_481_opt0 trigger = { tag = USA owns_core_province = 872 owns_core_province = 2481 872 = { is_city = yes base_production = 3 } } 872 = { add_province_modifier = { name = ad_project_or_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_481_opt1 trigger = { tag = USA owns_core_province = 872 owns_core_province = 2481 872 = { is_city = yes base_production = 3 } } 872 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_481_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 872 owns_core_province = 2481 872 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.378
+    title = ad_lab_378_title
+    desc = ad_lab_378_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_378_opt0 trigger = { tag = USA owns_core_province = 898 owns_core_province = 2672 898 = { is_city = yes base_production = 2 } } 898 = { add_province_modifier = { name = ad_project_ks_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_378_opt1 trigger = { tag = USA owns_core_province = 898 owns_core_province = 2672 898 = { is_city = yes base_production = 2 } } 898 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_378_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 898 owns_core_province = 2672 898 = { is_city = yes base_production = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.693
+    title = ad_lab_693_title
+    desc = ad_lab_693_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_693_opt0 trigger = { tag = USA owns_core_province = 951 owns_core_province = 2551 951 = { is_city = yes base_production = 4 } } 951 = { add_province_modifier = { name = ad_project_wv_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_693_opt1 trigger = { tag = USA owns_core_province = 951 owns_core_province = 2551 951 = { is_city = yes base_production = 4 } } 951 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_693_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 951 owns_core_province = 2551 951 = { is_city = yes base_production = 4 } } } } }
+}
+country_event = {
+    id = american_destiny.459
+    title = ad_lab_459_title
+    desc = ad_lab_459_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_459_opt0 trigger = { tag = USA owns_core_province = 2489 2489 = { is_city = yes development = 6 } } 2489 = { add_province_modifier = { name = ad_project_nv_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_459_opt1 trigger = { tag = USA owns_core_province = 2489 2489 = { is_city = yes development = 6 } } 2489 = { add_province_modifier = { name = ad_local_council duration = 5475 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_459_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2489 2489 = { is_city = yes development = 6 } } } } }
+}
+country_event = {
+    id = american_destiny.442
+    title = ad_lab_442_title
+    desc = ad_lab_442_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_442_opt0 trigger = { tag = USA owns_core_province = 901 owns_core_province = 903 901 = { is_city = yes base_manpower = 2 } } 901 = { add_province_modifier = { name = ad_project_ne_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_442_opt1 trigger = { tag = USA owns_core_province = 901 owns_core_province = 903 901 = { is_city = yes base_manpower = 2 } } 901 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_442_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 901 owns_core_province = 903 901 = { is_city = yes base_manpower = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.166
+    title = ad_lab_166_title
+    desc = ad_lab_166_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_166_opt0 trigger = { tag = USA owns_core_province = 889 889 = { is_city = yes development = 6 } } 889 = { add_province_modifier = { name = ad_project_co_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_166_opt1 trigger = { tag = USA owns_core_province = 889 889 = { is_city = yes development = 6 } } 889 = { add_province_modifier = { name = ad_local_council duration = 5475 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_166_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 889 889 = { is_city = yes development = 6 } } } } }
+}
+country_event = {
+    id = american_destiny.441
+    title = ad_lab_441_title
+    desc = ad_lab_441_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_441_opt0 trigger = { tag = USA owns_core_province = 909 owns_core_province = 2510 909 = { is_city = yes base_production = 2 } } 909 = { add_province_modifier = { name = ad_project_nd_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_441_opt1 trigger = { tag = USA owns_core_province = 909 owns_core_province = 2510 909 = { is_city = yes base_production = 2 } } 909 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_441_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 909 owns_core_province = 2510 909 = { is_city = yes base_production = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.571
+    title = ad_lab_571_title
+    desc = ad_lab_571_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_571_opt0 trigger = { tag = USA owns_core_province = 907 owns_core_province = 2008 907 = { is_city = yes base_production = 2 } } 907 = { add_province_modifier = { name = ad_project_sd_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_571_opt1 trigger = { tag = USA owns_core_province = 907 owns_core_province = 2008 907 = { is_city = yes base_production = 2 } } 907 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_571_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 907 owns_core_province = 2008 907 = { is_city = yes base_production = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.431
+    title = ad_lab_431_title
+    desc = ad_lab_431_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_431_opt0 trigger = { tag = USA owns_core_province = 2501 owns_core_province = 2006 2501 = { is_city = yes base_production = 4 } } 2501 = { add_province_modifier = { name = ad_project_mt_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_431_opt1 trigger = { tag = USA owns_core_province = 2501 owns_core_province = 2006 2501 = { is_city = yes base_production = 4 } } 2501 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_431_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2501 owns_core_province = 2006 2501 = { is_city = yes base_production = 4 } } } } }
+}
+country_event = {
+    id = american_destiny.672
+    title = ad_lab_672_title
+    desc = ad_lab_672_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_672_opt0 trigger = { tag = USA owns_core_province = 874 owns_core_province = 2484 owns_core_province = 2486 874 = { is_city = yes base_production = 3 } } 874 = { add_province_modifier = { name = ad_project_wa_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_672_opt1 trigger = { tag = USA owns_core_province = 874 owns_core_province = 2484 owns_core_province = 2486 874 = { is_city = yes base_production = 3 } } 874 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_672_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 874 owns_core_province = 2484 owns_core_province = 2486 874 = { is_city = yes base_production = 3 } } } } }
+}
+country_event = {
+    id = american_destiny.311
+    title = ad_lab_311_title
+    desc = ad_lab_311_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_311_opt0 trigger = { tag = USA owns_core_province = 2019 owns_core_province = 2020 2019 = { is_city = yes development = 6 } } 2019 = { add_province_modifier = { name = ad_project_id_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_311_opt1 trigger = { tag = USA owns_core_province = 2019 owns_core_province = 2020 2019 = { is_city = yes development = 6 } } 2019 = { add_province_modifier = { name = ad_local_council duration = 5475 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_311_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2019 owns_core_province = 2020 2019 = { is_city = yes development = 6 } } } } }
+}
+country_event = {
+    id = american_destiny.696
+    title = ad_lab_696_title
+    desc = ad_lab_696_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_696_opt0 trigger = { tag = USA owns_core_province = 2504 2504 = { is_city = yes base_manpower = 2 } } 2504 = { add_province_modifier = { name = ad_project_wy_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_696_opt1 trigger = { tag = USA owns_core_province = 2504 2504 = { is_city = yes base_manpower = 2 } } 2504 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_696_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2504 2504 = { is_city = yes base_manpower = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.639
+    title = ad_lab_639_title
+    desc = ad_lab_639_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_639_opt0 trigger = { tag = USA owns_core_province = 2490 2490 = { is_city = yes base_production = 2 } } 2490 = { add_province_modifier = { name = ad_project_ut_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_639_opt1 trigger = { tag = USA owns_core_province = 2490 2490 = { is_city = yes base_production = 2 } } 2490 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_639_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 2490 2490 = { is_city = yes base_production = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.474
+    title = ad_lab_474_title
+    desc = ad_lab_474_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_474_opt0 trigger = { tag = USA owns_core_province = 892 owns_core_province = 4908 892 = { is_city = yes base_manpower = 2 } } 892 = { add_province_modifier = { name = ad_project_ok_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_474_opt1 trigger = { tag = USA owns_core_province = 892 owns_core_province = 4908 892 = { is_city = yes base_manpower = 2 } } 892 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_474_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 892 owns_core_province = 4908 892 = { is_city = yes base_manpower = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.450
+    title = ad_lab_450_title
+    desc = ad_lab_450_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_450_opt0 trigger = { tag = USA owns_core_province = 880 owns_core_province = 881 owns_core_province = 2495 880 = { is_city = yes base_production = 2 } } 880 = { add_province_modifier = { name = ad_project_nm_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_450_opt1 trigger = { tag = USA owns_core_province = 880 owns_core_province = 881 owns_core_province = 2495 880 = { is_city = yes base_production = 2 } } 880 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_450_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 880 owns_core_province = 881 owns_core_province = 2495 880 = { is_city = yes base_production = 2 } } } } }
+}
+country_event = {
+    id = american_destiny.125
+    title = ad_lab_125_title
+    desc = ad_lab_125_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_125_opt0 trigger = { tag = USA owns_core_province = 877 owns_core_province = 867 owns_core_province = 876 877 = { is_city = yes base_production = 4 } } 877 = { add_province_modifier = { name = ad_project_az_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_125_opt1 trigger = { tag = USA owns_core_province = 877 owns_core_province = 867 owns_core_province = 876 877 = { is_city = yes base_production = 4 } } 877 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_125_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 877 owns_core_province = 867 owns_core_province = 876 877 = { is_city = yes base_production = 4 } } } } }
+}
+country_event = {
+    id = american_destiny.110
+    title = ad_lab_110_title
+    desc = ad_lab_110_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_110_opt0 trigger = { tag = USA owns_core_province = 978 owns_core_province = 979 owns_core_province = 2611 owns_core_province = 977 978 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 978 = { add_province_modifier = { name = ad_project_ak_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_110_opt1 trigger = { tag = USA owns_core_province = 978 owns_core_province = 979 owns_core_province = 2611 owns_core_province = 977 978 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 978 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_110_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 978 owns_core_province = 979 owns_core_province = 2611 owns_core_province = 977 978 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.290
+    title = ad_lab_290_title
+    desc = ad_lab_290_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_290_opt0 trigger = { tag = USA owns_core_province = 1240 owns_core_province = 4934 owns_core_province = 4935 owns_core_province = 4936 1240 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 1240 = { add_province_modifier = { name = ad_project_hi_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_290_opt1 trigger = { tag = USA owns_core_province = 1240 owns_core_province = 4934 owns_core_province = 4935 owns_core_province = 4936 1240 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } 1240 = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_290_opt2 trigger = { NOT = { AND = { tag = USA owns_core_province = 1240 owns_core_province = 4934 owns_core_province = 4935 owns_core_province = 4936 1240 = { is_city = yes OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange } } } } } }
+}
+country_event = {
+    id = american_destiny.180
+    title = ad_lab_180_title
+    desc = ad_lab_180_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_180_opt0 trigger = { tag = USA  capital_scope = { continent = north_america is_core = ROOT development = 15 } } capital_scope = { add_province_modifier = { name = ad_project_dc_bonus duration = 3650 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_180_opt1 trigger = { tag = USA  capital_scope = { continent = north_america is_core = ROOT development = 15 } } capital_scope = { add_province_modifier = { name = ad_local_council duration = 1825 } } set_country_flag = ad_project_network }
+    option = { name = ad_lab_180_opt2 trigger = { NOT = { AND = { tag = USA  capital_scope = { continent = north_america is_core = ROOT development = 15 } } } } }
+}
+country_event = {
+    id = american_destiny.21
+    title = ad_lab_21_title
+    desc = ad_lab_21_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_21_opt0 trigger = { tag = USA owns_core_province = 955 } 955 = { add_province_modifier = { name = ad_german_centre duration = 3650 } set_province_flag = ad_german_centre } }
+    option = { name = ad_lab_21_opt1 if = { limit = { tag = USA } add_dip_power = 15 } }
+}
+country_event = {
+    id = american_destiny.22
+    title = ad_lab_22_title
+    desc = ad_lab_22_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_22_opt0 trigger = { tag = USA owns_core_province = 868 } 868 = { add_province_modifier = { name = ad_pacific_centre duration = 3650 } set_province_flag = ad_pacific_centre } }
+    option = { name = ad_lab_22_opt1 if = { limit = { tag = USA } add_dip_power = 15 } }
+}
+country_event = {
+    id = american_destiny.25
+    title = ad_lab_25_title
+    desc = ad_lab_25_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_25_opt0 trigger = { tag = FRA exists = USA treasury = 200 has_country_flag = ad_paris_due USA = { has_country_flag = ad_receivable } } clr_country_flag = ad_paris_due USA = { clr_country_flag = ad_receivable } add_treasury = -100 USA = { add_treasury = 100 set_country_flag = ad_repaid } ai_chance = { factor = 9 } }
+    option = { name = ad_lab_25_opt1 if = { limit = { has_country_flag = ad_paris_due } clr_country_flag = ad_paris_due add_prestige = -5 if = { limit = { exists = USA } USA = { clr_country_flag = ad_receivable } } } ai_chance = { factor = 1 } }
+}
+country_event = {
+    id = american_destiny.24
+    title = ad_lab_24_title
+    desc = ad_lab_24_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_24_opt0 trigger = { tag = FRA is_at_war = no exists = USA USA = { has_country_flag = ad_paris_offer_done NOT = { has_country_flag = ad_disbursed } treasury = 400 alliance_with = FRA is_at_war = no } } USA = { add_treasury = -100 set_country_flag = ad_disbursed set_country_flag = ad_receivable } add_treasury = 100 set_country_flag = ad_paris_due country_event = { id = american_destiny.25 days = 730 } }
+    option = { name = ad_lab_24_opt1  }
+}
+country_event = {
+    id = american_destiny.23
+    title = ad_lab_23_title
+    desc = ad_lab_23_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_23_opt0 add_country_modifier = { name = ad_priority_0 duration = 3650 } }
+    option = { name = ad_lab_23_opt1 add_country_modifier = { name = ad_priority_1 duration = 3650 } }
+    option = { name = ad_lab_23_opt2 add_country_modifier = { name = ad_priority_2 duration = 3650 } }
+}
+country_event = {
+    id = american_destiny.31
+    title = ad_lab_31_title
+    desc = ad_lab_31_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_31_opt0 add_adm_power = 25 }
+    option = { name = ad_lab_31_opt1 add_dip_power = 15 add_prestige = 3 }
+}
+country_event = {
+    id = american_destiny.32
+    title = ad_lab_32_title
+    desc = ad_lab_32_desc
+    is_triggered_only = yes
+    option = { name = ad_lab_32_opt0 add_prestige = 6 add_adm_power = 10 }
+    option = { name = ad_lab_32_opt1 add_dip_power = 25 }
+}

@@ -1,0 +1,8 @@
+country_decisions = {
+    ad_v2_refresh = {
+        potential = { tag = USA ai = no NOT = { has_country_flag = ad_declaration_rewarded } NOT = { has_country_flag = ad_v2_refreshed } }
+        allow = { is_subject = no }
+        effect = { set_country_flag = ad_v2_refreshed swap_non_generic_missions = yes }
+        ai_will_do = { factor = 0 }
+    }
+}

@@ -1,0 +1,12 @@
+# G2 STATIC CANDIDATE
+namespace = american_destiny
+country_event = {
+    id = american_destiny.1
+    title = ad_g2_constitution_title
+    desc = ad_g2_constitution_desc
+    is_triggered_only = yes
+    option = {
+        name = ad_g2_constitution_option
+        set_country_flag = ad_g2_constitution_event_seen
+    }
+}
