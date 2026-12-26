@@ -1,0 +1,717 @@
+{
+  "style": "Original painterly historical strategy art, North America, period oils with visible brushwork, ivory light from upper left, umber shadows and muted petrol blue, one vermilion accent. No text, logos, UI, borders, modern machinery or anachronistic flags. ",
+  "mission": "Square 1:1. One oversized silhouette within central 76%, quiet dark full bleed vignette. Readable at 48px. ",
+  "event": "Wide 2:1 full bleed. One narrative action across middle band. Establish place through background architecture and landscape. Accurate dress, tools and posture, no staged group portrait. ",
+  "items": {
+    "ad_colonial_charter": {
+      "template": "mission",
+      "ru": "Колониальная хартия",
+      "subject": "Colonial America c. 1700. Royal pendant seal on tightly rolled charter above forest shore"
+    },
+    "ad_colonial_communities": {
+      "template": "mission",
+      "ru": "Общины Нового Света",
+      "subject": "Colonial America c. 1700. Steep timber meetinghouse with modest belfry in New England clearing"
+    },
+    "ad_atlantic_network": {
+      "template": "mission",
+      "ru": "Атлантическая сеть",
+      "subject": "Colonial America c. 1700. Three masted merchant ship heeling under ivory sails on green swell"
+    },
+    "ad_colonial_frontier": {
+      "template": "mission",
+      "ru": "Граница колоний",
+      "subject": "Colonial America c. 1700. Watch platform rising from log palisade on wooded ridge"
+    },
+    "ad_colonial_assembly": {
+      "template": "mission",
+      "ru": "Колониальные ассамблеи",
+      "subject": "Colonial America c. 1700. Carved high chair between benches of a colonial chamber"
+    },
+    "ad_colonial_defence": {
+      "template": "mission",
+      "ru": "Континентальная армия",
+      "subject": "Revolutionary America 1770s. Continental red rope tension field drum and crossed sticks"
+    },
+    "ad_independence_preparation": {
+      "template": "mission",
+      "ru": "Свобода колоний",
+      "subject": "Revolutionary America 1770s. Lit brass signal lantern in dark upper window above port"
+    },
+    "ad_ext_harbour_defences": {
+      "template": "mission",
+      "ru": "Защита атлантических гаваней",
+      "subject": "Colonial America c. 1700. Iron cannon behind low stone embrasure overlooking harbor"
+    },
+    "ad_ext_colonial_colleges": {
+      "template": "mission",
+      "ru": "Колониальные колледжи",
+      "subject": "Colonial America c. 1700. Brick college cupola above two elm branches"
+    },
+    "ad_ext_freedom_of_conscience": {
+      "template": "mission",
+      "ru": "Свобода совести",
+      "subject": "Colonial America c. 1700. Two differently shaped candles burning equally on plain shelf"
+    },
+    "ad_declaration": {
+      "template": "mission",
+      "ru": "Декларация независимости",
+      "subject": "Revolutionary America 1770s. Intact bronze state house bell swinging on oak yoke"
+    },
+    "ad_articles": {
+      "template": "mission",
+      "ru": "Статьи Конфедерации",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Bundle of separate state deeds loosely tied with blue ribbon"
+    },
+    "ad_constitution": {
+      "template": "mission",
+      "ru": "Конституционный конвент",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Ivory goose quill in black inkwell over parchment with red seal"
+    },
+    "ad_bill_of_rights": {
+      "template": "mission",
+      "ru": "Билль о правах",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Unrolling amendment scroll secured with narrow blue ribbon"
+    },
+    "ad_public_credit": {
+      "template": "mission",
+      "ru": "Укрепление государственного кредита",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Open ironbound treasury chest full of gold on green baize"
+    },
+    "ad_federal_compromise": {
+      "template": "mission",
+      "ru": "Федеральный компромисс",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Red and blue ropes tied in one taut reef knot"
+    },
+    "ad_federal_district": {
+      "template": "mission",
+      "ru": "Федеральный округ",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Brass dividers spread over radial street plan beside river"
+    },
+    "ad_federal_laws": {
+      "template": "mission",
+      "ru": "Верховенство закона",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Heavy upright leather law volume with brass clasps"
+    },
+    "ad_patent_system": {
+      "template": "mission",
+      "ru": "Патентная система",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Small brass geared patent model on walnut base"
+    },
+    "ad_recognition": {
+      "template": "mission",
+      "ru": "Признание республики",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Diplomatic dress sword laid across sealed credentials"
+    },
+    "ad_republic_defence": {
+      "template": "mission",
+      "ru": "Защитники республики",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Blue defensive shield over crossed cutlass and musket"
+    },
+    "ad_military_academies": {
+      "template": "mission",
+      "ru": "Военные академии",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Artillery quadrant against sloping fortification model"
+    },
+    "ad_naval_foundations": {
+      "template": "mission",
+      "ru": "Океанский флот",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Massive curved warship ribs on slipway"
+    },
+    "ad_early_industry": {
+      "template": "mission",
+      "ru": "Первые мануфактуры",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Dark iron anvil and angled hammer against forge sparks"
+    },
+    "ad_inland_trade": {
+      "template": "mission",
+      "ru": "Внутренние рынки",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Shallow laden flatboat rounding wooded bend"
+    },
+    "ad_corporate_charters": {
+      "template": "mission",
+      "ru": "Корпоративные хартии",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Embossing press closing on folded corporate charter"
+    },
+    "ad_financial_resilience": {
+      "template": "mission",
+      "ru": "Устойчивые финансы",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Closed wrought iron strongbox door with brass key"
+    },
+    "ad_public_education": {
+      "template": "mission",
+      "ru": "Образование и исследования",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Open primer and piece of chalk on slate"
+    },
+    "ad_western_expeditions": {
+      "template": "mission",
+      "ru": "Экспедиции на Запад",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Open brass pocket compass in front of distant western peaks"
+    },
+    "ad_continental_routes": {
+      "template": "mission",
+      "ru": "Пути к Тихому океану",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Canvas covered freight wagon cresting a mountain trail"
+    },
+    "ad_gold_and_settlement": {
+      "template": "mission",
+      "ru": "Золото и переселение",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. New log homestead above golden gravel stream"
+    },
+    "ad_migration_centres": {
+      "template": "mission",
+      "ru": "Культурные центры",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Leather travel trunk below mooring bollard"
+    },
+    "ad_melting_pot": {
+      "template": "mission",
+      "ru": "Плавильный котёл",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Different earthenware bowls around shared loaf at community table"
+    },
+    "ad_union_tensions": {
+      "template": "mission",
+      "ru": "Испытание Союза",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Two halves of cracked stone keystone barely meeting"
+    },
+    "ad_emancipation": {
+      "template": "mission",
+      "ru": "Эмансипация",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Broken iron restraint resting on newly sealed act"
+    },
+    "ad_reconstruction": {
+      "template": "mission",
+      "ru": "Реконструкция",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Simple timber scaffolding around damaged civic arch"
+    },
+    "ad_civil_rights": {
+      "template": "mission",
+      "ru": "Гражданские права",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Equal brass pans balanced against blue drapery"
+    },
+    "ad_open_society": {
+      "template": "mission",
+      "ru": "Открытое общество",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Sunlit double doors opening onto college quadrangle"
+    },
+    "ad_mobilization": {
+      "template": "mission",
+      "ru": "Национальная мобилизация",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Militia bugle with red cord over rolled blanket"
+    },
+    "ad_blue_water_fleet": {
+      "template": "mission",
+      "ru": "Флот двух океанов",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Broad stern of two deck frigate in deep ocean spray"
+    },
+    "ad_pacific_commerce": {
+      "template": "mission",
+      "ru": "Тихоокеанская торговля",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Blue white Qing export jar on lashed cargo bale"
+    },
+    "ad_interoceanic_link": {
+      "template": "mission",
+      "ru": "Межокеанская связь",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Twin anchors joined by rope around narrow land bridge"
+    },
+    "ad_research_network": {
+      "template": "mission",
+      "ru": "Научная сеть",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Brass refractor pointed up from university roof"
+    },
+    "ad_global_markets": {
+      "template": "mission",
+      "ru": "Глобальные рынки",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Terrestrial globe on merchant scales stand beside spice sack"
+    },
+    "ad_northwest_ordinance": {
+      "template": "mission",
+      "ru": "Северо-Западный ордонанс",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Coiled survey chain on squared territorial plat"
+    },
+    "ad_native_relations": {
+      "template": "mission",
+      "ru": "Договоры на границе",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Two equally placed council stools beside shared river map, no generic tribal regalia"
+    },
+    "ad_continental_union": {
+      "template": "mission",
+      "ru": "Континентальный союз",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Many fitted stone blocks supporting a single civic arch"
+    },
+    "ad_hemisphere_policy": {
+      "template": "mission",
+      "ru": "Политика полушария",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Western hemisphere in brass meridian ring flanked by olive leaves"
+    },
+    "ad_allied_supply": {
+      "template": "mission",
+      "ru": "Снабжение союзников",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Sealed money pouch passing across dockside crate"
+    },
+    "ad_strategic_partnerships": {
+      "template": "mission",
+      "ru": "Стратегические партнёрства",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Three interlocking bronze rings on diplomatic velvet"
+    },
+    "ad_global_competition": {
+      "template": "mission",
+      "ru": "Мировая конкуренция",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Polished sextant framing distant rival fleets"
+    },
+    "ad_ext_valley_forge": {
+      "template": "mission",
+      "ru": "Уроки Вэлли-Фордж",
+      "subject": "Revolutionary America 1770s. Snow covered Valley Forge log hut with warm smoke in winter 1777"
+    },
+    "ad_ext_industrial_standards": {
+      "template": "mission",
+      "ru": "Промышленные стандарты",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Steel calipers checking two matching bolts"
+    },
+    "ad_ext_land_grant_colleges": {
+      "template": "mission",
+      "ru": "Прикладные колледжи",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Iron ploughshare beside open agronomy folio"
+    },
+    "ad_ext_naval_supply_network": {
+      "template": "mission",
+      "ru": "Сеть военно-морских баз",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Heavy tackle lifting supply cask beside naval yard"
+    },
+    "ad_ext_open_door": {
+      "template": "mission",
+      "ru": "Открытые торговые двери",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Open lattice gates framing East Asian trading port"
+    },
+    "ad_ext_recovery_partnership": {
+      "template": "mission",
+      "ru": "Партнёрство восстановления",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Fresh light timber span between ruined stone piers"
+    },
+    "ad_ext_federalist_debate": {
+      "template": "mission",
+      "ru": "Федералисты и республиканцы",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Two rival pamphlets in buff and blue crossing under printers roller"
+    },
+    "ad_ext_whiskey_compromise": {
+      "template": "mission",
+      "ru": "Акцизный компромисс",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Whiskey barrel stamped with simple wax excise mark"
+    },
+    "ad_ext_louisiana_agreement": {
+      "template": "mission",
+      "ru": "Луизианское соглашение",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Mississippi meander overlooked by river trading house"
+    },
+    "ad_ext_florida_settlement": {
+      "template": "mission",
+      "ru": "Флоридское урегулирование",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Coquina bastion framed by palmetto fronds"
+    },
+    "ad_ext_oregon_boundary": {
+      "template": "mission",
+      "ru": "Орегонская граница",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Notched cedar boundary marker beneath Pacific firs"
+    },
+    "ad_ext_erie_link": {
+      "template": "mission",
+      "ru": "Связь Великих озёр",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Timber lock gates parting before a tow boat"
+    },
+    "ad_ext_federal_revenue": {
+      "template": "mission",
+      "ru": "Федеральные доходы",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Toll collector coin tray with counting rod"
+    },
+    "ad_ext_buttonwood_exchange": {
+      "template": "mission",
+      "ru": "Соглашение Buttonwood",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Large lobed plane leaf over folded stock agreement on stone ledge"
+    },
+    "ad_ext_california_prospecting": {
+      "template": "mission",
+      "ru": "Калифорнийские прииски",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Shallow prospectors pan with gold flecks in black sand"
+    },
+    "ad_ext_bank_reserves": {
+      "template": "mission",
+      "ru": "Банковские резервы",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Stack of bullion bars behind iron grating"
+    },
+    "ad_ext_federal_administration": {
+      "template": "mission",
+      "ru": "Управление мировой державой",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Pigeonhole desk with neatly sorted diplomatic dispatches"
+    },
+    "ad_hist_convoys": {
+      "template": "mission",
+      "ru": "Конвои для торгового флота",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Armed escort cutter shielding smaller merchant sail in haze"
+    },
+    "ad_hist_neutrality": {
+      "template": "mission",
+      "ru": "Права нейтрального судоходства",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Plain pale shipping pennant above sealed safe conduct"
+    },
+    "ad_hist_smithsonian": {
+      "template": "mission",
+      "ru": "Смитсоновский институт",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Natural history specimen cabinet displaying nautilus shell"
+    },
+    "ad_hist_guard": {
+      "template": "mission",
+      "ru": "Арсеналы Национальной гвардии",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Rack of flintlocks standing inside militia storehouse"
+    },
+    "ad_hist_banknotes": {
+      "template": "mission",
+      "ru": "Единые банковские билеты",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Copper engraving plate and ink roller with blank ornate border"
+    },
+    "ad_hist_trusts": {
+      "template": "mission",
+      "ru": "Ограничить тресты",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. One iron hoop splitting free from clustered trade bales"
+    },
+    "ad_hist_ballot": {
+      "template": "mission",
+      "ru": "Расширить избирательное право",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Folded ballot entering wooden ballot box"
+    },
+    "ad_hist_cities": {
+      "template": "mission",
+      "ru": "Города Великой миграции",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Brass house key over travel bundle before northern brick homes"
+    },
+    "ad_hist_fellows": {
+      "template": "mission",
+      "ru": "Приглашённые учёные",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Travel case opening to reveal microscope and foreign folios"
+    },
+    "ad_hist_cruise": {
+      "template": "mission",
+      "ru": "Кругосветный поход флота",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. White hulled sailing squadron rounding rocky cape in amber light"
+    },
+    "american_destiny.1": {
+      "template": "event",
+      "ru": "Конституционное устройство",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Philadelphia 1787, younger delegate offers draft across green baize to elderly listener in spectacles, side view at the State House"
+    },
+    "american_destiny.182": {
+      "template": "event",
+      "ru": "Делавэр — Мельницы Брендивайна",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Brandywine Delaware, two millers roll flour barrel past stone mill and rushing wheel"
+    },
+    "american_destiny.490": {
+      "template": "event",
+      "ru": "Пенсильвания — Печи Хоупвелла",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. At Hopewell stone furnace workers guide bright iron into sand beds, charcoal cart high on bank"
+    },
+    "american_destiny.447": {
+      "template": "event",
+      "ru": "Нью-Джерси — Паромы для фермеров",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. New Jersey farmer steadies produce wagon as flat ferry reaches muddy ramp"
+    },
+    "american_destiny.256": {
+      "template": "event",
+      "ru": "Джорджия — Каналы рисовых полей",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Enslaved workers adjusting a low wooden rice trunk across Georgia tidal banks, sober unsentimental distance"
+    },
+    "american_destiny.171": {
+      "template": "event",
+      "ru": "Коннектикут — Гильдия инструментальщиков",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Connecticut smith and apprentice test hand drills at a raking window"
+    },
+    "american_destiny.412": {
+      "template": "event",
+      "ru": "Массачусетс — Верфи рыболовных шхун",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Massachusetts builders hoist a schooner mast with sheer legs, fishing craft beyond"
+    },
+    "american_destiny.415": {
+      "template": "event",
+      "ru": "Мэриленд — Проверка табака в Чесапике",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Chesapeake inspector samples an open tobacco hogshead while enslaved porters wait under shed"
+    },
+    "american_destiny.570": {
+      "template": "event",
+      "ru": "Южная Каролина — Красильни индиго",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Enslaved dyers lift deep blue sediment from Carolina indigo vats, level view, no pastoral idealization"
+    },
+    "american_destiny.445": {
+      "template": "event",
+      "ru": "Нью-Гэмпшир — Заповедные мачтовые леса",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. New Hampshire surveyor marks a towering straight pine, ox sled recedes"
+    },
+    "american_destiny.646": {
+      "template": "event",
+      "ru": "Вирджиния — Зерновые пристани Тайдуотера",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Tidewater sloop takes grain down wooden chute, riverside warehouse above"
+    },
+    "american_destiny.462": {
+      "template": "event",
+      "ru": "Нью-Йорк — Пушные аукционы",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Manhattan auctioneer raises a pelt as merchants bid in candlelit loft"
+    },
+    "american_destiny.440": {
+      "template": "event",
+      "ru": "Северная Каролина — Склады корабельной смолы",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. North Carolina warehouse hands seal dark pitch casks under open rafters"
+    },
+    "american_destiny.550": {
+      "template": "event",
+      "ru": "Род-Айленд — Прядильни с водяным приводом",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Rhode Island spinners tend wooden water frames under overhead belts"
+    },
+    "american_destiny.665": {
+      "template": "event",
+      "ru": "Вермонт — Артели кленового сахара",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Vermont families boil sap in suspended kettles among snowy maples"
+    },
+    "american_destiny.384": {
+      "template": "event",
+      "ru": "Кентукки — Пастбища для кавалерийских лошадей",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Kentucky horse breeder leads bay gelding past mounted quartermaster on limestone pasture"
+    },
+    "american_destiny.607": {
+      "template": "event",
+      "ru": "Теннесси — Горные скотопрогонные дороги",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Tennessee drovers guide cattle around a narrow wooded saddle in mist"
+    },
+    "american_destiny.471": {
+      "template": "event",
+      "ru": "Огайо — Зерновые склады на реке Огайо",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Ohio boatmen stack grain sacks high on stilts above river flatboats"
+    },
+    "american_destiny.386": {
+      "template": "event",
+      "ru": "Луизиана — Сахарная биржа в дельте",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Louisiana broker compares two sugar cones in a delta exchange with barges beyond"
+    },
+    "american_destiny.321": {
+      "template": "event",
+      "ru": "Индиана — Засолочные цеха у реки",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Indiana coopers pack salt and provisions in staved barrels on shaded riverbank"
+    },
+    "american_destiny.430": {
+      "template": "event",
+      "ru": "Миссисипи — Пристани лесопилок",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Mississippi sawyers slide sawn planks down skids to waiting raft"
+    },
+    "american_destiny.319": {
+      "template": "event",
+      "ru": "Иллинойс — Элеваторы прерий",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Illinois grain crew hoists sacks by hand pulley into timber prairie granary, no silos"
+    },
+    "american_destiny.111": {
+      "template": "event",
+      "ru": "Алабама — Литейные на каменном угле",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Alabama founders open sand mold in coal fired foundry, black fuel heaped behind"
+    },
+    "american_destiny.416": {
+      "template": "event",
+      "ru": "Мэн — Мастерские сосновых корпусов",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Maine shipwright uses adze on curved pine rib with hull towering behind"
+    },
+    "american_destiny.426": {
+      "template": "event",
+      "ru": "Миссури — Пушные склады Миссури",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Missouri traders weigh tied pelts in riverside log depot as canoe arrives"
+    },
+    "american_destiny.117": {
+      "template": "event",
+      "ru": "Арканзас — Дамбы в поймах рек",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Arkansas levee crew sets woven brush bundles against high floodwater"
+    },
+    "american_destiny.420": {
+      "template": "event",
+      "ru": "Мичиган — Медеплавильни Великих озёр",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Great Lakes smelters tip molten copper beside rocky Michigan lakeshore"
+    },
+    "american_destiny.241": {
+      "template": "event",
+      "ru": "Флорида — Почтовые суда для перевозки цитрусовых",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Florida mail packet skipper accepts leather post bag above orange baskets"
+    },
+    "american_destiny.617": {
+      "template": "event",
+      "ru": "Техас — Перегоны длиннорогого скота",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Tejano vaqueros guide longhorn herd across dusty Texas grassland"
+    },
+    "american_destiny.308": {
+      "template": "event",
+      "ru": "Айова — Амбары кукурузного пояса",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Iowa farmers fill slatted corn crib from wicker baskets at sunset"
+    },
+    "american_destiny.680": {
+      "template": "event",
+      "ru": "Висконсин — Кооперативные сыроварни",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Wisconsin dairy partners turn wooden screw press beside stacked cheese wheels"
+    },
+    "american_destiny.152": {
+      "template": "event",
+      "ru": "Калифорния — Тихоокеанские причалы снабжения",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. California launch crew rolls water casks toward anchored Pacific brig"
+    },
+    "american_destiny.425": {
+      "template": "event",
+      "ru": "Миннесота — Речной мукомольный район",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Minnesota teamsters load fresh flour sacks at mills overlooking river falls"
+    },
+    "american_destiny.481": {
+      "template": "event",
+      "ru": "Орегон — Лесосплав по Колумбии",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Columbia River log drivers use long poles to guide lashed trunks below basalt cliffs"
+    },
+    "american_destiny.378": {
+      "template": "event",
+      "ru": "Канзас — Опыты с богарной пшеницей",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Kansas growers compare dry wheat heads between narrow trial plots under hard light"
+    },
+    "american_destiny.693": {
+      "template": "event",
+      "ru": "Западная Вирджиния — Соляные варницы",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Kanawha workers rake white crystals from steaming brine pans in wooded hollow"
+    },
+    "american_destiny.459": {
+      "template": "event",
+      "ru": "Невада — Серебряная пробирная палата",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Nevada assayer lifts silver bead from cupel with tongs inside low adobe hut"
+    },
+    "american_destiny.442": {
+      "template": "event",
+      "ru": "Небраска — Скотные переправы через Платт",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Nebraska cattle ford braided Platte channels with riders on distant sandbar"
+    },
+    "american_destiny.166": {
+      "template": "event",
+      "ru": "Колорадо — Реестр горных участков",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Colorado recorder copies claim boundaries beside marked stakes in alpine gulch"
+    },
+    "american_destiny.441": {
+      "template": "event",
+      "ru": "Северная Дакота — Северные семенные фонды",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Northern Dakota settlers seal grain in raised wooden seed chests before first snow"
+    },
+    "american_destiny.571": {
+      "template": "event",
+      "ru": "Южная Дакота — Страхование урожая на равнинах",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Southern Dakota farmers pool coins before a field flattened by hail"
+    },
+    "american_destiny.431": {
+      "template": "event",
+      "ru": "Монтана — Очистка меди",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Montana refiner skims dark slag from copper and reveals a clean ingot"
+    },
+    "american_destiny.672": {
+      "template": "event",
+      "ru": "Вашингтон — Рыболовный флот залива",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Puget Sound fishing crews draw a seine between wooden boats at blue dawn"
+    },
+    "american_destiny.311": {
+      "template": "event",
+      "ru": "Айдахо — Весовые станции серебряной руды",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Idaho muleteer balances ore pannier on large beam scale at mountain station"
+    },
+    "american_destiny.696": {
+      "template": "event",
+      "ru": "Вайоминг — Запасные зимние пастбища",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Wyoming herders open reserved lee pasture below snow ridge and hayricks"
+    },
+    "american_destiny.639": {
+      "template": "event",
+      "ru": "Юта — Общинные оросительные канавы",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Utah villagers cut narrow irrigation branch with spades near irrigated orchard"
+    },
+    "american_destiny.474": {
+      "template": "event",
+      "ru": "Оклахома — Карантинные станции для скота",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Oklahoma stock inspectors separate cattle across twin fenced pens, distant riders wait"
+    },
+    "american_destiny.450": {
+      "template": "event",
+      "ru": "Нью-Мексико — Советы оросительных каналов",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. New Mexico acequia council measures water at wooden headgate below adobe village"
+    },
+    "american_destiny.125": {
+      "template": "event",
+      "ru": "Аризона — Медные мастерские пустыни",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Arizona coppersmith hammers a shallow bowl under shaded ramada in red desert"
+    },
+    "american_destiny.110": {
+      "template": "event",
+      "ru": "Аляска — Биржа северных рыбных промыслов",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Alaska coastal fishers negotiate dried salmon bundles with visiting traders beside cold inlet"
+    },
+    "american_destiny.290": {
+      "template": "event",
+      "ru": "Гавайи — Островные сахарные склады",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Hawaiian warehouse keepers stack cane sugar under timber roof above volcanic bay, no resort imagery"
+    },
+    "american_destiny.180": {
+      "template": "event",
+      "ru": "Федеральный округ — Федеральные архивы",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Federal clerks carry bound records into high shuttered archive room in early Washington"
+    },
+    "american_destiny.21": {
+      "template": "event",
+      "ru": "Немецкие мастерские",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. German immigrant family unloads woodworking bench near Philadelphia brick workshops"
+    },
+    "american_destiny.22": {
+      "template": "event",
+      "ru": "Переселенцы на Тихом океане",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Qing merchants and local interpreter compare cargo samples outside Pacific warehouse"
+    },
+    "american_destiny.25": {
+      "template": "event",
+      "ru": "Срок платежа по парижскому займу",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Paris banker pauses over nearly empty cash tray and due note at dusk"
+    },
+    "american_destiny.24": {
+      "template": "event",
+      "ru": "Предложение из Вашингтона",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. American envoy offers sealed loan agreement across salon table to French minister"
+    },
+    "american_destiny.23": {
+      "template": "event",
+      "ru": "Десятилетняя программа вложений",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Treasury board weighs bridge model, scholars folio and militia cap around one budget chest"
+    },
+    "american_destiny.31": {
+      "template": "event",
+      "ru": "Завещание Смитсона",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Curator opens Smithson bequest between specimen drawers and packed expedition cases, early republic adaptation"
+    },
+    "american_destiny.32": {
+      "template": "event",
+      "ru": "Дело против трестов",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Judge hands ruling to rival distributors seated apart in timber courtroom"
+    },
+    "ad_lab_v04.1": {
+      "template": "event",
+      "ru": "Новая община",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Irish families and town officers agree on use of a shared hall, port seen through door"
+    },
+    "ad_lab_v04.2": {
+      "template": "event",
+      "ru": "Отчёт экспедиции",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Travel worn expedition leader unrolls route sketch before officials beside muddy baggage"
+    },
+    "ad_lab_v04.3": {
+      "template": "event",
+      "ru": "Будущее Союза",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Two state delegations face each other across aisle as mediator rises, empty chair foreground"
+    },
+    "ad_lab_v04.4": {
+      "template": "event",
+      "ru": "Новый этап восстановления",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Local Black civic leaders inspect reopened school as federal work crew withdraws"
+    },
+    "ad_lab_v09.1": {
+      "template": "event",
+      "ru": "Американская материальная помощь",
+      "subject": "Early republic, c. 1780–1821; translate later themes to period materials. Envoys examine American aid chest and exchange receipt in neutral consulate"
+    }
+  }
+}
