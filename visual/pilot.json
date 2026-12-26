@@ -1,0 +1,10 @@
+{
+ "ad_constitution":["solo.png"],
+ "ad_colonial_communities":["grid.png",2,3,2,3],
+ "ad_public_credit":["grid.png",3,3,2,3],
+ "ad_colonial_defence":["grid.png",4,3,2,3],
+ "ad_atlantic_network":["grid.png",5,3,2,3],
+ "ad_early_industry":["grid.png",6,3,2,3],
+ "american_destiny.1":["convention.png"],
+ "american_destiny.182":["mill.png"]
+}

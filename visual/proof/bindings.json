@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ad_constitution",
+    "sha256": "08e2af2599d196c6f1740cdc4d343c5c64aea38052ed2818c163a0cec466d229",
+    "file": "gfx/interface/missions/ad_constitution.dds",
+    "code": "missions/ad_g2_native_missions.txt:40",
+    "binding": "icon = ad_constitution",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "id": "ad_colonial_communities",
+    "sha256": "bd43278d2fb8f5d01d2d9521e6713b89e1dc4c6c50de6eccf1f34a955c7ae8ea",
+    "file": "gfx/interface/missions/ad_colonial_communities.dds",
+    "code": "missions/ad_g27_colonial.txt:25",
+    "binding": "icon = ad_colonial_communities",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "id": "ad_public_credit",
+    "sha256": "e4fda678851126665bd1360a17711115a5f7b1e55cb38cfca3d565dc682e0485",
+    "file": "gfx/interface/missions/ad_public_credit.dds",
+    "code": "missions/ad_g2_native_missions.txt:71",
+    "binding": "icon = ad_public_credit",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "id": "ad_colonial_defence",
+    "sha256": "39d401bc5693778d0188543c0c23bb8f40618a6e736e0f5eb1fe91357901714e",
+    "file": "gfx/interface/missions/ad_colonial_defence.dds",
+    "code": "missions/ad_g27_colonial.txt:87",
+    "binding": "icon = ad_colonial_defence",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "id": "ad_atlantic_network",
+    "sha256": "3734bfff686f87113ee9faf067cc3013f16a863c45cabb58c6e04e8ca2c0de11",
+    "file": "gfx/interface/missions/ad_atlantic_network.dds",
+    "code": "missions/ad_g27_colonial.txt:40",
+    "binding": "icon = ad_atlantic_network",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "id": "ad_early_industry",
+    "sha256": "06db32573caf7b87ed0ab69acbb57c8095e19351e854e5d2e4bed1f9bed997c7",
+    "file": "gfx/interface/missions/ad_early_industry.dds",
+    "code": "missions/ad_g2_native_missions.txt:220",
+    "binding": "icon = ad_early_industry",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "id": "american_destiny.1",
+    "sha256": "d599aed3e5fea8bc4750cbf59d18d5749bd81707a20d07676586941d5dfa9d8a",
+    "file": "gfx/event_pictures/ad_event_1.dds",
+    "code": "events/ad_g2_events.txt:4",
+    "binding": "picture = ad_event_1_eventPicture",
+    "size": [
+      512,
+      256
+    ]
+  },
+  {
+    "id": "american_destiny.182",
+    "sha256": "89373cf93afc12de5bb9ec91df5dab4733df5511792bc4b9d7416e0b788c04a5",
+    "file": "gfx/event_pictures/ad_event_182.dds",
+    "code": "events/ad_lab.txt:3",
+    "binding": "picture = ad_event_182_eventPicture",
+    "size": [
+      512,
+      256
+    ]
+  }
+]
