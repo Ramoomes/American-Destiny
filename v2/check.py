@@ -86,3 +86,15 @@ for scope,key,_,_,low,high,*rest in budget.calculate(files):
     assert key not in ('administrative_efficiency','core_creation')
 import routes
 routes.proof(files,names)
+if SAFE:
+    assert 'ad_v2_export_asked' not in joined
+else:
+    issue,repay=(cash[f'american_destiny.{n}'] for n in (2030,2031))
+    assert (issue,repay)==(200,210)
+    contract=files['events/ad_v2_credit.txt']
+    assert contract.count('set_country_flag = ad_v2_export_advanced')==1
+    assert contract.count('NOT = { has_country_flag = ad_v2_export_advanced }')==2
+    assert 'clr_country_flag = ad_v2_export_asked' not in joined
+    assert contract.count('treasury = 210 has_country_flag = ad_v2_import_due USA = { has_country_flag = ad_v2_export_due }')==2
+    assert 'days = 1185' in contract and 'days = 1095' in contract
+    assert 'add_treasury' not in contract.split('    id = american_destiny.2032\n')[1]

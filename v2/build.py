@@ -79,6 +79,8 @@ import domestic
 domestic.apply(files,label,en,ru,bonus,count,market,work,diverse)
 import foreign
 foreign.apply(files,label,SAFE)
+import credit
+if not SAFE:credit.apply(files,label)
 import guidance
 guidance.apply(files,label,names,SAFE)
 import continuity
