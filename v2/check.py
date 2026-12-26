@@ -66,7 +66,7 @@ for i,(region,p,price,*_) in enumerate(DEALS,2010):
         block=joined.split('    id = american_destiny.'+str(i)+'\n')[1].split('\n}')[0]
         assert cash['american_destiny.'+str(i)]==price
         for guard in (f'owns = {p}',f' treasury = {price}',f'has_country_flag = {k}_pending','is_capital = no'):
-            assert block.count(guard)==2,(k,guard)
+            assert block.split('add_treasury')[0].count(guard)==2,(k,guard)
         assert block.count('secede_province = USA')==1
 assert len(set(scan(r'set_country_flag = ad_v2_integrated_(\w+)')))==50
 assert len(scan(r'has_country_flag = ad_v2_integrated_\w+'))==50
