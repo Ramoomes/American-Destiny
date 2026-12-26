@@ -77,6 +77,8 @@ label('ad_v2_refresh_desc','Use once only if the American tree is missing after 
 # MODULES
 import domestic
 domestic.apply(files,label,en,ru,bonus,count,market,work,diverse)
+import foreign
+foreign.apply(files,label,SAFE)
 files['common/event_modifiers/ad_v2.txt']=''.join(f'{k} = {{ {v} }}\n' for k,v in mods.items())
 def package(lang,strings):
     assert en.keys()==ru.keys()

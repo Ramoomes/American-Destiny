@@ -45,3 +45,29 @@ for lang,strings in [('EN',en),('RU',ru)]:
         try:install(package_dir,game,root/'mod')
         except FileExistsError:pass
         else:raise AssertionError('overwrite')
+from foreign import DEALS
+# Each event that can credit cash must contain the matching debit in the same option.
+cash={}
+for path,script in files.items():
+    if not path.startswith('events/'):continue
+    for block in script.split('country_event = {\n    id = ')[1:]:
+        event=block.split()[0]
+        for option in block.split('option = {')[1:]:
+            values=list(map(int,scan(r'add_treasury = (-?\d+)',option)))
+            if any(v>0 for v in values):
+                assert len(values)==2 and sum(values)==0 and 'limit = {' in option,(event,values)
+                cash[event]=max(values)
+assert cash['american_destiny.24']==cash['american_destiny.25']==100
+assert cash['ad_lab_v09.1']==cash['american_destiny.2020']==250
+for i,(region,p,price,*_) in enumerate(DEALS,2010):
+    k='ad_v2_purchase_'+region
+    if SAFE: assert k not in joined
+    else:
+        block=joined.split('    id = american_destiny.'+str(i)+'\n')[1].split('\n}')[0]
+        assert cash['american_destiny.'+str(i)]==price
+        for guard in (f'owns = {p}',f' treasury = {price}',f'has_country_flag = {k}_pending','is_capital = no'):
+            assert block.count(guard)==2,(k,guard)
+        assert block.count('secede_province = USA')==1
+assert len(set(scan(r'set_country_flag = ad_v2_integrated_(\w+)')))==50
+assert len(scan(r'has_country_flag = ad_v2_integrated_\w+'))==50
+print('balanced transfer paths',cash)
