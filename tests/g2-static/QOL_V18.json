@@ -1,0 +1,1264 @@
+{
+  "version": "1.8-qol",
+  "sourceBlobs": {
+    "RU": "82cb2901f33cdc17d53ffcdb32f11b90fe868c04",
+    "EN": "1fa213ad2db54b4b1e9b0964a7ef5898b05d8095"
+  },
+  "source": "published normal v1.7 LAB",
+  "counts": {
+    "missions": 78,
+    "decisions": 154,
+    "events": 64,
+    "modifiers": 95,
+    "loc": 867,
+    "letters": 41566
+  },
+  "highlighted": {
+    "missions": 11,
+    "decisions": 111
+  },
+  "entries": [
+    {
+      "id": "ad_g2_virginia_pilot",
+      "kind": "decision",
+      "ids": [
+        "950",
+        "952",
+        "2549",
+        "2550",
+        "4877"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_de",
+      "kind": "decision",
+      "ids": [
+        "957"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_pa",
+      "kind": "decision",
+      "ids": [
+        "955",
+        "2556",
+        "954"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_nj",
+      "kind": "decision",
+      "ids": [
+        "2639"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ga",
+      "kind": "decision",
+      "ids": [
+        "2537",
+        "2538",
+        "2540"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ct",
+      "kind": "decision",
+      "ids": [
+        "2010",
+        "2560"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ma",
+      "kind": "decision",
+      "ids": [
+        "968",
+        "2561"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_md",
+      "kind": "decision",
+      "ids": [
+        "953",
+        "2554"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_sc",
+      "kind": "decision",
+      "ids": [
+        "932",
+        "2542"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_nh",
+      "kind": "decision",
+      "ids": [
+        "970"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_va",
+      "kind": "decision",
+      "ids": [
+        "950",
+        "952",
+        "949",
+        "2011",
+        "4877"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ny",
+      "kind": "decision",
+      "ids": [
+        "965",
+        "964",
+        "959",
+        "960"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_nc",
+      "kind": "decision",
+      "ids": [
+        "937",
+        "938",
+        "2547"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ri",
+      "kind": "decision",
+      "ids": [
+        "967"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_vt",
+      "kind": "decision",
+      "ids": [
+        "2563"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ky",
+      "kind": "decision",
+      "ids": [
+        "940",
+        "941"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_tn",
+      "kind": "decision",
+      "ids": [
+        "918",
+        "2527"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_oh",
+      "kind": "decision",
+      "ids": [
+        "948",
+        "2525"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_la",
+      "kind": "decision",
+      "ids": [
+        "893",
+        "2014"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_in",
+      "kind": "decision",
+      "ids": [
+        "943",
+        "2524"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ms",
+      "kind": "decision",
+      "ids": [
+        "2528",
+        "2529"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_il",
+      "kind": "decision",
+      "ids": [
+        "915",
+        "916",
+        "917"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_al",
+      "kind": "decision",
+      "ids": [
+        "924",
+        "925",
+        "922"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_me",
+      "kind": "decision",
+      "ids": [
+        "2013",
+        "2565",
+        "2567"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_mo",
+      "kind": "decision",
+      "ids": [
+        "902",
+        "899"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ar",
+      "kind": "decision",
+      "ids": [
+        "895",
+        "897"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_mi",
+      "kind": "decision",
+      "ids": [
+        "945",
+        "2521"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_fl",
+      "kind": "decision",
+      "ids": [
+        "926",
+        "2535",
+        "2536",
+        "927",
+        "923"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_tx",
+      "kind": "decision",
+      "ids": [
+        "884",
+        "887",
+        "886",
+        "2669"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ia",
+      "kind": "decision",
+      "ids": [
+        "905",
+        "4900"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_wi",
+      "kind": "decision",
+      "ids": [
+        "912",
+        "913",
+        "914"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ca",
+      "kind": "decision",
+      "ids": [
+        "868",
+        "869",
+        "870",
+        "871",
+        "4637"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_mn",
+      "kind": "decision",
+      "ids": [
+        "908",
+        "2512"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_or",
+      "kind": "decision",
+      "ids": [
+        "872",
+        "2481"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ks",
+      "kind": "decision",
+      "ids": [
+        "898",
+        "2672"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_wv",
+      "kind": "decision",
+      "ids": [
+        "951",
+        "2551"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_nv",
+      "kind": "decision",
+      "ids": [
+        "2489"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ne",
+      "kind": "decision",
+      "ids": [
+        "901",
+        "903"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_co",
+      "kind": "decision",
+      "ids": [
+        "889"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_nd",
+      "kind": "decision",
+      "ids": [
+        "909",
+        "2510"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_sd",
+      "kind": "decision",
+      "ids": [
+        "907",
+        "2008"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_mt",
+      "kind": "decision",
+      "ids": [
+        "2501",
+        "2006"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_wa",
+      "kind": "decision",
+      "ids": [
+        "874",
+        "2484",
+        "2486"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_id",
+      "kind": "decision",
+      "ids": [
+        "2019",
+        "2020"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_wy",
+      "kind": "decision",
+      "ids": [
+        "2504"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ut",
+      "kind": "decision",
+      "ids": [
+        "2490"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ok",
+      "kind": "decision",
+      "ids": [
+        "892",
+        "4908"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_nm",
+      "kind": "decision",
+      "ids": [
+        "880",
+        "881",
+        "2495"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_az",
+      "kind": "decision",
+      "ids": [
+        "877",
+        "867",
+        "876"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_ak",
+      "kind": "decision",
+      "ids": [
+        "978",
+        "979",
+        "2611",
+        "977"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_hi",
+      "kind": "decision",
+      "ids": [
+        "1240",
+        "4934",
+        "4935",
+        "4936"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_project_dc",
+      "kind": "decision",
+      "ids": [],
+      "capital": true,
+      "gold": false
+    },
+    {
+      "id": "ad_german",
+      "kind": "decision",
+      "ids": [
+        "955"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_pacific",
+      "kind": "decision",
+      "ids": [
+        "868"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_survey",
+      "kind": "decision",
+      "ids": [
+        "872"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_boundary",
+      "kind": "decision",
+      "ids": [
+        "872",
+        "2481",
+        "2482",
+        "2483"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v04_frontier_settlement",
+      "kind": "decision",
+      "ids": [
+        "948"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v04_migration_fund",
+      "kind": "decision",
+      "ids": [
+        "965"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v04_migration_expand",
+      "kind": "decision",
+      "ids": [
+        "965"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_de_register",
+      "kind": "decision",
+      "ids": [
+        "957"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_pa_register",
+      "kind": "decision",
+      "ids": [
+        "955",
+        "2556",
+        "954"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_nj_register",
+      "kind": "decision",
+      "ids": [
+        "2639"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ga_register",
+      "kind": "decision",
+      "ids": [
+        "2537",
+        "2538",
+        "2540"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ct_register",
+      "kind": "decision",
+      "ids": [
+        "2010",
+        "2560"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ma_register",
+      "kind": "decision",
+      "ids": [
+        "968",
+        "2561"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_md_register",
+      "kind": "decision",
+      "ids": [
+        "953",
+        "2554"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_sc_register",
+      "kind": "decision",
+      "ids": [
+        "932",
+        "2542"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_nh_register",
+      "kind": "decision",
+      "ids": [
+        "970"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_va_register",
+      "kind": "decision",
+      "ids": [
+        "950",
+        "952",
+        "949",
+        "2011",
+        "4877"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ny_register",
+      "kind": "decision",
+      "ids": [
+        "965",
+        "964",
+        "959",
+        "960"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_nc_register",
+      "kind": "decision",
+      "ids": [
+        "937",
+        "938",
+        "2547"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ri_register",
+      "kind": "decision",
+      "ids": [
+        "967"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_vt_register",
+      "kind": "decision",
+      "ids": [
+        "2563"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ky_register",
+      "kind": "decision",
+      "ids": [
+        "940",
+        "941"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_tn_register",
+      "kind": "decision",
+      "ids": [
+        "918",
+        "2527"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_oh_register",
+      "kind": "decision",
+      "ids": [
+        "948",
+        "2525"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_la_register",
+      "kind": "decision",
+      "ids": [
+        "893",
+        "2014"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_in_register",
+      "kind": "decision",
+      "ids": [
+        "943",
+        "2524"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ms_register",
+      "kind": "decision",
+      "ids": [
+        "2528",
+        "2529"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_il_register",
+      "kind": "decision",
+      "ids": [
+        "915",
+        "916",
+        "917"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_al_register",
+      "kind": "decision",
+      "ids": [
+        "924",
+        "925",
+        "922"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_me_register",
+      "kind": "decision",
+      "ids": [
+        "2013",
+        "2565",
+        "2567"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_mo_register",
+      "kind": "decision",
+      "ids": [
+        "902",
+        "899"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ar_register",
+      "kind": "decision",
+      "ids": [
+        "895",
+        "897"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_mi_register",
+      "kind": "decision",
+      "ids": [
+        "945",
+        "2521"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_fl_register",
+      "kind": "decision",
+      "ids": [
+        "926",
+        "2535",
+        "2536",
+        "927",
+        "923"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_tx_register",
+      "kind": "decision",
+      "ids": [
+        "884",
+        "887",
+        "886",
+        "2669"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ia_register",
+      "kind": "decision",
+      "ids": [
+        "905",
+        "4900"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_wi_register",
+      "kind": "decision",
+      "ids": [
+        "912",
+        "913",
+        "914"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ca_register",
+      "kind": "decision",
+      "ids": [
+        "868",
+        "869",
+        "870",
+        "871",
+        "4637"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_mn_register",
+      "kind": "decision",
+      "ids": [
+        "908",
+        "2512"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_or_register",
+      "kind": "decision",
+      "ids": [
+        "872",
+        "2481"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ks_register",
+      "kind": "decision",
+      "ids": [
+        "898",
+        "2672"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_wv_register",
+      "kind": "decision",
+      "ids": [
+        "951",
+        "2551"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_nv_register",
+      "kind": "decision",
+      "ids": [
+        "2489"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ne_register",
+      "kind": "decision",
+      "ids": [
+        "901",
+        "903"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_co_register",
+      "kind": "decision",
+      "ids": [
+        "889"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_nd_register",
+      "kind": "decision",
+      "ids": [
+        "909",
+        "2510"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_sd_register",
+      "kind": "decision",
+      "ids": [
+        "907",
+        "2008"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_mt_register",
+      "kind": "decision",
+      "ids": [
+        "2501",
+        "2006"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_wa_register",
+      "kind": "decision",
+      "ids": [
+        "874",
+        "2484",
+        "2486"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_id_register",
+      "kind": "decision",
+      "ids": [
+        "2019",
+        "2020"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_wy_register",
+      "kind": "decision",
+      "ids": [
+        "2504"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ut_register",
+      "kind": "decision",
+      "ids": [
+        "2490"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ok_register",
+      "kind": "decision",
+      "ids": [
+        "892",
+        "4908"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_nm_register",
+      "kind": "decision",
+      "ids": [
+        "880",
+        "881",
+        "2495"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_az_register",
+      "kind": "decision",
+      "ids": [
+        "877",
+        "867",
+        "876"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_ak_register",
+      "kind": "decision",
+      "ids": [
+        "978",
+        "979",
+        "2611",
+        "977"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_anchor_hi_register",
+      "kind": "decision",
+      "ids": [
+        "1240",
+        "4934",
+        "4935",
+        "4936"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v09_frontier_investment",
+      "kind": "decision",
+      "ids": [
+        "948"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_v12_college_fund",
+      "kind": "decision",
+      "ids": [],
+      "capital": true,
+      "gold": false
+    },
+    {
+      "id": "ad_colonial_communities",
+      "kind": "mission",
+      "ids": [],
+      "capital": true,
+      "gold": false
+    },
+    {
+      "id": "ad_ext_colonial_colleges",
+      "kind": "mission",
+      "ids": [],
+      "capital": true,
+      "gold": false
+    },
+    {
+      "id": "ad_federal_district",
+      "kind": "mission",
+      "ids": [],
+      "capital": true,
+      "gold": false
+    },
+    {
+      "id": "ad_patent_system",
+      "kind": "mission",
+      "ids": [],
+      "capital": true,
+      "gold": false
+    },
+    {
+      "id": "ad_ext_louisiana_agreement",
+      "kind": "mission",
+      "ids": [
+        "893",
+        "2014",
+        "2516"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_ext_florida_settlement",
+      "kind": "mission",
+      "ids": [
+        "926",
+        "2535",
+        "2536",
+        "4626",
+        "4625",
+        "927",
+        "928",
+        "2534"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_ext_oregon_boundary",
+      "kind": "mission",
+      "ids": [
+        "872",
+        "2481",
+        "2482",
+        "2483"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_ext_erie_link",
+      "kind": "mission",
+      "ids": [
+        "965",
+        "964",
+        "958"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_ext_buttonwood_exchange",
+      "kind": "mission",
+      "ids": [
+        "965"
+      ],
+      "capital": false,
+      "gold": false
+    },
+    {
+      "id": "ad_ext_california_prospecting",
+      "kind": "mission",
+      "ids": [],
+      "capital": false,
+      "gold": true
+    },
+    {
+      "id": "ad_hist_smithsonian",
+      "kind": "mission",
+      "ids": [],
+      "capital": true,
+      "gold": false
+    }
+  ],
+  "skippedLocalScopes": [],
+  "engine": "NOT TESTED for v1.8; G2.1 GEKS text and mission chain tested by owner",
+  "notes": "CRC verified on both v1.7 archives; each insertion reversed exactly to original; 867 localization keys parity; encoded text segment roundtrip; no changes to mission triggers/rewards, decision gates, events or modifiers."
+}
