@@ -143,5 +143,23 @@ def main():
             if path.is_file():
                 entry=zipfile.ZipInfo(path.relative_to(out).as_posix())
                 pack.writestr(entry,path.read_bytes(),compress_type=8)
+    # A reviewable patch for a disposable copy, never applied here.
+    import difflib
+    edits={}
+    for item in manifest:
+        f,i=item['code'].split(':')
+        edits.setdefault(f,[]).append((int(i),item))
+    diff=[]
+    for f,changes in edits.items():
+        before=scripts[f]
+        after=before.copy()
+        for i,item in sorted(changes,reverse=True):
+            if f.startswith('missions/'):
+                check(after[i].strip()=='icon = mission_assemble_an_army',f)
+                after[i]='        '+item['binding']
+            else:
+                after.insert(i,'    '+item['binding'])
+        diff.extend(difflib.unified_diff(before,after,'a/'+f,'b/'+f,lineterm=''))
+    (out/'visual.patch').write_bytes(('\n'.join(diff)+'\n').encode('utf8'))
     print('LAB links',len(raw),'briefs',len(reg),'verified DDS',len(hashes))
 if __name__=='__main__':main()

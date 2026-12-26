@@ -1,0 +1,78 @@
+--- a/missions/ad_g2_native_missions.txt
++++ b/missions/ad_g2_native_missions.txt
+@@ -38,7 +38,7 @@
+         }
+     }
+     ad_constitution = {
+-        icon = mission_assemble_an_army
++        icon = ad_constitution
+         position = 3
+         required_missions = { ad_articles }
+         trigger = {
+@@ -69,7 +69,7 @@
+         }
+     }
+     ad_public_credit = {
+-        icon = mission_assemble_an_army
++        icon = ad_public_credit
+         position = 5
+         required_missions = { ad_articles }
+         trigger = {
+@@ -218,7 +218,7 @@
+         }
+     }
+     ad_early_industry = {
+-        icon = mission_assemble_an_army
++        icon = ad_early_industry
+         position = 14
+         required_missions = { ad_public_credit }
+         trigger = {
+--- a/missions/ad_g27_colonial.txt
++++ b/missions/ad_g27_colonial.txt
+@@ -23,7 +23,7 @@
+         }
+     }
+     ad_colonial_communities = {
+-        icon = mission_assemble_an_army
++        icon = ad_colonial_communities
+         position = 2
+         trigger = {
+             num_of_owned_provinces_with = { value = 8 colonial_region = colonial_eastern_america is_city = yes is_core = ROOT }
+@@ -38,7 +38,7 @@
+         }
+     }
+     ad_atlantic_network = {
+-        icon = mission_assemble_an_army
++        icon = ad_atlantic_network
+         position = 3
+         trigger = {
+             num_of_total_ports = 3
+@@ -85,7 +85,7 @@
+         }
+     }
+     ad_colonial_defence = {
+-        icon = mission_assemble_an_army
++        icon = ad_colonial_defence
+         position = 6
+         required_missions = { ad_colonial_frontier }
+         trigger = {
+--- a/events/ad_g2_events.txt
++++ b/events/ad_g2_events.txt
+@@ -2,6 +2,7 @@
+ namespace = american_destiny
+ country_event = {
+     id = american_destiny.1
++    picture = ad_event_1_eventPicture
+     title = ad_g2_constitution_title
+     desc = ad_g2_constitution_desc
+     is_triggered_only = yes
+--- a/events/ad_lab.txt
++++ b/events/ad_lab.txt
+@@ -1,6 +1,7 @@
+ namespace = american_destiny
+ country_event = {
+     id = american_destiny.182
++    picture = ad_event_182_eventPicture
+     title = ad_lab_182_title
+     desc = ad_lab_182_desc
+     is_triggered_only = yes
