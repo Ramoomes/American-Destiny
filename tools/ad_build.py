@@ -6,15 +6,19 @@ import argparse,subprocess,re,zipfile,io,hashlib
 from graphlib import TopologicalSorter
 
 BASE='fd6fab4b76aa53809835b4e21d2d16ef78ca7082'
-VERSION='1.5'
+VERSION='1.6'
 from ad_states import states
 from ad_programmes import programmes,institutions
-MODULES={'states':states,'programmes':programmes}
+from ad_history import history
+MODULES={'states':states,'programmes':programmes,'history':history}
 def git(*args):
     return subprocess.check_output(['git',*args])
 
-def grid(text):
+def grid(text,extra):
     layout={x['id']:x for x in data('mission-layout-v11')['nodes']}
+    layout.update(extra)
+    usa={k:x for k,x in layout.items() if x.get('scope','USA')=='USA'}
+    unique((x['slot'],x['row']) for x in usa.values())
     header,body=text.rsplit('\n}',1)[0].split('\n    ad_',1)
     series=re.search(r'^(ad_\w+)_5 =',header,re.M)[1]
     columns={}
@@ -22,6 +26,8 @@ def grid(text):
         if not block.startswith('ad_'):block='ad_'+block
         key=block.split()[0]
         pos=layout[key]
+        for parent in re.findall(r"ad_\w+", "".join(re.findall(r"required_missions = \{([^}]*)",block))):
+            assert layout[parent]["row"] < pos["row"],(key,parent)
         columns.setdefault(pos['slot'],[]).append((pos['row'],block))
     out=[]
     for slot,blocks in sorted(columns.items()):
@@ -53,7 +59,7 @@ def assemble(lang,wide,skip):
     files[k]=files[k].rstrip()[:-1]+'\n'.join(c.nodes.values())+'\n}\n'
     if wide:
         for k in files:
-            if k.startswith('missions/'):files[k]=grid(files[k])
+            if k.startswith('missions/'):files[k]=grid(files[k],c.layout)
     files['common/event_modifiers/ad_lab.txt']=''.join(f'{k} = {{ {v} }}\n' for k,v in c.mods.items())
     files['localisation/ad_lab_l_english.yml']='\ufeffl_english:\n'+''.join(f' {k}:0 "{v[int(lang=="RU")]}"\n' for k,v in c.loc.items())
     if c.decisions:files['decisions/ad_lab.txt']='country_decisions = {\n'+'\n'.join(c.decisions.values())+'\n}\n'

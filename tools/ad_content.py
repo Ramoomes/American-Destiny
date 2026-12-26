@@ -8,6 +8,7 @@ def data(name):
 class Content:
     def __init__(self):
         self.loc = {}
+        self.layout = {}
         self.mods = {}
         self.nodes = {}
         self.decisions = {}
