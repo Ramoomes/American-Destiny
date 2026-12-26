@@ -1,5 +1,5 @@
 # American Destiny 2.0 EXP · 2026-12-26
-Ветка feature/full-dlc-v2. Подтверждённая база блока b486ab4e87ea11f64824df1cc55ea0acb19659d2. Текущая фиксация — git log -1 -- docs/WORK-CHECKPOINT.md.
+Ветка [feature/full-dlc-v2](https://github.com/Ramoomes/American-Destiny/tree/feature/full-dlc-v2). Последний подтверждённый коммит кода и четырёх сборок [d892b8b620364cb39a50b31166e035c29529cb76](https://github.com/Ramoomes/American-Destiny/commit/d892b8b620364cb39a50b31166e035c29529cb76). [Пакеты](../dist/) · [установка и ограничения](../v2/README.md) · [карта кода](INDEX.md) · [контрольные суммы](../v2/SHA256SUMS).
 Исходники v2/base из lab/v18-qol 4db40725f3840c24e5084f0da8e30778a0b7aaaa (EN), v2/russian декодированы штатным GEKS. Не редактировать старую ветку.
 Текущий блок и следующий шаг — Сверить установку Safe на 1.37.5, дерево при старте и смене тега, проверить error.log, затем включать --reforms и Experimental раздельно. Без ПК можно продолжать редактуру, работу над событиями и графическими профилями.
 Ограничения — без запуска EU4. Проверить файл USA_Missions, переход CN → USA, пять слотов, отсутствие универсальных миссий, сохранение, error.log и GEKS. Границы штатов пробные. Откат — убрать пару american_destiny_v2 и .mod, вернуться к прежнему профилю и сохранению.
