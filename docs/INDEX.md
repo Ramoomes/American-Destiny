@@ -1,3 +1,5 @@
+# v2.4 · [G09](v24/REPORT.md) · [D022](v24/ARCHITECTURE.md) · [DOT](v24/DOT.md) · [Проверки](WORK-CHECKPOINT.md)
+
 # feature/v23-historical-immersion
 
 ## v2.3

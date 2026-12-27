@@ -11,3 +11,6 @@
 9. Для независимого тестирования v2.2 сначала запускать `python tests/autonomous/run.py --repo . --out test-results/autonomous` (см. [инфраструктуру](tests/autonomous/README.md)). Не запускать старый сборщик как read-only аудит: он перепаковывает релизные файлы. Не заменять EU4 офлайн-моделью. FAIL расследовать, BLOCKED/UNSUPPORTED/NOT TESTED не превращать в PASS. При отсутствии эталонов не получать проприетарные игровые файлы несанкционированно. Не изменять dist и main ради теста.
 
 10. Актуальный кандидат v2.3: сначала START_HERE.md, docs/v23/REPORT.md и docs/WORK-CHECKPOINT.md. Runner --version 2.3; --version 2.2 только для исторической сверки. G08 остаётся pinned в research/government-overhaul-v24; handoff v23/handoff/README.md, не реализация v2.4.
+
+
+11. Обновление G09 на feature/v24-government-overhaul. Текущая разработка v2.4 dev1 от v2.3 RC1 по новому поручению. См. START_HERE.md, docs/v24/DOT.md и docs/WORK-CHECKPOINT.md. Для текущих ZIP только runner --version 2.4. Версии 2.3 и 2.2 используются как исторические. Остальные ограничения сохраняются.

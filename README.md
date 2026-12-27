@@ -1,8 +1,8 @@
 # American Destiny
 
-Национальное расширение США для Europa Universalis IV 1.37.5. Рабочая ветка **v2.3 Historical Immersion RC1** (кандидат, не принятый игровой релиз).
+Национальное расширение США для Europa Universalis IV 1.37.5. Рабочая ветка **v2.4 Government Overhaul dev1** (промежуточная сборка, игровая приёмка открыта).
 
-[Быстрый вход](START_HERE.md) · [Контрольная точка](docs/WORK-CHECKPOINT.md) · [Итоговый отчёт](docs/v23/REPORT.md) · [Handoff v2.4](v23/handoff/README.md) · [Сборки](dist/) · [Установка](v23/README.md) · [Автономные проверки](tests/autonomous/README.md).
+[Быстрый вход](START_HERE.md) · [Контрольная точка](docs/WORK-CHECKPOINT.md) · [Итоговый отчёт](docs/v24/REPORT.md) · [Handoff v2.4](docs/v24/DOT.md) · [Сборки](dist/) · [Установка](v24/README.md) · [Автономные проверки](tests/autonomous/README.md).
 
 ## Навигация
 - [AGENTS.md](AGENTS.md) — обязательные инструкции для ИИ.

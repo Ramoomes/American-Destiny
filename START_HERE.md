@@ -1,5 +1,11 @@
-# American Destiny · feature/v24-government-overhaul
-[G09](docs/v24/REPORT.md) · [D022](docs/v24/ARCHITECTURE.md) · [Статус](docs/STATUS.md) · [Трекер](progress/README.md). Следовать AGENTS.md. Прежнее требование нового поручения для v2.4 выполнено. Ниже история v2.3.
+# American Destiny · v2.4 dev1 · feature/v24-government-overhaul
+
+1. [AGENTS](AGENTS.md), [статус](docs/STATUS.md), [контрольная точка](docs/WORK-CHECKPOINT.md), [трекер](progress/README.md).
+2. [Результат G09](docs/v24/REPORT.md), [D022](docs/v24/ARCHITECTURE.md), [контракты и продолжение DOT](docs/v24/DOT.md).
+3. [Сборка](v24/build.py), [проверенные игровые ZIP](dist/), [инструкция](v24/README.md), [суммы](v24/SHA256SUMS), [тесты](v24/evidence/REPORT.md).
+4. Предыдущее условие отдельного задания на v2.4 выполнено. Основа 04ca86ea, G08 только исследование. Не брать main за игровую базу. Не включать H11 в поставку до реальной проверки.
+
+## Архив v2.3
 
 # American Destiny — v2.3
 - [AGENTS.md](AGENTS.md), [STATUS](docs/STATUS.md), [WORK-CHECKPOINT](docs/WORK-CHECKPOINT.md), [трекер](progress/README.md).
