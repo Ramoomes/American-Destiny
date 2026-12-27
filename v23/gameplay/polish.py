@@ -40,6 +40,9 @@ def core(province,effect):
     return f"if = {{ limit = {{ owns_core_province = {province} }} {province} = {{ {effect} }} }}"
 # A province gain is paid once, not monthly or to every matching province.
 ONE_SHOTS={
+    "ad_patent_system":"add_dip_power = 20",
+    "ad_early_industry":"add_adm_power = 25",
+    "ad_global_markets":"add_dip_power = 30",
     "ad_colonial_charter":"add_adm_power = 10",
     "ad_ext_harbour_defences":"add_navy_tradition = 3",
     "ad_republic_defence":"add_mil_power = 20",
@@ -72,23 +75,21 @@ MISSION_REPLACE={
 }
 # Unique changed IDs, not generic modifiers reused by multiple branches.
 MOD_CHANGES={
-    "ad_v2_customs":("global_tax_modifier = 0.05 stability_cost_modifier = 0.05","global_tax_modifier = 0.075 stability_cost_modifier = 0.05"),
-    "ad_v2_deputies":("global_unrest = -0.15 global_tax_modifier = -0.03","global_unrest = -0.5 global_tax_modifier = -0.03"),
-    "ad_v2_collection":("prestige = 0.25","prestige = 0.65"),
-    "ad_v2_exchange":("improve_relation_modifier = 0.05","improve_relation_modifier = 0.10"),
-    "ad_v2_injunction":("trade_steering = 0.04 global_tax_modifier = -0.02","trade_steering = 0.07 global_tax_modifier = -0.02"),
-    "ad_v2_licensing":("global_tax_modifier = 0.01","global_tax_modifier = 0.01 production_efficiency = 0.03"),
-    "ad_v2_invent":("production_efficiency = 0.01","production_efficiency = 0.05"),
-    "ad_v2_mill":("build_cost = -0.015","build_cost = -0.04"),
+    # Two ten-year constitutional policies retain their old benefit but take a smaller cost.
+    "ad_v2_customs":("global_tax_modifier = 0.05 stability_cost_modifier = 0.05","global_tax_modifier = 0.05 stability_cost_modifier = 0.03"),
+    "ad_v2_deputies":("global_unrest = -0.15 global_tax_modifier = -0.03","global_unrest = -0.15 global_tax_modifier = -0.02"),
+    # The only favorable peak increases. Both late gates remain unchanged.
     "ad_v2_union":("governing_capacity = 25","governing_capacity = 60"),
-    "ad_v2_world":("global_trade_power = 0.015","global_trade_power = 0.03 trade_efficiency = 0.03"),
     "ad_v2_power":("prestige = 0.5","prestige = 0.5 diplomatic_reputation = 0.5"),
-    "ad_v2_specie":("inflation_reduction = 0.025","inflation_reduction = 0.075"),
-    "ad_v2_homesteads":("development_cost = -0.02","development_cost = -0.04"),
-    "ad_v2_atlantic_compact":("global_trade_power = 0.015","global_trade_power = 0.04"),
-    "ad_v2_interior_compact":("production_efficiency = 0.01","production_efficiency = 0.04"),
-    "ad_v2_west_compact":("movement_speed = 0.05","movement_speed = 0.075"),
 }
+# The existing 10-year policy and recurring modifier magnitude are NOT globally strengthened.
+# Both .31 and .32 are delivered only by the one-shot reward of one specific mission.
+EVENT_OPTIONS={"ad_lab_31_opt0":"add_adm_power = 25","ad_lab_31_opt1":"add_dip_power = 25",
+               "ad_lab_32_opt0":"add_prestige = 5","ad_lab_32_opt1":"add_dip_power = 20"}
+# Pay once at the existing gated decision; keep nominal price and timed effect unchanged.
+DEC_ONCE={"ad_v2_mint":"add_inflation = -0.5","ad_v2_land":"add_adm_power = 20",
+          "ad_v2_atlantic":"add_dip_power = 25","ad_v2_interior":"add_adm_power = 25",
+          "ad_v2_west":"add_mil_power = 25"}
 NOTES=json.loads((HERE/'notes.json').read_text(encoding='utf-8'))
 def tip(k):return "custom_tooltip = ad_v23_note_"+k
 # key: (expected one-shot flag, visible effect, feedback key)
@@ -133,12 +134,22 @@ def transform(files,edition,lang):
     path='common/event_modifiers/ad_v2.txt';s=files[path].decode()
     for k,(a,b) in MOD_CHANGES.items():s=one(s,f'{k} = {{ {a} }}\n',f'{k} = {{ {b} }}\n')
     files[path]=s.encode()
+    path='events/ad_lab.txt';s=files[path].decode()
+    for opt,delta in EVENT_OPTIONS.items():
+        target='option = { name = '+opt+' add_country_modifier'
+        s=one(s,target,'option = { name = '+opt+' '+delta+' add_country_modifier')
+    files[path]=s.encode()
     changed=set()
     for path in tuple(files):
         if not path.startswith('decisions/') or not path.endswith('.txt'):continue
         s=files[path].decode()
         def update(m):
             k=m[1];b=m[0]
+            if k in DEC_ONCE:
+                if k in changed or f'NOT = {{ has_country_flag = {k}_done }}' not in b:raise ValueError(k)
+                changed.add(k)
+                flag='set_country_flag = '+k+'_done'
+                return one(b,flag,flag+' '+DEC_ONCE[k])
             if k not in DECISIONS:return b
             flag,eff,note=DECISIONS[k]
             if k in changed or f'NOT = {{ has_country_flag = {flag} }}' not in b or 'ad_v23_note_'+note not in NOTES:raise ValueError(k)
@@ -146,6 +157,6 @@ def transform(files,edition,lang):
             return one(b,anchor,anchor+' '+(eff+' ' if eff else '')+tip(note))
         ns=BLOCK.sub(update,s)
         if ns!=s:files[path]=ns.encode()
-    if changed!=set(DECISIONS):raise ValueError(set(DECISIONS)-changed)
+    if changed!=set(DECISIONS)|set(DEC_ONCE):raise ValueError((set(DECISIONS)|set(DEC_ONCE))-changed)
     return files
 apply=transform

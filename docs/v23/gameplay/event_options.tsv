@@ -1,0 +1,5 @@
+event	option	prior_modifier_unchanged	new_one_time_effect
+31	ad_lab_31_opt0	ad_v2_collection	add_adm_power = 25
+31	ad_lab_31_opt1	ad_v2_exchange	add_dip_power = 25
+32	ad_lab_32_opt0	ad_v2_injunction	add_prestige = 5
+32	ad_lab_32_opt1	ad_v2_licensing	add_dip_power = 20

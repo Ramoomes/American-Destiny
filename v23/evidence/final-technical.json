@@ -1,0 +1,68 @@
+{
+  "American_Destiny_2.3_EN_Safe.zip": {
+    "mission_count": 78,
+    "convention": {
+      "event": "american_destiny.1",
+      "choices": 2,
+      "triggered_only": true,
+      "start": "user completes mission; not an automatic date event"
+    },
+    "open_door_other_commands": [],
+    "guarded_transfers_by_event": {},
+    "status": "STATIC PASS"
+  },
+  "American_Destiny_2.3_RU_GEKS_Safe.zip": {
+    "mission_count": 78,
+    "convention": {
+      "event": "american_destiny.1",
+      "choices": 2,
+      "triggered_only": true,
+      "start": "user completes mission; not an automatic date event"
+    },
+    "open_door_other_commands": [],
+    "guarded_transfers_by_event": {},
+    "status": "STATIC PASS"
+  },
+  "American_Destiny_2.3_EN_Experimental.zip": {
+    "mission_count": 78,
+    "convention": {
+      "event": "american_destiny.1",
+      "choices": 2,
+      "triggered_only": true,
+      "start": "user completes mission; not an automatic date event"
+    },
+    "open_door_other_commands": [],
+    "guarded_transfers_by_event": {
+      "2500": 3,
+      "2501": 3,
+      "2502": 4,
+      "2503": 4,
+      "2010": 1,
+      "2011": 1,
+      "2012": 1,
+      "2013": 1
+    },
+    "status": "STATIC PASS"
+  },
+  "American_Destiny_2.3_RU_GEKS_Experimental.zip": {
+    "mission_count": 78,
+    "convention": {
+      "event": "american_destiny.1",
+      "choices": 2,
+      "triggered_only": true,
+      "start": "user completes mission; not an automatic date event"
+    },
+    "open_door_other_commands": [],
+    "guarded_transfers_by_event": {
+      "2500": 3,
+      "2501": 3,
+      "2502": 4,
+      "2503": 4,
+      "2010": 1,
+      "2011": 1,
+      "2012": 1,
+      "2013": 1
+    },
+    "status": "STATIC PASS"
+  }
+}

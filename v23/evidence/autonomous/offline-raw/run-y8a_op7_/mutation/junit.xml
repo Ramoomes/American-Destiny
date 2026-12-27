@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="foch-offline" tests="3" failures="1" errors="0" skipped="0" time="0.000">
+<testcase classname="tests/control.txt" name="tests/control.txt::guarded_award_replayed" time="0.000"><failure message="Fail">expect.5.1: the clause does not hold in the offline model
+expect.5.3: the clause does not hold in the offline model</failure></testcase>
+<testcase classname="tests/control.txt" name="tests/control.txt::decision_reward_and_consumed_gate" time="0.000"></testcase>
+<testcase classname="tests/control.txt" name="tests/control.txt::delayed_event_chain" time="0.000"></testcase>
+</testsuite></testsuites>

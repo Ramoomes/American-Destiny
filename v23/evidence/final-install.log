@@ -1,0 +1,58 @@
+USA exclusions, formation refreshes inserted: {'missions': 1, 'decisions': 0}
+Theme-based local mission icon references: 0
+USA exclusions, formation refreshes inserted: {'missions': 1, 'decisions': 0}
+Theme-based local mission icon references: 6
+USA exclusions, formation refreshes inserted: {'missions': 1, 'decisions': 0}
+Theme-based local mission icon references: 0
+USA exclusions, formation refreshes inserted: {'missions': 1, 'decisions': 0}
+Theme-based local mission icon references: 6
+USA exclusions, formation refreshes inserted: {'missions': 1, 'decisions': 0}
+Theme-based local mission icon references: 0
+USA exclusions, formation refreshes inserted: {'missions': 1, 'decisions': 0}
+Theme-based local mission icon references: 6
+USA exclusions, formation refreshes inserted: {'missions': 1, 'decisions': 0}
+Theme-based local mission icon references: 0
+USA exclusions, formation refreshes inserted: {'missions': 1, 'decisions': 0}
+Theme-based local mission icon references: 6
+{
+  "American_Destiny_2.3_EN_Experimental.zip": {
+    "tampered_bytes_rejected": true,
+    "unexpected_payload_rejected": true,
+    "same_line_following_series_preserved": true,
+    "local_generic_guard": true,
+    "game_unchanged": true,
+    "overwrite_refused": true,
+    "inside_game_rejected": true,
+    "noart_clean": true
+  },
+  "American_Destiny_2.3_EN_Safe.zip": {
+    "tampered_bytes_rejected": true,
+    "unexpected_payload_rejected": true,
+    "same_line_following_series_preserved": true,
+    "local_generic_guard": true,
+    "game_unchanged": true,
+    "overwrite_refused": true,
+    "inside_game_rejected": true,
+    "noart_clean": true
+  },
+  "American_Destiny_2.3_RU_GEKS_Experimental.zip": {
+    "tampered_bytes_rejected": true,
+    "unexpected_payload_rejected": true,
+    "same_line_following_series_preserved": true,
+    "local_generic_guard": true,
+    "game_unchanged": true,
+    "overwrite_refused": true,
+    "inside_game_rejected": true,
+    "noart_clean": true
+  },
+  "American_Destiny_2.3_RU_GEKS_Safe.zip": {
+    "tampered_bytes_rejected": true,
+    "unexpected_payload_rejected": true,
+    "same_line_following_series_preserved": true,
+    "local_generic_guard": true,
+    "game_unchanged": true,
+    "overwrite_refused": true,
+    "inside_game_rejected": true,
+    "noart_clean": true
+  }
+}

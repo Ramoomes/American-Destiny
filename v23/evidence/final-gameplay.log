@@ -1,0 +1,118 @@
+{
+  "cwt_modifier_literals": [
+    "diplomatic_reputation",
+    "global_tax_modifier",
+    "global_unrest",
+    "governing_capacity",
+    "prestige",
+    "stability_cost_modifier"
+  ],
+  "cwt_revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+  "editions": {
+    "EN_Experimental": {
+      "cells_changed": 23,
+      "new_graph": {
+        "colony": 10,
+        "usa": 68,
+        "usa_blank_cells": 12,
+        "usa_edges": 76,
+        "usa_edges_over_3_rows": 8,
+        "usa_manhattan": 157,
+        "usa_rows": 16,
+        "usa_slots": 5
+      },
+      "old_graph": {
+        "colony": 10,
+        "usa": 68,
+        "usa_blank_cells": 22,
+        "usa_edges": 78,
+        "usa_edges_over_3_rows": 13,
+        "usa_manhattan": 191,
+        "usa_rows": 18,
+        "usa_slots": 5
+      },
+      "same_reward_guards": 78,
+      "same_trigger_asts": 78,
+      "transitive_closures_equal": 78
+    },
+    "EN_Safe": {
+      "cells_changed": 23,
+      "new_graph": {
+        "colony": 10,
+        "usa": 68,
+        "usa_blank_cells": 12,
+        "usa_edges": 76,
+        "usa_edges_over_3_rows": 8,
+        "usa_manhattan": 157,
+        "usa_rows": 16,
+        "usa_slots": 5
+      },
+      "old_graph": {
+        "colony": 10,
+        "usa": 68,
+        "usa_blank_cells": 22,
+        "usa_edges": 78,
+        "usa_edges_over_3_rows": 13,
+        "usa_manhattan": 191,
+        "usa_rows": 18,
+        "usa_slots": 5
+      },
+      "same_reward_guards": 78,
+      "same_trigger_asts": 78,
+      "transitive_closures_equal": 78
+    },
+    "RU_GEKS_Experimental": {
+      "cells_changed": 23,
+      "new_graph": {
+        "colony": 10,
+        "usa": 68,
+        "usa_blank_cells": 12,
+        "usa_edges": 76,
+        "usa_edges_over_3_rows": 8,
+        "usa_manhattan": 157,
+        "usa_rows": 16,
+        "usa_slots": 5
+      },
+      "old_graph": {
+        "colony": 10,
+        "usa": 68,
+        "usa_blank_cells": 22,
+        "usa_edges": 78,
+        "usa_edges_over_3_rows": 13,
+        "usa_manhattan": 191,
+        "usa_rows": 18,
+        "usa_slots": 5
+      },
+      "same_reward_guards": 78,
+      "same_trigger_asts": 78,
+      "transitive_closures_equal": 78
+    },
+    "RU_GEKS_Safe": {
+      "cells_changed": 23,
+      "new_graph": {
+        "colony": 10,
+        "usa": 68,
+        "usa_blank_cells": 12,
+        "usa_edges": 76,
+        "usa_edges_over_3_rows": 8,
+        "usa_manhattan": 157,
+        "usa_rows": 16,
+        "usa_slots": 5
+      },
+      "old_graph": {
+        "colony": 10,
+        "usa": 68,
+        "usa_blank_cells": 22,
+        "usa_edges": 78,
+        "usa_edges_over_3_rows": 13,
+        "usa_manhattan": 191,
+        "usa_rows": 18,
+        "usa_slots": 5
+      },
+      "same_reward_guards": 78,
+      "same_trigger_asts": 78,
+      "transitive_closures_equal": 78
+    }
+  },
+  "mode": "ACTUAL RC ARCHIVES"
+}

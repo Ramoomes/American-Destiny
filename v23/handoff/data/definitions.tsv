@@ -1,0 +1,1378 @@
+edition	kind	id	delta	old_path	old_line	current_path	current_line	series_or_scope
+Safe	decision	ad_21_academy	identical	decisions/ad_21.txt	317	decisions/ad_21.txt	317	
+Safe	decision	ad_21_accounts	identical	decisions/ad_21.txt	261	decisions/ad_21.txt	261	
+Safe	decision	ad_21_bond	identical	decisions/ad_21.txt	2	decisions/ad_21.txt	2	
+Safe	decision	ad_21_caucus_0	identical	decisions/ad_21.txt	23	decisions/ad_21.txt	23	
+Safe	decision	ad_21_caucus_1	identical	decisions/ad_21.txt	30	decisions/ad_21.txt	30	
+Safe	decision	ad_21_caucus_2	identical	decisions/ad_21.txt	37	decisions/ad_21.txt	37	
+Safe	decision	ad_21_caucus_3	identical	decisions/ad_21.txt	44	decisions/ad_21.txt	44	
+Safe	decision	ad_21_caucus_4	identical	decisions/ad_21.txt	51	decisions/ad_21.txt	51	
+Safe	decision	ad_21_compact	identical	decisions/ad_21.txt	9	decisions/ad_21.txt	9	
+Safe	decision	ad_21_junction	identical	decisions/ad_21.txt	303	decisions/ad_21.txt	303	
+Safe	decision	ad_21_mediation	identical	decisions/ad_21.txt	16	decisions/ad_21.txt	16	
+Safe	decision	ad_21_network	identical	decisions/ad_21.txt	170	decisions/ad_21.txt	170	
+Safe	decision	ad_21_petition_chinese	identical	decisions/ad_21.txt	114	decisions/ad_21.txt	114	
+Safe	decision	ad_21_petition_dutch	identical	decisions/ad_21.txt	93	decisions/ad_21.txt	93	
+Safe	decision	ad_21_petition_english	identical	decisions/ad_21.txt	58	decisions/ad_21.txt	58	
+Safe	decision	ad_21_petition_freed	identical	decisions/ad_21.txt	149	decisions/ad_21.txt	149	
+Safe	decision	ad_21_petition_french	identical	decisions/ad_21.txt	86	decisions/ad_21.txt	86	
+Safe	decision	ad_21_petition_german	identical	decisions/ad_21.txt	79	decisions/ad_21.txt	79	
+Safe	decision	ad_21_petition_irish	identical	decisions/ad_21.txt	72	decisions/ad_21.txt	72	
+Safe	decision	ad_21_petition_italian	identical	decisions/ad_21.txt	107	decisions/ad_21.txt	107	
+Safe	decision	ad_21_petition_japanese	identical	decisions/ad_21.txt	142	decisions/ad_21.txt	142	
+Safe	decision	ad_21_petition_jewish	identical	decisions/ad_21.txt	135	decisions/ad_21.txt	135	
+Safe	decision	ad_21_petition_native	identical	decisions/ad_21.txt	156	decisions/ad_21.txt	156	
+Safe	decision	ad_21_petition_nordic	identical	decisions/ad_21.txt	121	decisions/ad_21.txt	121	
+Safe	decision	ad_21_petition_ocean	identical	decisions/ad_21.txt	163	decisions/ad_21.txt	163	
+Safe	decision	ad_21_petition_polish	identical	decisions/ad_21.txt	128	decisions/ad_21.txt	128	
+Safe	decision	ad_21_petition_scots	identical	decisions/ad_21.txt	65	decisions/ad_21.txt	65	
+Safe	decision	ad_21_petition_spanish	identical	decisions/ad_21.txt	100	decisions/ad_21.txt	100	
+Safe	decision	ad_21_route_bay	identical	decisions/ad_21.txt	191	decisions/ad_21.txt	191	
+Safe	decision	ad_21_route_coast	identical	decisions/ad_21.txt	198	decisions/ad_21.txt	198	
+Safe	decision	ad_21_route_delta	identical	decisions/ad_21.txt	219	decisions/ad_21.txt	219	
+Safe	decision	ad_21_route_desert	identical	decisions/ad_21.txt	240	decisions/ad_21.txt	240	
+Safe	decision	ad_21_route_divide	identical	decisions/ad_21.txt	233	decisions/ad_21.txt	233	
+Safe	decision	ad_21_route_hudson	identical	decisions/ad_21.txt	184	decisions/ad_21.txt	184	
+Safe	decision	ad_21_route_islands	identical	decisions/ad_21.txt	254	decisions/ad_21.txt	254	
+Safe	decision	ad_21_route_lakes	identical	decisions/ad_21.txt	205	decisions/ad_21.txt	205	
+Safe	decision	ad_21_route_pacific	identical	decisions/ad_21.txt	247	decisions/ad_21.txt	247	
+Safe	decision	ad_21_route_prairie	identical	decisions/ad_21.txt	226	decisions/ad_21.txt	226	
+Safe	decision	ad_21_route_sound	identical	decisions/ad_21.txt	177	decisions/ad_21.txt	177	
+Safe	decision	ad_21_route_valley	identical	decisions/ad_21.txt	212	decisions/ad_21.txt	212	
+Safe	decision	ad_21_scale_ford	identical	decisions/ad_21.txt	282	decisions/ad_21.txt	282	
+Safe	decision	ad_21_scale_fur	identical	decisions/ad_21.txt	268	decisions/ad_21.txt	268	
+Safe	decision	ad_21_scale_standard	identical	decisions/ad_21.txt	289	decisions/ad_21.txt	289	
+Safe	decision	ad_21_scale_steel	identical	decisions/ad_21.txt	275	decisions/ad_21.txt	275	
+Safe	decision	ad_21_stagecoach	identical	decisions/ad_21.txt	296	decisions/ad_21.txt	296	
+Safe	decision	ad_21_survey_bill	identical	decisions/ad_21.txt	310	decisions/ad_21.txt	310	
+Safe	decision	ad_boundary	identical	decisions/ad_lab.txt	578	decisions/ad_lab.txt	578	
+Safe	decision	ad_circuit	identical	decisions/ad_lab.txt	521	decisions/ad_lab.txt	521	
+Safe	decision	ad_close_note	identical	decisions/ad_lab.txt	624	decisions/ad_lab.txt	624	
+Safe	decision	ad_coordinate	identical	decisions/ad_lab.txt	512	decisions/ad_lab.txt	512	
+Safe	decision	ad_county	identical	decisions/ad_lab.txt	530	decisions/ad_lab.txt	530	
+Safe	decision	ad_exp_company_ford_cancel	identical	decisions/ad_institutions.txt	127	decisions/ad_institutions.txt	127	
+Safe	decision	ad_exp_company_ford_charter	identical	decisions/ad_institutions.txt	73	decisions/ad_institutions.txt	73	
+Safe	decision	ad_exp_company_fur_cancel	identical	decisions/ad_institutions.txt	107	decisions/ad_institutions.txt	107	
+Safe	decision	ad_exp_company_fur_charter	identical	decisions/ad_institutions.txt	39	decisions/ad_institutions.txt	39	
+Safe	decision	ad_exp_company_standard_cancel	identical	decisions/ad_institutions.txt	137	decisions/ad_institutions.txt	137	
+Safe	decision	ad_exp_company_standard_charter	identical	decisions/ad_institutions.txt	90	decisions/ad_institutions.txt	90	
+Safe	decision	ad_exp_company_steel_cancel	identical	decisions/ad_institutions.txt	117	decisions/ad_institutions.txt	117	
+Safe	decision	ad_exp_company_steel_charter	identical	decisions/ad_institutions.txt	56	decisions/ad_institutions.txt	56	
+Safe	decision	ad_exp_law_commercial_adopt	identical	decisions/ad_institutions.txt	15	decisions/ad_institutions.txt	15	
+Safe	decision	ad_exp_law_federal_adopt	identical	decisions/ad_institutions.txt	3	decisions/ad_institutions.txt	3	
+Safe	decision	ad_exp_unlock_slots_2	identical	decisions/ad_institutions.txt	27	decisions/ad_institutions.txt	27	
+Safe	decision	ad_exp_unlock_slots_3	identical	decisions/ad_institutions.txt	33	decisions/ad_institutions.txt	33	
+Safe	decision	ad_freedmen	identical	decisions/ad_lab.txt	597	decisions/ad_lab.txt	597	
+Safe	decision	ad_g2_federal_act	presentation_only	decisions/ad_g2_decisions.txt	3	decisions/ad_g2_decisions.txt	3	
+Safe	decision	ad_g2_virginia_pilot	identical	decisions/ad_g2_decisions.txt	16	decisions/ad_g2_decisions.txt	16	
+Safe	decision	ad_german	identical	decisions/ad_lab.txt	548	decisions/ad_lab.txt	548	
+Safe	decision	ad_inspection	identical	decisions/ad_lab.txt	539	decisions/ad_lab.txt	539	
+Safe	decision	ad_mediation	identical	decisions/ad_lab.txt	588	decisions/ad_lab.txt	588	
+Safe	decision	ad_pacific	identical	decisions/ad_lab.txt	558	decisions/ad_lab.txt	558	
+Safe	decision	ad_paris_offer	identical	decisions/ad_lab.txt	615	decisions/ad_lab.txt	615	
+Safe	decision	ad_priority	identical	decisions/ad_lab.txt	633	decisions/ad_lab.txt	633	
+Safe	decision	ad_project_ak	identical	decisions/ad_lab.txt	482	decisions/ad_lab.txt	482	
+Safe	decision	ad_project_al	identical	decisions/ad_lab.txt	212	decisions/ad_lab.txt	212	
+Safe	decision	ad_project_ar	identical	decisions/ad_lab.txt	242	decisions/ad_lab.txt	242	
+Safe	decision	ad_project_az	identical	decisions/ad_lab.txt	472	decisions/ad_lab.txt	472	
+Safe	decision	ad_project_ca	identical	decisions/ad_lab.txt	302	decisions/ad_lab.txt	302	
+Safe	decision	ad_project_co	identical	decisions/ad_lab.txt	372	decisions/ad_lab.txt	372	
+Safe	decision	ad_project_ct	identical	decisions/ad_lab.txt	42	decisions/ad_lab.txt	42	
+Safe	decision	ad_project_dc	identical	decisions/ad_lab.txt	502	decisions/ad_lab.txt	502	
+Safe	decision	ad_project_de	identical	decisions/ad_lab.txt	2	decisions/ad_lab.txt	2	
+Safe	decision	ad_project_fl	identical	decisions/ad_lab.txt	262	decisions/ad_lab.txt	262	
+Safe	decision	ad_project_ga	identical	decisions/ad_lab.txt	32	decisions/ad_lab.txt	32	
+Safe	decision	ad_project_hi	identical	decisions/ad_lab.txt	492	decisions/ad_lab.txt	492	
+Safe	decision	ad_project_ia	identical	decisions/ad_lab.txt	282	decisions/ad_lab.txt	282	
+Safe	decision	ad_project_id	identical	decisions/ad_lab.txt	422	decisions/ad_lab.txt	422	
+Safe	decision	ad_project_il	identical	decisions/ad_lab.txt	202	decisions/ad_lab.txt	202	
+Safe	decision	ad_project_in	identical	decisions/ad_lab.txt	182	decisions/ad_lab.txt	182	
+Safe	decision	ad_project_ks	identical	decisions/ad_lab.txt	332	decisions/ad_lab.txt	332	
+Safe	decision	ad_project_ky	identical	decisions/ad_lab.txt	142	decisions/ad_lab.txt	142	
+Safe	decision	ad_project_la	identical	decisions/ad_lab.txt	172	decisions/ad_lab.txt	172	
+Safe	decision	ad_project_ma	identical	decisions/ad_lab.txt	52	decisions/ad_lab.txt	52	
+Safe	decision	ad_project_md	identical	decisions/ad_lab.txt	62	decisions/ad_lab.txt	62	
+Safe	decision	ad_project_me	identical	decisions/ad_lab.txt	222	decisions/ad_lab.txt	222	
+Safe	decision	ad_project_mi	identical	decisions/ad_lab.txt	252	decisions/ad_lab.txt	252	
+Safe	decision	ad_project_mn	identical	decisions/ad_lab.txt	312	decisions/ad_lab.txt	312	
+Safe	decision	ad_project_mo	identical	decisions/ad_lab.txt	232	decisions/ad_lab.txt	232	
+Safe	decision	ad_project_ms	identical	decisions/ad_lab.txt	192	decisions/ad_lab.txt	192	
+Safe	decision	ad_project_mt	identical	decisions/ad_lab.txt	402	decisions/ad_lab.txt	402	
+Safe	decision	ad_project_nc	identical	decisions/ad_lab.txt	112	decisions/ad_lab.txt	112	
+Safe	decision	ad_project_nd	identical	decisions/ad_lab.txt	382	decisions/ad_lab.txt	382	
+Safe	decision	ad_project_ne	identical	decisions/ad_lab.txt	362	decisions/ad_lab.txt	362	
+Safe	decision	ad_project_nh	identical	decisions/ad_lab.txt	82	decisions/ad_lab.txt	82	
+Safe	decision	ad_project_nj	identical	decisions/ad_lab.txt	22	decisions/ad_lab.txt	22	
+Safe	decision	ad_project_nm	identical	decisions/ad_lab.txt	462	decisions/ad_lab.txt	462	
+Safe	decision	ad_project_nv	identical	decisions/ad_lab.txt	352	decisions/ad_lab.txt	352	
+Safe	decision	ad_project_ny	identical	decisions/ad_lab.txt	102	decisions/ad_lab.txt	102	
+Safe	decision	ad_project_oh	identical	decisions/ad_lab.txt	162	decisions/ad_lab.txt	162	
+Safe	decision	ad_project_ok	identical	decisions/ad_lab.txt	452	decisions/ad_lab.txt	452	
+Safe	decision	ad_project_or	identical	decisions/ad_lab.txt	322	decisions/ad_lab.txt	322	
+Safe	decision	ad_project_pa	identical	decisions/ad_lab.txt	12	decisions/ad_lab.txt	12	
+Safe	decision	ad_project_ri	identical	decisions/ad_lab.txt	122	decisions/ad_lab.txt	122	
+Safe	decision	ad_project_sc	identical	decisions/ad_lab.txt	72	decisions/ad_lab.txt	72	
+Safe	decision	ad_project_sd	identical	decisions/ad_lab.txt	392	decisions/ad_lab.txt	392	
+Safe	decision	ad_project_tn	identical	decisions/ad_lab.txt	152	decisions/ad_lab.txt	152	
+Safe	decision	ad_project_tx	identical	decisions/ad_lab.txt	272	decisions/ad_lab.txt	272	
+Safe	decision	ad_project_ut	identical	decisions/ad_lab.txt	442	decisions/ad_lab.txt	442	
+Safe	decision	ad_project_va	identical	decisions/ad_lab.txt	92	decisions/ad_lab.txt	92	
+Safe	decision	ad_project_vt	identical	decisions/ad_lab.txt	132	decisions/ad_lab.txt	132	
+Safe	decision	ad_project_wa	identical	decisions/ad_lab.txt	412	decisions/ad_lab.txt	412	
+Safe	decision	ad_project_wi	identical	decisions/ad_lab.txt	292	decisions/ad_lab.txt	292	
+Safe	decision	ad_project_wv	identical	decisions/ad_lab.txt	342	decisions/ad_lab.txt	342	
+Safe	decision	ad_project_wy	identical	decisions/ad_lab.txt	432	decisions/ad_lab.txt	432	
+Safe	decision	ad_schools	identical	decisions/ad_lab.txt	606	decisions/ad_lab.txt	606	
+Safe	decision	ad_survey	identical	decisions/ad_lab.txt	568	decisions/ad_lab.txt	568	
+Safe	decision	ad_v04_emancipation	presentation_only	decisions/ad_v04_crisis.txt	42	decisions/ad_v04_crisis.txt	42	
+Safe	decision	ad_v04_expedition_fund	presentation_only	decisions/ad_v04_frontier.txt	3	decisions/ad_v04_frontier.txt	3	
+Safe	decision	ad_v04_frontier_settlement	script_change	decisions/ad_v04_frontier.txt	21	decisions/ad_v04_frontier.txt	21	
+Safe	decision	ad_v04_migration_expand	identical	decisions/ad_v04_migration.txt	22	decisions/ad_v04_migration.txt	22	
+Safe	decision	ad_v04_migration_fund	identical	decisions/ad_v04_migration.txt	3	decisions/ad_v04_migration.txt	3	
+Safe	decision	ad_v04_reconstruction	presentation_only	decisions/ad_v04_crisis.txt	62	decisions/ad_v04_crisis.txt	62	
+Safe	decision	ad_v04_rights	presentation_only	decisions/ad_v04_crisis.txt	83	decisions/ad_v04_crisis.txt	83	
+Safe	decision	ad_v04_union_convention	identical	decisions/ad_v04_crisis.txt	3	decisions/ad_v04_crisis.txt	3	
+Safe	decision	ad_v04_union_settlement	identical	decisions/ad_v04_crisis.txt	21	decisions/ad_v04_crisis.txt	21	
+Safe	decision	ad_v09_anchor_ak_register	identical	decisions/ad_v09_anchor_registration.txt	339	decisions/ad_v09_anchor_registration.txt	339	
+Safe	decision	ad_v09_anchor_al_register	identical	decisions/ad_v09_anchor_registration.txt	150	decisions/ad_v09_anchor_registration.txt	150	
+Safe	decision	ad_v09_anchor_ar_register	identical	decisions/ad_v09_anchor_registration.txt	171	decisions/ad_v09_anchor_registration.txt	171	
+Safe	decision	ad_v09_anchor_az_register	identical	decisions/ad_v09_anchor_registration.txt	332	decisions/ad_v09_anchor_registration.txt	332	
+Safe	decision	ad_v09_anchor_ca_register	identical	decisions/ad_v09_anchor_registration.txt	213	decisions/ad_v09_anchor_registration.txt	213	
+Safe	decision	ad_v09_anchor_co_register	identical	decisions/ad_v09_anchor_registration.txt	262	decisions/ad_v09_anchor_registration.txt	262	
+Safe	decision	ad_v09_anchor_ct_register	identical	decisions/ad_v09_anchor_registration.txt	31	decisions/ad_v09_anchor_registration.txt	31	
+Safe	decision	ad_v09_anchor_de_register	identical	decisions/ad_v09_anchor_registration.txt	3	decisions/ad_v09_anchor_registration.txt	3	
+Safe	decision	ad_v09_anchor_fl_register	identical	decisions/ad_v09_anchor_registration.txt	185	decisions/ad_v09_anchor_registration.txt	185	
+Safe	decision	ad_v09_anchor_ga_register	identical	decisions/ad_v09_anchor_registration.txt	24	decisions/ad_v09_anchor_registration.txt	24	
+Safe	decision	ad_v09_anchor_hi_register	identical	decisions/ad_v09_anchor_registration.txt	346	decisions/ad_v09_anchor_registration.txt	346	
+Safe	decision	ad_v09_anchor_ia_register	identical	decisions/ad_v09_anchor_registration.txt	199	decisions/ad_v09_anchor_registration.txt	199	
+Safe	decision	ad_v09_anchor_id_register	identical	decisions/ad_v09_anchor_registration.txt	297	decisions/ad_v09_anchor_registration.txt	297	
+Safe	decision	ad_v09_anchor_il_register	identical	decisions/ad_v09_anchor_registration.txt	143	decisions/ad_v09_anchor_registration.txt	143	
+Safe	decision	ad_v09_anchor_in_register	identical	decisions/ad_v09_anchor_registration.txt	129	decisions/ad_v09_anchor_registration.txt	129	
+Safe	decision	ad_v09_anchor_ks_register	identical	decisions/ad_v09_anchor_registration.txt	234	decisions/ad_v09_anchor_registration.txt	234	
+Safe	decision	ad_v09_anchor_ky_register	identical	decisions/ad_v09_anchor_registration.txt	101	decisions/ad_v09_anchor_registration.txt	101	
+Safe	decision	ad_v09_anchor_la_register	identical	decisions/ad_v09_anchor_registration.txt	122	decisions/ad_v09_anchor_registration.txt	122	
+Safe	decision	ad_v09_anchor_ma_register	identical	decisions/ad_v09_anchor_registration.txt	38	decisions/ad_v09_anchor_registration.txt	38	
+Safe	decision	ad_v09_anchor_md_register	identical	decisions/ad_v09_anchor_registration.txt	45	decisions/ad_v09_anchor_registration.txt	45	
+Safe	decision	ad_v09_anchor_me_register	identical	decisions/ad_v09_anchor_registration.txt	157	decisions/ad_v09_anchor_registration.txt	157	
+Safe	decision	ad_v09_anchor_mi_register	identical	decisions/ad_v09_anchor_registration.txt	178	decisions/ad_v09_anchor_registration.txt	178	
+Safe	decision	ad_v09_anchor_mn_register	identical	decisions/ad_v09_anchor_registration.txt	220	decisions/ad_v09_anchor_registration.txt	220	
+Safe	decision	ad_v09_anchor_mo_register	identical	decisions/ad_v09_anchor_registration.txt	164	decisions/ad_v09_anchor_registration.txt	164	
+Safe	decision	ad_v09_anchor_ms_register	identical	decisions/ad_v09_anchor_registration.txt	136	decisions/ad_v09_anchor_registration.txt	136	
+Safe	decision	ad_v09_anchor_mt_register	identical	decisions/ad_v09_anchor_registration.txt	283	decisions/ad_v09_anchor_registration.txt	283	
+Safe	decision	ad_v09_anchor_nc_register	identical	decisions/ad_v09_anchor_registration.txt	80	decisions/ad_v09_anchor_registration.txt	80	
+Safe	decision	ad_v09_anchor_nd_register	identical	decisions/ad_v09_anchor_registration.txt	269	decisions/ad_v09_anchor_registration.txt	269	
+Safe	decision	ad_v09_anchor_ne_register	identical	decisions/ad_v09_anchor_registration.txt	255	decisions/ad_v09_anchor_registration.txt	255	
+Safe	decision	ad_v09_anchor_nh_register	identical	decisions/ad_v09_anchor_registration.txt	59	decisions/ad_v09_anchor_registration.txt	59	
+Safe	decision	ad_v09_anchor_nj_register	identical	decisions/ad_v09_anchor_registration.txt	17	decisions/ad_v09_anchor_registration.txt	17	
+Safe	decision	ad_v09_anchor_nm_register	identical	decisions/ad_v09_anchor_registration.txt	325	decisions/ad_v09_anchor_registration.txt	325	
+Safe	decision	ad_v09_anchor_nv_register	identical	decisions/ad_v09_anchor_registration.txt	248	decisions/ad_v09_anchor_registration.txt	248	
+Safe	decision	ad_v09_anchor_ny_register	identical	decisions/ad_v09_anchor_registration.txt	73	decisions/ad_v09_anchor_registration.txt	73	
+Safe	decision	ad_v09_anchor_oh_register	identical	decisions/ad_v09_anchor_registration.txt	115	decisions/ad_v09_anchor_registration.txt	115	
+Safe	decision	ad_v09_anchor_ok_register	identical	decisions/ad_v09_anchor_registration.txt	318	decisions/ad_v09_anchor_registration.txt	318	
+Safe	decision	ad_v09_anchor_or_register	identical	decisions/ad_v09_anchor_registration.txt	227	decisions/ad_v09_anchor_registration.txt	227	
+Safe	decision	ad_v09_anchor_pa_register	identical	decisions/ad_v09_anchor_registration.txt	10	decisions/ad_v09_anchor_registration.txt	10	
+Safe	decision	ad_v09_anchor_ri_register	identical	decisions/ad_v09_anchor_registration.txt	87	decisions/ad_v09_anchor_registration.txt	87	
+Safe	decision	ad_v09_anchor_sc_register	identical	decisions/ad_v09_anchor_registration.txt	52	decisions/ad_v09_anchor_registration.txt	52	
+Safe	decision	ad_v09_anchor_sd_register	identical	decisions/ad_v09_anchor_registration.txt	276	decisions/ad_v09_anchor_registration.txt	276	
+Safe	decision	ad_v09_anchor_tn_register	identical	decisions/ad_v09_anchor_registration.txt	108	decisions/ad_v09_anchor_registration.txt	108	
+Safe	decision	ad_v09_anchor_tx_register	identical	decisions/ad_v09_anchor_registration.txt	192	decisions/ad_v09_anchor_registration.txt	192	
+Safe	decision	ad_v09_anchor_ut_register	identical	decisions/ad_v09_anchor_registration.txt	311	decisions/ad_v09_anchor_registration.txt	311	
+Safe	decision	ad_v09_anchor_va_register	identical	decisions/ad_v09_anchor_registration.txt	66	decisions/ad_v09_anchor_registration.txt	66	
+Safe	decision	ad_v09_anchor_vt_register	identical	decisions/ad_v09_anchor_registration.txt	94	decisions/ad_v09_anchor_registration.txt	94	
+Safe	decision	ad_v09_anchor_wa_register	identical	decisions/ad_v09_anchor_registration.txt	290	decisions/ad_v09_anchor_registration.txt	290	
+Safe	decision	ad_v09_anchor_wi_register	identical	decisions/ad_v09_anchor_registration.txt	206	decisions/ad_v09_anchor_registration.txt	206	
+Safe	decision	ad_v09_anchor_wv_register	identical	decisions/ad_v09_anchor_registration.txt	241	decisions/ad_v09_anchor_registration.txt	241	
+Safe	decision	ad_v09_anchor_wy_register	identical	decisions/ad_v09_anchor_registration.txt	304	decisions/ad_v09_anchor_registration.txt	304	
+Safe	decision	ad_v09_frontier_investment	identical	decisions/ad_v09_diplomacy.txt	156	decisions/ad_v09_diplomacy.txt	156	
+Safe	decision	ad_v09_support_cas	identical	decisions/ad_v09_diplomacy.txt	37	decisions/ad_v09_diplomacy.txt	37	
+Safe	decision	ad_v09_support_clear_stale	identical	decisions/ad_v09_diplomacy.txt	175	decisions/ad_v09_diplomacy.txt	175	
+Safe	decision	ad_v09_support_dan	identical	decisions/ad_v09_diplomacy.txt	88	decisions/ad_v09_diplomacy.txt	88	
+Safe	decision	ad_v09_support_eng	identical	decisions/ad_v09_diplomacy.txt	20	decisions/ad_v09_diplomacy.txt	20	
+Safe	decision	ad_v09_support_fra	identical	decisions/ad_v09_diplomacy.txt	3	decisions/ad_v09_diplomacy.txt	3	
+Safe	decision	ad_v09_support_gbr	identical	decisions/ad_v09_diplomacy.txt	105	decisions/ad_v09_diplomacy.txt	105	
+Safe	decision	ad_v09_support_ned	identical	decisions/ad_v09_diplomacy.txt	139	decisions/ad_v09_diplomacy.txt	139	
+Safe	decision	ad_v09_support_por	identical	decisions/ad_v09_diplomacy.txt	54	decisions/ad_v09_diplomacy.txt	54	
+Safe	decision	ad_v09_support_spa	identical	decisions/ad_v09_diplomacy.txt	122	decisions/ad_v09_diplomacy.txt	122	
+Safe	decision	ad_v09_support_swe	identical	decisions/ad_v09_diplomacy.txt	71	decisions/ad_v09_diplomacy.txt	71	
+Safe	decision	ad_v12_college_fund	script_change	decisions/ad_v12_programmes.txt	2	decisions/ad_v12_programmes.txt	2	
+Safe	decision	ad_v12_conscience_act	script_change	decisions/ad_v12_programmes.txt	19	decisions/ad_v12_programmes.txt	19	
+Safe	decision	ad_v12_excise_settlement	presentation_only	decisions/ad_v12_programmes.txt	64	decisions/ad_v12_programmes.txt	64	
+Safe	decision	ad_v12_federalist_program	presentation_only	decisions/ad_v12_programmes.txt	34	decisions/ad_v12_programmes.txt	34	
+Safe	decision	ad_v12_republican_program	presentation_only	decisions/ad_v12_programmes.txt	49	decisions/ad_v12_programmes.txt	49	
+Safe	decision	ad_v2_appeals	identical	decisions/ad_v2_domestic.txt	2	decisions/ad_v2_domestic.txt	2	
+Safe	decision	ad_v2_artisans	identical	decisions/ad_v2_domestic.txt	51	decisions/ad_v2_domestic.txt	51	
+Safe	decision	ad_v2_atlantic	script_change	decisions/ad_v2_domestic.txt	23	decisions/ad_v2_domestic.txt	23	
+Safe	decision	ad_v2_harbour	identical	decisions/ad_v2_domestic.txt	44	decisions/ad_v2_domestic.txt	44	
+Safe	decision	ad_v2_interior	script_change	decisions/ad_v2_domestic.txt	30	decisions/ad_v2_domestic.txt	30	
+Safe	decision	ad_v2_invest_ford	identical	decisions/ad_v2_domestic.txt	79	decisions/ad_v2_domestic.txt	79	
+Safe	decision	ad_v2_invest_fur	identical	decisions/ad_v2_domestic.txt	65	decisions/ad_v2_domestic.txt	65	
+Safe	decision	ad_v2_invest_standard	identical	decisions/ad_v2_domestic.txt	86	decisions/ad_v2_domestic.txt	86	
+Safe	decision	ad_v2_invest_steel	identical	decisions/ad_v2_domestic.txt	72	decisions/ad_v2_domestic.txt	72	
+Safe	decision	ad_v2_land	script_change	decisions/ad_v2_domestic.txt	16	decisions/ad_v2_domestic.txt	16	
+Safe	decision	ad_v2_mint	script_change	decisions/ad_v2_domestic.txt	9	decisions/ad_v2_domestic.txt	9	
+Safe	decision	ad_v2_press	identical	decisions/ad_v2_domestic.txt	58	decisions/ad_v2_domestic.txt	58	
+Safe	decision	ad_v2_refresh	identical	decisions/ad_refresh.txt	2	decisions/ad_refresh.txt	2	
+Safe	decision	ad_v2_relief	identical	decisions/ad_v2_external.txt	2	decisions/ad_v2_external.txt	2	
+Safe	decision	ad_v2_west	script_change	decisions/ad_v2_domestic.txt	37	decisions/ad_v2_domestic.txt	37	
+Safe	event	ad_lab_v04.1	identical	events/ad_v04_events.txt	3	events/ad_v04_events.txt	3	country_event
+Safe	event	ad_lab_v04.2	identical	events/ad_v04_events.txt	28	events/ad_v04_events.txt	28	country_event
+Safe	event	ad_lab_v04.3	identical	events/ad_v04_events.txt	48	events/ad_v04_events.txt	48	country_event
+Safe	event	ad_lab_v04.4	identical	events/ad_v04_events.txt	67	events/ad_v04_events.txt	67	country_event
+Safe	event	ad_lab_v09.1	art_only	events/ad_v09_diplomacy_events.txt	2	events/ad_v09_diplomacy_events.txt	2	country_event
+Safe	event	american_destiny.1	identical	events/ad_g2_events.txt	3	events/ad_g2_events.txt	3	country_event
+Safe	event	american_destiny.110	art_only	events/ad_lab.txt	435	events/ad_lab.txt	482	country_event
+Safe	event	american_destiny.111	art_only	events/ad_lab.txt	192	events/ad_lab.txt	212	country_event
+Safe	event	american_destiny.117	art_only	events/ad_lab.txt	219	events/ad_lab.txt	242	country_event
+Safe	event	american_destiny.125	art_only	events/ad_lab.txt	426	events/ad_lab.txt	472	country_event
+Safe	event	american_destiny.152	art_only	events/ad_lab.txt	273	events/ad_lab.txt	302	country_event
+Safe	event	american_destiny.166	art_only	events/ad_lab.txt	336	events/ad_lab.txt	372	country_event
+Safe	event	american_destiny.171	art_only	events/ad_lab.txt	39	events/ad_lab.txt	42	country_event
+Safe	event	american_destiny.180	art_only	events/ad_lab.txt	453	events/ad_lab.txt	502	country_event
+Safe	event	american_destiny.182	identical	events/ad_lab.txt	2	events/ad_lab.txt	2	country_event
+Safe	event	american_destiny.2020	art_only	events/ad_v2_external.txt	2	events/ad_v2_external.txt	2	country_event
+Safe	event	american_destiny.2021	art_only	events/ad_v2_external.txt	16	events/ad_v2_external.txt	17	country_event
+Safe	event	american_destiny.21	art_only	events/ad_lab.txt	462	events/ad_lab.txt	512	country_event
+Safe	event	american_destiny.2100	identical	events/ad_21.txt	2	events/ad_21.txt	2	country_event
+Safe	event	american_destiny.2101	identical	events/ad_21.txt	36	events/ad_21.txt	36	country_event
+Safe	event	american_destiny.2102	identical	events/ad_21.txt	48	events/ad_21.txt	48	country_event
+Safe	event	american_destiny.2110	identical	events/ad_21.txt	14	events/ad_21.txt	14	country_event
+Safe	event	american_destiny.2111	identical	events/ad_21.txt	25	events/ad_21.txt	25	country_event
+Safe	event	american_destiny.22	art_only	events/ad_lab.txt	470	events/ad_lab.txt	521	country_event
+Safe	event	american_destiny.2200	art_only	events/ad_21.txt	60	events/ad_21.txt	60	country_event
+Safe	event	american_destiny.2201	art_only	events/ad_21.txt	71	events/ad_21.txt	72	country_event
+Safe	event	american_destiny.2202	art_only	events/ad_21.txt	82	events/ad_21.txt	84	country_event
+Safe	event	american_destiny.2203	art_only	events/ad_21.txt	93	events/ad_21.txt	96	country_event
+Safe	event	american_destiny.2204	art_only	events/ad_21.txt	104	events/ad_21.txt	108	country_event
+Safe	event	american_destiny.2205	art_only	events/ad_21.txt	115	events/ad_21.txt	120	country_event
+Safe	event	american_destiny.2206	art_only	events/ad_21.txt	126	events/ad_21.txt	132	country_event
+Safe	event	american_destiny.2207	art_only	events/ad_21.txt	137	events/ad_21.txt	144	country_event
+Safe	event	american_destiny.2208	art_only	events/ad_21.txt	148	events/ad_21.txt	156	country_event
+Safe	event	american_destiny.2209	art_only	events/ad_21.txt	159	events/ad_21.txt	168	country_event
+Safe	event	american_destiny.2210	art_only	events/ad_21.txt	170	events/ad_21.txt	180	country_event
+Safe	event	american_destiny.2211	art_only	events/ad_21.txt	181	events/ad_21.txt	192	country_event
+Safe	event	american_destiny.2212	art_only	events/ad_21.txt	192	events/ad_21.txt	204	country_event
+Safe	event	american_destiny.2213	art_only	events/ad_21.txt	203	events/ad_21.txt	216	country_event
+Safe	event	american_destiny.2214	art_only	events/ad_21.txt	214	events/ad_21.txt	228	country_event
+Safe	event	american_destiny.2215	art_only	events/ad_21.txt	225	events/ad_21.txt	240	country_event
+Safe	event	american_destiny.23	art_only	events/ad_lab.txt	495	events/ad_lab.txt	548	country_event
+Safe	event	american_destiny.2300	art_only	events/ad_21.txt	236	events/ad_21.txt	252	country_event
+Safe	event	american_destiny.2301	art_only	events/ad_21.txt	247	events/ad_21.txt	264	country_event
+Safe	event	american_destiny.2302	art_only	events/ad_21.txt	258	events/ad_21.txt	276	country_event
+Safe	event	american_destiny.2303	art_only	events/ad_21.txt	269	events/ad_21.txt	288	country_event
+Safe	event	american_destiny.2304	art_only	events/ad_21.txt	280	events/ad_21.txt	300	country_event
+Safe	event	american_destiny.2305	art_only	events/ad_21.txt	291	events/ad_21.txt	312	country_event
+Safe	event	american_destiny.2306	art_only	events/ad_21.txt	302	events/ad_21.txt	324	country_event
+Safe	event	american_destiny.2307	art_only	events/ad_21.txt	313	events/ad_21.txt	336	country_event
+Safe	event	american_destiny.2308	art_only	events/ad_21.txt	324	events/ad_21.txt	348	country_event
+Safe	event	american_destiny.2309	art_only	events/ad_21.txt	335	events/ad_21.txt	360	country_event
+Safe	event	american_destiny.2310	art_only	events/ad_21.txt	346	events/ad_21.txt	372	country_event
+Safe	event	american_destiny.2311	art_only	events/ad_21.txt	357	events/ad_21.txt	384	country_event
+Safe	event	american_destiny.24	art_only	events/ad_lab.txt	487	events/ad_lab.txt	539	country_event
+Safe	event	american_destiny.2400	art_only	events/ad_21.txt	368	events/ad_21.txt	396	country_event
+Safe	event	american_destiny.2401	identical	events/ad_21.txt	378	events/ad_21.txt	407	country_event
+Safe	event	american_destiny.2402	art_only	events/ad_21.txt	389	events/ad_21.txt	418	country_event
+Safe	event	american_destiny.2403	art_only	events/ad_21.txt	399	events/ad_21.txt	429	country_event
+Safe	event	american_destiny.241	art_only	events/ad_lab.txt	237	events/ad_lab.txt	262	country_event
+Safe	event	american_destiny.25	identical	events/ad_lab.txt	478	events/ad_lab.txt	530	country_event
+Safe	event	american_destiny.256	art_only	events/ad_lab.txt	30	events/ad_lab.txt	32	country_event
+Safe	event	american_destiny.2700	art_only	events/ad_21.txt	409	events/ad_21.txt	440	country_event
+Safe	event	american_destiny.290	art_only	events/ad_lab.txt	444	events/ad_lab.txt	492	country_event
+Safe	event	american_destiny.308	art_only	events/ad_lab.txt	255	events/ad_lab.txt	282	country_event
+Safe	event	american_destiny.31	script_change	events/ad_lab.txt	504	events/ad_lab.txt	558	country_event
+Safe	event	american_destiny.311	art_only	events/ad_lab.txt	381	events/ad_lab.txt	422	country_event
+Safe	event	american_destiny.319	art_only	events/ad_lab.txt	183	events/ad_lab.txt	202	country_event
+Safe	event	american_destiny.32	script_change	events/ad_lab.txt	513	events/ad_lab.txt	567	country_event
+Safe	event	american_destiny.321	art_only	events/ad_lab.txt	165	events/ad_lab.txt	182	country_event
+Safe	event	american_destiny.378	art_only	events/ad_lab.txt	300	events/ad_lab.txt	332	country_event
+Safe	event	american_destiny.384	art_only	events/ad_lab.txt	129	events/ad_lab.txt	142	country_event
+Safe	event	american_destiny.386	art_only	events/ad_lab.txt	156	events/ad_lab.txt	172	country_event
+Safe	event	american_destiny.412	art_only	events/ad_lab.txt	48	events/ad_lab.txt	52	country_event
+Safe	event	american_destiny.415	art_only	events/ad_lab.txt	57	events/ad_lab.txt	62	country_event
+Safe	event	american_destiny.416	art_only	events/ad_lab.txt	201	events/ad_lab.txt	222	country_event
+Safe	event	american_destiny.420	art_only	events/ad_lab.txt	228	events/ad_lab.txt	252	country_event
+Safe	event	american_destiny.425	art_only	events/ad_lab.txt	282	events/ad_lab.txt	312	country_event
+Safe	event	american_destiny.426	art_only	events/ad_lab.txt	210	events/ad_lab.txt	232	country_event
+Safe	event	american_destiny.430	art_only	events/ad_lab.txt	174	events/ad_lab.txt	192	country_event
+Safe	event	american_destiny.431	art_only	events/ad_lab.txt	363	events/ad_lab.txt	402	country_event
+Safe	event	american_destiny.440	art_only	events/ad_lab.txt	102	events/ad_lab.txt	112	country_event
+Safe	event	american_destiny.441	art_only	events/ad_lab.txt	345	events/ad_lab.txt	382	country_event
+Safe	event	american_destiny.442	art_only	events/ad_lab.txt	327	events/ad_lab.txt	362	country_event
+Safe	event	american_destiny.445	art_only	events/ad_lab.txt	75	events/ad_lab.txt	82	country_event
+Safe	event	american_destiny.447	art_only	events/ad_lab.txt	21	events/ad_lab.txt	22	country_event
+Safe	event	american_destiny.450	art_only	events/ad_lab.txt	417	events/ad_lab.txt	462	country_event
+Safe	event	american_destiny.459	art_only	events/ad_lab.txt	318	events/ad_lab.txt	352	country_event
+Safe	event	american_destiny.462	art_only	events/ad_lab.txt	93	events/ad_lab.txt	102	country_event
+Safe	event	american_destiny.471	art_only	events/ad_lab.txt	147	events/ad_lab.txt	162	country_event
+Safe	event	american_destiny.474	art_only	events/ad_lab.txt	408	events/ad_lab.txt	452	country_event
+Safe	event	american_destiny.481	art_only	events/ad_lab.txt	291	events/ad_lab.txt	322	country_event
+Safe	event	american_destiny.490	art_only	events/ad_lab.txt	12	events/ad_lab.txt	12	country_event
+Safe	event	american_destiny.550	art_only	events/ad_lab.txt	111	events/ad_lab.txt	122	country_event
+Safe	event	american_destiny.570	art_only	events/ad_lab.txt	66	events/ad_lab.txt	72	country_event
+Safe	event	american_destiny.571	art_only	events/ad_lab.txt	354	events/ad_lab.txt	392	country_event
+Safe	event	american_destiny.607	art_only	events/ad_lab.txt	138	events/ad_lab.txt	152	country_event
+Safe	event	american_destiny.617	art_only	events/ad_lab.txt	246	events/ad_lab.txt	272	country_event
+Safe	event	american_destiny.639	art_only	events/ad_lab.txt	399	events/ad_lab.txt	442	country_event
+Safe	event	american_destiny.646	art_only	events/ad_lab.txt	84	events/ad_lab.txt	92	country_event
+Safe	event	american_destiny.665	art_only	events/ad_lab.txt	120	events/ad_lab.txt	132	country_event
+Safe	event	american_destiny.672	art_only	events/ad_lab.txt	372	events/ad_lab.txt	412	country_event
+Safe	event	american_destiny.680	art_only	events/ad_lab.txt	264	events/ad_lab.txt	292	country_event
+Safe	event	american_destiny.693	art_only	events/ad_lab.txt	309	events/ad_lab.txt	342	country_event
+Safe	event	american_destiny.696	art_only	events/ad_lab.txt	390	events/ad_lab.txt	432	country_event
+Safe	mission	ad_allied_supply	identical	missions/ad_v2.txt	1259	missions/ad_v2.txt	1322	ad_v2_series_5|slot=5
+Safe	mission	ad_articles	identical	missions/ad_v2.txt	624	missions/ad_v2.txt	740	ad_v2_series_3|slot=3
+Safe	mission	ad_atlantic_network	identical	missions/ad_v2.txt	42	missions/ad_v2.txt	43	ad_v2_series_0|slot=5
+Safe	mission	ad_bill_of_rights	identical	missions/ad_v2.txt	657	missions/ad_v2.txt	773	ad_v2_series_3|slot=3
+Safe	mission	ad_blue_water_fleet	script_change	missions/ad_v2.txt	1335	missions/ad_v2.txt	1357	ad_v2_series_5|slot=5
+Safe	mission	ad_civil_rights	script_change	missions/ad_v2.txt	778	missions/ad_v2.txt	914	ad_v2_series_3|slot=3
+Safe	mission	ad_colonial_assembly	identical	missions/ad_v2.txt	76	missions/ad_v2.txt	77	ad_v2_series_0|slot=5
+Safe	mission	ad_colonial_charter	script_change	missions/ad_v2.txt	6	missions/ad_v2.txt	6	ad_v2_series_0|slot=5
+Safe	mission	ad_colonial_communities	identical	missions/ad_v2.txt	23	missions/ad_v2.txt	24	ad_v2_series_0|slot=5
+Safe	mission	ad_colonial_defence	identical	missions/ad_v2.txt	93	missions/ad_v2.txt	94	ad_v2_series_0|slot=5
+Safe	mission	ad_colonial_frontier	identical	missions/ad_v2.txt	59	missions/ad_v2.txt	60	ad_v2_series_0|slot=5
+Safe	mission	ad_constitution	identical	missions/ad_v2.txt	640	missions/ad_v2.txt	756	ad_v2_series_3|slot=3
+Safe	mission	ad_continental_routes	layout_or_prerequisites	missions/ad_v2.txt	1318	missions/ad_v2.txt	333	ad_v2_series_1|slot=1
+Safe	mission	ad_continental_union	layout_or_prerequisites	missions/ad_v2.txt	321	missions/ad_v2.txt	430	ad_v2_series_1|slot=1
+Safe	mission	ad_corporate_charters	identical	missions/ad_v2.txt	510	missions/ad_v2.txt	623	ad_v2_series_2|slot=2
+Safe	mission	ad_declaration	identical	missions/ad_v2.txt	606	missions/ad_v2.txt	722	ad_v2_series_3|slot=3
+Safe	mission	ad_early_industry	script_change	missions/ad_v2.txt	493	missions/ad_v2.txt	605	ad_v2_series_2|slot=2
+Safe	mission	ad_emancipation	identical	missions/ad_v2.txt	745	missions/ad_v2.txt	862	ad_v2_series_3|slot=3
+Safe	mission	ad_ext_bank_reserves	identical	missions/ad_v2.txt	439	missions/ad_v2.txt	551	ad_v2_series_2|slot=2
+Safe	mission	ad_ext_buttonwood_exchange	script_change	missions/ad_v2.txt	379	missions/ad_v2.txt	489	ad_v2_series_2|slot=2
+Safe	mission	ad_ext_california_prospecting	layout_or_prerequisites	missions/ad_v2.txt	280	missions/ad_v2.txt	389	ad_v2_series_1|slot=1
+Safe	mission	ad_ext_colonial_colleges	identical	missions/ad_v2.txt	146	missions/ad_v2.txt	148	ad_v2_series_0|slot=5
+Safe	mission	ad_ext_erie_link	script_change	missions/ad_v2.txt	415	missions/ad_v2.txt	526	ad_v2_series_2|slot=2
+Safe	mission	ad_ext_federal_administration	script_change	missions/ad_v2.txt	814	missions/ad_v2.txt	896	ad_v2_series_3|slot=3
+Safe	mission	ad_ext_federal_revenue	script_change	missions/ad_v2.txt	361	missions/ad_v2.txt	470	ad_v2_series_2|slot=2
+Safe	mission	ad_ext_federalist_debate	identical	missions/ad_v2.txt	710	missions/ad_v2.txt	827	ad_v2_series_3|slot=3
+Safe	mission	ad_ext_florida_settlement	layout_or_prerequisites	missions/ad_v2.txt	1294	missions/ad_v2.txt	1244	ad_v2_series_5|slot=5
+Safe	mission	ad_ext_freedom_of_conscience	script_change	missions/ad_v2.txt	164	missions/ad_v2.txt	166	ad_v2_series_0|slot=5
+Safe	mission	ad_ext_harbour_defences	script_change	missions/ad_v2.txt	128	missions/ad_v2.txt	129	ad_v2_series_0|slot=5
+Safe	mission	ad_ext_industrial_standards	script_change	missions/ad_v2.txt	528	missions/ad_v2.txt	641	ad_v2_series_2|slot=2
+Safe	mission	ad_ext_land_grant_colleges	script_change	missions/ad_v2.txt	1053	missions/ad_v2.txt	1087	ad_v2_series_4|slot=4
+Safe	mission	ad_ext_louisiana_agreement	script_change	missions/ad_v2.txt	241	missions/ad_v2.txt	350	ad_v2_series_1|slot=1
+Safe	mission	ad_ext_naval_supply_network	identical	missions/ad_v2.txt	1353	missions/ad_v2.txt	1393	ad_v2_series_5|slot=5
+Safe	mission	ad_ext_open_door	layout_or_prerequisites	missions/ad_v2.txt	1408	missions/ad_v2.txt	1431	ad_v2_series_5|slot=5
+Safe	mission	ad_ext_oregon_boundary	script_change	missions/ad_v2.txt	260	missions/ad_v2.txt	369	ad_v2_series_1|slot=1
+Safe	mission	ad_ext_recovery_partnership	identical	missions/ad_v2.txt	1275	missions/ad_v2.txt	1338	ad_v2_series_5|slot=5
+Safe	mission	ad_ext_valley_forge	script_change	missions/ad_v2.txt	890	missions/ad_v2.txt	208	ad_v2_series_1|slot=1
+Safe	mission	ad_ext_whiskey_compromise	identical	missions/ad_v2.txt	457	missions/ad_v2.txt	569	ad_v2_series_2|slot=2
+Safe	mission	ad_federal_compromise	identical	missions/ad_v2.txt	675	missions/ad_v2.txt	791	ad_v2_series_3|slot=3
+Safe	mission	ad_federal_district	identical	missions/ad_v2.txt	960	missions/ad_v2.txt	1011	ad_v2_series_4|slot=4
+Safe	mission	ad_federal_laws	script_change	missions/ad_v2.txt	692	missions/ad_v2.txt	808	ad_v2_series_3|slot=3
+Safe	mission	ad_financial_resilience	script_change	missions/ad_v2.txt	565	missions/ad_v2.txt	679	ad_v2_series_2|slot=2
+Safe	mission	ad_global_competition	script_change	missions/ad_v2.txt	849	missions/ad_v2.txt	968	ad_v2_series_3|slot=3
+Safe	mission	ad_global_markets	script_change	missions/ad_v2.txt	583	missions/ad_v2.txt	698	ad_v2_series_2|slot=2
+Safe	mission	ad_gold_and_settlement	script_change	missions/ad_v2.txt	304	missions/ad_v2.txt	413	ad_v2_series_1|slot=1
+Safe	mission	ad_hemisphere_policy	script_change	missions/ad_v2.txt	1223	missions/ad_v2.txt	1285	ad_v2_series_5|slot=5
+Safe	mission	ad_hist_ballot	layout_or_prerequisites	missions/ad_v2.txt	796	missions/ad_v2.txt	932	ad_v2_series_3|slot=3
+Safe	mission	ad_hist_banknotes	identical	missions/ad_v2.txt	475	missions/ad_v2.txt	587	ad_v2_series_2|slot=2
+Safe	mission	ad_hist_cities	identical	missions/ad_v2.txt	1072	missions/ad_v2.txt	1126	ad_v2_series_4|slot=4
+Safe	mission	ad_hist_convoys	identical	missions/ad_v2.txt	1169	missions/ad_v2.txt	1225	ad_v2_series_5|slot=5
+Safe	mission	ad_hist_cruise	layout_or_prerequisites	missions/ad_v2.txt	1428	missions/ad_v2.txt	1451	ad_v2_series_5|slot=5
+Safe	mission	ad_hist_fellows	identical	missions/ad_v2.txt	1127	missions/ad_v2.txt	1182	ad_v2_series_4|slot=4
+Safe	mission	ad_hist_guard	layout_or_prerequisites	missions/ad_v2.txt	926	missions/ad_v2.txt	245	ad_v2_series_1|slot=1
+Safe	mission	ad_hist_neutrality	layout_or_prerequisites	missions/ad_v2.txt	1188	missions/ad_v2.txt	993	ad_v2_series_4|slot=4
+Safe	mission	ad_hist_smithsonian	identical	missions/ad_v2.txt	1091	missions/ad_v2.txt	1145	ad_v2_series_4|slot=4
+Safe	mission	ad_hist_trusts	identical	missions/ad_v2.txt	547	missions/ad_v2.txt	661	ad_v2_series_2|slot=2
+Safe	mission	ad_independence_preparation	identical	missions/ad_v2.txt	110	missions/ad_v2.txt	111	ad_v2_series_0|slot=5
+Safe	mission	ad_inland_trade	identical	missions/ad_v2.txt	398	missions/ad_v2.txt	509	ad_v2_series_2|slot=2
+Safe	mission	ad_interoceanic_link	identical	missions/ad_v2.txt	1373	missions/ad_v2.txt	1413	ad_v2_series_5|slot=5
+Safe	mission	ad_melting_pot	layout_or_prerequisites	missions/ad_v2.txt	1034	missions/ad_v2.txt	1107	ad_v2_series_4|slot=4
+Safe	mission	ad_migration_centres	identical	missions/ad_v2.txt	1016	missions/ad_v2.txt	1069	ad_v2_series_4|slot=4
+Safe	mission	ad_military_academies	layout_or_prerequisites	missions/ad_v2.txt	909	missions/ad_v2.txt	228	ad_v2_series_1|slot=1
+Safe	mission	ad_mobilization	layout_or_prerequisites	missions/ad_v2.txt	943	missions/ad_v2.txt	262	ad_v2_series_1|slot=1
+Safe	mission	ad_native_relations	identical	missions/ad_v2.txt	206	missions/ad_v2.txt	297	ad_v2_series_1|slot=1
+Safe	mission	ad_naval_foundations	identical	missions/ad_v2.txt	1206	missions/ad_v2.txt	1268	ad_v2_series_5|slot=5
+Safe	mission	ad_northwest_ordinance	identical	missions/ad_v2.txt	188	missions/ad_v2.txt	279	ad_v2_series_1|slot=1
+Safe	mission	ad_open_society	identical	missions/ad_v2.txt	831	missions/ad_v2.txt	950	ad_v2_series_3|slot=3
+Safe	mission	ad_pacific_commerce	layout_or_prerequisites	missions/ad_v2.txt	1391	missions/ad_v2.txt	1376	ad_v2_series_5|slot=5
+Safe	mission	ad_patent_system	script_change	missions/ad_v2.txt	980	missions/ad_v2.txt	1031	ad_v2_series_4|slot=4
+Safe	mission	ad_public_credit	identical	missions/ad_v2.txt	345	missions/ad_v2.txt	454	ad_v2_series_2|slot=2
+Safe	mission	ad_public_education	script_change	missions/ad_v2.txt	998	missions/ad_v2.txt	1050	ad_v2_series_4|slot=4
+Safe	mission	ad_recognition	script_change	missions/ad_v2.txt	1150	missions/ad_v2.txt	1205	ad_v2_series_5|slot=5
+Safe	mission	ad_reconstruction	script_change	missions/ad_v2.txt	761	missions/ad_v2.txt	878	ad_v2_series_3|slot=3
+Safe	mission	ad_republic_defence	script_change	missions/ad_v2.txt	873	missions/ad_v2.txt	190	ad_v2_series_1|slot=1
+Safe	mission	ad_research_network	script_change	missions/ad_v2.txt	1110	missions/ad_v2.txt	1164	ad_v2_series_4|slot=4
+Safe	mission	ad_strategic_partnerships	identical	missions/ad_v2.txt	1241	missions/ad_v2.txt	1304	ad_v2_series_5|slot=5
+Safe	mission	ad_union_tensions	identical	missions/ad_v2.txt	728	missions/ad_v2.txt	845	ad_v2_series_3|slot=3
+Safe	mission	ad_western_expeditions	script_change	missions/ad_v2.txt	223	missions/ad_v2.txt	314	ad_v2_series_1|slot=1
+Safe	modifier	ad_21_accounts	identical	common/event_modifiers/ad_21.txt	43	common/event_modifiers/ad_21.txt	43	
+Safe	modifier	ad_21_arrival	identical	common/event_modifiers/ad_21.txt	15	common/event_modifiers/ad_21.txt	15	
+Safe	modifier	ad_21_bay_county	identical	common/event_modifiers/ad_21.txt	24	common/event_modifiers/ad_21.txt	24	
+Safe	modifier	ad_21_bay_trade	identical	common/event_modifiers/ad_21.txt	23	common/event_modifiers/ad_21.txt	23	
+Safe	modifier	ad_21_bond	identical	common/event_modifiers/ad_21.txt	4	common/event_modifiers/ad_21.txt	4	
+Safe	modifier	ad_21_clerks	identical	common/event_modifiers/ad_21.txt	8	common/event_modifiers/ad_21.txt	8	
+Safe	modifier	ad_21_coast_county	identical	common/event_modifiers/ad_21.txt	26	common/event_modifiers/ad_21.txt	26	
+Safe	modifier	ad_21_coast_trade	identical	common/event_modifiers/ad_21.txt	25	common/event_modifiers/ad_21.txt	25	
+Safe	modifier	ad_21_college	identical	common/event_modifiers/ad_21.txt	16	common/event_modifiers/ad_21.txt	16	
+Safe	modifier	ad_21_compact	identical	common/event_modifiers/ad_21.txt	5	common/event_modifiers/ad_21.txt	5	
+Safe	modifier	ad_21_conference	identical	common/event_modifiers/ad_21.txt	14	common/event_modifiers/ad_21.txt	14	
+Safe	modifier	ad_21_delta_county	identical	common/event_modifiers/ad_21.txt	32	common/event_modifiers/ad_21.txt	32	
+Safe	modifier	ad_21_delta_trade	identical	common/event_modifiers/ad_21.txt	31	common/event_modifiers/ad_21.txt	31	
+Safe	modifier	ad_21_depots	identical	common/event_modifiers/ad_21.txt	49	common/event_modifiers/ad_21.txt	49	
+Safe	modifier	ad_21_desert_county	identical	common/event_modifiers/ad_21.txt	38	common/event_modifiers/ad_21.txt	38	
+Safe	modifier	ad_21_desert_trade	identical	common/event_modifiers/ad_21.txt	37	common/event_modifiers/ad_21.txt	37	
+Safe	modifier	ad_21_divide_county	identical	common/event_modifiers/ad_21.txt	36	common/event_modifiers/ad_21.txt	36	
+Safe	modifier	ad_21_divide_trade	identical	common/event_modifiers/ad_21.txt	35	common/event_modifiers/ad_21.txt	35	
+Safe	modifier	ad_21_excise	identical	common/event_modifiers/ad_21.txt	3	common/event_modifiers/ad_21.txt	3	
+Safe	modifier	ad_21_exclusion	identical	common/event_modifiers/ad_21.txt	17	common/event_modifiers/ad_21.txt	17	
+Safe	modifier	ad_21_express	identical	common/event_modifiers/ad_21.txt	50	common/event_modifiers/ad_21.txt	50	
+Safe	modifier	ad_21_graduate	identical	common/event_modifiers/ad_21.txt	18	common/event_modifiers/ad_21.txt	18	
+Safe	modifier	ad_21_guard	identical	common/event_modifiers/ad_21.txt	7	common/event_modifiers/ad_21.txt	7	
+Safe	modifier	ad_21_hudson_county	identical	common/event_modifiers/ad_21.txt	22	common/event_modifiers/ad_21.txt	22	
+Safe	modifier	ad_21_hudson_trade	identical	common/event_modifiers/ad_21.txt	21	common/event_modifiers/ad_21.txt	21	
+Safe	modifier	ad_21_impasse	identical	common/event_modifiers/ad_21.txt	1	common/event_modifiers/ad_21.txt	1	
+Safe	modifier	ad_21_inspector	identical	common/event_modifiers/ad_21.txt	10	common/event_modifiers/ad_21.txt	10	
+Safe	modifier	ad_21_islands_county	identical	common/event_modifiers/ad_21.txt	42	common/event_modifiers/ad_21.txt	42	
+Safe	modifier	ad_21_islands_trade	identical	common/event_modifiers/ad_21.txt	41	common/event_modifiers/ad_21.txt	41	
+Safe	modifier	ad_21_lakes_county	identical	common/event_modifiers/ad_21.txt	28	common/event_modifiers/ad_21.txt	28	
+Safe	modifier	ad_21_lakes_trade	identical	common/event_modifiers/ad_21.txt	27	common/event_modifiers/ad_21.txt	27	
+Safe	modifier	ad_21_pacific_county	identical	common/event_modifiers/ad_21.txt	40	common/event_modifiers/ad_21.txt	40	
+Safe	modifier	ad_21_pacific_trade	identical	common/event_modifiers/ad_21.txt	39	common/event_modifiers/ad_21.txt	39	
+Safe	modifier	ad_21_post	identical	common/event_modifiers/ad_21.txt	2	common/event_modifiers/ad_21.txt	2	
+Safe	modifier	ad_21_prairie_county	identical	common/event_modifiers/ad_21.txt	34	common/event_modifiers/ad_21.txt	34	
+Safe	modifier	ad_21_prairie_trade	identical	common/event_modifiers/ad_21.txt	33	common/event_modifiers/ad_21.txt	33	
+Safe	modifier	ad_21_quota	identical	common/event_modifiers/ad_21.txt	13	common/event_modifiers/ad_21.txt	13	
+Safe	modifier	ad_21_receivership	identical	common/event_modifiers/ad_21.txt	44	common/event_modifiers/ad_21.txt	44	
+Safe	modifier	ad_21_regulars	identical	common/event_modifiers/ad_21.txt	6	common/event_modifiers/ad_21.txt	6	
+Safe	modifier	ad_21_roll	identical	common/event_modifiers/ad_21.txt	12	common/event_modifiers/ad_21.txt	12	
+Safe	modifier	ad_21_schools	identical	common/event_modifiers/ad_21.txt	9	common/event_modifiers/ad_21.txt	9	
+Safe	modifier	ad_21_sound_county	identical	common/event_modifiers/ad_21.txt	20	common/event_modifiers/ad_21.txt	20	
+Safe	modifier	ad_21_sound_trade	identical	common/event_modifiers/ad_21.txt	19	common/event_modifiers/ad_21.txt	19	
+Safe	modifier	ad_21_tolls	identical	common/event_modifiers/ad_21.txt	11	common/event_modifiers/ad_21.txt	11	
+Safe	modifier	ad_21_valley_county	identical	common/event_modifiers/ad_21.txt	30	common/event_modifiers/ad_21.txt	30	
+Safe	modifier	ad_21_valley_trade	identical	common/event_modifiers/ad_21.txt	29	common/event_modifiers/ad_21.txt	29	
+Safe	modifier	ad_21_works_ford	identical	common/event_modifiers/ad_21.txt	47	common/event_modifiers/ad_21.txt	47	
+Safe	modifier	ad_21_works_fur	identical	common/event_modifiers/ad_21.txt	45	common/event_modifiers/ad_21.txt	45	
+Safe	modifier	ad_21_works_standard	identical	common/event_modifiers/ad_21.txt	48	common/event_modifiers/ad_21.txt	48	
+Safe	modifier	ad_21_works_steel	script_change	common/event_modifiers/ad_21.txt	46	common/event_modifiers/ad_21.txt	46	
+Safe	modifier	ad_broker_network	identical	common/event_modifiers/ad_lab.txt	2	common/event_modifiers/ad_lab.txt	2	
+Safe	modifier	ad_circuit_term	identical	common/event_modifiers/ad_lab.txt	56	common/event_modifiers/ad_lab.txt	56	
+Safe	modifier	ad_county_term	identical	common/event_modifiers/ad_lab.txt	57	common/event_modifiers/ad_lab.txt	57	
+Safe	modifier	ad_exp_company_ford	identical	common/event_modifiers/ad_institutions.txt	6	common/event_modifiers/ad_institutions.txt	6	
+Safe	modifier	ad_exp_company_ford_cooldown	identical	common/event_modifiers/ad_institutions.txt	10	common/event_modifiers/ad_institutions.txt	10	
+Safe	modifier	ad_exp_company_fur	identical	common/event_modifiers/ad_institutions.txt	4	common/event_modifiers/ad_institutions.txt	4	
+Safe	modifier	ad_exp_company_fur_cooldown	identical	common/event_modifiers/ad_institutions.txt	8	common/event_modifiers/ad_institutions.txt	8	
+Safe	modifier	ad_exp_company_standard	identical	common/event_modifiers/ad_institutions.txt	7	common/event_modifiers/ad_institutions.txt	7	
+Safe	modifier	ad_exp_company_standard_cooldown	identical	common/event_modifiers/ad_institutions.txt	11	common/event_modifiers/ad_institutions.txt	11	
+Safe	modifier	ad_exp_company_steel	identical	common/event_modifiers/ad_institutions.txt	5	common/event_modifiers/ad_institutions.txt	5	
+Safe	modifier	ad_exp_company_steel_cooldown	identical	common/event_modifiers/ad_institutions.txt	9	common/event_modifiers/ad_institutions.txt	9	
+Safe	modifier	ad_exp_law_commercial	identical	common/event_modifiers/ad_institutions.txt	3	common/event_modifiers/ad_institutions.txt	3	
+Safe	modifier	ad_exp_law_federal	identical	common/event_modifiers/ad_institutions.txt	2	common/event_modifiers/ad_institutions.txt	2	
+Safe	modifier	ad_ext_colonial_colleges_bonus	identical	common/event_modifiers/ad_v12_expansion_modifiers.txt	1	common/event_modifiers/ad_v12_expansion_modifiers.txt	1	
+Safe	modifier	ad_ext_erie_link_bonus	identical	common/event_modifiers/ad_v12_expansion_modifiers.txt	4	common/event_modifiers/ad_v12_expansion_modifiers.txt	4	
+Safe	modifier	ad_ext_federalist_debate_bonus	identical	common/event_modifiers/ad_v12_expansion_modifiers.txt	3	common/event_modifiers/ad_v12_expansion_modifiers.txt	3	
+Safe	modifier	ad_ext_freedom_of_conscience_bonus	identical	common/event_modifiers/ad_v12_expansion_modifiers.txt	2	common/event_modifiers/ad_v12_expansion_modifiers.txt	2	
+Safe	modifier	ad_ext_harbour_defences_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	1	common/event_modifiers/ad_v11_expansion_modifiers.txt	1	
+Safe	modifier	ad_ext_industrial_standards_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	3	common/event_modifiers/ad_v11_expansion_modifiers.txt	3	
+Safe	modifier	ad_ext_land_grant_colleges_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	4	common/event_modifiers/ad_v11_expansion_modifiers.txt	4	
+Safe	modifier	ad_ext_naval_supply_network_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	5	common/event_modifiers/ad_v11_expansion_modifiers.txt	5	
+Safe	modifier	ad_ext_open_door_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	6	common/event_modifiers/ad_v11_expansion_modifiers.txt	6	
+Safe	modifier	ad_ext_recovery_partnership_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	7	common/event_modifiers/ad_v11_expansion_modifiers.txt	7	
+Safe	modifier	ad_ext_valley_forge_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	2	common/event_modifiers/ad_v11_expansion_modifiers.txt	2	
+Safe	modifier	ad_fiscal_window	identical	common/event_modifiers/ad_lab.txt	1	common/event_modifiers/ad_lab.txt	1	
+Safe	modifier	ad_g2_chesapeake_integration	identical	common/event_modifiers/ad_g2_modifiers.txt	2	common/event_modifiers/ad_g2_modifiers.txt	2	
+Safe	modifier	ad_german_centre	identical	common/event_modifiers/ad_lab.txt	58	common/event_modifiers/ad_lab.txt	58	
+Safe	modifier	ad_housing	identical	common/event_modifiers/ad_lab.txt	66	common/event_modifiers/ad_lab.txt	66	
+Safe	modifier	ad_legal_aid	identical	common/event_modifiers/ad_lab.txt	62	common/event_modifiers/ad_lab.txt	62	
+Safe	modifier	ad_local_council	identical	common/event_modifiers/ad_lab.txt	4	common/event_modifiers/ad_lab.txt	4	
+Safe	modifier	ad_mediators	identical	common/event_modifiers/ad_lab.txt	61	common/event_modifiers/ad_lab.txt	61	
+Safe	modifier	ad_mine_circuit	identical	common/event_modifiers/ad_lab.txt	3	common/event_modifiers/ad_lab.txt	3	
+Safe	modifier	ad_pacific_centre	identical	common/event_modifiers/ad_lab.txt	59	common/event_modifiers/ad_lab.txt	59	
+Safe	modifier	ad_priority_0	identical	common/event_modifiers/ad_lab.txt	63	common/event_modifiers/ad_lab.txt	63	
+Safe	modifier	ad_priority_1	identical	common/event_modifiers/ad_lab.txt	64	common/event_modifiers/ad_lab.txt	64	
+Safe	modifier	ad_priority_2	identical	common/event_modifiers/ad_lab.txt	65	common/event_modifiers/ad_lab.txt	65	
+Safe	modifier	ad_project_ak_bonus	identical	common/event_modifiers/ad_lab.txt	53	common/event_modifiers/ad_lab.txt	53	
+Safe	modifier	ad_project_al_bonus	identical	common/event_modifiers/ad_lab.txt	26	common/event_modifiers/ad_lab.txt	26	
+Safe	modifier	ad_project_ar_bonus	identical	common/event_modifiers/ad_lab.txt	29	common/event_modifiers/ad_lab.txt	29	
+Safe	modifier	ad_project_az_bonus	identical	common/event_modifiers/ad_lab.txt	52	common/event_modifiers/ad_lab.txt	52	
+Safe	modifier	ad_project_ca_bonus	identical	common/event_modifiers/ad_lab.txt	35	common/event_modifiers/ad_lab.txt	35	
+Safe	modifier	ad_project_co_bonus	identical	common/event_modifiers/ad_lab.txt	42	common/event_modifiers/ad_lab.txt	42	
+Safe	modifier	ad_project_ct_bonus	identical	common/event_modifiers/ad_lab.txt	9	common/event_modifiers/ad_lab.txt	9	
+Safe	modifier	ad_project_dc_bonus	identical	common/event_modifiers/ad_lab.txt	55	common/event_modifiers/ad_lab.txt	55	
+Safe	modifier	ad_project_de_bonus	identical	common/event_modifiers/ad_lab.txt	5	common/event_modifiers/ad_lab.txt	5	
+Safe	modifier	ad_project_fl_bonus	identical	common/event_modifiers/ad_lab.txt	31	common/event_modifiers/ad_lab.txt	31	
+Safe	modifier	ad_project_ga_bonus	identical	common/event_modifiers/ad_lab.txt	8	common/event_modifiers/ad_lab.txt	8	
+Safe	modifier	ad_project_hi_bonus	identical	common/event_modifiers/ad_lab.txt	54	common/event_modifiers/ad_lab.txt	54	
+Safe	modifier	ad_project_ia_bonus	identical	common/event_modifiers/ad_lab.txt	33	common/event_modifiers/ad_lab.txt	33	
+Safe	modifier	ad_project_id_bonus	identical	common/event_modifiers/ad_lab.txt	47	common/event_modifiers/ad_lab.txt	47	
+Safe	modifier	ad_project_il_bonus	identical	common/event_modifiers/ad_lab.txt	25	common/event_modifiers/ad_lab.txt	25	
+Safe	modifier	ad_project_in_bonus	identical	common/event_modifiers/ad_lab.txt	23	common/event_modifiers/ad_lab.txt	23	
+Safe	modifier	ad_project_ks_bonus	identical	common/event_modifiers/ad_lab.txt	38	common/event_modifiers/ad_lab.txt	38	
+Safe	modifier	ad_project_ky_bonus	identical	common/event_modifiers/ad_lab.txt	19	common/event_modifiers/ad_lab.txt	19	
+Safe	modifier	ad_project_la_bonus	identical	common/event_modifiers/ad_lab.txt	22	common/event_modifiers/ad_lab.txt	22	
+Safe	modifier	ad_project_ma_bonus	identical	common/event_modifiers/ad_lab.txt	10	common/event_modifiers/ad_lab.txt	10	
+Safe	modifier	ad_project_md_bonus	identical	common/event_modifiers/ad_lab.txt	11	common/event_modifiers/ad_lab.txt	11	
+Safe	modifier	ad_project_me_bonus	identical	common/event_modifiers/ad_lab.txt	27	common/event_modifiers/ad_lab.txt	27	
+Safe	modifier	ad_project_mi_bonus	identical	common/event_modifiers/ad_lab.txt	30	common/event_modifiers/ad_lab.txt	30	
+Safe	modifier	ad_project_mn_bonus	identical	common/event_modifiers/ad_lab.txt	36	common/event_modifiers/ad_lab.txt	36	
+Safe	modifier	ad_project_mo_bonus	identical	common/event_modifiers/ad_lab.txt	28	common/event_modifiers/ad_lab.txt	28	
+Safe	modifier	ad_project_ms_bonus	identical	common/event_modifiers/ad_lab.txt	24	common/event_modifiers/ad_lab.txt	24	
+Safe	modifier	ad_project_mt_bonus	identical	common/event_modifiers/ad_lab.txt	45	common/event_modifiers/ad_lab.txt	45	
+Safe	modifier	ad_project_nc_bonus	identical	common/event_modifiers/ad_lab.txt	16	common/event_modifiers/ad_lab.txt	16	
+Safe	modifier	ad_project_nd_bonus	identical	common/event_modifiers/ad_lab.txt	43	common/event_modifiers/ad_lab.txt	43	
+Safe	modifier	ad_project_ne_bonus	identical	common/event_modifiers/ad_lab.txt	41	common/event_modifiers/ad_lab.txt	41	
+Safe	modifier	ad_project_nh_bonus	identical	common/event_modifiers/ad_lab.txt	13	common/event_modifiers/ad_lab.txt	13	
+Safe	modifier	ad_project_nj_bonus	identical	common/event_modifiers/ad_lab.txt	7	common/event_modifiers/ad_lab.txt	7	
+Safe	modifier	ad_project_nm_bonus	identical	common/event_modifiers/ad_lab.txt	51	common/event_modifiers/ad_lab.txt	51	
+Safe	modifier	ad_project_nv_bonus	identical	common/event_modifiers/ad_lab.txt	40	common/event_modifiers/ad_lab.txt	40	
+Safe	modifier	ad_project_ny_bonus	identical	common/event_modifiers/ad_lab.txt	15	common/event_modifiers/ad_lab.txt	15	
+Safe	modifier	ad_project_oh_bonus	identical	common/event_modifiers/ad_lab.txt	21	common/event_modifiers/ad_lab.txt	21	
+Safe	modifier	ad_project_ok_bonus	identical	common/event_modifiers/ad_lab.txt	50	common/event_modifiers/ad_lab.txt	50	
+Safe	modifier	ad_project_or_bonus	identical	common/event_modifiers/ad_lab.txt	37	common/event_modifiers/ad_lab.txt	37	
+Safe	modifier	ad_project_pa_bonus	identical	common/event_modifiers/ad_lab.txt	6	common/event_modifiers/ad_lab.txt	6	
+Safe	modifier	ad_project_ri_bonus	identical	common/event_modifiers/ad_lab.txt	17	common/event_modifiers/ad_lab.txt	17	
+Safe	modifier	ad_project_sc_bonus	identical	common/event_modifiers/ad_lab.txt	12	common/event_modifiers/ad_lab.txt	12	
+Safe	modifier	ad_project_sd_bonus	identical	common/event_modifiers/ad_lab.txt	44	common/event_modifiers/ad_lab.txt	44	
+Safe	modifier	ad_project_tn_bonus	identical	common/event_modifiers/ad_lab.txt	20	common/event_modifiers/ad_lab.txt	20	
+Safe	modifier	ad_project_tx_bonus	identical	common/event_modifiers/ad_lab.txt	32	common/event_modifiers/ad_lab.txt	32	
+Safe	modifier	ad_project_ut_bonus	identical	common/event_modifiers/ad_lab.txt	49	common/event_modifiers/ad_lab.txt	49	
+Safe	modifier	ad_project_va_bonus	identical	common/event_modifiers/ad_lab.txt	14	common/event_modifiers/ad_lab.txt	14	
+Safe	modifier	ad_project_vt_bonus	identical	common/event_modifiers/ad_lab.txt	18	common/event_modifiers/ad_lab.txt	18	
+Safe	modifier	ad_project_wa_bonus	identical	common/event_modifiers/ad_lab.txt	46	common/event_modifiers/ad_lab.txt	46	
+Safe	modifier	ad_project_wi_bonus	identical	common/event_modifiers/ad_lab.txt	34	common/event_modifiers/ad_lab.txt	34	
+Safe	modifier	ad_project_wv_bonus	identical	common/event_modifiers/ad_lab.txt	39	common/event_modifiers/ad_lab.txt	39	
+Safe	modifier	ad_project_wy_bonus	identical	common/event_modifiers/ad_lab.txt	48	common/event_modifiers/ad_lab.txt	48	
+Safe	modifier	ad_route_depot	identical	common/event_modifiers/ad_lab.txt	60	common/event_modifiers/ad_lab.txt	60	
+Safe	modifier	ad_v04_emancipation_transition	identical	common/event_modifiers/ad_v04_modifiers.txt	4	common/event_modifiers/ad_v04_modifiers.txt	4	
+Safe	modifier	ad_v04_integration	identical	common/event_modifiers/ad_v04_modifiers.txt	1	common/event_modifiers/ad_v04_modifiers.txt	1	
+Safe	modifier	ad_v04_reconstruction_a	identical	common/event_modifiers/ad_v04_modifiers.txt	5	common/event_modifiers/ad_v04_modifiers.txt	5	
+Safe	modifier	ad_v04_reconstruction_b	identical	common/event_modifiers/ad_v04_modifiers.txt	6	common/event_modifiers/ad_v04_modifiers.txt	6	
+Safe	modifier	ad_v04_rights	identical	common/event_modifiers/ad_v04_modifiers.txt	7	common/event_modifiers/ad_v04_modifiers.txt	7	
+Safe	modifier	ad_v04_settlement	identical	common/event_modifiers/ad_v04_modifiers.txt	2	common/event_modifiers/ad_v04_modifiers.txt	2	
+Safe	modifier	ad_v04_union_pressure	identical	common/event_modifiers/ad_v04_modifiers.txt	3	common/event_modifiers/ad_v04_modifiers.txt	3	
+Safe	modifier	ad_v2_artisans_centre	identical	common/event_modifiers/ad_v2.txt	45	common/event_modifiers/ad_v2.txt	45	
+Safe	modifier	ad_v2_atlantic_compact	identical	common/event_modifiers/ad_v2.txt	40	common/event_modifiers/ad_v2.txt	40	
+Safe	modifier	ad_v2_charter	identical	common/event_modifiers/ad_v2.txt	25	common/event_modifiers/ad_v2.txt	25	
+Safe	modifier	ad_v2_classrooms	identical	common/event_modifiers/ad_v2.txt	49	common/event_modifiers/ad_v2.txt	49	
+Safe	modifier	ad_v2_collection	identical	common/event_modifiers/ad_v2.txt	56	common/event_modifiers/ad_v2.txt	56	
+Safe	modifier	ad_v2_council	identical	common/event_modifiers/ad_v2.txt	10	common/event_modifiers/ad_v2.txt	10	
+Safe	modifier	ad_v2_courts	identical	common/event_modifiers/ad_v2.txt	13	common/event_modifiers/ad_v2.txt	13	
+Safe	modifier	ad_v2_credit	identical	common/event_modifiers/ad_v2.txt	8	common/event_modifiers/ad_v2.txt	8	
+Safe	modifier	ad_v2_culture	identical	common/event_modifiers/ad_v2.txt	26	common/event_modifiers/ad_v2.txt	26	
+Safe	modifier	ad_v2_customs	script_change	common/event_modifiers/ad_v2.txt	33	common/event_modifiers/ad_v2.txt	33	
+Safe	modifier	ad_v2_delay	identical	common/event_modifiers/ad_v2.txt	47	common/event_modifiers/ad_v2.txt	47	
+Safe	modifier	ad_v2_delta	identical	common/event_modifiers/ad_v2.txt	19	common/event_modifiers/ad_v2.txt	19	
+Safe	modifier	ad_v2_deputies	script_change	common/event_modifiers/ad_v2.txt	34	common/event_modifiers/ad_v2.txt	34	
+Safe	modifier	ad_v2_district	identical	common/event_modifiers/ad_v2.txt	15	common/event_modifiers/ad_v2.txt	15	
+Safe	modifier	ad_v2_drill	identical	common/event_modifiers/ad_v2.txt	6	common/event_modifiers/ad_v2.txt	6	
+Safe	modifier	ad_v2_envoys	identical	common/event_modifiers/ad_v2.txt	9	common/event_modifiers/ad_v2.txt	9	
+Safe	modifier	ad_v2_exchange	identical	common/event_modifiers/ad_v2.txt	57	common/event_modifiers/ad_v2.txt	57	
+Safe	modifier	ad_v2_federalist	identical	common/event_modifiers/ad_v2.txt	36	common/event_modifiers/ad_v2.txt	36	
+Safe	modifier	ad_v2_florida	identical	common/event_modifiers/ad_v2.txt	23	common/event_modifiers/ad_v2.txt	23	
+Safe	modifier	ad_v2_ford_capital	identical	common/event_modifiers/ad_v2.txt	53	common/event_modifiers/ad_v2.txt	53	
+Safe	modifier	ad_v2_freedom	identical	common/event_modifiers/ad_v2.txt	18	common/event_modifiers/ad_v2.txt	18	
+Safe	modifier	ad_v2_fur_capital	identical	common/event_modifiers/ad_v2.txt	51	common/event_modifiers/ad_v2.txt	51	
+Safe	modifier	ad_v2_geology	identical	common/event_modifiers/ad_v2.txt	55	common/event_modifiers/ad_v2.txt	55	
+Safe	modifier	ad_v2_harbour_centre	identical	common/event_modifiers/ad_v2.txt	43	common/event_modifiers/ad_v2.txt	43	
+Safe	modifier	ad_v2_homesteads	identical	common/event_modifiers/ad_v2.txt	39	common/event_modifiers/ad_v2.txt	39	
+Safe	modifier	ad_v2_injunction	identical	common/event_modifiers/ad_v2.txt	58	common/event_modifiers/ad_v2.txt	58	
+Safe	modifier	ad_v2_intake	identical	common/event_modifiers/ad_v2.txt	44	common/event_modifiers/ad_v2.txt	44	
+Safe	modifier	ad_v2_interior_compact	identical	common/event_modifiers/ad_v2.txt	41	common/event_modifiers/ad_v2.txt	41	
+Safe	modifier	ad_v2_invent	identical	common/event_modifiers/ad_v2.txt	17	common/event_modifiers/ad_v2.txt	17	
+Safe	modifier	ad_v2_jury	identical	common/event_modifiers/ad_v2.txt	35	common/event_modifiers/ad_v2.txt	35	
+Safe	modifier	ad_v2_licensing	identical	common/event_modifiers/ad_v2.txt	59	common/event_modifiers/ad_v2.txt	59	
+Safe	modifier	ad_v2_link	identical	common/event_modifiers/ad_v2.txt	30	common/event_modifiers/ad_v2.txt	30	
+Safe	modifier	ad_v2_mandate	identical	common/event_modifiers/ad_v2.txt	48	common/event_modifiers/ad_v2.txt	48	
+Safe	modifier	ad_v2_mill	identical	common/event_modifiers/ad_v2.txt	20	common/event_modifiers/ad_v2.txt	20	
+Safe	modifier	ad_v2_oregon	identical	common/event_modifiers/ad_v2.txt	24	common/event_modifiers/ad_v2.txt	24	
+Safe	modifier	ad_v2_power	script_change	common/event_modifiers/ad_v2.txt	32	common/event_modifiers/ad_v2.txt	32	
+Safe	modifier	ad_v2_press_centre	identical	common/event_modifiers/ad_v2.txt	46	common/event_modifiers/ad_v2.txt	46	
+Safe	modifier	ad_v2_repair	identical	common/event_modifiers/ad_v2.txt	21	common/event_modifiers/ad_v2.txt	21	
+Safe	modifier	ad_v2_republican	identical	common/event_modifiers/ad_v2.txt	37	common/event_modifiers/ad_v2.txt	37	
+Safe	modifier	ad_v2_reserve	identical	common/event_modifiers/ad_v2.txt	11	common/event_modifiers/ad_v2.txt	11	
+Safe	modifier	ad_v2_roads	identical	common/event_modifiers/ad_v2.txt	4	common/event_modifiers/ad_v2.txt	4	
+Safe	modifier	ad_v2_schools	identical	common/event_modifiers/ad_v2.txt	2	common/event_modifiers/ad_v2.txt	2	
+Safe	modifier	ad_v2_science	identical	common/event_modifiers/ad_v2.txt	29	common/event_modifiers/ad_v2.txt	29	
+Safe	modifier	ad_v2_sea	identical	common/event_modifiers/ad_v2.txt	27	common/event_modifiers/ad_v2.txt	27	
+Safe	modifier	ad_v2_specie	identical	common/event_modifiers/ad_v2.txt	38	common/event_modifiers/ad_v2.txt	38	
+Safe	modifier	ad_v2_squeeze	identical	common/event_modifiers/ad_v2.txt	50	common/event_modifiers/ad_v2.txt	50	
+Safe	modifier	ad_v2_standard_capital	identical	common/event_modifiers/ad_v2.txt	54	common/event_modifiers/ad_v2.txt	54	
+Safe	modifier	ad_v2_steel_capital	identical	common/event_modifiers/ad_v2.txt	52	common/event_modifiers/ad_v2.txt	52	
+Safe	modifier	ad_v2_supply	identical	common/event_modifiers/ad_v2.txt	7	common/event_modifiers/ad_v2.txt	7	
+Safe	modifier	ad_v2_survey	identical	common/event_modifiers/ad_v2.txt	14	common/event_modifiers/ad_v2.txt	14	
+Safe	modifier	ad_v2_tax	identical	common/event_modifiers/ad_v2.txt	1	common/event_modifiers/ad_v2.txt	1	
+Safe	modifier	ad_v2_trade	identical	common/event_modifiers/ad_v2.txt	3	common/event_modifiers/ad_v2.txt	3	
+Safe	modifier	ad_v2_treaty	identical	common/event_modifiers/ad_v2.txt	16	common/event_modifiers/ad_v2.txt	16	
+Safe	modifier	ad_v2_union	script_change	common/event_modifiers/ad_v2.txt	28	common/event_modifiers/ad_v2.txt	28	
+Safe	modifier	ad_v2_voice	identical	common/event_modifiers/ad_v2.txt	5	common/event_modifiers/ad_v2.txt	5	
+Safe	modifier	ad_v2_welcome	identical	common/event_modifiers/ad_v2.txt	22	common/event_modifiers/ad_v2.txt	22	
+Safe	modifier	ad_v2_west_compact	identical	common/event_modifiers/ad_v2.txt	42	common/event_modifiers/ad_v2.txt	42	
+Safe	modifier	ad_v2_world	identical	common/event_modifiers/ad_v2.txt	31	common/event_modifiers/ad_v2.txt	31	
+Safe	modifier	ad_v2_yards	script_change	common/event_modifiers/ad_v2.txt	12	common/event_modifiers/ad_v2.txt	12	
+Safe	scripted_trigger	ad_21_live_bay	identical	common/scripted_triggers/ad_21_states.txt	56	common/scripted_triggers/ad_21_states.txt	56	
+Safe	scripted_trigger	ad_21_live_coast	identical	common/scripted_triggers/ad_21_states.txt	58	common/scripted_triggers/ad_21_states.txt	58	
+Safe	scripted_trigger	ad_21_live_delta	identical	common/scripted_triggers/ad_21_states.txt	64	common/scripted_triggers/ad_21_states.txt	64	
+Safe	scripted_trigger	ad_21_live_desert	identical	common/scripted_triggers/ad_21_states.txt	70	common/scripted_triggers/ad_21_states.txt	70	
+Safe	scripted_trigger	ad_21_live_divide	identical	common/scripted_triggers/ad_21_states.txt	68	common/scripted_triggers/ad_21_states.txt	68	
+Safe	scripted_trigger	ad_21_live_hudson	identical	common/scripted_triggers/ad_21_states.txt	54	common/scripted_triggers/ad_21_states.txt	54	
+Safe	scripted_trigger	ad_21_live_islands	identical	common/scripted_triggers/ad_21_states.txt	74	common/scripted_triggers/ad_21_states.txt	74	
+Safe	scripted_trigger	ad_21_live_lakes	identical	common/scripted_triggers/ad_21_states.txt	60	common/scripted_triggers/ad_21_states.txt	60	
+Safe	scripted_trigger	ad_21_live_pacific	identical	common/scripted_triggers/ad_21_states.txt	72	common/scripted_triggers/ad_21_states.txt	72	
+Safe	scripted_trigger	ad_21_live_prairie	identical	common/scripted_triggers/ad_21_states.txt	66	common/scripted_triggers/ad_21_states.txt	66	
+Safe	scripted_trigger	ad_21_live_sound	identical	common/scripted_triggers/ad_21_states.txt	52	common/scripted_triggers/ad_21_states.txt	52	
+Safe	scripted_trigger	ad_21_live_valley	identical	common/scripted_triggers/ad_21_states.txt	62	common/scripted_triggers/ad_21_states.txt	62	
+Safe	scripted_trigger	ad_21_member_ak	identical	common/scripted_triggers/ad_21_states.txt	49	common/scripted_triggers/ad_21_states.txt	49	
+Safe	scripted_trigger	ad_21_member_al	identical	common/scripted_triggers/ad_21_states.txt	22	common/scripted_triggers/ad_21_states.txt	22	
+Safe	scripted_trigger	ad_21_member_ar	identical	common/scripted_triggers/ad_21_states.txt	25	common/scripted_triggers/ad_21_states.txt	25	
+Safe	scripted_trigger	ad_21_member_az	identical	common/scripted_triggers/ad_21_states.txt	48	common/scripted_triggers/ad_21_states.txt	48	
+Safe	scripted_trigger	ad_21_member_ca	identical	common/scripted_triggers/ad_21_states.txt	31	common/scripted_triggers/ad_21_states.txt	31	
+Safe	scripted_trigger	ad_21_member_co	identical	common/scripted_triggers/ad_21_states.txt	38	common/scripted_triggers/ad_21_states.txt	38	
+Safe	scripted_trigger	ad_21_member_ct	identical	common/scripted_triggers/ad_21_states.txt	5	common/scripted_triggers/ad_21_states.txt	5	
+Safe	scripted_trigger	ad_21_member_de	identical	common/scripted_triggers/ad_21_states.txt	1	common/scripted_triggers/ad_21_states.txt	1	
+Safe	scripted_trigger	ad_21_member_fl	identical	common/scripted_triggers/ad_21_states.txt	27	common/scripted_triggers/ad_21_states.txt	27	
+Safe	scripted_trigger	ad_21_member_ga	identical	common/scripted_triggers/ad_21_states.txt	4	common/scripted_triggers/ad_21_states.txt	4	
+Safe	scripted_trigger	ad_21_member_hi	identical	common/scripted_triggers/ad_21_states.txt	50	common/scripted_triggers/ad_21_states.txt	50	
+Safe	scripted_trigger	ad_21_member_ia	identical	common/scripted_triggers/ad_21_states.txt	29	common/scripted_triggers/ad_21_states.txt	29	
+Safe	scripted_trigger	ad_21_member_id	identical	common/scripted_triggers/ad_21_states.txt	43	common/scripted_triggers/ad_21_states.txt	43	
+Safe	scripted_trigger	ad_21_member_il	identical	common/scripted_triggers/ad_21_states.txt	21	common/scripted_triggers/ad_21_states.txt	21	
+Safe	scripted_trigger	ad_21_member_in	identical	common/scripted_triggers/ad_21_states.txt	19	common/scripted_triggers/ad_21_states.txt	19	
+Safe	scripted_trigger	ad_21_member_ks	identical	common/scripted_triggers/ad_21_states.txt	34	common/scripted_triggers/ad_21_states.txt	34	
+Safe	scripted_trigger	ad_21_member_ky	identical	common/scripted_triggers/ad_21_states.txt	15	common/scripted_triggers/ad_21_states.txt	15	
+Safe	scripted_trigger	ad_21_member_la	identical	common/scripted_triggers/ad_21_states.txt	18	common/scripted_triggers/ad_21_states.txt	18	
+Safe	scripted_trigger	ad_21_member_ma	identical	common/scripted_triggers/ad_21_states.txt	6	common/scripted_triggers/ad_21_states.txt	6	
+Safe	scripted_trigger	ad_21_member_md	identical	common/scripted_triggers/ad_21_states.txt	7	common/scripted_triggers/ad_21_states.txt	7	
+Safe	scripted_trigger	ad_21_member_me	identical	common/scripted_triggers/ad_21_states.txt	23	common/scripted_triggers/ad_21_states.txt	23	
+Safe	scripted_trigger	ad_21_member_mi	identical	common/scripted_triggers/ad_21_states.txt	26	common/scripted_triggers/ad_21_states.txt	26	
+Safe	scripted_trigger	ad_21_member_mn	identical	common/scripted_triggers/ad_21_states.txt	32	common/scripted_triggers/ad_21_states.txt	32	
+Safe	scripted_trigger	ad_21_member_mo	identical	common/scripted_triggers/ad_21_states.txt	24	common/scripted_triggers/ad_21_states.txt	24	
+Safe	scripted_trigger	ad_21_member_ms	identical	common/scripted_triggers/ad_21_states.txt	20	common/scripted_triggers/ad_21_states.txt	20	
+Safe	scripted_trigger	ad_21_member_mt	identical	common/scripted_triggers/ad_21_states.txt	41	common/scripted_triggers/ad_21_states.txt	41	
+Safe	scripted_trigger	ad_21_member_nc	identical	common/scripted_triggers/ad_21_states.txt	12	common/scripted_triggers/ad_21_states.txt	12	
+Safe	scripted_trigger	ad_21_member_nd	identical	common/scripted_triggers/ad_21_states.txt	39	common/scripted_triggers/ad_21_states.txt	39	
+Safe	scripted_trigger	ad_21_member_ne	identical	common/scripted_triggers/ad_21_states.txt	37	common/scripted_triggers/ad_21_states.txt	37	
+Safe	scripted_trigger	ad_21_member_nh	identical	common/scripted_triggers/ad_21_states.txt	9	common/scripted_triggers/ad_21_states.txt	9	
+Safe	scripted_trigger	ad_21_member_nj	identical	common/scripted_triggers/ad_21_states.txt	3	common/scripted_triggers/ad_21_states.txt	3	
+Safe	scripted_trigger	ad_21_member_nm	identical	common/scripted_triggers/ad_21_states.txt	47	common/scripted_triggers/ad_21_states.txt	47	
+Safe	scripted_trigger	ad_21_member_nv	identical	common/scripted_triggers/ad_21_states.txt	36	common/scripted_triggers/ad_21_states.txt	36	
+Safe	scripted_trigger	ad_21_member_ny	identical	common/scripted_triggers/ad_21_states.txt	11	common/scripted_triggers/ad_21_states.txt	11	
+Safe	scripted_trigger	ad_21_member_oh	identical	common/scripted_triggers/ad_21_states.txt	17	common/scripted_triggers/ad_21_states.txt	17	
+Safe	scripted_trigger	ad_21_member_ok	identical	common/scripted_triggers/ad_21_states.txt	46	common/scripted_triggers/ad_21_states.txt	46	
+Safe	scripted_trigger	ad_21_member_or	identical	common/scripted_triggers/ad_21_states.txt	33	common/scripted_triggers/ad_21_states.txt	33	
+Safe	scripted_trigger	ad_21_member_pa	identical	common/scripted_triggers/ad_21_states.txt	2	common/scripted_triggers/ad_21_states.txt	2	
+Safe	scripted_trigger	ad_21_member_ri	identical	common/scripted_triggers/ad_21_states.txt	13	common/scripted_triggers/ad_21_states.txt	13	
+Safe	scripted_trigger	ad_21_member_sc	identical	common/scripted_triggers/ad_21_states.txt	8	common/scripted_triggers/ad_21_states.txt	8	
+Safe	scripted_trigger	ad_21_member_sd	identical	common/scripted_triggers/ad_21_states.txt	40	common/scripted_triggers/ad_21_states.txt	40	
+Safe	scripted_trigger	ad_21_member_tn	identical	common/scripted_triggers/ad_21_states.txt	16	common/scripted_triggers/ad_21_states.txt	16	
+Safe	scripted_trigger	ad_21_member_tx	identical	common/scripted_triggers/ad_21_states.txt	28	common/scripted_triggers/ad_21_states.txt	28	
+Safe	scripted_trigger	ad_21_member_ut	identical	common/scripted_triggers/ad_21_states.txt	45	common/scripted_triggers/ad_21_states.txt	45	
+Safe	scripted_trigger	ad_21_member_va	identical	common/scripted_triggers/ad_21_states.txt	10	common/scripted_triggers/ad_21_states.txt	10	
+Safe	scripted_trigger	ad_21_member_vt	identical	common/scripted_triggers/ad_21_states.txt	14	common/scripted_triggers/ad_21_states.txt	14	
+Safe	scripted_trigger	ad_21_member_wa	identical	common/scripted_triggers/ad_21_states.txt	42	common/scripted_triggers/ad_21_states.txt	42	
+Safe	scripted_trigger	ad_21_member_wi	identical	common/scripted_triggers/ad_21_states.txt	30	common/scripted_triggers/ad_21_states.txt	30	
+Safe	scripted_trigger	ad_21_member_wv	identical	common/scripted_triggers/ad_21_states.txt	35	common/scripted_triggers/ad_21_states.txt	35	
+Safe	scripted_trigger	ad_21_member_wy	identical	common/scripted_triggers/ad_21_states.txt	44	common/scripted_triggers/ad_21_states.txt	44	
+Safe	scripted_trigger	ad_21_pair_bay	identical	common/scripted_triggers/ad_21_states.txt	55	common/scripted_triggers/ad_21_states.txt	55	
+Safe	scripted_trigger	ad_21_pair_coast	identical	common/scripted_triggers/ad_21_states.txt	57	common/scripted_triggers/ad_21_states.txt	57	
+Safe	scripted_trigger	ad_21_pair_delta	identical	common/scripted_triggers/ad_21_states.txt	63	common/scripted_triggers/ad_21_states.txt	63	
+Safe	scripted_trigger	ad_21_pair_desert	identical	common/scripted_triggers/ad_21_states.txt	69	common/scripted_triggers/ad_21_states.txt	69	
+Safe	scripted_trigger	ad_21_pair_divide	identical	common/scripted_triggers/ad_21_states.txt	67	common/scripted_triggers/ad_21_states.txt	67	
+Safe	scripted_trigger	ad_21_pair_hudson	identical	common/scripted_triggers/ad_21_states.txt	53	common/scripted_triggers/ad_21_states.txt	53	
+Safe	scripted_trigger	ad_21_pair_islands	identical	common/scripted_triggers/ad_21_states.txt	73	common/scripted_triggers/ad_21_states.txt	73	
+Safe	scripted_trigger	ad_21_pair_lakes	identical	common/scripted_triggers/ad_21_states.txt	59	common/scripted_triggers/ad_21_states.txt	59	
+Safe	scripted_trigger	ad_21_pair_pacific	identical	common/scripted_triggers/ad_21_states.txt	71	common/scripted_triggers/ad_21_states.txt	71	
+Safe	scripted_trigger	ad_21_pair_prairie	identical	common/scripted_triggers/ad_21_states.txt	65	common/scripted_triggers/ad_21_states.txt	65	
+Safe	scripted_trigger	ad_21_pair_sound	identical	common/scripted_triggers/ad_21_states.txt	51	common/scripted_triggers/ad_21_states.txt	51	
+Safe	scripted_trigger	ad_21_pair_valley	identical	common/scripted_triggers/ad_21_states.txt	61	common/scripted_triggers/ad_21_states.txt	61	
+Safe	scripted_trigger	ad_21_routes	identical	common/scripted_triggers/ad_21_states.txt	75	common/scripted_triggers/ad_21_states.txt	75	
+Safe	scripted_trigger	ad_v09_registered_20	identical	common/scripted_triggers/ad_v09_state_triggers.txt	19	common/scripted_triggers/ad_v09_state_triggers.txt	19	
+Safe	scripted_trigger	ad_v09_registered_3	identical	common/scripted_triggers/ad_v09_state_triggers.txt	1	common/scripted_triggers/ad_v09_state_triggers.txt	1	
+Experimental	decision	ad_21_academy	identical	decisions/ad_21.txt	345	decisions/ad_21.txt	345	
+Experimental	decision	ad_21_accounts	identical	decisions/ad_21.txt	261	decisions/ad_21.txt	261	
+Experimental	decision	ad_21_bond	identical	decisions/ad_21.txt	2	decisions/ad_21.txt	2	
+Experimental	decision	ad_21_caucus_0	identical	decisions/ad_21.txt	23	decisions/ad_21.txt	23	
+Experimental	decision	ad_21_caucus_1	identical	decisions/ad_21.txt	30	decisions/ad_21.txt	30	
+Experimental	decision	ad_21_caucus_2	identical	decisions/ad_21.txt	37	decisions/ad_21.txt	37	
+Experimental	decision	ad_21_caucus_3	identical	decisions/ad_21.txt	44	decisions/ad_21.txt	44	
+Experimental	decision	ad_21_caucus_4	identical	decisions/ad_21.txt	51	decisions/ad_21.txt	51	
+Experimental	decision	ad_21_compact	identical	decisions/ad_21.txt	9	decisions/ad_21.txt	9	
+Experimental	decision	ad_21_junction	identical	decisions/ad_21.txt	303	decisions/ad_21.txt	303	
+Experimental	decision	ad_21_mediation	identical	decisions/ad_21.txt	16	decisions/ad_21.txt	16	
+Experimental	decision	ad_21_network	identical	decisions/ad_21.txt	170	decisions/ad_21.txt	170	
+Experimental	decision	ad_21_petition_chinese	identical	decisions/ad_21.txt	114	decisions/ad_21.txt	114	
+Experimental	decision	ad_21_petition_dutch	identical	decisions/ad_21.txt	93	decisions/ad_21.txt	93	
+Experimental	decision	ad_21_petition_english	identical	decisions/ad_21.txt	58	decisions/ad_21.txt	58	
+Experimental	decision	ad_21_petition_freed	identical	decisions/ad_21.txt	149	decisions/ad_21.txt	149	
+Experimental	decision	ad_21_petition_french	identical	decisions/ad_21.txt	86	decisions/ad_21.txt	86	
+Experimental	decision	ad_21_petition_german	identical	decisions/ad_21.txt	79	decisions/ad_21.txt	79	
+Experimental	decision	ad_21_petition_irish	identical	decisions/ad_21.txt	72	decisions/ad_21.txt	72	
+Experimental	decision	ad_21_petition_italian	identical	decisions/ad_21.txt	107	decisions/ad_21.txt	107	
+Experimental	decision	ad_21_petition_japanese	identical	decisions/ad_21.txt	142	decisions/ad_21.txt	142	
+Experimental	decision	ad_21_petition_jewish	identical	decisions/ad_21.txt	135	decisions/ad_21.txt	135	
+Experimental	decision	ad_21_petition_native	identical	decisions/ad_21.txt	156	decisions/ad_21.txt	156	
+Experimental	decision	ad_21_petition_nordic	identical	decisions/ad_21.txt	121	decisions/ad_21.txt	121	
+Experimental	decision	ad_21_petition_ocean	identical	decisions/ad_21.txt	163	decisions/ad_21.txt	163	
+Experimental	decision	ad_21_petition_polish	identical	decisions/ad_21.txt	128	decisions/ad_21.txt	128	
+Experimental	decision	ad_21_petition_scots	identical	decisions/ad_21.txt	65	decisions/ad_21.txt	65	
+Experimental	decision	ad_21_petition_spanish	identical	decisions/ad_21.txt	100	decisions/ad_21.txt	100	
+Experimental	decision	ad_21_route_bay	identical	decisions/ad_21.txt	191	decisions/ad_21.txt	191	
+Experimental	decision	ad_21_route_coast	identical	decisions/ad_21.txt	198	decisions/ad_21.txt	198	
+Experimental	decision	ad_21_route_delta	identical	decisions/ad_21.txt	219	decisions/ad_21.txt	219	
+Experimental	decision	ad_21_route_desert	identical	decisions/ad_21.txt	240	decisions/ad_21.txt	240	
+Experimental	decision	ad_21_route_divide	identical	decisions/ad_21.txt	233	decisions/ad_21.txt	233	
+Experimental	decision	ad_21_route_hudson	identical	decisions/ad_21.txt	184	decisions/ad_21.txt	184	
+Experimental	decision	ad_21_route_islands	identical	decisions/ad_21.txt	254	decisions/ad_21.txt	254	
+Experimental	decision	ad_21_route_lakes	identical	decisions/ad_21.txt	205	decisions/ad_21.txt	205	
+Experimental	decision	ad_21_route_pacific	identical	decisions/ad_21.txt	247	decisions/ad_21.txt	247	
+Experimental	decision	ad_21_route_prairie	identical	decisions/ad_21.txt	226	decisions/ad_21.txt	226	
+Experimental	decision	ad_21_route_sound	identical	decisions/ad_21.txt	177	decisions/ad_21.txt	177	
+Experimental	decision	ad_21_route_valley	identical	decisions/ad_21.txt	212	decisions/ad_21.txt	212	
+Experimental	decision	ad_21_scale_ford	identical	decisions/ad_21.txt	282	decisions/ad_21.txt	282	
+Experimental	decision	ad_21_scale_fur	identical	decisions/ad_21.txt	268	decisions/ad_21.txt	268	
+Experimental	decision	ad_21_scale_standard	identical	decisions/ad_21.txt	289	decisions/ad_21.txt	289	
+Experimental	decision	ad_21_scale_steel	identical	decisions/ad_21.txt	275	decisions/ad_21.txt	275	
+Experimental	decision	ad_21_stagecoach	identical	decisions/ad_21.txt	296	decisions/ad_21.txt	296	
+Experimental	decision	ad_21_survey_bill	identical	decisions/ad_21.txt	338	decisions/ad_21.txt	338	
+Experimental	decision	ad_21_treaty_alaska	identical	decisions/ad_21.txt	331	decisions/ad_21.txt	331	
+Experimental	decision	ad_21_treaty_florida	identical	decisions/ad_21.txt	317	decisions/ad_21.txt	317	
+Experimental	decision	ad_21_treaty_louisiana	identical	decisions/ad_21.txt	310	decisions/ad_21.txt	310	
+Experimental	decision	ad_21_treaty_oregon	identical	decisions/ad_21.txt	324	decisions/ad_21.txt	324	
+Experimental	decision	ad_boundary	identical	decisions/ad_lab.txt	578	decisions/ad_lab.txt	578	
+Experimental	decision	ad_circuit	identical	decisions/ad_lab.txt	521	decisions/ad_lab.txt	521	
+Experimental	decision	ad_close_note	identical	decisions/ad_lab.txt	624	decisions/ad_lab.txt	624	
+Experimental	decision	ad_coordinate	identical	decisions/ad_lab.txt	512	decisions/ad_lab.txt	512	
+Experimental	decision	ad_county	identical	decisions/ad_lab.txt	530	decisions/ad_lab.txt	530	
+Experimental	decision	ad_exp_company_ford_cancel	identical	decisions/ad_institutions.txt	127	decisions/ad_institutions.txt	127	
+Experimental	decision	ad_exp_company_ford_charter	identical	decisions/ad_institutions.txt	73	decisions/ad_institutions.txt	73	
+Experimental	decision	ad_exp_company_fur_cancel	identical	decisions/ad_institutions.txt	107	decisions/ad_institutions.txt	107	
+Experimental	decision	ad_exp_company_fur_charter	identical	decisions/ad_institutions.txt	39	decisions/ad_institutions.txt	39	
+Experimental	decision	ad_exp_company_standard_cancel	identical	decisions/ad_institutions.txt	137	decisions/ad_institutions.txt	137	
+Experimental	decision	ad_exp_company_standard_charter	identical	decisions/ad_institutions.txt	90	decisions/ad_institutions.txt	90	
+Experimental	decision	ad_exp_company_steel_cancel	identical	decisions/ad_institutions.txt	117	decisions/ad_institutions.txt	117	
+Experimental	decision	ad_exp_company_steel_charter	identical	decisions/ad_institutions.txt	56	decisions/ad_institutions.txt	56	
+Experimental	decision	ad_exp_law_commercial_adopt	identical	decisions/ad_institutions.txt	15	decisions/ad_institutions.txt	15	
+Experimental	decision	ad_exp_law_federal_adopt	identical	decisions/ad_institutions.txt	3	decisions/ad_institutions.txt	3	
+Experimental	decision	ad_exp_unlock_slots_2	identical	decisions/ad_institutions.txt	27	decisions/ad_institutions.txt	27	
+Experimental	decision	ad_exp_unlock_slots_3	identical	decisions/ad_institutions.txt	33	decisions/ad_institutions.txt	33	
+Experimental	decision	ad_freedmen	identical	decisions/ad_lab.txt	597	decisions/ad_lab.txt	597	
+Experimental	decision	ad_g2_federal_act	presentation_only	decisions/ad_g2_decisions.txt	3	decisions/ad_g2_decisions.txt	3	
+Experimental	decision	ad_g2_virginia_pilot	identical	decisions/ad_g2_decisions.txt	16	decisions/ad_g2_decisions.txt	16	
+Experimental	decision	ad_german	identical	decisions/ad_lab.txt	548	decisions/ad_lab.txt	548	
+Experimental	decision	ad_inspection	identical	decisions/ad_lab.txt	539	decisions/ad_lab.txt	539	
+Experimental	decision	ad_mediation	identical	decisions/ad_lab.txt	588	decisions/ad_lab.txt	588	
+Experimental	decision	ad_pacific	identical	decisions/ad_lab.txt	558	decisions/ad_lab.txt	558	
+Experimental	decision	ad_paris_offer	identical	decisions/ad_lab.txt	615	decisions/ad_lab.txt	615	
+Experimental	decision	ad_priority	identical	decisions/ad_lab.txt	633	decisions/ad_lab.txt	633	
+Experimental	decision	ad_project_ak	identical	decisions/ad_lab.txt	482	decisions/ad_lab.txt	482	
+Experimental	decision	ad_project_al	identical	decisions/ad_lab.txt	212	decisions/ad_lab.txt	212	
+Experimental	decision	ad_project_ar	identical	decisions/ad_lab.txt	242	decisions/ad_lab.txt	242	
+Experimental	decision	ad_project_az	identical	decisions/ad_lab.txt	472	decisions/ad_lab.txt	472	
+Experimental	decision	ad_project_ca	identical	decisions/ad_lab.txt	302	decisions/ad_lab.txt	302	
+Experimental	decision	ad_project_co	identical	decisions/ad_lab.txt	372	decisions/ad_lab.txt	372	
+Experimental	decision	ad_project_ct	identical	decisions/ad_lab.txt	42	decisions/ad_lab.txt	42	
+Experimental	decision	ad_project_dc	identical	decisions/ad_lab.txt	502	decisions/ad_lab.txt	502	
+Experimental	decision	ad_project_de	identical	decisions/ad_lab.txt	2	decisions/ad_lab.txt	2	
+Experimental	decision	ad_project_fl	identical	decisions/ad_lab.txt	262	decisions/ad_lab.txt	262	
+Experimental	decision	ad_project_ga	identical	decisions/ad_lab.txt	32	decisions/ad_lab.txt	32	
+Experimental	decision	ad_project_hi	identical	decisions/ad_lab.txt	492	decisions/ad_lab.txt	492	
+Experimental	decision	ad_project_ia	identical	decisions/ad_lab.txt	282	decisions/ad_lab.txt	282	
+Experimental	decision	ad_project_id	identical	decisions/ad_lab.txt	422	decisions/ad_lab.txt	422	
+Experimental	decision	ad_project_il	identical	decisions/ad_lab.txt	202	decisions/ad_lab.txt	202	
+Experimental	decision	ad_project_in	identical	decisions/ad_lab.txt	182	decisions/ad_lab.txt	182	
+Experimental	decision	ad_project_ks	identical	decisions/ad_lab.txt	332	decisions/ad_lab.txt	332	
+Experimental	decision	ad_project_ky	identical	decisions/ad_lab.txt	142	decisions/ad_lab.txt	142	
+Experimental	decision	ad_project_la	identical	decisions/ad_lab.txt	172	decisions/ad_lab.txt	172	
+Experimental	decision	ad_project_ma	identical	decisions/ad_lab.txt	52	decisions/ad_lab.txt	52	
+Experimental	decision	ad_project_md	identical	decisions/ad_lab.txt	62	decisions/ad_lab.txt	62	
+Experimental	decision	ad_project_me	identical	decisions/ad_lab.txt	222	decisions/ad_lab.txt	222	
+Experimental	decision	ad_project_mi	identical	decisions/ad_lab.txt	252	decisions/ad_lab.txt	252	
+Experimental	decision	ad_project_mn	identical	decisions/ad_lab.txt	312	decisions/ad_lab.txt	312	
+Experimental	decision	ad_project_mo	identical	decisions/ad_lab.txt	232	decisions/ad_lab.txt	232	
+Experimental	decision	ad_project_ms	identical	decisions/ad_lab.txt	192	decisions/ad_lab.txt	192	
+Experimental	decision	ad_project_mt	identical	decisions/ad_lab.txt	402	decisions/ad_lab.txt	402	
+Experimental	decision	ad_project_nc	identical	decisions/ad_lab.txt	112	decisions/ad_lab.txt	112	
+Experimental	decision	ad_project_nd	identical	decisions/ad_lab.txt	382	decisions/ad_lab.txt	382	
+Experimental	decision	ad_project_ne	identical	decisions/ad_lab.txt	362	decisions/ad_lab.txt	362	
+Experimental	decision	ad_project_nh	identical	decisions/ad_lab.txt	82	decisions/ad_lab.txt	82	
+Experimental	decision	ad_project_nj	identical	decisions/ad_lab.txt	22	decisions/ad_lab.txt	22	
+Experimental	decision	ad_project_nm	identical	decisions/ad_lab.txt	462	decisions/ad_lab.txt	462	
+Experimental	decision	ad_project_nv	identical	decisions/ad_lab.txt	352	decisions/ad_lab.txt	352	
+Experimental	decision	ad_project_ny	identical	decisions/ad_lab.txt	102	decisions/ad_lab.txt	102	
+Experimental	decision	ad_project_oh	identical	decisions/ad_lab.txt	162	decisions/ad_lab.txt	162	
+Experimental	decision	ad_project_ok	identical	decisions/ad_lab.txt	452	decisions/ad_lab.txt	452	
+Experimental	decision	ad_project_or	identical	decisions/ad_lab.txt	322	decisions/ad_lab.txt	322	
+Experimental	decision	ad_project_pa	identical	decisions/ad_lab.txt	12	decisions/ad_lab.txt	12	
+Experimental	decision	ad_project_ri	identical	decisions/ad_lab.txt	122	decisions/ad_lab.txt	122	
+Experimental	decision	ad_project_sc	identical	decisions/ad_lab.txt	72	decisions/ad_lab.txt	72	
+Experimental	decision	ad_project_sd	identical	decisions/ad_lab.txt	392	decisions/ad_lab.txt	392	
+Experimental	decision	ad_project_tn	identical	decisions/ad_lab.txt	152	decisions/ad_lab.txt	152	
+Experimental	decision	ad_project_tx	identical	decisions/ad_lab.txt	272	decisions/ad_lab.txt	272	
+Experimental	decision	ad_project_ut	identical	decisions/ad_lab.txt	442	decisions/ad_lab.txt	442	
+Experimental	decision	ad_project_va	identical	decisions/ad_lab.txt	92	decisions/ad_lab.txt	92	
+Experimental	decision	ad_project_vt	identical	decisions/ad_lab.txt	132	decisions/ad_lab.txt	132	
+Experimental	decision	ad_project_wa	identical	decisions/ad_lab.txt	412	decisions/ad_lab.txt	412	
+Experimental	decision	ad_project_wi	identical	decisions/ad_lab.txt	292	decisions/ad_lab.txt	292	
+Experimental	decision	ad_project_wv	identical	decisions/ad_lab.txt	342	decisions/ad_lab.txt	342	
+Experimental	decision	ad_project_wy	identical	decisions/ad_lab.txt	432	decisions/ad_lab.txt	432	
+Experimental	decision	ad_schools	identical	decisions/ad_lab.txt	606	decisions/ad_lab.txt	606	
+Experimental	decision	ad_survey	identical	decisions/ad_lab.txt	568	decisions/ad_lab.txt	568	
+Experimental	decision	ad_v04_emancipation	presentation_only	decisions/ad_v04_crisis.txt	42	decisions/ad_v04_crisis.txt	42	
+Experimental	decision	ad_v04_expedition_fund	presentation_only	decisions/ad_v04_frontier.txt	3	decisions/ad_v04_frontier.txt	3	
+Experimental	decision	ad_v04_frontier_settlement	script_change	decisions/ad_v04_frontier.txt	21	decisions/ad_v04_frontier.txt	21	
+Experimental	decision	ad_v04_migration_expand	identical	decisions/ad_v04_migration.txt	22	decisions/ad_v04_migration.txt	22	
+Experimental	decision	ad_v04_migration_fund	identical	decisions/ad_v04_migration.txt	3	decisions/ad_v04_migration.txt	3	
+Experimental	decision	ad_v04_reconstruction	presentation_only	decisions/ad_v04_crisis.txt	62	decisions/ad_v04_crisis.txt	62	
+Experimental	decision	ad_v04_rights	presentation_only	decisions/ad_v04_crisis.txt	83	decisions/ad_v04_crisis.txt	83	
+Experimental	decision	ad_v04_union_convention	identical	decisions/ad_v04_crisis.txt	3	decisions/ad_v04_crisis.txt	3	
+Experimental	decision	ad_v04_union_settlement	identical	decisions/ad_v04_crisis.txt	21	decisions/ad_v04_crisis.txt	21	
+Experimental	decision	ad_v09_anchor_ak_register	identical	decisions/ad_v09_anchor_registration.txt	339	decisions/ad_v09_anchor_registration.txt	339	
+Experimental	decision	ad_v09_anchor_al_register	identical	decisions/ad_v09_anchor_registration.txt	150	decisions/ad_v09_anchor_registration.txt	150	
+Experimental	decision	ad_v09_anchor_ar_register	identical	decisions/ad_v09_anchor_registration.txt	171	decisions/ad_v09_anchor_registration.txt	171	
+Experimental	decision	ad_v09_anchor_az_register	identical	decisions/ad_v09_anchor_registration.txt	332	decisions/ad_v09_anchor_registration.txt	332	
+Experimental	decision	ad_v09_anchor_ca_register	identical	decisions/ad_v09_anchor_registration.txt	213	decisions/ad_v09_anchor_registration.txt	213	
+Experimental	decision	ad_v09_anchor_co_register	identical	decisions/ad_v09_anchor_registration.txt	262	decisions/ad_v09_anchor_registration.txt	262	
+Experimental	decision	ad_v09_anchor_ct_register	identical	decisions/ad_v09_anchor_registration.txt	31	decisions/ad_v09_anchor_registration.txt	31	
+Experimental	decision	ad_v09_anchor_de_register	identical	decisions/ad_v09_anchor_registration.txt	3	decisions/ad_v09_anchor_registration.txt	3	
+Experimental	decision	ad_v09_anchor_fl_register	identical	decisions/ad_v09_anchor_registration.txt	185	decisions/ad_v09_anchor_registration.txt	185	
+Experimental	decision	ad_v09_anchor_ga_register	identical	decisions/ad_v09_anchor_registration.txt	24	decisions/ad_v09_anchor_registration.txt	24	
+Experimental	decision	ad_v09_anchor_hi_register	identical	decisions/ad_v09_anchor_registration.txt	346	decisions/ad_v09_anchor_registration.txt	346	
+Experimental	decision	ad_v09_anchor_ia_register	identical	decisions/ad_v09_anchor_registration.txt	199	decisions/ad_v09_anchor_registration.txt	199	
+Experimental	decision	ad_v09_anchor_id_register	identical	decisions/ad_v09_anchor_registration.txt	297	decisions/ad_v09_anchor_registration.txt	297	
+Experimental	decision	ad_v09_anchor_il_register	identical	decisions/ad_v09_anchor_registration.txt	143	decisions/ad_v09_anchor_registration.txt	143	
+Experimental	decision	ad_v09_anchor_in_register	identical	decisions/ad_v09_anchor_registration.txt	129	decisions/ad_v09_anchor_registration.txt	129	
+Experimental	decision	ad_v09_anchor_ks_register	identical	decisions/ad_v09_anchor_registration.txt	234	decisions/ad_v09_anchor_registration.txt	234	
+Experimental	decision	ad_v09_anchor_ky_register	identical	decisions/ad_v09_anchor_registration.txt	101	decisions/ad_v09_anchor_registration.txt	101	
+Experimental	decision	ad_v09_anchor_la_register	identical	decisions/ad_v09_anchor_registration.txt	122	decisions/ad_v09_anchor_registration.txt	122	
+Experimental	decision	ad_v09_anchor_ma_register	identical	decisions/ad_v09_anchor_registration.txt	38	decisions/ad_v09_anchor_registration.txt	38	
+Experimental	decision	ad_v09_anchor_md_register	identical	decisions/ad_v09_anchor_registration.txt	45	decisions/ad_v09_anchor_registration.txt	45	
+Experimental	decision	ad_v09_anchor_me_register	identical	decisions/ad_v09_anchor_registration.txt	157	decisions/ad_v09_anchor_registration.txt	157	
+Experimental	decision	ad_v09_anchor_mi_register	identical	decisions/ad_v09_anchor_registration.txt	178	decisions/ad_v09_anchor_registration.txt	178	
+Experimental	decision	ad_v09_anchor_mn_register	identical	decisions/ad_v09_anchor_registration.txt	220	decisions/ad_v09_anchor_registration.txt	220	
+Experimental	decision	ad_v09_anchor_mo_register	identical	decisions/ad_v09_anchor_registration.txt	164	decisions/ad_v09_anchor_registration.txt	164	
+Experimental	decision	ad_v09_anchor_ms_register	identical	decisions/ad_v09_anchor_registration.txt	136	decisions/ad_v09_anchor_registration.txt	136	
+Experimental	decision	ad_v09_anchor_mt_register	identical	decisions/ad_v09_anchor_registration.txt	283	decisions/ad_v09_anchor_registration.txt	283	
+Experimental	decision	ad_v09_anchor_nc_register	identical	decisions/ad_v09_anchor_registration.txt	80	decisions/ad_v09_anchor_registration.txt	80	
+Experimental	decision	ad_v09_anchor_nd_register	identical	decisions/ad_v09_anchor_registration.txt	269	decisions/ad_v09_anchor_registration.txt	269	
+Experimental	decision	ad_v09_anchor_ne_register	identical	decisions/ad_v09_anchor_registration.txt	255	decisions/ad_v09_anchor_registration.txt	255	
+Experimental	decision	ad_v09_anchor_nh_register	identical	decisions/ad_v09_anchor_registration.txt	59	decisions/ad_v09_anchor_registration.txt	59	
+Experimental	decision	ad_v09_anchor_nj_register	identical	decisions/ad_v09_anchor_registration.txt	17	decisions/ad_v09_anchor_registration.txt	17	
+Experimental	decision	ad_v09_anchor_nm_register	identical	decisions/ad_v09_anchor_registration.txt	325	decisions/ad_v09_anchor_registration.txt	325	
+Experimental	decision	ad_v09_anchor_nv_register	identical	decisions/ad_v09_anchor_registration.txt	248	decisions/ad_v09_anchor_registration.txt	248	
+Experimental	decision	ad_v09_anchor_ny_register	identical	decisions/ad_v09_anchor_registration.txt	73	decisions/ad_v09_anchor_registration.txt	73	
+Experimental	decision	ad_v09_anchor_oh_register	identical	decisions/ad_v09_anchor_registration.txt	115	decisions/ad_v09_anchor_registration.txt	115	
+Experimental	decision	ad_v09_anchor_ok_register	identical	decisions/ad_v09_anchor_registration.txt	318	decisions/ad_v09_anchor_registration.txt	318	
+Experimental	decision	ad_v09_anchor_or_register	identical	decisions/ad_v09_anchor_registration.txt	227	decisions/ad_v09_anchor_registration.txt	227	
+Experimental	decision	ad_v09_anchor_pa_register	identical	decisions/ad_v09_anchor_registration.txt	10	decisions/ad_v09_anchor_registration.txt	10	
+Experimental	decision	ad_v09_anchor_ri_register	identical	decisions/ad_v09_anchor_registration.txt	87	decisions/ad_v09_anchor_registration.txt	87	
+Experimental	decision	ad_v09_anchor_sc_register	identical	decisions/ad_v09_anchor_registration.txt	52	decisions/ad_v09_anchor_registration.txt	52	
+Experimental	decision	ad_v09_anchor_sd_register	identical	decisions/ad_v09_anchor_registration.txt	276	decisions/ad_v09_anchor_registration.txt	276	
+Experimental	decision	ad_v09_anchor_tn_register	identical	decisions/ad_v09_anchor_registration.txt	108	decisions/ad_v09_anchor_registration.txt	108	
+Experimental	decision	ad_v09_anchor_tx_register	identical	decisions/ad_v09_anchor_registration.txt	192	decisions/ad_v09_anchor_registration.txt	192	
+Experimental	decision	ad_v09_anchor_ut_register	identical	decisions/ad_v09_anchor_registration.txt	311	decisions/ad_v09_anchor_registration.txt	311	
+Experimental	decision	ad_v09_anchor_va_register	identical	decisions/ad_v09_anchor_registration.txt	66	decisions/ad_v09_anchor_registration.txt	66	
+Experimental	decision	ad_v09_anchor_vt_register	identical	decisions/ad_v09_anchor_registration.txt	94	decisions/ad_v09_anchor_registration.txt	94	
+Experimental	decision	ad_v09_anchor_wa_register	identical	decisions/ad_v09_anchor_registration.txt	290	decisions/ad_v09_anchor_registration.txt	290	
+Experimental	decision	ad_v09_anchor_wi_register	identical	decisions/ad_v09_anchor_registration.txt	206	decisions/ad_v09_anchor_registration.txt	206	
+Experimental	decision	ad_v09_anchor_wv_register	identical	decisions/ad_v09_anchor_registration.txt	241	decisions/ad_v09_anchor_registration.txt	241	
+Experimental	decision	ad_v09_anchor_wy_register	identical	decisions/ad_v09_anchor_registration.txt	304	decisions/ad_v09_anchor_registration.txt	304	
+Experimental	decision	ad_v09_frontier_investment	identical	decisions/ad_v09_diplomacy.txt	156	decisions/ad_v09_diplomacy.txt	156	
+Experimental	decision	ad_v09_support_cas	identical	decisions/ad_v09_diplomacy.txt	37	decisions/ad_v09_diplomacy.txt	37	
+Experimental	decision	ad_v09_support_clear_stale	identical	decisions/ad_v09_diplomacy.txt	175	decisions/ad_v09_diplomacy.txt	175	
+Experimental	decision	ad_v09_support_dan	identical	decisions/ad_v09_diplomacy.txt	88	decisions/ad_v09_diplomacy.txt	88	
+Experimental	decision	ad_v09_support_eng	identical	decisions/ad_v09_diplomacy.txt	20	decisions/ad_v09_diplomacy.txt	20	
+Experimental	decision	ad_v09_support_fra	identical	decisions/ad_v09_diplomacy.txt	3	decisions/ad_v09_diplomacy.txt	3	
+Experimental	decision	ad_v09_support_gbr	identical	decisions/ad_v09_diplomacy.txt	105	decisions/ad_v09_diplomacy.txt	105	
+Experimental	decision	ad_v09_support_ned	identical	decisions/ad_v09_diplomacy.txt	139	decisions/ad_v09_diplomacy.txt	139	
+Experimental	decision	ad_v09_support_por	identical	decisions/ad_v09_diplomacy.txt	54	decisions/ad_v09_diplomacy.txt	54	
+Experimental	decision	ad_v09_support_spa	identical	decisions/ad_v09_diplomacy.txt	122	decisions/ad_v09_diplomacy.txt	122	
+Experimental	decision	ad_v09_support_swe	identical	decisions/ad_v09_diplomacy.txt	71	decisions/ad_v09_diplomacy.txt	71	
+Experimental	decision	ad_v12_college_fund	script_change	decisions/ad_v12_programmes.txt	2	decisions/ad_v12_programmes.txt	2	
+Experimental	decision	ad_v12_conscience_act	script_change	decisions/ad_v12_programmes.txt	19	decisions/ad_v12_programmes.txt	19	
+Experimental	decision	ad_v12_excise_settlement	presentation_only	decisions/ad_v12_programmes.txt	64	decisions/ad_v12_programmes.txt	64	
+Experimental	decision	ad_v12_federalist_program	presentation_only	decisions/ad_v12_programmes.txt	34	decisions/ad_v12_programmes.txt	34	
+Experimental	decision	ad_v12_republican_program	presentation_only	decisions/ad_v12_programmes.txt	49	decisions/ad_v12_programmes.txt	49	
+Experimental	decision	ad_v2_appeals	identical	decisions/ad_v2_domestic.txt	2	decisions/ad_v2_domestic.txt	2	
+Experimental	decision	ad_v2_artisans	identical	decisions/ad_v2_domestic.txt	51	decisions/ad_v2_domestic.txt	51	
+Experimental	decision	ad_v2_atlantic	script_change	decisions/ad_v2_domestic.txt	23	decisions/ad_v2_domestic.txt	23	
+Experimental	decision	ad_v2_export_credit	identical	decisions/ad_v2_credit.txt	2	decisions/ad_v2_credit.txt	2	
+Experimental	decision	ad_v2_harbour	identical	decisions/ad_v2_domestic.txt	44	decisions/ad_v2_domestic.txt	44	
+Experimental	decision	ad_v2_interior	script_change	decisions/ad_v2_domestic.txt	30	decisions/ad_v2_domestic.txt	30	
+Experimental	decision	ad_v2_invest_ford	identical	decisions/ad_v2_domestic.txt	79	decisions/ad_v2_domestic.txt	79	
+Experimental	decision	ad_v2_invest_fur	identical	decisions/ad_v2_domestic.txt	65	decisions/ad_v2_domestic.txt	65	
+Experimental	decision	ad_v2_invest_standard	identical	decisions/ad_v2_domestic.txt	86	decisions/ad_v2_domestic.txt	86	
+Experimental	decision	ad_v2_invest_steel	identical	decisions/ad_v2_domestic.txt	72	decisions/ad_v2_domestic.txt	72	
+Experimental	decision	ad_v2_land	script_change	decisions/ad_v2_domestic.txt	16	decisions/ad_v2_domestic.txt	16	
+Experimental	decision	ad_v2_mint	script_change	decisions/ad_v2_domestic.txt	9	decisions/ad_v2_domestic.txt	9	
+Experimental	decision	ad_v2_press	identical	decisions/ad_v2_domestic.txt	58	decisions/ad_v2_domestic.txt	58	
+Experimental	decision	ad_v2_purchase_alaska	identical	decisions/ad_v2_external.txt	23	decisions/ad_v2_external.txt	23	
+Experimental	decision	ad_v2_purchase_florida	identical	decisions/ad_v2_external.txt	9	decisions/ad_v2_external.txt	9	
+Experimental	decision	ad_v2_purchase_louisiana	identical	decisions/ad_v2_external.txt	2	decisions/ad_v2_external.txt	2	
+Experimental	decision	ad_v2_purchase_oregon	identical	decisions/ad_v2_external.txt	16	decisions/ad_v2_external.txt	16	
+Experimental	decision	ad_v2_refresh	identical	decisions/ad_refresh.txt	2	decisions/ad_refresh.txt	2	
+Experimental	decision	ad_v2_relief	identical	decisions/ad_v2_external.txt	30	decisions/ad_v2_external.txt	30	
+Experimental	decision	ad_v2_west	script_change	decisions/ad_v2_domestic.txt	37	decisions/ad_v2_domestic.txt	37	
+Experimental	event	ad_lab_v04.1	identical	events/ad_v04_events.txt	3	events/ad_v04_events.txt	3	country_event
+Experimental	event	ad_lab_v04.2	identical	events/ad_v04_events.txt	28	events/ad_v04_events.txt	28	country_event
+Experimental	event	ad_lab_v04.3	identical	events/ad_v04_events.txt	48	events/ad_v04_events.txt	48	country_event
+Experimental	event	ad_lab_v04.4	identical	events/ad_v04_events.txt	67	events/ad_v04_events.txt	67	country_event
+Experimental	event	ad_lab_v09.1	art_only	events/ad_v09_diplomacy_events.txt	2	events/ad_v09_diplomacy_events.txt	2	country_event
+Experimental	event	american_destiny.1	identical	events/ad_g2_events.txt	3	events/ad_g2_events.txt	3	country_event
+Experimental	event	american_destiny.110	art_only	events/ad_lab.txt	435	events/ad_lab.txt	482	country_event
+Experimental	event	american_destiny.111	art_only	events/ad_lab.txt	192	events/ad_lab.txt	212	country_event
+Experimental	event	american_destiny.117	art_only	events/ad_lab.txt	219	events/ad_lab.txt	242	country_event
+Experimental	event	american_destiny.125	art_only	events/ad_lab.txt	426	events/ad_lab.txt	472	country_event
+Experimental	event	american_destiny.152	art_only	events/ad_lab.txt	273	events/ad_lab.txt	302	country_event
+Experimental	event	american_destiny.166	art_only	events/ad_lab.txt	336	events/ad_lab.txt	372	country_event
+Experimental	event	american_destiny.171	art_only	events/ad_lab.txt	39	events/ad_lab.txt	42	country_event
+Experimental	event	american_destiny.180	art_only	events/ad_lab.txt	453	events/ad_lab.txt	502	country_event
+Experimental	event	american_destiny.182	identical	events/ad_lab.txt	2	events/ad_lab.txt	2	country_event
+Experimental	event	american_destiny.2010	script_change	events/ad_v2_external.txt	2	events/ad_v2_external.txt	2	country_event
+Experimental	event	american_destiny.2011	script_change	events/ad_v2_external.txt	16	events/ad_v2_external.txt	17	country_event
+Experimental	event	american_destiny.2012	script_change	events/ad_v2_external.txt	30	events/ad_v2_external.txt	32	country_event
+Experimental	event	american_destiny.2013	script_change	events/ad_v2_external.txt	44	events/ad_v2_external.txt	47	country_event
+Experimental	event	american_destiny.2020	art_only	events/ad_v2_external.txt	58	events/ad_v2_external.txt	62	country_event
+Experimental	event	american_destiny.2021	art_only	events/ad_v2_external.txt	72	events/ad_v2_external.txt	77	country_event
+Experimental	event	american_destiny.2030	art_only	events/ad_v2_credit.txt	2	events/ad_v2_credit.txt	2	country_event
+Experimental	event	american_destiny.2031	art_only	events/ad_v2_credit.txt	31	events/ad_v2_credit.txt	32	country_event
+Experimental	event	american_destiny.2032	art_only	events/ad_v2_credit.txt	60	events/ad_v2_credit.txt	62	country_event
+Experimental	event	american_destiny.2033	identical	events/ad_v2_credit.txt	76	events/ad_v2_credit.txt	79	country_event
+Experimental	event	american_destiny.21	art_only	events/ad_lab.txt	462	events/ad_lab.txt	512	country_event
+Experimental	event	american_destiny.2100	identical	events/ad_21.txt	2	events/ad_21.txt	2	country_event
+Experimental	event	american_destiny.2101	identical	events/ad_21.txt	36	events/ad_21.txt	36	country_event
+Experimental	event	american_destiny.2102	identical	events/ad_21.txt	48	events/ad_21.txt	48	country_event
+Experimental	event	american_destiny.2110	identical	events/ad_21.txt	14	events/ad_21.txt	14	country_event
+Experimental	event	american_destiny.2111	identical	events/ad_21.txt	25	events/ad_21.txt	25	country_event
+Experimental	event	american_destiny.22	art_only	events/ad_lab.txt	470	events/ad_lab.txt	521	country_event
+Experimental	event	american_destiny.2200	art_only	events/ad_21.txt	60	events/ad_21.txt	60	country_event
+Experimental	event	american_destiny.2201	art_only	events/ad_21.txt	71	events/ad_21.txt	72	country_event
+Experimental	event	american_destiny.2202	art_only	events/ad_21.txt	82	events/ad_21.txt	84	country_event
+Experimental	event	american_destiny.2203	art_only	events/ad_21.txt	93	events/ad_21.txt	96	country_event
+Experimental	event	american_destiny.2204	art_only	events/ad_21.txt	104	events/ad_21.txt	108	country_event
+Experimental	event	american_destiny.2205	art_only	events/ad_21.txt	115	events/ad_21.txt	120	country_event
+Experimental	event	american_destiny.2206	art_only	events/ad_21.txt	126	events/ad_21.txt	132	country_event
+Experimental	event	american_destiny.2207	art_only	events/ad_21.txt	137	events/ad_21.txt	144	country_event
+Experimental	event	american_destiny.2208	art_only	events/ad_21.txt	148	events/ad_21.txt	156	country_event
+Experimental	event	american_destiny.2209	art_only	events/ad_21.txt	159	events/ad_21.txt	168	country_event
+Experimental	event	american_destiny.2210	art_only	events/ad_21.txt	170	events/ad_21.txt	180	country_event
+Experimental	event	american_destiny.2211	art_only	events/ad_21.txt	181	events/ad_21.txt	192	country_event
+Experimental	event	american_destiny.2212	art_only	events/ad_21.txt	192	events/ad_21.txt	204	country_event
+Experimental	event	american_destiny.2213	art_only	events/ad_21.txt	203	events/ad_21.txt	216	country_event
+Experimental	event	american_destiny.2214	art_only	events/ad_21.txt	214	events/ad_21.txt	228	country_event
+Experimental	event	american_destiny.2215	art_only	events/ad_21.txt	225	events/ad_21.txt	240	country_event
+Experimental	event	american_destiny.23	art_only	events/ad_lab.txt	495	events/ad_lab.txt	548	country_event
+Experimental	event	american_destiny.2300	art_only	events/ad_21.txt	236	events/ad_21.txt	252	country_event
+Experimental	event	american_destiny.2301	art_only	events/ad_21.txt	247	events/ad_21.txt	264	country_event
+Experimental	event	american_destiny.2302	art_only	events/ad_21.txt	258	events/ad_21.txt	276	country_event
+Experimental	event	american_destiny.2303	art_only	events/ad_21.txt	269	events/ad_21.txt	288	country_event
+Experimental	event	american_destiny.2304	art_only	events/ad_21.txt	280	events/ad_21.txt	300	country_event
+Experimental	event	american_destiny.2305	art_only	events/ad_21.txt	291	events/ad_21.txt	312	country_event
+Experimental	event	american_destiny.2306	art_only	events/ad_21.txt	302	events/ad_21.txt	324	country_event
+Experimental	event	american_destiny.2307	art_only	events/ad_21.txt	313	events/ad_21.txt	336	country_event
+Experimental	event	american_destiny.2308	art_only	events/ad_21.txt	324	events/ad_21.txt	348	country_event
+Experimental	event	american_destiny.2309	art_only	events/ad_21.txt	335	events/ad_21.txt	360	country_event
+Experimental	event	american_destiny.2310	art_only	events/ad_21.txt	346	events/ad_21.txt	372	country_event
+Experimental	event	american_destiny.2311	art_only	events/ad_21.txt	357	events/ad_21.txt	384	country_event
+Experimental	event	american_destiny.24	art_only	events/ad_lab.txt	487	events/ad_lab.txt	539	country_event
+Experimental	event	american_destiny.2400	art_only	events/ad_21.txt	368	events/ad_21.txt	396	country_event
+Experimental	event	american_destiny.2401	identical	events/ad_21.txt	378	events/ad_21.txt	407	country_event
+Experimental	event	american_destiny.2402	art_only	events/ad_21.txt	389	events/ad_21.txt	418	country_event
+Experimental	event	american_destiny.2403	art_only	events/ad_21.txt	399	events/ad_21.txt	429	country_event
+Experimental	event	american_destiny.241	art_only	events/ad_lab.txt	237	events/ad_lab.txt	262	country_event
+Experimental	event	american_destiny.25	identical	events/ad_lab.txt	478	events/ad_lab.txt	530	country_event
+Experimental	event	american_destiny.2500	script_change	events/ad_21.txt	409	events/ad_21.txt	440	country_event
+Experimental	event	american_destiny.2501	script_change	events/ad_21.txt	419	events/ad_21.txt	451	country_event
+Experimental	event	american_destiny.2502	script_change	events/ad_21.txt	429	events/ad_21.txt	462	country_event
+Experimental	event	american_destiny.2503	script_change	events/ad_21.txt	439	events/ad_21.txt	473	country_event
+Experimental	event	american_destiny.256	art_only	events/ad_lab.txt	30	events/ad_lab.txt	32	country_event
+Experimental	event	american_destiny.2700	art_only	events/ad_21.txt	449	events/ad_21.txt	484	country_event
+Experimental	event	american_destiny.290	art_only	events/ad_lab.txt	444	events/ad_lab.txt	492	country_event
+Experimental	event	american_destiny.308	art_only	events/ad_lab.txt	255	events/ad_lab.txt	282	country_event
+Experimental	event	american_destiny.31	script_change	events/ad_lab.txt	504	events/ad_lab.txt	558	country_event
+Experimental	event	american_destiny.311	art_only	events/ad_lab.txt	381	events/ad_lab.txt	422	country_event
+Experimental	event	american_destiny.319	art_only	events/ad_lab.txt	183	events/ad_lab.txt	202	country_event
+Experimental	event	american_destiny.32	script_change	events/ad_lab.txt	513	events/ad_lab.txt	567	country_event
+Experimental	event	american_destiny.321	art_only	events/ad_lab.txt	165	events/ad_lab.txt	182	country_event
+Experimental	event	american_destiny.378	art_only	events/ad_lab.txt	300	events/ad_lab.txt	332	country_event
+Experimental	event	american_destiny.384	art_only	events/ad_lab.txt	129	events/ad_lab.txt	142	country_event
+Experimental	event	american_destiny.386	art_only	events/ad_lab.txt	156	events/ad_lab.txt	172	country_event
+Experimental	event	american_destiny.412	art_only	events/ad_lab.txt	48	events/ad_lab.txt	52	country_event
+Experimental	event	american_destiny.415	art_only	events/ad_lab.txt	57	events/ad_lab.txt	62	country_event
+Experimental	event	american_destiny.416	art_only	events/ad_lab.txt	201	events/ad_lab.txt	222	country_event
+Experimental	event	american_destiny.420	art_only	events/ad_lab.txt	228	events/ad_lab.txt	252	country_event
+Experimental	event	american_destiny.425	art_only	events/ad_lab.txt	282	events/ad_lab.txt	312	country_event
+Experimental	event	american_destiny.426	art_only	events/ad_lab.txt	210	events/ad_lab.txt	232	country_event
+Experimental	event	american_destiny.430	art_only	events/ad_lab.txt	174	events/ad_lab.txt	192	country_event
+Experimental	event	american_destiny.431	art_only	events/ad_lab.txt	363	events/ad_lab.txt	402	country_event
+Experimental	event	american_destiny.440	art_only	events/ad_lab.txt	102	events/ad_lab.txt	112	country_event
+Experimental	event	american_destiny.441	art_only	events/ad_lab.txt	345	events/ad_lab.txt	382	country_event
+Experimental	event	american_destiny.442	art_only	events/ad_lab.txt	327	events/ad_lab.txt	362	country_event
+Experimental	event	american_destiny.445	art_only	events/ad_lab.txt	75	events/ad_lab.txt	82	country_event
+Experimental	event	american_destiny.447	art_only	events/ad_lab.txt	21	events/ad_lab.txt	22	country_event
+Experimental	event	american_destiny.450	art_only	events/ad_lab.txt	417	events/ad_lab.txt	462	country_event
+Experimental	event	american_destiny.459	art_only	events/ad_lab.txt	318	events/ad_lab.txt	352	country_event
+Experimental	event	american_destiny.462	art_only	events/ad_lab.txt	93	events/ad_lab.txt	102	country_event
+Experimental	event	american_destiny.471	art_only	events/ad_lab.txt	147	events/ad_lab.txt	162	country_event
+Experimental	event	american_destiny.474	art_only	events/ad_lab.txt	408	events/ad_lab.txt	452	country_event
+Experimental	event	american_destiny.481	art_only	events/ad_lab.txt	291	events/ad_lab.txt	322	country_event
+Experimental	event	american_destiny.490	art_only	events/ad_lab.txt	12	events/ad_lab.txt	12	country_event
+Experimental	event	american_destiny.550	art_only	events/ad_lab.txt	111	events/ad_lab.txt	122	country_event
+Experimental	event	american_destiny.570	art_only	events/ad_lab.txt	66	events/ad_lab.txt	72	country_event
+Experimental	event	american_destiny.571	art_only	events/ad_lab.txt	354	events/ad_lab.txt	392	country_event
+Experimental	event	american_destiny.607	art_only	events/ad_lab.txt	138	events/ad_lab.txt	152	country_event
+Experimental	event	american_destiny.617	art_only	events/ad_lab.txt	246	events/ad_lab.txt	272	country_event
+Experimental	event	american_destiny.639	art_only	events/ad_lab.txt	399	events/ad_lab.txt	442	country_event
+Experimental	event	american_destiny.646	art_only	events/ad_lab.txt	84	events/ad_lab.txt	92	country_event
+Experimental	event	american_destiny.665	art_only	events/ad_lab.txt	120	events/ad_lab.txt	132	country_event
+Experimental	event	american_destiny.672	art_only	events/ad_lab.txt	372	events/ad_lab.txt	412	country_event
+Experimental	event	american_destiny.680	art_only	events/ad_lab.txt	264	events/ad_lab.txt	292	country_event
+Experimental	event	american_destiny.693	art_only	events/ad_lab.txt	309	events/ad_lab.txt	342	country_event
+Experimental	event	american_destiny.696	art_only	events/ad_lab.txt	390	events/ad_lab.txt	432	country_event
+Experimental	mission	ad_allied_supply	identical	missions/ad_v2.txt	1259	missions/ad_v2.txt	1322	ad_v2_series_5|slot=5
+Experimental	mission	ad_articles	identical	missions/ad_v2.txt	624	missions/ad_v2.txt	740	ad_v2_series_3|slot=3
+Experimental	mission	ad_atlantic_network	identical	missions/ad_v2.txt	42	missions/ad_v2.txt	43	ad_v2_series_0|slot=5
+Experimental	mission	ad_bill_of_rights	identical	missions/ad_v2.txt	657	missions/ad_v2.txt	773	ad_v2_series_3|slot=3
+Experimental	mission	ad_blue_water_fleet	script_change	missions/ad_v2.txt	1335	missions/ad_v2.txt	1357	ad_v2_series_5|slot=5
+Experimental	mission	ad_civil_rights	script_change	missions/ad_v2.txt	778	missions/ad_v2.txt	914	ad_v2_series_3|slot=3
+Experimental	mission	ad_colonial_assembly	identical	missions/ad_v2.txt	76	missions/ad_v2.txt	77	ad_v2_series_0|slot=5
+Experimental	mission	ad_colonial_charter	script_change	missions/ad_v2.txt	6	missions/ad_v2.txt	6	ad_v2_series_0|slot=5
+Experimental	mission	ad_colonial_communities	identical	missions/ad_v2.txt	23	missions/ad_v2.txt	24	ad_v2_series_0|slot=5
+Experimental	mission	ad_colonial_defence	identical	missions/ad_v2.txt	93	missions/ad_v2.txt	94	ad_v2_series_0|slot=5
+Experimental	mission	ad_colonial_frontier	identical	missions/ad_v2.txt	59	missions/ad_v2.txt	60	ad_v2_series_0|slot=5
+Experimental	mission	ad_constitution	identical	missions/ad_v2.txt	640	missions/ad_v2.txt	756	ad_v2_series_3|slot=3
+Experimental	mission	ad_continental_routes	layout_or_prerequisites	missions/ad_v2.txt	1318	missions/ad_v2.txt	333	ad_v2_series_1|slot=1
+Experimental	mission	ad_continental_union	layout_or_prerequisites	missions/ad_v2.txt	321	missions/ad_v2.txt	430	ad_v2_series_1|slot=1
+Experimental	mission	ad_corporate_charters	identical	missions/ad_v2.txt	510	missions/ad_v2.txt	623	ad_v2_series_2|slot=2
+Experimental	mission	ad_declaration	identical	missions/ad_v2.txt	606	missions/ad_v2.txt	722	ad_v2_series_3|slot=3
+Experimental	mission	ad_early_industry	script_change	missions/ad_v2.txt	493	missions/ad_v2.txt	605	ad_v2_series_2|slot=2
+Experimental	mission	ad_emancipation	identical	missions/ad_v2.txt	745	missions/ad_v2.txt	862	ad_v2_series_3|slot=3
+Experimental	mission	ad_ext_bank_reserves	identical	missions/ad_v2.txt	439	missions/ad_v2.txt	551	ad_v2_series_2|slot=2
+Experimental	mission	ad_ext_buttonwood_exchange	script_change	missions/ad_v2.txt	379	missions/ad_v2.txt	489	ad_v2_series_2|slot=2
+Experimental	mission	ad_ext_california_prospecting	layout_or_prerequisites	missions/ad_v2.txt	280	missions/ad_v2.txt	389	ad_v2_series_1|slot=1
+Experimental	mission	ad_ext_colonial_colleges	identical	missions/ad_v2.txt	146	missions/ad_v2.txt	148	ad_v2_series_0|slot=5
+Experimental	mission	ad_ext_erie_link	script_change	missions/ad_v2.txt	415	missions/ad_v2.txt	526	ad_v2_series_2|slot=2
+Experimental	mission	ad_ext_federal_administration	script_change	missions/ad_v2.txt	814	missions/ad_v2.txt	896	ad_v2_series_3|slot=3
+Experimental	mission	ad_ext_federal_revenue	script_change	missions/ad_v2.txt	361	missions/ad_v2.txt	470	ad_v2_series_2|slot=2
+Experimental	mission	ad_ext_federalist_debate	identical	missions/ad_v2.txt	710	missions/ad_v2.txt	827	ad_v2_series_3|slot=3
+Experimental	mission	ad_ext_florida_settlement	layout_or_prerequisites	missions/ad_v2.txt	1294	missions/ad_v2.txt	1244	ad_v2_series_5|slot=5
+Experimental	mission	ad_ext_freedom_of_conscience	script_change	missions/ad_v2.txt	164	missions/ad_v2.txt	166	ad_v2_series_0|slot=5
+Experimental	mission	ad_ext_harbour_defences	script_change	missions/ad_v2.txt	128	missions/ad_v2.txt	129	ad_v2_series_0|slot=5
+Experimental	mission	ad_ext_industrial_standards	script_change	missions/ad_v2.txt	528	missions/ad_v2.txt	641	ad_v2_series_2|slot=2
+Experimental	mission	ad_ext_land_grant_colleges	script_change	missions/ad_v2.txt	1053	missions/ad_v2.txt	1087	ad_v2_series_4|slot=4
+Experimental	mission	ad_ext_louisiana_agreement	script_change	missions/ad_v2.txt	241	missions/ad_v2.txt	350	ad_v2_series_1|slot=1
+Experimental	mission	ad_ext_naval_supply_network	identical	missions/ad_v2.txt	1353	missions/ad_v2.txt	1393	ad_v2_series_5|slot=5
+Experimental	mission	ad_ext_open_door	layout_or_prerequisites	missions/ad_v2.txt	1408	missions/ad_v2.txt	1431	ad_v2_series_5|slot=5
+Experimental	mission	ad_ext_oregon_boundary	script_change	missions/ad_v2.txt	260	missions/ad_v2.txt	369	ad_v2_series_1|slot=1
+Experimental	mission	ad_ext_recovery_partnership	identical	missions/ad_v2.txt	1275	missions/ad_v2.txt	1338	ad_v2_series_5|slot=5
+Experimental	mission	ad_ext_valley_forge	script_change	missions/ad_v2.txt	890	missions/ad_v2.txt	208	ad_v2_series_1|slot=1
+Experimental	mission	ad_ext_whiskey_compromise	identical	missions/ad_v2.txt	457	missions/ad_v2.txt	569	ad_v2_series_2|slot=2
+Experimental	mission	ad_federal_compromise	identical	missions/ad_v2.txt	675	missions/ad_v2.txt	791	ad_v2_series_3|slot=3
+Experimental	mission	ad_federal_district	identical	missions/ad_v2.txt	960	missions/ad_v2.txt	1011	ad_v2_series_4|slot=4
+Experimental	mission	ad_federal_laws	script_change	missions/ad_v2.txt	692	missions/ad_v2.txt	808	ad_v2_series_3|slot=3
+Experimental	mission	ad_financial_resilience	script_change	missions/ad_v2.txt	565	missions/ad_v2.txt	679	ad_v2_series_2|slot=2
+Experimental	mission	ad_global_competition	script_change	missions/ad_v2.txt	849	missions/ad_v2.txt	968	ad_v2_series_3|slot=3
+Experimental	mission	ad_global_markets	script_change	missions/ad_v2.txt	583	missions/ad_v2.txt	698	ad_v2_series_2|slot=2
+Experimental	mission	ad_gold_and_settlement	script_change	missions/ad_v2.txt	304	missions/ad_v2.txt	413	ad_v2_series_1|slot=1
+Experimental	mission	ad_hemisphere_policy	script_change	missions/ad_v2.txt	1223	missions/ad_v2.txt	1285	ad_v2_series_5|slot=5
+Experimental	mission	ad_hist_ballot	layout_or_prerequisites	missions/ad_v2.txt	796	missions/ad_v2.txt	932	ad_v2_series_3|slot=3
+Experimental	mission	ad_hist_banknotes	identical	missions/ad_v2.txt	475	missions/ad_v2.txt	587	ad_v2_series_2|slot=2
+Experimental	mission	ad_hist_cities	identical	missions/ad_v2.txt	1072	missions/ad_v2.txt	1126	ad_v2_series_4|slot=4
+Experimental	mission	ad_hist_convoys	identical	missions/ad_v2.txt	1169	missions/ad_v2.txt	1225	ad_v2_series_5|slot=5
+Experimental	mission	ad_hist_cruise	layout_or_prerequisites	missions/ad_v2.txt	1428	missions/ad_v2.txt	1451	ad_v2_series_5|slot=5
+Experimental	mission	ad_hist_fellows	identical	missions/ad_v2.txt	1127	missions/ad_v2.txt	1182	ad_v2_series_4|slot=4
+Experimental	mission	ad_hist_guard	layout_or_prerequisites	missions/ad_v2.txt	926	missions/ad_v2.txt	245	ad_v2_series_1|slot=1
+Experimental	mission	ad_hist_neutrality	layout_or_prerequisites	missions/ad_v2.txt	1188	missions/ad_v2.txt	993	ad_v2_series_4|slot=4
+Experimental	mission	ad_hist_smithsonian	identical	missions/ad_v2.txt	1091	missions/ad_v2.txt	1145	ad_v2_series_4|slot=4
+Experimental	mission	ad_hist_trusts	identical	missions/ad_v2.txt	547	missions/ad_v2.txt	661	ad_v2_series_2|slot=2
+Experimental	mission	ad_independence_preparation	identical	missions/ad_v2.txt	110	missions/ad_v2.txt	111	ad_v2_series_0|slot=5
+Experimental	mission	ad_inland_trade	identical	missions/ad_v2.txt	398	missions/ad_v2.txt	509	ad_v2_series_2|slot=2
+Experimental	mission	ad_interoceanic_link	identical	missions/ad_v2.txt	1373	missions/ad_v2.txt	1413	ad_v2_series_5|slot=5
+Experimental	mission	ad_melting_pot	layout_or_prerequisites	missions/ad_v2.txt	1034	missions/ad_v2.txt	1107	ad_v2_series_4|slot=4
+Experimental	mission	ad_migration_centres	identical	missions/ad_v2.txt	1016	missions/ad_v2.txt	1069	ad_v2_series_4|slot=4
+Experimental	mission	ad_military_academies	layout_or_prerequisites	missions/ad_v2.txt	909	missions/ad_v2.txt	228	ad_v2_series_1|slot=1
+Experimental	mission	ad_mobilization	layout_or_prerequisites	missions/ad_v2.txt	943	missions/ad_v2.txt	262	ad_v2_series_1|slot=1
+Experimental	mission	ad_native_relations	identical	missions/ad_v2.txt	206	missions/ad_v2.txt	297	ad_v2_series_1|slot=1
+Experimental	mission	ad_naval_foundations	identical	missions/ad_v2.txt	1206	missions/ad_v2.txt	1268	ad_v2_series_5|slot=5
+Experimental	mission	ad_northwest_ordinance	identical	missions/ad_v2.txt	188	missions/ad_v2.txt	279	ad_v2_series_1|slot=1
+Experimental	mission	ad_open_society	identical	missions/ad_v2.txt	831	missions/ad_v2.txt	950	ad_v2_series_3|slot=3
+Experimental	mission	ad_pacific_commerce	layout_or_prerequisites	missions/ad_v2.txt	1391	missions/ad_v2.txt	1376	ad_v2_series_5|slot=5
+Experimental	mission	ad_patent_system	script_change	missions/ad_v2.txt	980	missions/ad_v2.txt	1031	ad_v2_series_4|slot=4
+Experimental	mission	ad_public_credit	identical	missions/ad_v2.txt	345	missions/ad_v2.txt	454	ad_v2_series_2|slot=2
+Experimental	mission	ad_public_education	script_change	missions/ad_v2.txt	998	missions/ad_v2.txt	1050	ad_v2_series_4|slot=4
+Experimental	mission	ad_recognition	script_change	missions/ad_v2.txt	1150	missions/ad_v2.txt	1205	ad_v2_series_5|slot=5
+Experimental	mission	ad_reconstruction	script_change	missions/ad_v2.txt	761	missions/ad_v2.txt	878	ad_v2_series_3|slot=3
+Experimental	mission	ad_republic_defence	script_change	missions/ad_v2.txt	873	missions/ad_v2.txt	190	ad_v2_series_1|slot=1
+Experimental	mission	ad_research_network	script_change	missions/ad_v2.txt	1110	missions/ad_v2.txt	1164	ad_v2_series_4|slot=4
+Experimental	mission	ad_strategic_partnerships	identical	missions/ad_v2.txt	1241	missions/ad_v2.txt	1304	ad_v2_series_5|slot=5
+Experimental	mission	ad_union_tensions	identical	missions/ad_v2.txt	728	missions/ad_v2.txt	845	ad_v2_series_3|slot=3
+Experimental	mission	ad_western_expeditions	script_change	missions/ad_v2.txt	223	missions/ad_v2.txt	314	ad_v2_series_1|slot=1
+Experimental	modifier	ad_21_accounts	identical	common/event_modifiers/ad_21.txt	43	common/event_modifiers/ad_21.txt	43	
+Experimental	modifier	ad_21_arrival	identical	common/event_modifiers/ad_21.txt	15	common/event_modifiers/ad_21.txt	15	
+Experimental	modifier	ad_21_bay_county	identical	common/event_modifiers/ad_21.txt	24	common/event_modifiers/ad_21.txt	24	
+Experimental	modifier	ad_21_bay_trade	identical	common/event_modifiers/ad_21.txt	23	common/event_modifiers/ad_21.txt	23	
+Experimental	modifier	ad_21_bond	identical	common/event_modifiers/ad_21.txt	4	common/event_modifiers/ad_21.txt	4	
+Experimental	modifier	ad_21_clerks	identical	common/event_modifiers/ad_21.txt	8	common/event_modifiers/ad_21.txt	8	
+Experimental	modifier	ad_21_coast_county	identical	common/event_modifiers/ad_21.txt	26	common/event_modifiers/ad_21.txt	26	
+Experimental	modifier	ad_21_coast_trade	identical	common/event_modifiers/ad_21.txt	25	common/event_modifiers/ad_21.txt	25	
+Experimental	modifier	ad_21_college	identical	common/event_modifiers/ad_21.txt	16	common/event_modifiers/ad_21.txt	16	
+Experimental	modifier	ad_21_compact	identical	common/event_modifiers/ad_21.txt	5	common/event_modifiers/ad_21.txt	5	
+Experimental	modifier	ad_21_conference	identical	common/event_modifiers/ad_21.txt	14	common/event_modifiers/ad_21.txt	14	
+Experimental	modifier	ad_21_delta_county	identical	common/event_modifiers/ad_21.txt	32	common/event_modifiers/ad_21.txt	32	
+Experimental	modifier	ad_21_delta_trade	identical	common/event_modifiers/ad_21.txt	31	common/event_modifiers/ad_21.txt	31	
+Experimental	modifier	ad_21_depots	identical	common/event_modifiers/ad_21.txt	49	common/event_modifiers/ad_21.txt	49	
+Experimental	modifier	ad_21_desert_county	identical	common/event_modifiers/ad_21.txt	38	common/event_modifiers/ad_21.txt	38	
+Experimental	modifier	ad_21_desert_trade	identical	common/event_modifiers/ad_21.txt	37	common/event_modifiers/ad_21.txt	37	
+Experimental	modifier	ad_21_divide_county	identical	common/event_modifiers/ad_21.txt	36	common/event_modifiers/ad_21.txt	36	
+Experimental	modifier	ad_21_divide_trade	identical	common/event_modifiers/ad_21.txt	35	common/event_modifiers/ad_21.txt	35	
+Experimental	modifier	ad_21_excise	identical	common/event_modifiers/ad_21.txt	3	common/event_modifiers/ad_21.txt	3	
+Experimental	modifier	ad_21_exclusion	identical	common/event_modifiers/ad_21.txt	17	common/event_modifiers/ad_21.txt	17	
+Experimental	modifier	ad_21_express	identical	common/event_modifiers/ad_21.txt	50	common/event_modifiers/ad_21.txt	50	
+Experimental	modifier	ad_21_graduate	identical	common/event_modifiers/ad_21.txt	18	common/event_modifiers/ad_21.txt	18	
+Experimental	modifier	ad_21_guard	identical	common/event_modifiers/ad_21.txt	7	common/event_modifiers/ad_21.txt	7	
+Experimental	modifier	ad_21_hudson_county	identical	common/event_modifiers/ad_21.txt	22	common/event_modifiers/ad_21.txt	22	
+Experimental	modifier	ad_21_hudson_trade	identical	common/event_modifiers/ad_21.txt	21	common/event_modifiers/ad_21.txt	21	
+Experimental	modifier	ad_21_impasse	identical	common/event_modifiers/ad_21.txt	1	common/event_modifiers/ad_21.txt	1	
+Experimental	modifier	ad_21_inspector	identical	common/event_modifiers/ad_21.txt	10	common/event_modifiers/ad_21.txt	10	
+Experimental	modifier	ad_21_islands_county	identical	common/event_modifiers/ad_21.txt	42	common/event_modifiers/ad_21.txt	42	
+Experimental	modifier	ad_21_islands_trade	identical	common/event_modifiers/ad_21.txt	41	common/event_modifiers/ad_21.txt	41	
+Experimental	modifier	ad_21_lakes_county	identical	common/event_modifiers/ad_21.txt	28	common/event_modifiers/ad_21.txt	28	
+Experimental	modifier	ad_21_lakes_trade	identical	common/event_modifiers/ad_21.txt	27	common/event_modifiers/ad_21.txt	27	
+Experimental	modifier	ad_21_pacific_county	identical	common/event_modifiers/ad_21.txt	40	common/event_modifiers/ad_21.txt	40	
+Experimental	modifier	ad_21_pacific_trade	identical	common/event_modifiers/ad_21.txt	39	common/event_modifiers/ad_21.txt	39	
+Experimental	modifier	ad_21_post	identical	common/event_modifiers/ad_21.txt	2	common/event_modifiers/ad_21.txt	2	
+Experimental	modifier	ad_21_prairie_county	identical	common/event_modifiers/ad_21.txt	34	common/event_modifiers/ad_21.txt	34	
+Experimental	modifier	ad_21_prairie_trade	identical	common/event_modifiers/ad_21.txt	33	common/event_modifiers/ad_21.txt	33	
+Experimental	modifier	ad_21_quota	identical	common/event_modifiers/ad_21.txt	13	common/event_modifiers/ad_21.txt	13	
+Experimental	modifier	ad_21_receivership	identical	common/event_modifiers/ad_21.txt	44	common/event_modifiers/ad_21.txt	44	
+Experimental	modifier	ad_21_regulars	identical	common/event_modifiers/ad_21.txt	6	common/event_modifiers/ad_21.txt	6	
+Experimental	modifier	ad_21_roll	identical	common/event_modifiers/ad_21.txt	12	common/event_modifiers/ad_21.txt	12	
+Experimental	modifier	ad_21_schools	identical	common/event_modifiers/ad_21.txt	9	common/event_modifiers/ad_21.txt	9	
+Experimental	modifier	ad_21_sound_county	identical	common/event_modifiers/ad_21.txt	20	common/event_modifiers/ad_21.txt	20	
+Experimental	modifier	ad_21_sound_trade	identical	common/event_modifiers/ad_21.txt	19	common/event_modifiers/ad_21.txt	19	
+Experimental	modifier	ad_21_tolls	identical	common/event_modifiers/ad_21.txt	11	common/event_modifiers/ad_21.txt	11	
+Experimental	modifier	ad_21_valley_county	identical	common/event_modifiers/ad_21.txt	30	common/event_modifiers/ad_21.txt	30	
+Experimental	modifier	ad_21_valley_trade	identical	common/event_modifiers/ad_21.txt	29	common/event_modifiers/ad_21.txt	29	
+Experimental	modifier	ad_21_works_ford	identical	common/event_modifiers/ad_21.txt	47	common/event_modifiers/ad_21.txt	47	
+Experimental	modifier	ad_21_works_fur	identical	common/event_modifiers/ad_21.txt	45	common/event_modifiers/ad_21.txt	45	
+Experimental	modifier	ad_21_works_standard	identical	common/event_modifiers/ad_21.txt	48	common/event_modifiers/ad_21.txt	48	
+Experimental	modifier	ad_21_works_steel	script_change	common/event_modifiers/ad_21.txt	46	common/event_modifiers/ad_21.txt	46	
+Experimental	modifier	ad_broker_network	identical	common/event_modifiers/ad_lab.txt	2	common/event_modifiers/ad_lab.txt	2	
+Experimental	modifier	ad_circuit_term	identical	common/event_modifiers/ad_lab.txt	56	common/event_modifiers/ad_lab.txt	56	
+Experimental	modifier	ad_county_term	identical	common/event_modifiers/ad_lab.txt	57	common/event_modifiers/ad_lab.txt	57	
+Experimental	modifier	ad_exp_company_ford	identical	common/event_modifiers/ad_institutions.txt	6	common/event_modifiers/ad_institutions.txt	6	
+Experimental	modifier	ad_exp_company_ford_cooldown	identical	common/event_modifiers/ad_institutions.txt	10	common/event_modifiers/ad_institutions.txt	10	
+Experimental	modifier	ad_exp_company_fur	identical	common/event_modifiers/ad_institutions.txt	4	common/event_modifiers/ad_institutions.txt	4	
+Experimental	modifier	ad_exp_company_fur_cooldown	identical	common/event_modifiers/ad_institutions.txt	8	common/event_modifiers/ad_institutions.txt	8	
+Experimental	modifier	ad_exp_company_standard	identical	common/event_modifiers/ad_institutions.txt	7	common/event_modifiers/ad_institutions.txt	7	
+Experimental	modifier	ad_exp_company_standard_cooldown	identical	common/event_modifiers/ad_institutions.txt	11	common/event_modifiers/ad_institutions.txt	11	
+Experimental	modifier	ad_exp_company_steel	identical	common/event_modifiers/ad_institutions.txt	5	common/event_modifiers/ad_institutions.txt	5	
+Experimental	modifier	ad_exp_company_steel_cooldown	identical	common/event_modifiers/ad_institutions.txt	9	common/event_modifiers/ad_institutions.txt	9	
+Experimental	modifier	ad_exp_law_commercial	identical	common/event_modifiers/ad_institutions.txt	3	common/event_modifiers/ad_institutions.txt	3	
+Experimental	modifier	ad_exp_law_federal	identical	common/event_modifiers/ad_institutions.txt	2	common/event_modifiers/ad_institutions.txt	2	
+Experimental	modifier	ad_ext_colonial_colleges_bonus	identical	common/event_modifiers/ad_v12_expansion_modifiers.txt	1	common/event_modifiers/ad_v12_expansion_modifiers.txt	1	
+Experimental	modifier	ad_ext_erie_link_bonus	identical	common/event_modifiers/ad_v12_expansion_modifiers.txt	4	common/event_modifiers/ad_v12_expansion_modifiers.txt	4	
+Experimental	modifier	ad_ext_federalist_debate_bonus	identical	common/event_modifiers/ad_v12_expansion_modifiers.txt	3	common/event_modifiers/ad_v12_expansion_modifiers.txt	3	
+Experimental	modifier	ad_ext_freedom_of_conscience_bonus	identical	common/event_modifiers/ad_v12_expansion_modifiers.txt	2	common/event_modifiers/ad_v12_expansion_modifiers.txt	2	
+Experimental	modifier	ad_ext_harbour_defences_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	1	common/event_modifiers/ad_v11_expansion_modifiers.txt	1	
+Experimental	modifier	ad_ext_industrial_standards_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	3	common/event_modifiers/ad_v11_expansion_modifiers.txt	3	
+Experimental	modifier	ad_ext_land_grant_colleges_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	4	common/event_modifiers/ad_v11_expansion_modifiers.txt	4	
+Experimental	modifier	ad_ext_naval_supply_network_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	5	common/event_modifiers/ad_v11_expansion_modifiers.txt	5	
+Experimental	modifier	ad_ext_open_door_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	6	common/event_modifiers/ad_v11_expansion_modifiers.txt	6	
+Experimental	modifier	ad_ext_recovery_partnership_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	7	common/event_modifiers/ad_v11_expansion_modifiers.txt	7	
+Experimental	modifier	ad_ext_valley_forge_bonus	identical	common/event_modifiers/ad_v11_expansion_modifiers.txt	2	common/event_modifiers/ad_v11_expansion_modifiers.txt	2	
+Experimental	modifier	ad_fiscal_window	identical	common/event_modifiers/ad_lab.txt	1	common/event_modifiers/ad_lab.txt	1	
+Experimental	modifier	ad_g2_chesapeake_integration	identical	common/event_modifiers/ad_g2_modifiers.txt	2	common/event_modifiers/ad_g2_modifiers.txt	2	
+Experimental	modifier	ad_german_centre	identical	common/event_modifiers/ad_lab.txt	58	common/event_modifiers/ad_lab.txt	58	
+Experimental	modifier	ad_housing	identical	common/event_modifiers/ad_lab.txt	66	common/event_modifiers/ad_lab.txt	66	
+Experimental	modifier	ad_legal_aid	identical	common/event_modifiers/ad_lab.txt	62	common/event_modifiers/ad_lab.txt	62	
+Experimental	modifier	ad_local_council	identical	common/event_modifiers/ad_lab.txt	4	common/event_modifiers/ad_lab.txt	4	
+Experimental	modifier	ad_mediators	identical	common/event_modifiers/ad_lab.txt	61	common/event_modifiers/ad_lab.txt	61	
+Experimental	modifier	ad_mine_circuit	identical	common/event_modifiers/ad_lab.txt	3	common/event_modifiers/ad_lab.txt	3	
+Experimental	modifier	ad_pacific_centre	identical	common/event_modifiers/ad_lab.txt	59	common/event_modifiers/ad_lab.txt	59	
+Experimental	modifier	ad_priority_0	identical	common/event_modifiers/ad_lab.txt	63	common/event_modifiers/ad_lab.txt	63	
+Experimental	modifier	ad_priority_1	identical	common/event_modifiers/ad_lab.txt	64	common/event_modifiers/ad_lab.txt	64	
+Experimental	modifier	ad_priority_2	identical	common/event_modifiers/ad_lab.txt	65	common/event_modifiers/ad_lab.txt	65	
+Experimental	modifier	ad_project_ak_bonus	identical	common/event_modifiers/ad_lab.txt	53	common/event_modifiers/ad_lab.txt	53	
+Experimental	modifier	ad_project_al_bonus	identical	common/event_modifiers/ad_lab.txt	26	common/event_modifiers/ad_lab.txt	26	
+Experimental	modifier	ad_project_ar_bonus	identical	common/event_modifiers/ad_lab.txt	29	common/event_modifiers/ad_lab.txt	29	
+Experimental	modifier	ad_project_az_bonus	identical	common/event_modifiers/ad_lab.txt	52	common/event_modifiers/ad_lab.txt	52	
+Experimental	modifier	ad_project_ca_bonus	identical	common/event_modifiers/ad_lab.txt	35	common/event_modifiers/ad_lab.txt	35	
+Experimental	modifier	ad_project_co_bonus	identical	common/event_modifiers/ad_lab.txt	42	common/event_modifiers/ad_lab.txt	42	
+Experimental	modifier	ad_project_ct_bonus	identical	common/event_modifiers/ad_lab.txt	9	common/event_modifiers/ad_lab.txt	9	
+Experimental	modifier	ad_project_dc_bonus	identical	common/event_modifiers/ad_lab.txt	55	common/event_modifiers/ad_lab.txt	55	
+Experimental	modifier	ad_project_de_bonus	identical	common/event_modifiers/ad_lab.txt	5	common/event_modifiers/ad_lab.txt	5	
+Experimental	modifier	ad_project_fl_bonus	identical	common/event_modifiers/ad_lab.txt	31	common/event_modifiers/ad_lab.txt	31	
+Experimental	modifier	ad_project_ga_bonus	identical	common/event_modifiers/ad_lab.txt	8	common/event_modifiers/ad_lab.txt	8	
+Experimental	modifier	ad_project_hi_bonus	identical	common/event_modifiers/ad_lab.txt	54	common/event_modifiers/ad_lab.txt	54	
+Experimental	modifier	ad_project_ia_bonus	identical	common/event_modifiers/ad_lab.txt	33	common/event_modifiers/ad_lab.txt	33	
+Experimental	modifier	ad_project_id_bonus	identical	common/event_modifiers/ad_lab.txt	47	common/event_modifiers/ad_lab.txt	47	
+Experimental	modifier	ad_project_il_bonus	identical	common/event_modifiers/ad_lab.txt	25	common/event_modifiers/ad_lab.txt	25	
+Experimental	modifier	ad_project_in_bonus	identical	common/event_modifiers/ad_lab.txt	23	common/event_modifiers/ad_lab.txt	23	
+Experimental	modifier	ad_project_ks_bonus	identical	common/event_modifiers/ad_lab.txt	38	common/event_modifiers/ad_lab.txt	38	
+Experimental	modifier	ad_project_ky_bonus	identical	common/event_modifiers/ad_lab.txt	19	common/event_modifiers/ad_lab.txt	19	
+Experimental	modifier	ad_project_la_bonus	identical	common/event_modifiers/ad_lab.txt	22	common/event_modifiers/ad_lab.txt	22	
+Experimental	modifier	ad_project_ma_bonus	identical	common/event_modifiers/ad_lab.txt	10	common/event_modifiers/ad_lab.txt	10	
+Experimental	modifier	ad_project_md_bonus	identical	common/event_modifiers/ad_lab.txt	11	common/event_modifiers/ad_lab.txt	11	
+Experimental	modifier	ad_project_me_bonus	identical	common/event_modifiers/ad_lab.txt	27	common/event_modifiers/ad_lab.txt	27	
+Experimental	modifier	ad_project_mi_bonus	identical	common/event_modifiers/ad_lab.txt	30	common/event_modifiers/ad_lab.txt	30	
+Experimental	modifier	ad_project_mn_bonus	identical	common/event_modifiers/ad_lab.txt	36	common/event_modifiers/ad_lab.txt	36	
+Experimental	modifier	ad_project_mo_bonus	identical	common/event_modifiers/ad_lab.txt	28	common/event_modifiers/ad_lab.txt	28	
+Experimental	modifier	ad_project_ms_bonus	identical	common/event_modifiers/ad_lab.txt	24	common/event_modifiers/ad_lab.txt	24	
+Experimental	modifier	ad_project_mt_bonus	identical	common/event_modifiers/ad_lab.txt	45	common/event_modifiers/ad_lab.txt	45	
+Experimental	modifier	ad_project_nc_bonus	identical	common/event_modifiers/ad_lab.txt	16	common/event_modifiers/ad_lab.txt	16	
+Experimental	modifier	ad_project_nd_bonus	identical	common/event_modifiers/ad_lab.txt	43	common/event_modifiers/ad_lab.txt	43	
+Experimental	modifier	ad_project_ne_bonus	identical	common/event_modifiers/ad_lab.txt	41	common/event_modifiers/ad_lab.txt	41	
+Experimental	modifier	ad_project_nh_bonus	identical	common/event_modifiers/ad_lab.txt	13	common/event_modifiers/ad_lab.txt	13	
+Experimental	modifier	ad_project_nj_bonus	identical	common/event_modifiers/ad_lab.txt	7	common/event_modifiers/ad_lab.txt	7	
+Experimental	modifier	ad_project_nm_bonus	identical	common/event_modifiers/ad_lab.txt	51	common/event_modifiers/ad_lab.txt	51	
+Experimental	modifier	ad_project_nv_bonus	identical	common/event_modifiers/ad_lab.txt	40	common/event_modifiers/ad_lab.txt	40	
+Experimental	modifier	ad_project_ny_bonus	identical	common/event_modifiers/ad_lab.txt	15	common/event_modifiers/ad_lab.txt	15	
+Experimental	modifier	ad_project_oh_bonus	identical	common/event_modifiers/ad_lab.txt	21	common/event_modifiers/ad_lab.txt	21	
+Experimental	modifier	ad_project_ok_bonus	identical	common/event_modifiers/ad_lab.txt	50	common/event_modifiers/ad_lab.txt	50	
+Experimental	modifier	ad_project_or_bonus	identical	common/event_modifiers/ad_lab.txt	37	common/event_modifiers/ad_lab.txt	37	
+Experimental	modifier	ad_project_pa_bonus	identical	common/event_modifiers/ad_lab.txt	6	common/event_modifiers/ad_lab.txt	6	
+Experimental	modifier	ad_project_ri_bonus	identical	common/event_modifiers/ad_lab.txt	17	common/event_modifiers/ad_lab.txt	17	
+Experimental	modifier	ad_project_sc_bonus	identical	common/event_modifiers/ad_lab.txt	12	common/event_modifiers/ad_lab.txt	12	
+Experimental	modifier	ad_project_sd_bonus	identical	common/event_modifiers/ad_lab.txt	44	common/event_modifiers/ad_lab.txt	44	
+Experimental	modifier	ad_project_tn_bonus	identical	common/event_modifiers/ad_lab.txt	20	common/event_modifiers/ad_lab.txt	20	
+Experimental	modifier	ad_project_tx_bonus	identical	common/event_modifiers/ad_lab.txt	32	common/event_modifiers/ad_lab.txt	32	
+Experimental	modifier	ad_project_ut_bonus	identical	common/event_modifiers/ad_lab.txt	49	common/event_modifiers/ad_lab.txt	49	
+Experimental	modifier	ad_project_va_bonus	identical	common/event_modifiers/ad_lab.txt	14	common/event_modifiers/ad_lab.txt	14	
+Experimental	modifier	ad_project_vt_bonus	identical	common/event_modifiers/ad_lab.txt	18	common/event_modifiers/ad_lab.txt	18	
+Experimental	modifier	ad_project_wa_bonus	identical	common/event_modifiers/ad_lab.txt	46	common/event_modifiers/ad_lab.txt	46	
+Experimental	modifier	ad_project_wi_bonus	identical	common/event_modifiers/ad_lab.txt	34	common/event_modifiers/ad_lab.txt	34	
+Experimental	modifier	ad_project_wv_bonus	identical	common/event_modifiers/ad_lab.txt	39	common/event_modifiers/ad_lab.txt	39	
+Experimental	modifier	ad_project_wy_bonus	identical	common/event_modifiers/ad_lab.txt	48	common/event_modifiers/ad_lab.txt	48	
+Experimental	modifier	ad_route_depot	identical	common/event_modifiers/ad_lab.txt	60	common/event_modifiers/ad_lab.txt	60	
+Experimental	modifier	ad_v04_emancipation_transition	identical	common/event_modifiers/ad_v04_modifiers.txt	4	common/event_modifiers/ad_v04_modifiers.txt	4	
+Experimental	modifier	ad_v04_integration	identical	common/event_modifiers/ad_v04_modifiers.txt	1	common/event_modifiers/ad_v04_modifiers.txt	1	
+Experimental	modifier	ad_v04_reconstruction_a	identical	common/event_modifiers/ad_v04_modifiers.txt	5	common/event_modifiers/ad_v04_modifiers.txt	5	
+Experimental	modifier	ad_v04_reconstruction_b	identical	common/event_modifiers/ad_v04_modifiers.txt	6	common/event_modifiers/ad_v04_modifiers.txt	6	
+Experimental	modifier	ad_v04_rights	identical	common/event_modifiers/ad_v04_modifiers.txt	7	common/event_modifiers/ad_v04_modifiers.txt	7	
+Experimental	modifier	ad_v04_settlement	identical	common/event_modifiers/ad_v04_modifiers.txt	2	common/event_modifiers/ad_v04_modifiers.txt	2	
+Experimental	modifier	ad_v04_union_pressure	identical	common/event_modifiers/ad_v04_modifiers.txt	3	common/event_modifiers/ad_v04_modifiers.txt	3	
+Experimental	modifier	ad_v2_artisans_centre	identical	common/event_modifiers/ad_v2.txt	45	common/event_modifiers/ad_v2.txt	45	
+Experimental	modifier	ad_v2_atlantic_compact	identical	common/event_modifiers/ad_v2.txt	40	common/event_modifiers/ad_v2.txt	40	
+Experimental	modifier	ad_v2_charter	identical	common/event_modifiers/ad_v2.txt	25	common/event_modifiers/ad_v2.txt	25	
+Experimental	modifier	ad_v2_classrooms	identical	common/event_modifiers/ad_v2.txt	49	common/event_modifiers/ad_v2.txt	49	
+Experimental	modifier	ad_v2_collection	identical	common/event_modifiers/ad_v2.txt	56	common/event_modifiers/ad_v2.txt	56	
+Experimental	modifier	ad_v2_council	identical	common/event_modifiers/ad_v2.txt	10	common/event_modifiers/ad_v2.txt	10	
+Experimental	modifier	ad_v2_courts	identical	common/event_modifiers/ad_v2.txt	13	common/event_modifiers/ad_v2.txt	13	
+Experimental	modifier	ad_v2_credit	identical	common/event_modifiers/ad_v2.txt	8	common/event_modifiers/ad_v2.txt	8	
+Experimental	modifier	ad_v2_culture	identical	common/event_modifiers/ad_v2.txt	26	common/event_modifiers/ad_v2.txt	26	
+Experimental	modifier	ad_v2_customs	script_change	common/event_modifiers/ad_v2.txt	33	common/event_modifiers/ad_v2.txt	33	
+Experimental	modifier	ad_v2_delay	identical	common/event_modifiers/ad_v2.txt	47	common/event_modifiers/ad_v2.txt	47	
+Experimental	modifier	ad_v2_delta	identical	common/event_modifiers/ad_v2.txt	19	common/event_modifiers/ad_v2.txt	19	
+Experimental	modifier	ad_v2_deputies	script_change	common/event_modifiers/ad_v2.txt	34	common/event_modifiers/ad_v2.txt	34	
+Experimental	modifier	ad_v2_district	identical	common/event_modifiers/ad_v2.txt	15	common/event_modifiers/ad_v2.txt	15	
+Experimental	modifier	ad_v2_drill	identical	common/event_modifiers/ad_v2.txt	6	common/event_modifiers/ad_v2.txt	6	
+Experimental	modifier	ad_v2_envoys	identical	common/event_modifiers/ad_v2.txt	9	common/event_modifiers/ad_v2.txt	9	
+Experimental	modifier	ad_v2_exchange	identical	common/event_modifiers/ad_v2.txt	57	common/event_modifiers/ad_v2.txt	57	
+Experimental	modifier	ad_v2_federalist	identical	common/event_modifiers/ad_v2.txt	36	common/event_modifiers/ad_v2.txt	36	
+Experimental	modifier	ad_v2_florida	identical	common/event_modifiers/ad_v2.txt	23	common/event_modifiers/ad_v2.txt	23	
+Experimental	modifier	ad_v2_ford_capital	identical	common/event_modifiers/ad_v2.txt	53	common/event_modifiers/ad_v2.txt	53	
+Experimental	modifier	ad_v2_freedom	identical	common/event_modifiers/ad_v2.txt	18	common/event_modifiers/ad_v2.txt	18	
+Experimental	modifier	ad_v2_fur_capital	identical	common/event_modifiers/ad_v2.txt	51	common/event_modifiers/ad_v2.txt	51	
+Experimental	modifier	ad_v2_geology	identical	common/event_modifiers/ad_v2.txt	55	common/event_modifiers/ad_v2.txt	55	
+Experimental	modifier	ad_v2_harbour_centre	identical	common/event_modifiers/ad_v2.txt	43	common/event_modifiers/ad_v2.txt	43	
+Experimental	modifier	ad_v2_homesteads	identical	common/event_modifiers/ad_v2.txt	39	common/event_modifiers/ad_v2.txt	39	
+Experimental	modifier	ad_v2_injunction	identical	common/event_modifiers/ad_v2.txt	58	common/event_modifiers/ad_v2.txt	58	
+Experimental	modifier	ad_v2_intake	identical	common/event_modifiers/ad_v2.txt	44	common/event_modifiers/ad_v2.txt	44	
+Experimental	modifier	ad_v2_interior_compact	identical	common/event_modifiers/ad_v2.txt	41	common/event_modifiers/ad_v2.txt	41	
+Experimental	modifier	ad_v2_invent	identical	common/event_modifiers/ad_v2.txt	17	common/event_modifiers/ad_v2.txt	17	
+Experimental	modifier	ad_v2_jury	identical	common/event_modifiers/ad_v2.txt	35	common/event_modifiers/ad_v2.txt	35	
+Experimental	modifier	ad_v2_licensing	identical	common/event_modifiers/ad_v2.txt	59	common/event_modifiers/ad_v2.txt	59	
+Experimental	modifier	ad_v2_link	identical	common/event_modifiers/ad_v2.txt	30	common/event_modifiers/ad_v2.txt	30	
+Experimental	modifier	ad_v2_mandate	identical	common/event_modifiers/ad_v2.txt	48	common/event_modifiers/ad_v2.txt	48	
+Experimental	modifier	ad_v2_mill	identical	common/event_modifiers/ad_v2.txt	20	common/event_modifiers/ad_v2.txt	20	
+Experimental	modifier	ad_v2_oregon	identical	common/event_modifiers/ad_v2.txt	24	common/event_modifiers/ad_v2.txt	24	
+Experimental	modifier	ad_v2_power	script_change	common/event_modifiers/ad_v2.txt	32	common/event_modifiers/ad_v2.txt	32	
+Experimental	modifier	ad_v2_press_centre	identical	common/event_modifiers/ad_v2.txt	46	common/event_modifiers/ad_v2.txt	46	
+Experimental	modifier	ad_v2_repair	identical	common/event_modifiers/ad_v2.txt	21	common/event_modifiers/ad_v2.txt	21	
+Experimental	modifier	ad_v2_republican	identical	common/event_modifiers/ad_v2.txt	37	common/event_modifiers/ad_v2.txt	37	
+Experimental	modifier	ad_v2_reserve	identical	common/event_modifiers/ad_v2.txt	11	common/event_modifiers/ad_v2.txt	11	
+Experimental	modifier	ad_v2_roads	identical	common/event_modifiers/ad_v2.txt	4	common/event_modifiers/ad_v2.txt	4	
+Experimental	modifier	ad_v2_schools	identical	common/event_modifiers/ad_v2.txt	2	common/event_modifiers/ad_v2.txt	2	
+Experimental	modifier	ad_v2_science	identical	common/event_modifiers/ad_v2.txt	29	common/event_modifiers/ad_v2.txt	29	
+Experimental	modifier	ad_v2_sea	identical	common/event_modifiers/ad_v2.txt	27	common/event_modifiers/ad_v2.txt	27	
+Experimental	modifier	ad_v2_specie	identical	common/event_modifiers/ad_v2.txt	38	common/event_modifiers/ad_v2.txt	38	
+Experimental	modifier	ad_v2_squeeze	identical	common/event_modifiers/ad_v2.txt	50	common/event_modifiers/ad_v2.txt	50	
+Experimental	modifier	ad_v2_standard_capital	identical	common/event_modifiers/ad_v2.txt	54	common/event_modifiers/ad_v2.txt	54	
+Experimental	modifier	ad_v2_steel_capital	identical	common/event_modifiers/ad_v2.txt	52	common/event_modifiers/ad_v2.txt	52	
+Experimental	modifier	ad_v2_supply	identical	common/event_modifiers/ad_v2.txt	7	common/event_modifiers/ad_v2.txt	7	
+Experimental	modifier	ad_v2_survey	identical	common/event_modifiers/ad_v2.txt	14	common/event_modifiers/ad_v2.txt	14	
+Experimental	modifier	ad_v2_tax	identical	common/event_modifiers/ad_v2.txt	1	common/event_modifiers/ad_v2.txt	1	
+Experimental	modifier	ad_v2_trade	identical	common/event_modifiers/ad_v2.txt	3	common/event_modifiers/ad_v2.txt	3	
+Experimental	modifier	ad_v2_treaty	identical	common/event_modifiers/ad_v2.txt	16	common/event_modifiers/ad_v2.txt	16	
+Experimental	modifier	ad_v2_union	script_change	common/event_modifiers/ad_v2.txt	28	common/event_modifiers/ad_v2.txt	28	
+Experimental	modifier	ad_v2_voice	identical	common/event_modifiers/ad_v2.txt	5	common/event_modifiers/ad_v2.txt	5	
+Experimental	modifier	ad_v2_welcome	identical	common/event_modifiers/ad_v2.txt	22	common/event_modifiers/ad_v2.txt	22	
+Experimental	modifier	ad_v2_west_compact	identical	common/event_modifiers/ad_v2.txt	42	common/event_modifiers/ad_v2.txt	42	
+Experimental	modifier	ad_v2_world	identical	common/event_modifiers/ad_v2.txt	31	common/event_modifiers/ad_v2.txt	31	
+Experimental	modifier	ad_v2_yards	script_change	common/event_modifiers/ad_v2.txt	12	common/event_modifiers/ad_v2.txt	12	
+Experimental	scripted_trigger	ad_21_live_bay	identical	common/scripted_triggers/ad_21_states.txt	56	common/scripted_triggers/ad_21_states.txt	56	
+Experimental	scripted_trigger	ad_21_live_coast	identical	common/scripted_triggers/ad_21_states.txt	58	common/scripted_triggers/ad_21_states.txt	58	
+Experimental	scripted_trigger	ad_21_live_delta	identical	common/scripted_triggers/ad_21_states.txt	64	common/scripted_triggers/ad_21_states.txt	64	
+Experimental	scripted_trigger	ad_21_live_desert	identical	common/scripted_triggers/ad_21_states.txt	70	common/scripted_triggers/ad_21_states.txt	70	
+Experimental	scripted_trigger	ad_21_live_divide	identical	common/scripted_triggers/ad_21_states.txt	68	common/scripted_triggers/ad_21_states.txt	68	
+Experimental	scripted_trigger	ad_21_live_hudson	identical	common/scripted_triggers/ad_21_states.txt	54	common/scripted_triggers/ad_21_states.txt	54	
+Experimental	scripted_trigger	ad_21_live_islands	identical	common/scripted_triggers/ad_21_states.txt	74	common/scripted_triggers/ad_21_states.txt	74	
+Experimental	scripted_trigger	ad_21_live_lakes	identical	common/scripted_triggers/ad_21_states.txt	60	common/scripted_triggers/ad_21_states.txt	60	
+Experimental	scripted_trigger	ad_21_live_pacific	identical	common/scripted_triggers/ad_21_states.txt	72	common/scripted_triggers/ad_21_states.txt	72	
+Experimental	scripted_trigger	ad_21_live_prairie	identical	common/scripted_triggers/ad_21_states.txt	66	common/scripted_triggers/ad_21_states.txt	66	
+Experimental	scripted_trigger	ad_21_live_sound	identical	common/scripted_triggers/ad_21_states.txt	52	common/scripted_triggers/ad_21_states.txt	52	
+Experimental	scripted_trigger	ad_21_live_valley	identical	common/scripted_triggers/ad_21_states.txt	62	common/scripted_triggers/ad_21_states.txt	62	
+Experimental	scripted_trigger	ad_21_member_ak	identical	common/scripted_triggers/ad_21_states.txt	49	common/scripted_triggers/ad_21_states.txt	49	
+Experimental	scripted_trigger	ad_21_member_al	identical	common/scripted_triggers/ad_21_states.txt	22	common/scripted_triggers/ad_21_states.txt	22	
+Experimental	scripted_trigger	ad_21_member_ar	identical	common/scripted_triggers/ad_21_states.txt	25	common/scripted_triggers/ad_21_states.txt	25	
+Experimental	scripted_trigger	ad_21_member_az	identical	common/scripted_triggers/ad_21_states.txt	48	common/scripted_triggers/ad_21_states.txt	48	
+Experimental	scripted_trigger	ad_21_member_ca	identical	common/scripted_triggers/ad_21_states.txt	31	common/scripted_triggers/ad_21_states.txt	31	
+Experimental	scripted_trigger	ad_21_member_co	identical	common/scripted_triggers/ad_21_states.txt	38	common/scripted_triggers/ad_21_states.txt	38	
+Experimental	scripted_trigger	ad_21_member_ct	identical	common/scripted_triggers/ad_21_states.txt	5	common/scripted_triggers/ad_21_states.txt	5	
+Experimental	scripted_trigger	ad_21_member_de	identical	common/scripted_triggers/ad_21_states.txt	1	common/scripted_triggers/ad_21_states.txt	1	
+Experimental	scripted_trigger	ad_21_member_fl	identical	common/scripted_triggers/ad_21_states.txt	27	common/scripted_triggers/ad_21_states.txt	27	
+Experimental	scripted_trigger	ad_21_member_ga	identical	common/scripted_triggers/ad_21_states.txt	4	common/scripted_triggers/ad_21_states.txt	4	
+Experimental	scripted_trigger	ad_21_member_hi	identical	common/scripted_triggers/ad_21_states.txt	50	common/scripted_triggers/ad_21_states.txt	50	
+Experimental	scripted_trigger	ad_21_member_ia	identical	common/scripted_triggers/ad_21_states.txt	29	common/scripted_triggers/ad_21_states.txt	29	
+Experimental	scripted_trigger	ad_21_member_id	identical	common/scripted_triggers/ad_21_states.txt	43	common/scripted_triggers/ad_21_states.txt	43	
+Experimental	scripted_trigger	ad_21_member_il	identical	common/scripted_triggers/ad_21_states.txt	21	common/scripted_triggers/ad_21_states.txt	21	
+Experimental	scripted_trigger	ad_21_member_in	identical	common/scripted_triggers/ad_21_states.txt	19	common/scripted_triggers/ad_21_states.txt	19	
+Experimental	scripted_trigger	ad_21_member_ks	identical	common/scripted_triggers/ad_21_states.txt	34	common/scripted_triggers/ad_21_states.txt	34	
+Experimental	scripted_trigger	ad_21_member_ky	identical	common/scripted_triggers/ad_21_states.txt	15	common/scripted_triggers/ad_21_states.txt	15	
+Experimental	scripted_trigger	ad_21_member_la	identical	common/scripted_triggers/ad_21_states.txt	18	common/scripted_triggers/ad_21_states.txt	18	
+Experimental	scripted_trigger	ad_21_member_ma	identical	common/scripted_triggers/ad_21_states.txt	6	common/scripted_triggers/ad_21_states.txt	6	
+Experimental	scripted_trigger	ad_21_member_md	identical	common/scripted_triggers/ad_21_states.txt	7	common/scripted_triggers/ad_21_states.txt	7	
+Experimental	scripted_trigger	ad_21_member_me	identical	common/scripted_triggers/ad_21_states.txt	23	common/scripted_triggers/ad_21_states.txt	23	
+Experimental	scripted_trigger	ad_21_member_mi	identical	common/scripted_triggers/ad_21_states.txt	26	common/scripted_triggers/ad_21_states.txt	26	
+Experimental	scripted_trigger	ad_21_member_mn	identical	common/scripted_triggers/ad_21_states.txt	32	common/scripted_triggers/ad_21_states.txt	32	
+Experimental	scripted_trigger	ad_21_member_mo	identical	common/scripted_triggers/ad_21_states.txt	24	common/scripted_triggers/ad_21_states.txt	24	
+Experimental	scripted_trigger	ad_21_member_ms	identical	common/scripted_triggers/ad_21_states.txt	20	common/scripted_triggers/ad_21_states.txt	20	
+Experimental	scripted_trigger	ad_21_member_mt	identical	common/scripted_triggers/ad_21_states.txt	41	common/scripted_triggers/ad_21_states.txt	41	
+Experimental	scripted_trigger	ad_21_member_nc	identical	common/scripted_triggers/ad_21_states.txt	12	common/scripted_triggers/ad_21_states.txt	12	
+Experimental	scripted_trigger	ad_21_member_nd	identical	common/scripted_triggers/ad_21_states.txt	39	common/scripted_triggers/ad_21_states.txt	39	
+Experimental	scripted_trigger	ad_21_member_ne	identical	common/scripted_triggers/ad_21_states.txt	37	common/scripted_triggers/ad_21_states.txt	37	
+Experimental	scripted_trigger	ad_21_member_nh	identical	common/scripted_triggers/ad_21_states.txt	9	common/scripted_triggers/ad_21_states.txt	9	
+Experimental	scripted_trigger	ad_21_member_nj	identical	common/scripted_triggers/ad_21_states.txt	3	common/scripted_triggers/ad_21_states.txt	3	
+Experimental	scripted_trigger	ad_21_member_nm	identical	common/scripted_triggers/ad_21_states.txt	47	common/scripted_triggers/ad_21_states.txt	47	
+Experimental	scripted_trigger	ad_21_member_nv	identical	common/scripted_triggers/ad_21_states.txt	36	common/scripted_triggers/ad_21_states.txt	36	
+Experimental	scripted_trigger	ad_21_member_ny	identical	common/scripted_triggers/ad_21_states.txt	11	common/scripted_triggers/ad_21_states.txt	11	
+Experimental	scripted_trigger	ad_21_member_oh	identical	common/scripted_triggers/ad_21_states.txt	17	common/scripted_triggers/ad_21_states.txt	17	
+Experimental	scripted_trigger	ad_21_member_ok	identical	common/scripted_triggers/ad_21_states.txt	46	common/scripted_triggers/ad_21_states.txt	46	
+Experimental	scripted_trigger	ad_21_member_or	identical	common/scripted_triggers/ad_21_states.txt	33	common/scripted_triggers/ad_21_states.txt	33	
+Experimental	scripted_trigger	ad_21_member_pa	identical	common/scripted_triggers/ad_21_states.txt	2	common/scripted_triggers/ad_21_states.txt	2	
+Experimental	scripted_trigger	ad_21_member_ri	identical	common/scripted_triggers/ad_21_states.txt	13	common/scripted_triggers/ad_21_states.txt	13	
+Experimental	scripted_trigger	ad_21_member_sc	identical	common/scripted_triggers/ad_21_states.txt	8	common/scripted_triggers/ad_21_states.txt	8	
+Experimental	scripted_trigger	ad_21_member_sd	identical	common/scripted_triggers/ad_21_states.txt	40	common/scripted_triggers/ad_21_states.txt	40	
+Experimental	scripted_trigger	ad_21_member_tn	identical	common/scripted_triggers/ad_21_states.txt	16	common/scripted_triggers/ad_21_states.txt	16	
+Experimental	scripted_trigger	ad_21_member_tx	identical	common/scripted_triggers/ad_21_states.txt	28	common/scripted_triggers/ad_21_states.txt	28	
+Experimental	scripted_trigger	ad_21_member_ut	identical	common/scripted_triggers/ad_21_states.txt	45	common/scripted_triggers/ad_21_states.txt	45	
+Experimental	scripted_trigger	ad_21_member_va	identical	common/scripted_triggers/ad_21_states.txt	10	common/scripted_triggers/ad_21_states.txt	10	
+Experimental	scripted_trigger	ad_21_member_vt	identical	common/scripted_triggers/ad_21_states.txt	14	common/scripted_triggers/ad_21_states.txt	14	
+Experimental	scripted_trigger	ad_21_member_wa	identical	common/scripted_triggers/ad_21_states.txt	42	common/scripted_triggers/ad_21_states.txt	42	
+Experimental	scripted_trigger	ad_21_member_wi	identical	common/scripted_triggers/ad_21_states.txt	30	common/scripted_triggers/ad_21_states.txt	30	
+Experimental	scripted_trigger	ad_21_member_wv	identical	common/scripted_triggers/ad_21_states.txt	35	common/scripted_triggers/ad_21_states.txt	35	
+Experimental	scripted_trigger	ad_21_member_wy	identical	common/scripted_triggers/ad_21_states.txt	44	common/scripted_triggers/ad_21_states.txt	44	
+Experimental	scripted_trigger	ad_21_pair_bay	identical	common/scripted_triggers/ad_21_states.txt	55	common/scripted_triggers/ad_21_states.txt	55	
+Experimental	scripted_trigger	ad_21_pair_coast	identical	common/scripted_triggers/ad_21_states.txt	57	common/scripted_triggers/ad_21_states.txt	57	
+Experimental	scripted_trigger	ad_21_pair_delta	identical	common/scripted_triggers/ad_21_states.txt	63	common/scripted_triggers/ad_21_states.txt	63	
+Experimental	scripted_trigger	ad_21_pair_desert	identical	common/scripted_triggers/ad_21_states.txt	69	common/scripted_triggers/ad_21_states.txt	69	
+Experimental	scripted_trigger	ad_21_pair_divide	identical	common/scripted_triggers/ad_21_states.txt	67	common/scripted_triggers/ad_21_states.txt	67	
+Experimental	scripted_trigger	ad_21_pair_hudson	identical	common/scripted_triggers/ad_21_states.txt	53	common/scripted_triggers/ad_21_states.txt	53	
+Experimental	scripted_trigger	ad_21_pair_islands	identical	common/scripted_triggers/ad_21_states.txt	73	common/scripted_triggers/ad_21_states.txt	73	
+Experimental	scripted_trigger	ad_21_pair_lakes	identical	common/scripted_triggers/ad_21_states.txt	59	common/scripted_triggers/ad_21_states.txt	59	
+Experimental	scripted_trigger	ad_21_pair_pacific	identical	common/scripted_triggers/ad_21_states.txt	71	common/scripted_triggers/ad_21_states.txt	71	
+Experimental	scripted_trigger	ad_21_pair_prairie	identical	common/scripted_triggers/ad_21_states.txt	65	common/scripted_triggers/ad_21_states.txt	65	
+Experimental	scripted_trigger	ad_21_pair_sound	identical	common/scripted_triggers/ad_21_states.txt	51	common/scripted_triggers/ad_21_states.txt	51	
+Experimental	scripted_trigger	ad_21_pair_valley	identical	common/scripted_triggers/ad_21_states.txt	61	common/scripted_triggers/ad_21_states.txt	61	
+Experimental	scripted_trigger	ad_21_routes	identical	common/scripted_triggers/ad_21_states.txt	75	common/scripted_triggers/ad_21_states.txt	75	
+Experimental	scripted_trigger	ad_v09_registered_20	identical	common/scripted_triggers/ad_v09_state_triggers.txt	19	common/scripted_triggers/ad_v09_state_triggers.txt	19	
+Experimental	scripted_trigger	ad_v09_registered_3	identical	common/scripted_triggers/ad_v09_state_triggers.txt	1	common/scripted_triggers/ad_v09_state_triggers.txt	1	

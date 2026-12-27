@@ -1,0 +1,43 @@
+{
+  "scope": "four frozen payload overlays; byte/format and decoded text only, not engine or visual",
+  "g1b_anchors": 47,
+  "candidate_checked": true,
+  "results": [
+    {
+      "edition": "Safe",
+      "lang": "EN",
+      "narrative": 99,
+      "new_tooltips": 11,
+      "untouched": 1228,
+      "keys": 1338,
+      "localisation_sha256": "9841a55c2c025a07b3e4c2abce2db8bcdd422fba3462d429d6b028ca28c52bee"
+    },
+    {
+      "edition": "Safe",
+      "lang": "RU_GEKS",
+      "narrative": 99,
+      "new_tooltips": 11,
+      "untouched": 1228,
+      "keys": 1338,
+      "localisation_sha256": "bfd7245ad342a0129de03fcec5e031c22f5e02dbc948cb6b6a211532b5cb8013"
+    },
+    {
+      "edition": "Experimental",
+      "lang": "EN",
+      "narrative": 101,
+      "new_tooltips": 11,
+      "untouched": 1273,
+      "keys": 1385,
+      "localisation_sha256": "049dea3229d928ecd97f9b0eb7854f9df709fe24ac33ac89fbd1343bb3a61902"
+    },
+    {
+      "edition": "Experimental",
+      "lang": "RU_GEKS",
+      "narrative": 101,
+      "new_tooltips": 11,
+      "untouched": 1273,
+      "keys": 1385,
+      "localisation_sha256": "fd67fc44860ad3ffce815a6289e50aded0e0dad55e5635953e282c16a0a803cb"
+    }
+  ]
+}

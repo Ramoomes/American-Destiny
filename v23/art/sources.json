@@ -1,0 +1,812 @@
+[
+  {
+    "key": "coastal_fishing",
+    "object_id": 30228,
+    "title": "Breezing Up (A Fair Wind)",
+    "artist": "Winslow Homer",
+    "date": "1873-1876",
+    "medium": "oil on canvas",
+    "accession": "1943.13.1",
+    "credit_line": "Gift of the W. L. and May T. Mellon Foundation",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "406b5d56-d196-4bb0-b2e0-5a2f6fd52d0a",
+    "source": "https://api.nga.gov/iiif/406b5d56-d196-4bb0-b2e0-5a2f6fd52d0a/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.30228.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/30228.jpg",
+    "master_sha256": "7adffe28faff3c10ec335485fe0b3a0f53a01ecbb0a03b80fce6975d22e9b93f",
+    "master_size": [
+      1200,
+      755
+    ],
+    "crop": [
+      0,
+      283,
+      1200,
+      592
+    ],
+    "editorial_use": "Sloop, crew, wind and chop off Gloucester."
+  },
+  {
+    "key": "rail_freight",
+    "object_id": 30776,
+    "title": "The Lackawanna Valley",
+    "artist": "George Inness",
+    "date": "c. 1856",
+    "medium": "oil on canvas",
+    "accession": "1945.4.1",
+    "credit_line": "Gift of Mrs. Huttleston Rogers",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "41934d82-bfb0-447b-b36e-d06dca991243",
+    "source": "https://api.nga.gov/iiif/41934d82-bfb0-447b-b36e-d06dca991243/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.30776.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/30776.jpg",
+    "master_sha256": "b8d0b9a442df191cb710bac1af422dc641c49e38c988e528c5dc3b58e58f6525",
+    "master_size": [
+      1200,
+      805
+    ],
+    "crop": [
+      0,
+      361,
+      1200,
+      670
+    ],
+    "editorial_use": "Railway and cultivated valley; growth of inland freight."
+  },
+  {
+    "key": "schoolroom",
+    "object_id": 46632,
+    "title": "The Early Scholar",
+    "artist": "Eastman Johnson",
+    "date": "c. 1865",
+    "medium": "oil on academy board on canvas",
+    "accession": "1963.10.157",
+    "credit_line": "Chester Dale Collection",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "c3b6258a-5fc9-4815-9491-acde75248a37",
+    "source": "https://api.nga.gov/iiif/c3b6258a-5fc9-4815-9491-acde75248a37/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.46632.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/46632.jpg",
+    "master_sha256": "9abba6cd9bb0b2a3f2f06b61ee797ba2337ccad07cf68c548a29b759fdcf8be1",
+    "master_size": [
+      1119,
+      900
+    ],
+    "crop": [
+      0,
+      387,
+      1119,
+      675
+    ],
+    "editorial_use": "The book and pupil in a rural schoolroom. Not a portrait of a migrant group."
+  },
+  {
+    "key": "livestock",
+    "object_id": 50261,
+    "title": "The Cornell Farm",
+    "artist": "Edward Hicks",
+    "date": "1848",
+    "medium": "oil on canvas",
+    "accession": "1964.23.4",
+    "credit_line": "Gift of Edgar William and Bernice Chrysler Garbisch",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "230d8d65-5bec-485e-8db6-95ce06ad2812",
+    "source": "https://api.nga.gov/iiif/230d8d65-5bec-485e-8db6-95ce06ad2812/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.50261.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/50261.jpg",
+    "master_sha256": "d1c68c3923bfb3ecc4a23274e81b415b3337ae4934fb2b98d9a9de7fe8ccd876",
+    "master_size": [
+      1200,
+      899
+    ],
+    "crop": [
+      0,
+      583,
+      1200,
+      892
+    ],
+    "editorial_use": "Domestic livestock in the foreground of a Pennsylvania farm."
+  },
+  {
+    "key": "woodland",
+    "object_id": 56571,
+    "title": "Forest in the Morning Light",
+    "artist": "Asher Brown Durand",
+    "date": "c. 1855",
+    "medium": "oil on canvas",
+    "accession": "1978.6.2",
+    "credit_line": "Gift of Frederick Sturges, Jr.",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "fe6a1fdd-1ce6-407c-be01-ae0e414b30cd",
+    "source": "https://api.nga.gov/iiif/fe6a1fdd-1ce6-407c-be01-ae0e414b30cd/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.56571.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/56571.jpg",
+    "master_sha256": "20e290d43160bb969d2ce9d07f961ad87da3071c192abffe24c9048594c00abd",
+    "master_size": [
+      666,
+      900
+    ],
+    "crop": [
+      0,
+      409,
+      666,
+      581
+    ],
+    "editorial_use": "Standing timber and forest light; no claim about the species."
+  },
+  {
+    "key": "schooners",
+    "object_id": 57611,
+    "title": "Lumber Schooners at Evening on Penobscot Bay",
+    "artist": "Fitz Henry Lane",
+    "date": "1863",
+    "medium": "oil on canvas",
+    "accession": "1980.29.1",
+    "credit_line": "Gift of Mr. and Mrs. Francis W. Hatch, Sr.",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "bb495b04-4887-4089-973c-c8ee58f8aad4",
+    "source": "https://api.nga.gov/iiif/bb495b04-4887-4089-973c-c8ee58f8aad4/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.57611.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/57611.jpg",
+    "master_sha256": "179aa15fa2bee3f62ffa9fce96fa6db99aace5b737e644e942db686ca832126f",
+    "master_size": [
+      1200,
+      768
+    ],
+    "crop": [
+      0,
+      352,
+      1200,
+      661
+    ],
+    "editorial_use": "Lumber schooners along the Maine commercial coast."
+  },
+  {
+    "key": "treaty",
+    "object_id": 59904,
+    "title": "Penn's Treaty with the Indians",
+    "artist": "Edward Hicks",
+    "date": "c. 1840/1844",
+    "medium": "oil on canvas",
+    "accession": "1980.62.11",
+    "credit_line": "Gift of Edgar William and Bernice Chrysler Garbisch",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "3a132838-d787-4725-ac19-a1ec5dbf6331",
+    "source": "https://api.nga.gov/iiif/3a132838-d787-4725-ac19-a1ec5dbf6331/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.59904.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/59904.jpg",
+    "master_sha256": "959d0ae6d0561510fb9157824fa23f8b55de2b7f404bd6469c109ee54d47703a",
+    "master_size": [
+      1133,
+      900
+    ],
+    "crop": [
+      25,
+      246,
+      1122,
+      529
+    ],
+    "editorial_use": "A nineteenth-century retrospective painting of Penn’s treaty; not the specific delegation in this event."
+  },
+  {
+    "key": "textile_mill",
+    "object_id": 71588,
+    "title": "U.S. Thread Company Mills, Willimantic, Connecticut",
+    "artist": "Julian Alden Weir",
+    "date": "c. 1893/1897",
+    "medium": "oil on canvas",
+    "accession": "1990.74.1",
+    "credit_line": "Gift of Margaret and Raymond Horowitz, in Honor of the 50th Anniversary of the National Gallery of Art",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "b587fc1c-9778-425a-9914-7d03cc5fad23",
+    "source": "https://api.nga.gov/iiif/b587fc1c-9778-425a-9914-7d03cc5fad23/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.71588.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/71588.jpg",
+    "master_sha256": "01989ac1e1a57e215a4d8289827464b779ac195ecf8096fac84b9b6dd72ee5ef",
+    "master_size": [
+      1080,
+      900
+    ],
+    "crop": [
+      0,
+      428,
+      1080,
+      706
+    ],
+    "editorial_use": "A Connecticut thread mill and its river setting."
+  },
+  {
+    "key": "flatboat",
+    "object_id": 75206,
+    "title": "The Jolly Flatboatmen",
+    "artist": "George Caleb Bingham",
+    "date": "1846",
+    "medium": "oil on canvas",
+    "accession": "2015.18.1",
+    "credit_line": "Patrons' Permanent Fund",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "f2c2ef49-269b-4527-98d9-a2a0c09b742e",
+    "source": "https://api.nga.gov/iiif/f2c2ef49-269b-4527-98d9-a2a0c09b742e/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.75206.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/75206.jpg",
+    "master_sha256": "22268c04568690fcd6e864cb2a256fccbdc687702f4e902bdc2685ed287d5600",
+    "master_size": [
+      1140,
+      900
+    ],
+    "crop": [
+      0,
+      186,
+      1140,
+      480
+    ],
+    "editorial_use": "Deck of an inland American freighting flatboat."
+  },
+  {
+    "key": "convoy",
+    "object_id": 76213,
+    "title": "Becalmed off Halfway Rock",
+    "artist": "Fitz Henry Lane",
+    "date": "1860",
+    "medium": "oil on canvas",
+    "accession": "1992.51.8",
+    "credit_line": "Collection of Mr. and Mrs. Paul Mellon, in Honor of the 50th Anniversary of the National Gallery of Art",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "ab18bc0e-2b0e-48db-bf7a-d57f24f9c6a3",
+    "source": "https://api.nga.gov/iiif/ab18bc0e-2b0e-48db-bf7a-d57f24f9c6a3/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.76213.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/76213.jpg",
+    "master_sha256": "cbd1bfd05eed48265f2e006344a8a05b0d056770fca177db27da855e231c55d9",
+    "master_size": [
+      1200,
+      691
+    ],
+    "crop": [
+      0,
+      308,
+      1200,
+      617
+    ],
+    "editorial_use": "Two Atlantic sailing vessels; maritime analogue, not a named relief convoy."
+  },
+  {
+    "key": "atlantic_port",
+    "object_id": 84783,
+    "title": "New York Harbor",
+    "artist": "Fitz Henry Lane",
+    "date": "1852",
+    "medium": "oil on canvas",
+    "accession": "1994.100.1",
+    "credit_line": "Gift of Frances Elizabeth Smith",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "9ac40fdc-8afb-4c10-8283-ceda6ba2e1d7",
+    "source": "https://api.nga.gov/iiif/9ac40fdc-8afb-4c10-8283-ceda6ba2e1d7/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.84783.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/84783.jpg",
+    "master_sha256": "90121afeb3d184f12733b3cd917b58d34452e4a6022d6e5a80290fed86f0989b",
+    "master_size": [
+      1200,
+      800
+    ],
+    "crop": [
+      0,
+      358,
+      1200,
+      667
+    ],
+    "editorial_use": "Traffic on the New York waterfront."
+  },
+  {
+    "key": "harvest",
+    "object_id": 125748,
+    "title": "Harvest Scene in the Delaware Valley",
+    "artist": "George Inness",
+    "date": "1867",
+    "medium": "oil on canvas",
+    "accession": "2002.154.1",
+    "credit_line": "Gift of Ina and Jack Kay",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "11dc7010-58a3-465a-8134-7a08a563294a",
+    "source": "https://api.nga.gov/iiif/11dc7010-58a3-465a-8134-7a08a563294a/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.125748.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/125748.jpg",
+    "master_sha256": "4ed4388ad430ab915ddae475d829c616b3ad24fbba3d34eb0a361f7e49b42737",
+    "master_size": [
+      1200,
+      794
+    ],
+    "crop": [
+      0,
+      377,
+      1200,
+      686
+    ],
+    "editorial_use": "A cultivated valley near harvest; not documentation of a named crop."
+  },
+  {
+    "key": "mountain_survey",
+    "object_id": 166428,
+    "title": "Mount Corcoran",
+    "artist": "Albert Bierstadt",
+    "date": "c. 1876-1877",
+    "medium": "oil on canvas",
+    "accession": "2014.79.4",
+    "credit_line": "Corcoran Collection (Museum Purchase, Gallery Fund, 1878)",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "b5657933-52bc-4bfa-9bb9-12ea235e7198",
+    "source": "https://api.nga.gov/iiif/b5657933-52bc-4bfa-9bb9-12ea235e7198/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.166428.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/166428.jpg",
+    "master_sha256": "dc3ac3d59289cfa5350879569f5f304d16b7f46fdfb3ab6cf9f74634f8cf2631",
+    "master_size": [
+      1200,
+      754
+    ],
+    "crop": [
+      0,
+      34,
+      1200,
+      343
+    ],
+    "editorial_use": "Peaks, forest and a western lake; scenery, not a documentary survey."
+  },
+  {
+    "key": "river_crossing",
+    "object_id": 177037,
+    "title": "Mishap at the Ford",
+    "artist": "Alvan T. Fisher",
+    "date": "1818",
+    "medium": "oil on wood",
+    "accession": "2015.19.83",
+    "credit_line": "Corcoran Collection (Museum Purchase, Gallery Fund, 1957)",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "d53b759e-fc4b-4726-8213-deee3542fa73",
+    "source": "https://api.nga.gov/iiif/d53b759e-fc4b-4726-8213-deee3542fa73/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.177037.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/177037.jpg",
+    "master_sha256": "d5ff1d4c6aaf2234c0e691c798fb9665daa3203dca966e9eeb07b7225fbb7e16",
+    "master_size": [
+      1165,
+      900
+    ],
+    "crop": [
+      0,
+      480,
+      1165,
+      780
+    ],
+    "editorial_use": "Road traffic at a ford with draught animals."
+  },
+  {
+    "key": "local_meeting",
+    "object_id": 166464,
+    "title": "The Tough Story - Scene in a Country Tavern",
+    "artist": "William Sidney Mount",
+    "date": "1837",
+    "medium": "oil on wood",
+    "accession": "2014.79.28",
+    "credit_line": "Corcoran Collection (Museum Purchase, Gallery Fund, 1874)",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "26520be2-e8d1-4654-a559-77588fe68fcd",
+    "source": "https://api.nga.gov/iiif/26520be2-e8d1-4654-a559-77588fe68fcd/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.166464.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/166464.jpg",
+    "master_sha256": "01b089d81f61531df53bc8dc61505c9f327252f50d1399f36208bbc6226a9a83",
+    "master_size": [
+      1183,
+      900
+    ],
+    "crop": [
+      0,
+      208,
+      1183,
+      513
+    ],
+    "editorial_use": "Conversation in a country tavern, not a named committee."
+  },
+  {
+    "key": "workshop",
+    "object_id": 119592,
+    "title": "The Blacksmith's Shop",
+    "artist": "Richard Earlom after Joseph Wright",
+    "date": "1771",
+    "medium": "mezzotint on laid paper",
+    "accession": "2001.96.6",
+    "credit_line": "Paul Mellon Fund",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "c4686b6a-2ffe-4bd9-82a4-4a76ed4128cb",
+    "source": "https://api.nga.gov/iiif/c4686b6a-2ffe-4bd9-82a4-4a76ed4128cb/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.119592.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/119592.jpg",
+    "master_sha256": "7535f3c84b55ad8fb18b561486db0fd52c29d260814d63e6df79eb9bd01e1bbc",
+    "master_size": [
+      647,
+      900
+    ],
+    "crop": [
+      13,
+      453,
+      634,
+      613
+    ],
+    "editorial_use": "Blacksmiths under artificial light. A British print used as a craft analogy."
+  },
+  {
+    "key": "silver_mine",
+    "object_id": 226832,
+    "title": "Granite Silver Mine, Montana",
+    "artist": "F. Jay Haynes",
+    "date": "c. 1880",
+    "medium": "albumen silver print",
+    "accession": "2023.30.80",
+    "credit_line": "Gift of the UBS Art Collection",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "3de54c48-84ae-4dc6-bca2-54b247290286",
+    "source": "https://api.nga.gov/iiif/3de54c48-84ae-4dc6-bca2-54b247290286/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.226832.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/226832.jpg",
+    "master_sha256": "0d7c9abcb1f683c01f36f4d13d709f85447130dc88a0a933c6cd64821c1aa207",
+    "master_size": [
+      1151,
+      900
+    ],
+    "crop": [
+      29,
+      292,
+      1116,
+      572
+    ],
+    "editorial_use": "Documentary Montana mine photograph; illustrative for other mining regions."
+  },
+  {
+    "key": "canal",
+    "object_id": 212746,
+    "title": "James River Canal, Near the Mouth of the North River",
+    "artist": "after Edward Beyer",
+    "date": "1857",
+    "medium": "color lithograph on wove paper",
+    "accession": "2015.19.3615.40",
+    "credit_line": "Corcoran Collection",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "f2fc567a-0228-4f27-bc82-aa45474df648",
+    "source": "https://api.nga.gov/iiif/f2fc567a-0228-4f27-bc82-aa45474df648/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.212746.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/212746.jpg",
+    "master_sha256": "21177ec7c239305c76bbefce28599e1771bedf9f6005f7c083d6378e6140092e",
+    "master_size": [
+      1200,
+      866
+    ],
+    "crop": [
+      270,
+      395,
+      930,
+      565
+    ],
+    "editorial_use": "A canal road and river valley. Cropped to the printed scene."
+  },
+  {
+    "key": "court",
+    "object_id": 45619,
+    "title": "Jurors Listening to Counsel, Supreme Court, New City Hall, New York",
+    "artist": "after Winslow Homer",
+    "date": "published 1869",
+    "medium": "wood engraving",
+    "accession": "1958.3.15",
+    "credit_line": "Print Purchase Fund (Rosenwald Collection)",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "ac2be1ad-6b54-4e24-a3f5-868581ca8aa3",
+    "source": "https://api.nga.gov/iiif/ac2be1ad-6b54-4e24-a3f5-868581ca8aa3/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.45619.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/45619.jpg",
+    "master_sha256": "c9ebc918dad621b67e5e901537c86b6a3810dcc7949479cf160c1565cce83a80",
+    "master_size": [
+      1200,
+      814
+    ],
+    "crop": [
+      42,
+      205,
+      1158,
+      493
+    ],
+    "editorial_use": "Jurors and counsel in nineteenth-century New York."
+  },
+  {
+    "key": "exchange",
+    "object_id": 108309,
+    "title": "Merchants' Exchange, Philadelphia",
+    "artist": "Frederick and William Langenheim",
+    "date": "August 16, 1849",
+    "medium": "salted paper print",
+    "accession": "1998.126.1",
+    "credit_line": "Gift of Harvey S. Shipley Miller and J. Randall Plummer",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "d5ed0afc-f2d0-4e5f-ba65-aaaf02785d35",
+    "source": "https://api.nga.gov/iiif/d5ed0afc-f2d0-4e5f-ba65-aaaf02785d35/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.108309.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/108309.jpg",
+    "master_sha256": "baeec697de633123df2a43d4f885eff5c7f37b15f4f670a79a0bf69a43c2576d",
+    "master_size": [
+      847,
+      900
+    ],
+    "crop": [
+      25,
+      551,
+      830,
+      759
+    ],
+    "editorial_use": "Philadelphia Merchants’ Exchange; not a portrait."
+  },
+  {
+    "key": "lower_mississippi",
+    "object_id": 66527,
+    "title": "New Orleans: Taken from the Opposite Side, a Short Distance above the Middle or Picayyune Ferry",
+    "artist": "William James Bennett after Antoine Mondelli",
+    "date": "published 1841",
+    "medium": "color aquatint with touches of engraving, hand-colored, on wove paper",
+    "accession": "1985.64.126",
+    "credit_line": "Collection of Mr. and Mrs. Paul Mellon",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "22a73c91-84e4-43e9-9255-9959909905f3",
+    "source": "https://api.nga.gov/iiif/22a73c91-84e4-43e9-9255-9959909905f3/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.66527.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/66527.jpg",
+    "master_sha256": "fee4ff575475f340bbf6a8b3282304cd53587d15a76cb771359843fc24834fe4",
+    "master_size": [
+      1198,
+      900
+    ],
+    "crop": [
+      42,
+      343,
+      1144,
+      627
+    ],
+    "editorial_use": "Commercial riverfront of New Orleans."
+  },
+  {
+    "key": "migration",
+    "object_id": 195800,
+    "title": "An Evening Halt - Emigrants Moving to the West in 1840",
+    "artist": "Benjamin Franklin Reinhart",
+    "date": "1867",
+    "medium": "oil on canvas",
+    "accession": "2015.19.86",
+    "credit_line": "Corcoran Collection (Gift of Mr. and Mrs. Lansdell K. Christie, 1959)",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "dba496a4-2789-4a21-9076-5ad0de13006b",
+    "source": "https://api.nga.gov/iiif/dba496a4-2789-4a21-9076-5ad0de13006b/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.195800.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/195800.jpg",
+    "master_sha256": "09f2b1fb6592fbce047f0d3bce2a420ca4b57b6a3baafee3d2787ed0185f0338",
+    "master_size": [
+      1200,
+      679
+    ],
+    "crop": [
+      0,
+      226,
+      1200,
+      535
+    ],
+    "editorial_use": "Families and wagons on an overland journey."
+  },
+  {
+    "key": "capitol",
+    "object_id": 169859,
+    "title": "Capitol at Washington",
+    "artist": "Nathaniel Currier",
+    "date": "c. 1850",
+    "medium": "hand-colored lithograph on wove paper",
+    "accession": "2015.19.801",
+    "credit_line": "Corcoran Collection (Museum Purchase, Mary E. Maxwell Fund, 1953)",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "8ab6c1aa-26b1-42e9-bca6-10226725dd70",
+    "source": "https://api.nga.gov/iiif/8ab6c1aa-26b1-42e9-bca6-10226725dd70/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.169859.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/169859.jpg",
+    "master_sha256": "f5450a82e742f420fcd56fc4028551016d5924be25466da7b2d068cfadd4b979",
+    "master_size": [
+      1200,
+      838
+    ],
+    "crop": [
+      66,
+      293,
+      1152,
+      573
+    ],
+    "editorial_use": "Federal institutions in Washington, seen in an early Currier print."
+  },
+  {
+    "key": "river_steamer",
+    "object_id": 224891,
+    "title": "The Steamer Magnolia at the Port of New Orleans",
+    "artist": "Jay Dearborn Edwards",
+    "date": "1858–1861",
+    "medium": "salted paper print",
+    "accession": "2022.103.1",
+    "credit_line": "W. Bruce and Delaney H. Lundberg Fund",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "aa921c70-10dc-45d8-bf43-e3e0747eb57b",
+    "source": "https://api.nga.gov/iiif/aa921c70-10dc-45d8-bf43-e3e0747eb57b/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.224891.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/224891.jpg",
+    "master_sha256": "b86a650ed19ea52f291df2b67d0da8c73dc910f402ba37a17346f882e16c077d",
+    "master_size": [
+      1168,
+      900
+    ],
+    "crop": [
+      0,
+      426,
+      1168,
+      727
+    ],
+    "editorial_use": "Steam traffic at the New Orleans waterfront."
+  },
+  {
+    "key": "maple",
+    "object_id": 140909,
+    "title": "On Their Way to Camp",
+    "artist": "Eastman Johnson",
+    "date": "1873",
+    "medium": "oil on board",
+    "accession": "2008.66.2",
+    "credit_line": "Paul Mellon Fund and Gift of Jo Ann and Julian Ganz, Jr.",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "7349411e-b7c9-4739-95c9-bd541af9aca6",
+    "source": "https://api.nga.gov/iiif/7349411e-b7c9-4739-95c9-bd541af9aca6/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.140909.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/140909.jpg",
+    "master_sha256": "c65435cac0664c79e363c077b3cf3b51fad723f27a9b3ad66555ca2def428d12",
+    "master_size": [
+      1200,
+      770
+    ],
+    "crop": [
+      0,
+      292,
+      1200,
+      601
+    ],
+    "editorial_use": "Winter travel and barrels at a sugar camp."
+  },
+  {
+    "key": "forge",
+    "object_id": 183422,
+    "title": "The Forge",
+    "artist": "James McNeill Whistler",
+    "date": "1861",
+    "medium": "drypoint in black on laid paper",
+    "accession": "2015.19.410",
+    "credit_line": "Corcoran Collection (Bequest of Julius Garfinckel, 1938)",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "139a114a-afcd-40bf-bbdc-26f62d2910d2",
+    "source": "https://api.nga.gov/iiif/139a114a-afcd-40bf-bbdc-26f62d2910d2/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.183422.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/183422.jpg",
+    "master_sha256": "862b3a1430f1ae572707eb04b340a4cfbea2c2e9fd13599cd8c5b40304473f18",
+    "master_size": [
+      1200,
+      755
+    ],
+    "crop": [
+      40,
+      253,
+      1159,
+      541
+    ],
+    "editorial_use": "A workshop interior, illustrative craft detail."
+  },
+  {
+    "key": "custom_house",
+    "object_id": 32844,
+    "title": "Porch, Old Custom House, Wall Street",
+    "artist": "Charles Frederick William Mielatz",
+    "date": "1905",
+    "medium": "etching and aquatint",
+    "accession": "1946.9.146",
+    "credit_line": "Gift of Addie Burr Clark",
+    "courtesy": "Courtesy National Gallery of Art, Washington",
+    "institution": "National Gallery of Art, Washington",
+    "image_uuid": "9c5dea18-2063-42b0-9ee8-f160a02759b8",
+    "source": "https://api.nga.gov/iiif/9c5dea18-2063-42b0-9ee8-f160a02759b8/full/!1200,900/0/default.jpg",
+    "catalog": "https://www.nga.gov/collection/art-object-page.32844.html",
+    "licence": "CC0 1.0 Universal (NGA Open Access image; openaccess=1 primary)",
+    "licence_url": "https://www.nga.gov/terms-and-notices",
+    "master": "masters/32844.jpg",
+    "master_sha256": "986a1bee461cd10aee0c2615ddfe34910985bf195280bdfc4c1b28e26eeec0e4",
+    "master_size": [
+      573,
+      900
+    ],
+    "crop": [
+      20,
+      522,
+      556,
+      660
+    ],
+    "editorial_use": "Entrance to the old New York Custom House; drawn in 1905, not a 1905 event."
+  }
+]

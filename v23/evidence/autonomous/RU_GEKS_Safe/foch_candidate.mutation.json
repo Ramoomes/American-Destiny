@@ -1,0 +1,233 @@
+{
+  "success": false,
+  "playset": [
+    "Foch source mod"
+  ],
+  "unresolved_dependencies": [],
+  "check_scope": {
+    "base": "missing",
+    "tags": "not_checked",
+    "events": "not_checked",
+    "detail": "Country tags and event definitions were not checked because no matching base was loaded. A vanilla tag or event is not reported as unknown."
+  },
+  "layer": "offline",
+  "evidence": "unpinned",
+  "run_id": "67_1798376486840032306",
+  "mod_name": "American Destiny 2.3 Safe RU",
+  "results": [
+    {
+      "index": 0,
+      "node": {
+        "mod_name": "American Destiny 2.3 Safe RU",
+        "path": "tests/candidate.txt",
+        "target": null,
+        "name": {
+          "named": "ballot_award_twice"
+        },
+        "params": []
+      },
+      "content_id": "12075431a11abc5fb2e485e768f2b72f853b199827c1581a00797fe654aa4a65",
+      "origin": {
+        "path": "tests/candidate.txt",
+        "start": {
+          "offset": 0,
+          "line": 1,
+          "column": 1
+        },
+        "end": {
+          "offset": 1030,
+          "line": 24,
+          "column": 2
+        }
+      },
+      "start": {
+        "date": "1776.7.4",
+        "tag": "USA"
+      },
+      "outcome": "fail",
+      "unsupported": [],
+      "failures": [
+        {
+          "check": "expect.5.1",
+          "span": {
+            "path": "tests/candidate.txt",
+            "start": {
+              "offset": 925,
+              "line": 23,
+              "column": 56
+            },
+            "end": {
+              "offset": 939,
+              "line": 23,
+              "column": 70
+            }
+          },
+          "message": "the model has treasury = 90 on USA, expected at least 180"
+        },
+        {
+          "check": "expect.5.4",
+          "span": {
+            "path": "tests/candidate.txt",
+            "start": {
+              "offset": 991,
+              "line": 23,
+              "column": 122
+            },
+            "end": {
+              "offset": 1026,
+              "line": 23,
+              "column": 157
+            }
+          },
+          "message": "the clause does not hold in the offline model"
+        }
+      ],
+      "passed": [
+        "expect.1.0",
+        "expect.3.0",
+        "expect.3.1",
+        "expect.3.2",
+        "expect.3.3",
+        "expect.3.4",
+        "expect.5.0",
+        "expect.5.2",
+        "expect.5.3"
+      ],
+      "notes": [],
+      "trace": [
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "case_start"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 0,
+            "kind": "effect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "treasury",
+            "value": "270"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "republican_tradition",
+            "value": "50"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 1,
+            "kind": "expect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 2,
+            "kind": "effect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_set",
+            "flag": "ad_hist_ballot_rewarded"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "treasury",
+            "value": "180"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "republican_tradition",
+            "value": "53"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 3,
+            "kind": "expect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 4,
+            "kind": "effect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_set",
+            "flag": "ad_hist_ballot_rewarded"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "treasury",
+            "value": "90"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "republican_tradition",
+            "value": "56"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 5,
+            "kind": "expect"
+          }
+        }
+      ]
+    }
+  ],
+  "not_run": []
+}

@@ -1,0 +1,37 @@
+edition	series	path	line	field	expression
+Safe	ad_v2_series_0	missions/ad_v2.txt	2	slot	slot = 5
+Safe	ad_v2_series_0	missions/ad_v2.txt	3	generic	generic = no
+Safe	ad_v2_series_0	missions/ad_v2.txt	5	potential	potential = { NOT = { tag = USA } is_colonial_nation = yes capital_scope = { colonial_region = colonial_eastern_america } }
+Safe	ad_v2_series_1	missions/ad_v2.txt	186	slot	slot = 1
+Safe	ad_v2_series_1	missions/ad_v2.txt	187	generic	generic = no
+Safe	ad_v2_series_1	missions/ad_v2.txt	189	potential	potential = { tag = USA }
+Safe	ad_v2_series_2	missions/ad_v2.txt	450	slot	slot = 2
+Safe	ad_v2_series_2	missions/ad_v2.txt	451	generic	generic = no
+Safe	ad_v2_series_2	missions/ad_v2.txt	453	potential	potential = { tag = USA }
+Safe	ad_v2_series_3	missions/ad_v2.txt	718	slot	slot = 3
+Safe	ad_v2_series_3	missions/ad_v2.txt	719	generic	generic = no
+Safe	ad_v2_series_3	missions/ad_v2.txt	721	potential	potential = { tag = USA }
+Safe	ad_v2_series_4	missions/ad_v2.txt	989	slot	slot = 4
+Safe	ad_v2_series_4	missions/ad_v2.txt	990	generic	generic = no
+Safe	ad_v2_series_4	missions/ad_v2.txt	992	potential	potential = { tag = USA }
+Safe	ad_v2_series_5	missions/ad_v2.txt	1201	slot	slot = 5
+Safe	ad_v2_series_5	missions/ad_v2.txt	1202	generic	generic = no
+Safe	ad_v2_series_5	missions/ad_v2.txt	1204	potential	potential = { tag = USA }
+Experimental	ad_v2_series_0	missions/ad_v2.txt	2	slot	slot = 5
+Experimental	ad_v2_series_0	missions/ad_v2.txt	3	generic	generic = no
+Experimental	ad_v2_series_0	missions/ad_v2.txt	5	potential	potential = { NOT = { tag = USA } is_colonial_nation = yes capital_scope = { colonial_region = colonial_eastern_america } }
+Experimental	ad_v2_series_1	missions/ad_v2.txt	186	slot	slot = 1
+Experimental	ad_v2_series_1	missions/ad_v2.txt	187	generic	generic = no
+Experimental	ad_v2_series_1	missions/ad_v2.txt	189	potential	potential = { tag = USA }
+Experimental	ad_v2_series_2	missions/ad_v2.txt	450	slot	slot = 2
+Experimental	ad_v2_series_2	missions/ad_v2.txt	451	generic	generic = no
+Experimental	ad_v2_series_2	missions/ad_v2.txt	453	potential	potential = { tag = USA }
+Experimental	ad_v2_series_3	missions/ad_v2.txt	718	slot	slot = 3
+Experimental	ad_v2_series_3	missions/ad_v2.txt	719	generic	generic = no
+Experimental	ad_v2_series_3	missions/ad_v2.txt	721	potential	potential = { tag = USA }
+Experimental	ad_v2_series_4	missions/ad_v2.txt	989	slot	slot = 4
+Experimental	ad_v2_series_4	missions/ad_v2.txt	990	generic	generic = no
+Experimental	ad_v2_series_4	missions/ad_v2.txt	992	potential	potential = { tag = USA }
+Experimental	ad_v2_series_5	missions/ad_v2.txt	1201	slot	slot = 5
+Experimental	ad_v2_series_5	missions/ad_v2.txt	1202	generic	generic = no
+Experimental	ad_v2_series_5	missions/ad_v2.txt	1204	potential	potential = { tag = USA }

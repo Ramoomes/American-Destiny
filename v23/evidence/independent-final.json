@@ -1,0 +1,26 @@
+{
+  "root_report_sha256": "8eaa3497a20a884f552cc8b3dc9d33b6cc8120545154acb978323609b29b9ec7",
+  "independent_report_sha256": "3832c28400292d7a1bbc51807a4aa490259386b4fa139e1b3d04ca23b29ef2a0",
+  "comparison": "identical all semantic fields, including each finding, packages SHA256, counts, prior-failure comparison, and engine_started; independent UTC/runtime differ",
+  "package_sha256": {
+    "EN_Experimental": "2d220cb7eee0926b97fe0994995cfd686f6cd7cbdfc98f28cd2e050804ba786d",
+    "EN_Safe": "84c2a179967ed2c2fa1429743fc07b0e3fbab23e45b17de53a29e461a4ed69b6",
+    "RU_GEKS_Experimental": "a4a370e2a51693e011c4cde8a895186e10e112cecfa02d5ac13d2b6a66349e81",
+    "RU_GEKS_Safe": "c19a0a680f8f3600df197928da076e898d5b31edb26d34e6f72e58f110f559ae"
+  },
+  "counts": {
+    "STATIC PASS": 228,
+    "UNSUPPORTED": 52,
+    "BLOCKED": 22,
+    "NOT TESTED": 5,
+    "SIMULATION PASS": 34
+  },
+  "prior_failure_comparison": {
+    "unobserved_previous_failures": 0,
+    "new_failures": 0,
+    "retained_failures": 0,
+    "resolved_failures": 8
+  },
+  "engine_started": false,
+  "models": "Six native Dot GPT-6.2 Astra Ultra subagents launched with requested configuration; root model not exposed; no Work/Codex/paid APIs or owner PC"
+}

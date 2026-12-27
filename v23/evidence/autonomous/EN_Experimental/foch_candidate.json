@@ -1,0 +1,219 @@
+{
+  "scope": "offline package model; synthetic explicit initial game state. Mission fragments do not exercise mission UI, completion or dependencies. No game launched.",
+  "expected_source_pin": "25f5d836007d165d3ac3cf91b68f4ddb54ec37ee",
+  "findings": [
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_award_twice",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 11 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_underfunded",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 5 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_conditions",
+      "status": "UNSUPPORTED",
+      "message": "tests/candidate.txt:114:28: war_exhaustion is a known game trigger the offline model refuses to approximate",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_has_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 2 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_lacks_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 1 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_missing_core",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:38:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_owned_and_cored",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:30:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_decision",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 8 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_repeat_blocked",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: unavailable to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is unavailable to take — the decision's potential \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 2.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_underfunded",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: not allowed to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is not allowed to take — the decision's allow \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "louisiana_transfer_fragment",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 2 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "stale_support_cleanup_effect",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 3 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_event_choices",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.1 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "congress_delayed_chain",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.2100 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_guard_sensitivity",
+      "status": "SIMULATION PASS",
+      "message": "Source effect: first and second claim pass; removing exact guard makes second claim fail; restored bytes pass.",
+      "file": "",
+      "line": 0
+    }
+  ],
+  "binary_sha256": "9304439e317cae2ff2ec456acbd2638ae9e005fc03de94d0cbe930a13cade3e8",
+  "version": "foch-cli 0.0.3\ncwt-schema 65c982ce6fb8940ae2c10e244c22ba0bc67943b58ebfe6b7e2057ba7b161b5bf (embedded)",
+  "fragments": {
+    "BALLOT_EFFECT": {
+      "file": "missions/ad_v2.txt",
+      "source_sha256": "1605fb01ac2c1296656eb9563f5d5f0c0b3ea40e9eae4eb8c1b5f4646e4b9c31",
+      "parent": "ad_hist_ballot",
+      "field": "effect",
+      "fragment_sha256": "06bb36c477e0d154d822db5bcff4b49cfce3f4fa9b7b879c8cd8e75855a8860e"
+    },
+    "CONVENTION_TRIGGER": {
+      "file": "missions/ad_v2.txt",
+      "source_sha256": "1605fb01ac2c1296656eb9563f5d5f0c0b3ea40e9eae4eb8c1b5f4646e4b9c31",
+      "parent": "ad_constitution",
+      "field": "trigger",
+      "fragment_sha256": "8b54fd85c2e9af6e7922af4770fdab74ab874a1bfbdb4f53984ef87637043a0b"
+    },
+    "DELAWARE_ALLOW": {
+      "file": "decisions/ad_v09_anchor_registration.txt",
+      "source_sha256": "183fdef8f63f07bf1b47c9481d49dd48a0a40a256bedccd066c027629552daa1",
+      "parent": "ad_v09_anchor_de_register",
+      "field": "allow",
+      "fragment_sha256": "57022618187bb6555256cbaefb98609a11b741a9c0ee8bbc07a5403357d17e66"
+    },
+    "STALE_EFFECT": {
+      "file": "decisions/ad_v09_diplomacy.txt",
+      "source_sha256": "660dbb02e63946c1e9789848bd77ffdf98b391c0bebcc63179b39edf00ad2923",
+      "parent": "ad_v09_support_clear_stale",
+      "field": "effect",
+      "fragment_sha256": "ec3d9f1e70d7e0dcbfb2e2fc980661210d83983ebeb0e207a7b8a2b0fa2cc234"
+    },
+    "LOUISIANA_TRANSFER": {
+      "file": "events/ad_21.txt",
+      "province": 893,
+      "source_sha256": "78d23c828ecdedfac20f5d6b78f5223c2e7fef16586f2fa425a5dc61badccfd4",
+      "fragment_sha256": "5384343262e27ab5032b0038f76768cb1e61a84103a690aeb7aaf1e53b4eca03"
+    }
+  },
+  "case_sha256": "e735192ecdb418211bc37764e6dff6bd6bb3647c74e7ce71afaecbeb95e5f497",
+  "source_sha256": {
+    "events/ad_21.txt": "78d23c828ecdedfac20f5d6b78f5223c2e7fef16586f2fa425a5dc61badccfd4",
+    "events/ad_g2_events.txt": "c917f905c1828d9910cbfbcfe1d6379cae33ca0b8745036e1addfc590a8337f3",
+    "events/ad_lab.txt": "5ddb638f7eb130ce54d23a34eade21a1a32a2000e7eee1638e888b1f5e04d0d6",
+    "events/ad_v04_events.txt": "78f877cf202f38b2b9a41f308daa09549e7d7ee38a4d11e1c88dbc073643ddf2",
+    "events/ad_v09_diplomacy_events.txt": "1758bf59f83e59982b3df650ac09217012a57ca863f232ea93dc4c2bb3724dcd",
+    "events/ad_v2_credit.txt": "f9d344d9bac7492b086a76cd3167b04a09193113f3d1487b05b9560f5e9b3118",
+    "events/ad_v2_external.txt": "a5f2de1f4ee504901bad5c4fa4fcdec244a074575d55956d5cf14f27cd9fdf08",
+    "decisions/ad_21.txt": "f04eec6b398bf466d516e2272701ad5ac5df89bd2ccfa654243fe6db810cf21e",
+    "decisions/ad_g2_decisions.txt": "b1a7e4375e71c5b84480b3250fc82879a26a88561bd55ed17f711b2e596caa8c",
+    "decisions/ad_institutions.txt": "7c64ce1a46e15965f5ba577e9c9e26c3c26e1aea2e6d18c383a8695ad5202b83",
+    "decisions/ad_lab.txt": "c2369d03725850b887fe43892dcfc222e68adae4083116136a1eb97e9b976fa6",
+    "decisions/ad_refresh.txt": "c7deef417009a56521f228232ad3f7ca0f3e422e4dd1bfb15501c4f5eaa86ad4",
+    "decisions/ad_v04_crisis.txt": "dcf92028639845b47d76c492e0ba7a5974520372be58614ec49b1a534bed1b12",
+    "decisions/ad_v04_frontier.txt": "86b5515edc47e3238f66c235b5e9176b2e7798d46b60d03d6b8db0780f4fb226",
+    "decisions/ad_v04_migration.txt": "538f7cdb16a06dc80de6c4a2bc4ecec4ac894d3ef52bbc8f30d7d3f73f60d672",
+    "decisions/ad_v09_anchor_registration.txt": "183fdef8f63f07bf1b47c9481d49dd48a0a40a256bedccd066c027629552daa1",
+    "decisions/ad_v09_diplomacy.txt": "660dbb02e63946c1e9789848bd77ffdf98b391c0bebcc63179b39edf00ad2923",
+    "decisions/ad_v12_programmes.txt": "a5d393e669baad4141cb35b63df2cd9cb9d5591e43a25d630b5f748d12c7b14c",
+    "decisions/ad_v2_credit.txt": "e48c4e20b6552a21008a959531a010e1747af7e66b4cb95296bbf0481a509f60",
+    "decisions/ad_v2_domestic.txt": "d712a610e0acca2f89390981d1010c10aa4ae9d96e426789043d28eaa651ebb9",
+    "decisions/ad_v2_external.txt": "ed69694beb607f6f5cd1a43731fd97b9012be49988fe06ea559e42ab285b45da",
+    "missions/ad_v2.txt": "1605fb01ac2c1296656eb9563f5d5f0c0b3ea40e9eae4eb8c1b5f4646e4b9c31",
+    "common/scripted_triggers/ad_21_states.txt": "863d166724b5845b63f8381fddb3afdabece702f0950d827ef0f3608f77a00c2",
+    "common/scripted_triggers/ad_v09_state_triggers.txt": "9d5bf2d3871bf45209b68b0545acc79d0f09236c1198bf59e30dcb2f50a22eb6"
+  },
+  "foch_exit": 0,
+  "trace": "foch_candidate.trace.json",
+  "trace_sha256": "da84735ee8585583feb6859db5145b68913e0606e703f597db64bc0ba67cf926",
+  "check_scope": {
+    "base": "missing",
+    "tags": "not_checked",
+    "events": "not_checked",
+    "detail": "Country tags and event definitions were not checked because no matching base was loaded. A vanilla tag or event is not reported as unknown."
+  },
+  "foch_evidence": "unpinned",
+  "visible_preflight": {
+    "file": "foch_candidate.preflight.json",
+    "sha256": "5bcfc14a59604bef5c4d5c19010146399e3c637b4534f3ab847a75605ca6cb01",
+    "exit": 1,
+    "layer": "rejected before interpreter execution"
+  },
+  "sensitivity": {
+    "mutated_trace": "foch_candidate.mutation.json",
+    "mutated_trace_sha256": "cb7e572d5d4cf3cbd8af3b38362a4fc9206e27f194ecd297e52e68318abf2f10",
+    "unmodified_test_sha256": "3a0ef6ce1348413dc62896a88eaa4c3d52ebb9b56dd0b9d237bae4902df85741",
+    "mutated_test_sha256": "99c650628e3d2baabee4d2aeb2ef78ea91134c4e8eeadb46c6329ebbcef9f9df",
+    "recovery_outcome": "pass",
+    "second_claim_fails": true
+  },
+  "counts": {
+    "SIMULATION PASS": 8,
+    "UNSUPPORTED": 7
+  }
+}

@@ -1,0 +1,529 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1481" height="1695" viewBox="0 0 1481 1695" role="img"><title>American Destiny v2.3: США</title>
+<style>text {font-family:DejaVu Sans,sans-serif} .sub{fill:#5d615c;font-size:12px}.node{fill:#222c30;font-size:13px;font-weight:600}.tiny{fill:#59615f;font-size:9px}.col{font-size:12px;font-weight:600}</style>
+<rect width="100%" height="100%" fill="#f6f3e9"/>
+<text x="22" y="30" fill="#57685b" font-size="12" letter-spacing="2">AMERICAN DESTINY · 2.3</text>
+<text x="22" y="62" font-size="24" fill="#1d3c3c" font-weight="700">Дерево миссий США</text>
+<text class="sub" x="22" y="85">68 узлов · 76 прямых зависимостей · 5 слотов</text>
+<text class="tiny" x="22" y="103">Офлайн-схема по скрипту. Не снимок интерфейса EU4.</text>
+<rect x="60" y="120" width="232" height="1504" fill="#84652e" opacity=".035"/>
+<text class="col" x="69" y="135" fill="#84652e">СЛОТ 1</text>
+<rect x="335" y="120" width="232" height="1504" fill="#32776b" opacity=".035"/>
+<text class="col" x="344" y="135" fill="#32776b">СЛОТ 2</text>
+<rect x="610" y="120" width="232" height="1504" fill="#36577b" opacity=".035"/>
+<text class="col" x="619" y="135" fill="#36577b">СЛОТ 3</text>
+<rect x="885" y="120" width="232" height="1504" fill="#88534a" opacity=".035"/>
+<text class="col" x="894" y="135" fill="#88534a">СЛОТ 4</text>
+<rect x="1160" y="120" width="232" height="1504" fill="#735681" opacity=".035"/>
+<text class="col" x="1169" y="135" fill="#735681">СЛОТ 5</text>
+<text x="19" y="179" fill="#7b8179" font-size="12">01</text>
+<text x="19" y="273" fill="#7b8179" font-size="12">02</text>
+<text x="19" y="367" fill="#7b8179" font-size="12">03</text>
+<text x="19" y="461" fill="#7b8179" font-size="12">04</text>
+<text x="19" y="555" fill="#7b8179" font-size="12">05</text>
+<text x="19" y="649" fill="#7b8179" font-size="12">06</text>
+<text x="19" y="743" fill="#7b8179" font-size="12">07</text>
+<text x="19" y="837" fill="#7b8179" font-size="12">08</text>
+<text x="19" y="931" fill="#7b8179" font-size="12">09</text>
+<text x="19" y="1025" fill="#7b8179" font-size="12">10</text>
+<text x="19" y="1119" fill="#7b8179" font-size="12">11</text>
+<text x="19" y="1213" fill="#7b8179" font-size="12">12</text>
+<text x="19" y="1307" fill="#7b8179" font-size="12">13</text>
+<text x="19" y="1401" fill="#7b8179" font-size="12">14</text>
+<text x="19" y="1495" fill="#7b8179" font-size="12">15</text>
+<text x="19" y="1589" fill="#7b8179" font-size="12">16</text>
+<path d="M 1276,768 V 802" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_strategic_partnerships → ad_allied_supply</title></path>
+<path d="M 726,204 V 238" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_declaration → ad_articles</title></path>
+<path d="M 726,392 V 426" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_constitution → ad_bill_of_rights</title></path>
+<path d="M 288,1020 H 300 V 1072 H 1228 V 1084" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_continental_routes → ad_blue_water_fleet</title></path>
+<path d="M 1388,550 H 1403 V 1073 H 1258 V 1084" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_naval_foundations → ad_blue_water_fleet</title></path>
+<path d="M 838,1020 H 850 V 1160 H 678 V 1178" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_reconstruction → ad_civil_rights</title></path>
+<path d="M 726,298 V 332" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_articles → ad_constitution</title></path>
+<path d="M 176,956 V 990" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_western_expeditions → ad_continental_routes</title></path>
+<path d="M 176,1426 V 1460" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_gold_and_settlement → ad_continental_union</title></path>
+<path d="M 451,1050 V 1084" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_early_industry → ad_corporate_charters</title></path>
+<path d="M 889,832 H 877 V 969 H 403 V 990" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_patent_system → ad_early_industry</title></path>
+<path d="M 726,862 V 896" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_union_tensions → ad_emancipation</title></path>
+<path d="M 563,362 H 575 V 693 H 403 V 708" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_federal_revenue → ad_ext_bank_reserves</title></path>
+<path d="M 451,392 V 426" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_federal_revenue → ad_ext_buttonwood_exchange</title></path>
+<path d="M 176,1238 V 1272" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_oregon_boundary → ad_ext_california_prospecting</title></path>
+<path d="M 451,580 V 614" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_inland_trade → ad_ext_erie_link</title></path>
+<path d="M 726,1050 V 1084" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_reconstruction → ad_ext_federal_administration</title></path>
+<path d="M 563,832 H 578 V 1065 H 708 V 1084" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_whiskey_compromise → ad_ext_federal_administration</title></path>
+<path d="M 451,298 V 332" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_public_credit → ad_ext_federal_revenue</title></path>
+<path d="M 726,674 V 708" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_federal_laws → ad_ext_federalist_debate</title></path>
+<path d="M 1388,268 H 1400 V 402 H 1228 V 426" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_recognition → ad_ext_florida_settlement</title></path>
+<path d="M 451,1144 V 1178" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_corporate_charters → ad_ext_industrial_standards</title></path>
+<path d="M 1113,926 H 1125 V 1063 H 953 V 1084" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_public_education → ad_ext_land_grant_colleges</title></path>
+<path d="M 288,926 H 300 V 1072 H 128 V 1084" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_western_expeditions → ad_ext_louisiana_agreement</title></path>
+<path d="M 1388,1114 H 1400 V 1248 H 1228 V 1272" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_blue_water_fleet → ad_ext_naval_supply_network</title></path>
+<path d="M 1388,1208 H 1400 V 1436 H 1228 V 1460" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_pacific_commerce → ad_ext_open_door</title></path>
+<path d="M 288,926 H 300 V 1166 H 128 V 1178" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_western_expeditions → ad_ext_oregon_boundary</title></path>
+<path d="M 1276,862 V 896" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_allied_supply → ad_ext_recovery_partnership</title></path>
+<path d="M 176,298 V 332" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_republic_defence → ad_ext_valley_forge</title></path>
+<path d="M 614,738 H 602 V 784 H 403 V 802" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_federalist_debate → ad_ext_whiskey_compromise</title></path>
+<path d="M 726,486 V 520" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_bill_of_rights → ad_federal_compromise</title></path>
+<path d="M 838,644 H 850 V 690 H 953 V 708" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_federal_laws → ad_federal_district</title></path>
+<path d="M 726,580 V 614" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_federal_compromise → ad_federal_laws</title></path>
+<path d="M 563,926 H 575 V 1351 H 403 V 1366" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_hist_banknotes → ad_financial_resilience</title></path>
+<path d="M 288,1490 H 300 V 1542 H 678 V 1554" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_continental_union → ad_global_competition</title></path>
+<path d="M 563,1490 H 578 V 1535 H 708 V 1554" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_global_markets → ad_global_competition</title></path>
+<path d="M 838,1396 H 856 V 1545 H 738 V 1554" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_open_society → ad_global_competition</title></path>
+<path d="M 889,1490 H 877 V 1538 H 768 V 1554" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_research_network → ad_global_competition</title></path>
+<path d="M 1164,1114 H 1155 V 1531 H 698 V 1554" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_blue_water_fleet → ad_global_competition</title></path>
+<path d="M 451,1426 V 1460" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_financial_resilience → ad_global_markets</title></path>
+<path d="M 563,550 H 578 V 1441 H 433 V 1460" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_inland_trade → ad_global_markets</title></path>
+<path d="M 288,1020 H 300 V 1354 H 128 V 1366" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_continental_routes → ad_gold_and_settlement</title></path>
+<path d="M 1113,550 H 1125 V 593 H 1228 V 614" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_hist_neutrality → ad_hemisphere_policy</title></path>
+<path d="M 726,1238 V 1272" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_civil_rights → ad_hist_ballot</title></path>
+<path d="M 563,738 H 575 V 881 H 403 V 896" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_bank_reserves → ad_hist_banknotes</title></path>
+<path d="M 1001,1238 V 1272" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_melting_pot → ad_hist_cities</title></path>
+<path d="M 1276,298 V 332" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_recognition → ad_hist_convoys</title></path>
+<path d="M 1388,1302 H 1400 V 1530 H 1228 V 1554" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_naval_supply_network → ad_hist_cruise</title></path>
+<path d="M 1001,1520 V 1554" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_research_network → ad_hist_fellows</title></path>
+<path d="M 176,486 V 520" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_military_academies → ad_hist_guard</title></path>
+<path d="M 1164,362 H 1152 V 496 H 953 V 520" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_hist_convoys → ad_hist_neutrality</title></path>
+<path d="M 1113,926 H 1125 V 1345 H 953 V 1366" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_public_education → ad_hist_smithsonian</title></path>
+<path d="M 451,1238 V 1272" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_industrial_standards → ad_hist_trusts</title></path>
+<path d="M 451,486 V 520" fill="none" stroke="#32776b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_buttonwood_exchange → ad_inland_trade</title></path>
+<path d="M 1276,1332 V 1366" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_naval_supply_network → ad_interoceanic_link</title></path>
+<path d="M 1113,1020 H 1125 V 1157 H 953 V 1178" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_migration_centres → ad_melting_pot</title></path>
+<path d="M 1001,956 V 990" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_public_education → ad_migration_centres</title></path>
+<path d="M 176,392 V 426" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_valley_forge → ad_military_academies</title></path>
+<path d="M 176,580 V 614" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_hist_guard → ad_mobilization</title></path>
+<path d="M 176,768 V 802" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_northwest_ordinance → ad_native_relations</title></path>
+<path d="M 1388,362 H 1400 V 496 H 1228 V 520" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_hist_convoys → ad_naval_foundations</title></path>
+<path d="M 614,644 H 602 V 690 H 128 V 708" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_federal_laws → ad_northwest_ordinance</title></path>
+<path d="M 838,1208 H 850 V 1348 H 678 V 1366" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_civil_rights → ad_open_society</title></path>
+<path d="M 889,1208 H 880 V 1341 H 708 V 1366" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_melting_pot → ad_open_society</title></path>
+<path d="M 1276,1144 V 1178" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_blue_water_fleet → ad_pacific_commerce</title></path>
+<path d="M 1001,768 V 802" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_federal_district → ad_patent_system</title></path>
+<path d="M 614,174 H 602 V 220 H 403 V 238" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_declaration → ad_public_credit</title></path>
+<path d="M 1001,862 V 896" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_patent_system → ad_public_education</title></path>
+<path d="M 838,174 H 850 V 220 H 1228 V 238" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_declaration → ad_recognition</title></path>
+<path d="M 726,956 V 990" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_emancipation → ad_reconstruction</title></path>
+<path d="M 614,174 H 602 V 220 H 128 V 238" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_declaration → ad_republic_defence</title></path>
+<path d="M 1001,1426 V 1460" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_hist_smithsonian → ad_research_network</title></path>
+<path d="M 1113,1114 H 1128 V 1435 H 983 V 1460" fill="none" stroke="#88534a" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_land_grant_colleges → ad_research_network</title></path>
+<path d="M 1276,674 V 708" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_hemisphere_policy → ad_strategic_partnerships</title></path>
+<path d="M 726,768 V 802" fill="none" stroke="#36577b" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_ext_federalist_debate → ad_union_tensions</title></path>
+<path d="M 176,862 V 896" fill="none" stroke="#84652e" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_native_relations → ad_western_expeditions</title></path>
+<g><title>Снабжение союзников (ad_allied_supply); зависимости: ad_strategic_partnerships</title>
+<rect x="1164" y="803" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="812" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="819">Снабжение союзников</text>
+<text class="tiny" x="1176" y="856">ad_allied_supply</text>
+</g>
+<g><title>Статьи Конфедерации (ad_articles); зависимости: ad_declaration</title>
+<rect x="614" y="239" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="248" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="255">Статьи Конфедерации</text>
+<text class="tiny" x="626" y="292">ad_articles</text>
+</g>
+<g><title>Билль о правах (ad_bill_of_rights); зависимости: ad_constitution</title>
+<rect x="614" y="427" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="436" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="443">Билль о правах</text>
+<text class="tiny" x="626" y="480">ad_bill_of_rights</text>
+</g>
+<g><title>Флот двух океанов (ad_blue_water_fleet); зависимости: ad_continental_routes, ad_naval_foundations</title>
+<rect x="1164" y="1085" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="1094" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="1101">Флот двух океанов</text>
+<text class="tiny" x="1176" y="1138">ad_blue_water_fleet</text>
+</g>
+<g><title>Гражданские права (ad_civil_rights); зависимости: ad_reconstruction</title>
+<rect x="614" y="1179" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="1188" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="1195">Гражданские права</text>
+<text class="tiny" x="626" y="1232">ad_civil_rights</text>
+</g>
+<g><title>Конституционный конвент (ad_constitution); зависимости: ad_articles</title>
+<rect x="614" y="333" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="342" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="349">Конституционный конвент</text>
+<text class="tiny" x="626" y="386">ad_constitution</text>
+</g>
+<g><title>Пути к Тихому океану (ad_continental_routes); зависимости: ad_western_expeditions</title>
+<rect x="64" y="991" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="1000" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="1007">Пути к Тихому океану</text>
+<text class="tiny" x="76" y="1044">ad_continental_routes</text>
+</g>
+<g><title>Континентальный союз (ad_continental_union); зависимости: ad_gold_and_settlement</title>
+<rect x="64" y="1461" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="1470" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="1477">Континентальный союз</text>
+<text class="tiny" x="76" y="1514">ad_continental_union</text>
+</g>
+<g><title>Корпоративные хартии (ad_corporate_charters); зависимости: ad_early_industry</title>
+<rect x="339" y="1085" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="1094" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="1101">Корпоративные хартии</text>
+<text class="tiny" x="351" y="1138">ad_corporate_charters</text>
+</g>
+<g><title>Декларация независимости (ad_declaration); зависимости: нет</title>
+<rect x="614" y="145" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="154" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="161">Декларация независимости</text>
+<text class="tiny" x="626" y="198">ad_declaration</text>
+</g>
+<g><title>Первые мануфактуры (ad_early_industry); зависимости: ad_patent_system</title>
+<rect x="339" y="991" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="1000" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="1007">Первые мануфактуры</text>
+<text class="tiny" x="351" y="1044">ad_early_industry</text>
+</g>
+<g><title>Эмансипация (ad_emancipation); зависимости: ad_union_tensions</title>
+<rect x="614" y="897" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="906" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="913">Эмансипация</text>
+<text class="tiny" x="626" y="950">ad_emancipation</text>
+</g>
+<g><title>Банковские резервы (ad_ext_bank_reserves); зависимости: ad_ext_federal_revenue</title>
+<rect x="339" y="709" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="718" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="725">Банковские резервы</text>
+<text class="tiny" x="351" y="762">ad_ext_bank_reserves</text>
+</g>
+<g><title>Соглашение Buttonwood (ad_ext_buttonwood_exchange); зависимости: ad_ext_federal_revenue</title>
+<rect x="339" y="427" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="436" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="443">Соглашение Buttonwood</text>
+<text class="tiny" x="351" y="480">ad_ext_buttonwood_exchange</text>
+</g>
+<g><title>Калифорнийские прииски (ad_ext_california_prospecting); зависимости: ad_ext_oregon_boundary</title>
+<rect x="64" y="1273" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="1282" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="1289">Калифорнийские прииски</text>
+<text class="tiny" x="76" y="1326">ad_ext_california_prospecting</text>
+</g>
+<g><title>Связь Великих озёр (ad_ext_erie_link); зависимости: ad_inland_trade</title>
+<rect x="339" y="615" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="624" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="631">Связь Великих озёр</text>
+<text class="tiny" x="351" y="668">ad_ext_erie_link</text>
+</g>
+<g><title>Управление мировой державой (ad_ext_federal_administration); зависимости: ad_reconstruction, ad_ext_whiskey_compromise</title>
+<rect x="614" y="1085" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="1094" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="1101">Управление мировой</text>
+<text class="node" x="626" y="1116">державой</text>
+<text class="tiny" x="626" y="1138">ad_ext_federal_administration</text>
+</g>
+<g><title>Федеральные доходы (ad_ext_federal_revenue); зависимости: ad_public_credit</title>
+<rect x="339" y="333" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="342" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="349">Федеральные доходы</text>
+<text class="tiny" x="351" y="386">ad_ext_federal_revenue</text>
+</g>
+<g><title>Федералисты и республиканцы (ad_ext_federalist_debate); зависимости: ad_federal_laws</title>
+<rect x="614" y="709" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="718" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="725">Федералисты и</text>
+<text class="node" x="626" y="740">республиканцы</text>
+<text class="tiny" x="626" y="762">ad_ext_federalist_debate</text>
+</g>
+<g><title>Флоридское урегулирование (ad_ext_florida_settlement); зависимости: ad_recognition</title>
+<rect x="1164" y="427" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="436" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="443">Флоридское</text>
+<text class="node" x="1176" y="458">урегулирование</text>
+<text class="tiny" x="1176" y="480">ad_ext_florida_settlement</text>
+</g>
+<g><title>Промышленные стандарты (ad_ext_industrial_standards); зависимости: ad_corporate_charters</title>
+<rect x="339" y="1179" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="1188" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="1195">Промышленные стандарты</text>
+<text class="tiny" x="351" y="1232">ad_ext_industrial_standards</text>
+</g>
+<g><title>Прикладные колледжи (ad_ext_land_grant_colleges); зависимости: ad_public_education</title>
+<rect x="889" y="1085" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="1094" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="1101">Прикладные колледжи</text>
+<text class="tiny" x="901" y="1138">ad_ext_land_grant_colleges</text>
+</g>
+<g><title>Луизианское соглашение (ad_ext_louisiana_agreement); зависимости: ad_western_expeditions</title>
+<rect x="64" y="1085" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="1094" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="1101">Луизианское соглашение</text>
+<text class="tiny" x="76" y="1138">ad_ext_louisiana_agreement</text>
+</g>
+<g><title>Сеть военно-морских баз (ad_ext_naval_supply_network); зависимости: ad_blue_water_fleet</title>
+<rect x="1164" y="1273" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="1282" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="1289">Сеть военно-морских баз</text>
+<text class="tiny" x="1176" y="1326">ad_ext_naval_supply_network</text>
+</g>
+<g><title>Открытые торговые двери (ad_ext_open_door); зависимости: ad_pacific_commerce</title>
+<rect x="1164" y="1461" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="1470" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="1477">Открытые торговые двери</text>
+<text class="tiny" x="1176" y="1514">ad_ext_open_door</text>
+</g>
+<g><title>Орегонская граница (ad_ext_oregon_boundary); зависимости: ad_western_expeditions</title>
+<rect x="64" y="1179" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="1188" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="1195">Орегонская граница</text>
+<text class="tiny" x="76" y="1232">ad_ext_oregon_boundary</text>
+</g>
+<g><title>Партнёрство восстановления (ad_ext_recovery_partnership); зависимости: ad_allied_supply</title>
+<rect x="1164" y="897" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="906" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="913">Партнёрство</text>
+<text class="node" x="1176" y="928">восстановления</text>
+<text class="tiny" x="1176" y="950">ad_ext_recovery_partnership</text>
+</g>
+<g><title>Уроки Вэлли-Фордж (ad_ext_valley_forge); зависимости: ad_republic_defence</title>
+<rect x="64" y="333" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="342" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="349">Уроки Вэлли-Фордж</text>
+<text class="tiny" x="76" y="386">ad_ext_valley_forge</text>
+</g>
+<g><title>Акцизный компромисс (ad_ext_whiskey_compromise); зависимости: ad_ext_federalist_debate</title>
+<rect x="339" y="803" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="812" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="819">Акцизный компромисс</text>
+<text class="tiny" x="351" y="856">ad_ext_whiskey_compromise</text>
+</g>
+<g><title>Федеральный компромисс (ad_federal_compromise); зависимости: ad_bill_of_rights</title>
+<rect x="614" y="521" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="530" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="537">Федеральный компромисс</text>
+<text class="tiny" x="626" y="574">ad_federal_compromise</text>
+</g>
+<g><title>Федеральный округ (ad_federal_district); зависимости: ad_federal_laws</title>
+<rect x="889" y="709" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="718" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="725">Федеральный округ</text>
+<text class="tiny" x="901" y="762">ad_federal_district</text>
+</g>
+<g><title>Верховенство закона (ad_federal_laws); зависимости: ad_federal_compromise</title>
+<rect x="614" y="615" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="624" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="631">Верховенство закона</text>
+<text class="tiny" x="626" y="668">ad_federal_laws</text>
+</g>
+<g><title>Устойчивые финансы (ad_financial_resilience); зависимости: ad_hist_banknotes</title>
+<rect x="339" y="1367" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="1376" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="1383">Устойчивые финансы</text>
+<text class="tiny" x="351" y="1420">ad_financial_resilience</text>
+</g>
+<g><title>Мировая конкуренция (ad_global_competition); зависимости: ad_continental_union, ad_global_markets, ad_open_society, ad_research_network, ad_blue_water_fleet</title>
+<rect x="614" y="1555" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="1564" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="1571">Мировая конкуренция</text>
+<text class="tiny" x="626" y="1608">ad_global_competition</text>
+</g>
+<g><title>Глобальные рынки (ad_global_markets); зависимости: ad_financial_resilience, ad_inland_trade</title>
+<rect x="339" y="1461" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="1470" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="1477">Глобальные рынки</text>
+<text class="tiny" x="351" y="1514">ad_global_markets</text>
+</g>
+<g><title>Золото и переселение (ad_gold_and_settlement); зависимости: ad_continental_routes</title>
+<rect x="64" y="1367" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="1376" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="1383">Золото и переселение</text>
+<text class="tiny" x="76" y="1420">ad_gold_and_settlement</text>
+</g>
+<g><title>Политика полушария (ad_hemisphere_policy); зависимости: ad_hist_neutrality</title>
+<rect x="1164" y="615" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="624" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="631">Политика полушария</text>
+<text class="tiny" x="1176" y="668">ad_hemisphere_policy</text>
+</g>
+<g><title>Расширить избирательное право (ad_hist_ballot); зависимости: ad_civil_rights</title>
+<rect x="614" y="1273" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="1282" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="1289">Расширить избирательное</text>
+<text class="node" x="626" y="1304">право</text>
+<text class="tiny" x="626" y="1326">ad_hist_ballot</text>
+</g>
+<g><title>Единые банковские билеты (ad_hist_banknotes); зависимости: ad_ext_bank_reserves</title>
+<rect x="339" y="897" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="906" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="913">Единые банковские билеты</text>
+<text class="tiny" x="351" y="950">ad_hist_banknotes</text>
+</g>
+<g><title>Города Великой миграции (ad_hist_cities); зависимости: ad_melting_pot</title>
+<rect x="889" y="1273" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="1282" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="1289">Города Великой миграции</text>
+<text class="tiny" x="901" y="1326">ad_hist_cities</text>
+</g>
+<g><title>Конвои для торгового флота (ad_hist_convoys); зависимости: ad_recognition</title>
+<rect x="1164" y="333" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="342" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="349">Конвои для торгового</text>
+<text class="node" x="1176" y="364">флота</text>
+<text class="tiny" x="1176" y="386">ad_hist_convoys</text>
+</g>
+<g><title>Кругосветный поход флота (ad_hist_cruise); зависимости: ad_ext_naval_supply_network</title>
+<rect x="1164" y="1555" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="1564" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="1571">Кругосветный поход флота</text>
+<text class="tiny" x="1176" y="1608">ad_hist_cruise</text>
+</g>
+<g><title>Приглашённые учёные (ad_hist_fellows); зависимости: ad_research_network</title>
+<rect x="889" y="1555" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="1564" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="1571">Приглашённые учёные</text>
+<text class="tiny" x="901" y="1608">ad_hist_fellows</text>
+</g>
+<g><title>Арсеналы Национальной гвардии (ad_hist_guard); зависимости: ad_military_academies</title>
+<rect x="64" y="521" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="530" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="537">Арсеналы Национальной</text>
+<text class="node" x="76" y="552">гвардии</text>
+<text class="tiny" x="76" y="574">ad_hist_guard</text>
+</g>
+<g><title>Права нейтрального судоходства (ad_hist_neutrality); зависимости: ad_hist_convoys</title>
+<rect x="889" y="521" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="530" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="537">Права нейтрального</text>
+<text class="node" x="901" y="552">судоходства</text>
+<text class="tiny" x="901" y="574">ad_hist_neutrality</text>
+</g>
+<g><title>Смитсоновский институт (ad_hist_smithsonian); зависимости: ad_public_education</title>
+<rect x="889" y="1367" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="1376" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="1383">Смитсоновский институт</text>
+<text class="tiny" x="901" y="1420">ad_hist_smithsonian</text>
+</g>
+<g><title>Ограничить тресты (ad_hist_trusts); зависимости: ad_ext_industrial_standards</title>
+<rect x="339" y="1273" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="1282" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="1289">Ограничить тресты</text>
+<text class="tiny" x="351" y="1326">ad_hist_trusts</text>
+</g>
+<g><title>Внутренние рынки (ad_inland_trade); зависимости: ad_ext_buttonwood_exchange</title>
+<rect x="339" y="521" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="530" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="537">Внутренние рынки</text>
+<text class="tiny" x="351" y="574">ad_inland_trade</text>
+</g>
+<g><title>Межокеанская связь (ad_interoceanic_link); зависимости: ad_ext_naval_supply_network</title>
+<rect x="1164" y="1367" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="1376" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="1383">Межокеанская связь</text>
+<text class="tiny" x="1176" y="1420">ad_interoceanic_link</text>
+</g>
+<g><title>Плавильный котёл (ad_melting_pot); зависимости: ad_migration_centres</title>
+<rect x="889" y="1179" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="1188" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="1195">Плавильный котёл</text>
+<text class="tiny" x="901" y="1232">ad_melting_pot</text>
+</g>
+<g><title>Культурные центры (ad_migration_centres); зависимости: ad_public_education</title>
+<rect x="889" y="991" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="1000" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="1007">Культурные центры</text>
+<text class="tiny" x="901" y="1044">ad_migration_centres</text>
+</g>
+<g><title>Военные академии (ad_military_academies); зависимости: ad_ext_valley_forge</title>
+<rect x="64" y="427" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="436" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="443">Военные академии</text>
+<text class="tiny" x="76" y="480">ad_military_academies</text>
+</g>
+<g><title>Национальная мобилизация (ad_mobilization); зависимости: ad_hist_guard</title>
+<rect x="64" y="615" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="624" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="631">Национальная мобилизация</text>
+<text class="tiny" x="76" y="668">ad_mobilization</text>
+</g>
+<g><title>Договоры на границе (ad_native_relations); зависимости: ad_northwest_ordinance</title>
+<rect x="64" y="803" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="812" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="819">Договоры на границе</text>
+<text class="tiny" x="76" y="856">ad_native_relations</text>
+</g>
+<g><title>Океанский флот (ad_naval_foundations); зависимости: ad_hist_convoys</title>
+<rect x="1164" y="521" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="530" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="537">Океанский флот</text>
+<text class="tiny" x="1176" y="574">ad_naval_foundations</text>
+</g>
+<g><title>Северо-Западный ордонанс (ad_northwest_ordinance); зависимости: ad_federal_laws</title>
+<rect x="64" y="709" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="718" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="725">Северо-Западный ордонанс</text>
+<text class="tiny" x="76" y="762">ad_northwest_ordinance</text>
+</g>
+<g><title>Открытое общество (ad_open_society); зависимости: ad_civil_rights, ad_melting_pot</title>
+<rect x="614" y="1367" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="1376" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="1383">Открытое общество</text>
+<text class="tiny" x="626" y="1420">ad_open_society</text>
+</g>
+<g><title>Тихоокеанская торговля (ad_pacific_commerce); зависимости: ad_blue_water_fleet</title>
+<rect x="1164" y="1179" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="1188" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="1195">Тихоокеанская торговля</text>
+<text class="tiny" x="1176" y="1232">ad_pacific_commerce</text>
+</g>
+<g><title>Патентная система (ad_patent_system); зависимости: ad_federal_district</title>
+<rect x="889" y="803" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="812" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="819">Патентная система</text>
+<text class="tiny" x="901" y="856">ad_patent_system</text>
+</g>
+<g><title>Укрепление государственного кредита (ad_public_credit); зависимости: ad_declaration</title>
+<rect x="339" y="239" width="224" height="59" rx="7" fill="#fffdf5" stroke="#32776b" stroke-width="1.3"/>
+<rect x="342" y="248" width="3" height="41" rx="1.5" fill="#32776b"/>
+<text class="node" x="351" y="255">Укрепление</text>
+<text class="node" x="351" y="270">государственного кредита</text>
+<text class="tiny" x="351" y="292">ad_public_credit</text>
+</g>
+<g><title>Образование и исследования (ad_public_education); зависимости: ad_patent_system</title>
+<rect x="889" y="897" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="906" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="913">Образование и</text>
+<text class="node" x="901" y="928">исследования</text>
+<text class="tiny" x="901" y="950">ad_public_education</text>
+</g>
+<g><title>Признание республики (ad_recognition); зависимости: ad_declaration</title>
+<rect x="1164" y="239" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="248" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="255">Признание республики</text>
+<text class="tiny" x="1176" y="292">ad_recognition</text>
+</g>
+<g><title>Реконструкция (ad_reconstruction); зависимости: ad_emancipation</title>
+<rect x="614" y="991" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="1000" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="1007">Реконструкция</text>
+<text class="tiny" x="626" y="1044">ad_reconstruction</text>
+</g>
+<g><title>Защитники республики (ad_republic_defence); зависимости: ad_declaration</title>
+<rect x="64" y="239" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="248" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="255">Защитники республики</text>
+<text class="tiny" x="76" y="292">ad_republic_defence</text>
+</g>
+<g><title>Научная сеть (ad_research_network); зависимости: ad_hist_smithsonian, ad_ext_land_grant_colleges</title>
+<rect x="889" y="1461" width="224" height="59" rx="7" fill="#fffdf5" stroke="#88534a" stroke-width="1.3"/>
+<rect x="892" y="1470" width="3" height="41" rx="1.5" fill="#88534a"/>
+<text class="node" x="901" y="1477">Научная сеть</text>
+<text class="tiny" x="901" y="1514">ad_research_network</text>
+</g>
+<g><title>Стратегические партнёрства (ad_strategic_partnerships); зависимости: ad_hemisphere_policy</title>
+<rect x="1164" y="709" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="1167" y="718" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="1176" y="725">Стратегические</text>
+<text class="node" x="1176" y="740">партнёрства</text>
+<text class="tiny" x="1176" y="762">ad_strategic_partnerships</text>
+</g>
+<g><title>Испытание Союза (ad_union_tensions); зависимости: ad_ext_federalist_debate</title>
+<rect x="614" y="803" width="224" height="59" rx="7" fill="#fffdf5" stroke="#36577b" stroke-width="1.3"/>
+<rect x="617" y="812" width="3" height="41" rx="1.5" fill="#36577b"/>
+<text class="node" x="626" y="819">Испытание Союза</text>
+<text class="tiny" x="626" y="856">ad_union_tensions</text>
+</g>
+<g><title>Экспедиции на Запад (ad_western_expeditions); зависимости: ad_native_relations</title>
+<rect x="64" y="897" width="224" height="59" rx="7" fill="#fffdf5" stroke="#84652e" stroke-width="1.3"/>
+<rect x="67" y="906" width="3" height="41" rx="1.5" fill="#84652e"/>
+<text class="node" x="76" y="913">Экспедиции на Запад</text>
+<text class="tiny" x="76" y="950">ad_western_expeditions</text>
+</g>
+<text class="tiny" x="22" y="1674">От верхних рядов к нижним. Линии = прямые зависимости.</text></svg>

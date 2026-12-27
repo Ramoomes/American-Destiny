@@ -1,0 +1,633 @@
+{
+  "ad_allied_supply": {
+    "branch": "USA",
+    "requires": [
+      "ad_strategic_partnerships"
+    ],
+    "row": 8,
+    "slot": 5
+  },
+  "ad_articles": {
+    "branch": "USA",
+    "requires": [
+      "ad_declaration"
+    ],
+    "row": 2,
+    "slot": 3
+  },
+  "ad_atlantic_network": {
+    "branch": "CN",
+    "requires": [
+      "ad_colonial_communities"
+    ],
+    "row": 3,
+    "slot": 5
+  },
+  "ad_bill_of_rights": {
+    "branch": "USA",
+    "requires": [
+      "ad_constitution"
+    ],
+    "row": 4,
+    "slot": 3
+  },
+  "ad_blue_water_fleet": {
+    "branch": "USA",
+    "requires": [
+      "ad_continental_routes",
+      "ad_naval_foundations"
+    ],
+    "row": 11,
+    "slot": 5
+  },
+  "ad_civil_rights": {
+    "branch": "USA",
+    "requires": [
+      "ad_reconstruction"
+    ],
+    "row": 12,
+    "slot": 3
+  },
+  "ad_colonial_assembly": {
+    "branch": "CN",
+    "requires": [
+      "ad_colonial_communities"
+    ],
+    "row": 5,
+    "slot": 5
+  },
+  "ad_colonial_charter": {
+    "branch": "CN",
+    "requires": [],
+    "row": 1,
+    "slot": 5
+  },
+  "ad_colonial_communities": {
+    "branch": "CN",
+    "requires": [
+      "ad_colonial_charter"
+    ],
+    "row": 2,
+    "slot": 5
+  },
+  "ad_colonial_defence": {
+    "branch": "CN",
+    "requires": [
+      "ad_colonial_frontier"
+    ],
+    "row": 6,
+    "slot": 5
+  },
+  "ad_colonial_frontier": {
+    "branch": "CN",
+    "requires": [
+      "ad_colonial_communities"
+    ],
+    "row": 4,
+    "slot": 5
+  },
+  "ad_constitution": {
+    "branch": "USA",
+    "requires": [
+      "ad_articles"
+    ],
+    "row": 3,
+    "slot": 3
+  },
+  "ad_continental_routes": {
+    "branch": "USA",
+    "requires": [
+      "ad_western_expeditions"
+    ],
+    "row": 10,
+    "slot": 1
+  },
+  "ad_continental_union": {
+    "branch": "USA",
+    "requires": [
+      "ad_gold_and_settlement"
+    ],
+    "row": 15,
+    "slot": 1
+  },
+  "ad_corporate_charters": {
+    "branch": "USA",
+    "requires": [
+      "ad_early_industry"
+    ],
+    "row": 11,
+    "slot": 2
+  },
+  "ad_declaration": {
+    "branch": "USA",
+    "requires": [],
+    "row": 1,
+    "slot": 3
+  },
+  "ad_early_industry": {
+    "branch": "USA",
+    "requires": [
+      "ad_patent_system"
+    ],
+    "row": 10,
+    "slot": 2
+  },
+  "ad_emancipation": {
+    "branch": "USA",
+    "requires": [
+      "ad_union_tensions"
+    ],
+    "row": 9,
+    "slot": 3
+  },
+  "ad_ext_bank_reserves": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_federal_revenue"
+    ],
+    "row": 7,
+    "slot": 2
+  },
+  "ad_ext_buttonwood_exchange": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_federal_revenue"
+    ],
+    "row": 4,
+    "slot": 2
+  },
+  "ad_ext_california_prospecting": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_oregon_boundary"
+    ],
+    "row": 13,
+    "slot": 1
+  },
+  "ad_ext_colonial_colleges": {
+    "branch": "CN",
+    "requires": [
+      "ad_colonial_communities"
+    ],
+    "row": 9,
+    "slot": 5
+  },
+  "ad_ext_erie_link": {
+    "branch": "USA",
+    "requires": [
+      "ad_inland_trade"
+    ],
+    "row": 6,
+    "slot": 2
+  },
+  "ad_ext_federal_administration": {
+    "branch": "USA",
+    "requires": [
+      "ad_reconstruction",
+      "ad_ext_whiskey_compromise"
+    ],
+    "row": 11,
+    "slot": 3
+  },
+  "ad_ext_federal_revenue": {
+    "branch": "USA",
+    "requires": [
+      "ad_public_credit"
+    ],
+    "row": 3,
+    "slot": 2
+  },
+  "ad_ext_federalist_debate": {
+    "branch": "USA",
+    "requires": [
+      "ad_federal_laws"
+    ],
+    "row": 7,
+    "slot": 3
+  },
+  "ad_ext_florida_settlement": {
+    "branch": "USA",
+    "requires": [
+      "ad_recognition"
+    ],
+    "row": 4,
+    "slot": 5
+  },
+  "ad_ext_freedom_of_conscience": {
+    "branch": "CN",
+    "requires": [
+      "ad_colonial_communities"
+    ],
+    "row": 10,
+    "slot": 5
+  },
+  "ad_ext_harbour_defences": {
+    "branch": "CN",
+    "requires": [
+      "ad_atlantic_network"
+    ],
+    "row": 8,
+    "slot": 5
+  },
+  "ad_ext_industrial_standards": {
+    "branch": "USA",
+    "requires": [
+      "ad_corporate_charters"
+    ],
+    "row": 12,
+    "slot": 2
+  },
+  "ad_ext_land_grant_colleges": {
+    "branch": "USA",
+    "requires": [
+      "ad_public_education"
+    ],
+    "row": 11,
+    "slot": 4
+  },
+  "ad_ext_louisiana_agreement": {
+    "branch": "USA",
+    "requires": [
+      "ad_western_expeditions"
+    ],
+    "row": 11,
+    "slot": 1
+  },
+  "ad_ext_naval_supply_network": {
+    "branch": "USA",
+    "requires": [
+      "ad_blue_water_fleet"
+    ],
+    "row": 13,
+    "slot": 5
+  },
+  "ad_ext_open_door": {
+    "branch": "USA",
+    "requires": [
+      "ad_pacific_commerce"
+    ],
+    "row": 15,
+    "slot": 5
+  },
+  "ad_ext_oregon_boundary": {
+    "branch": "USA",
+    "requires": [
+      "ad_western_expeditions"
+    ],
+    "row": 12,
+    "slot": 1
+  },
+  "ad_ext_recovery_partnership": {
+    "branch": "USA",
+    "requires": [
+      "ad_allied_supply"
+    ],
+    "row": 9,
+    "slot": 5
+  },
+  "ad_ext_valley_forge": {
+    "branch": "USA",
+    "requires": [
+      "ad_republic_defence"
+    ],
+    "row": 3,
+    "slot": 1
+  },
+  "ad_ext_whiskey_compromise": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_federalist_debate"
+    ],
+    "row": 8,
+    "slot": 2
+  },
+  "ad_federal_compromise": {
+    "branch": "USA",
+    "requires": [
+      "ad_bill_of_rights"
+    ],
+    "row": 5,
+    "slot": 3
+  },
+  "ad_federal_district": {
+    "branch": "USA",
+    "requires": [
+      "ad_federal_laws"
+    ],
+    "row": 7,
+    "slot": 4
+  },
+  "ad_federal_laws": {
+    "branch": "USA",
+    "requires": [
+      "ad_federal_compromise"
+    ],
+    "row": 6,
+    "slot": 3
+  },
+  "ad_financial_resilience": {
+    "branch": "USA",
+    "requires": [
+      "ad_hist_banknotes"
+    ],
+    "row": 14,
+    "slot": 2
+  },
+  "ad_global_competition": {
+    "branch": "USA",
+    "requires": [
+      "ad_continental_union",
+      "ad_global_markets",
+      "ad_open_society",
+      "ad_research_network",
+      "ad_blue_water_fleet"
+    ],
+    "row": 16,
+    "slot": 3
+  },
+  "ad_global_markets": {
+    "branch": "USA",
+    "requires": [
+      "ad_financial_resilience",
+      "ad_inland_trade"
+    ],
+    "row": 15,
+    "slot": 2
+  },
+  "ad_gold_and_settlement": {
+    "branch": "USA",
+    "requires": [
+      "ad_continental_routes"
+    ],
+    "row": 14,
+    "slot": 1
+  },
+  "ad_hemisphere_policy": {
+    "branch": "USA",
+    "requires": [
+      "ad_hist_neutrality"
+    ],
+    "row": 6,
+    "slot": 5
+  },
+  "ad_hist_ballot": {
+    "branch": "USA",
+    "requires": [
+      "ad_civil_rights"
+    ],
+    "row": 13,
+    "slot": 3
+  },
+  "ad_hist_banknotes": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_bank_reserves"
+    ],
+    "row": 9,
+    "slot": 2
+  },
+  "ad_hist_cities": {
+    "branch": "USA",
+    "requires": [
+      "ad_melting_pot"
+    ],
+    "row": 13,
+    "slot": 4
+  },
+  "ad_hist_convoys": {
+    "branch": "USA",
+    "requires": [
+      "ad_recognition"
+    ],
+    "row": 3,
+    "slot": 5
+  },
+  "ad_hist_cruise": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_naval_supply_network"
+    ],
+    "row": 16,
+    "slot": 5
+  },
+  "ad_hist_fellows": {
+    "branch": "USA",
+    "requires": [
+      "ad_research_network"
+    ],
+    "row": 16,
+    "slot": 4
+  },
+  "ad_hist_guard": {
+    "branch": "USA",
+    "requires": [
+      "ad_military_academies"
+    ],
+    "row": 5,
+    "slot": 1
+  },
+  "ad_hist_neutrality": {
+    "branch": "USA",
+    "requires": [
+      "ad_hist_convoys"
+    ],
+    "row": 5,
+    "slot": 4
+  },
+  "ad_hist_smithsonian": {
+    "branch": "USA",
+    "requires": [
+      "ad_public_education"
+    ],
+    "row": 14,
+    "slot": 4
+  },
+  "ad_hist_trusts": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_industrial_standards"
+    ],
+    "row": 13,
+    "slot": 2
+  },
+  "ad_independence_preparation": {
+    "branch": "CN",
+    "requires": [
+      "ad_atlantic_network",
+      "ad_colonial_assembly",
+      "ad_colonial_defence"
+    ],
+    "row": 7,
+    "slot": 5
+  },
+  "ad_inland_trade": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_buttonwood_exchange"
+    ],
+    "row": 5,
+    "slot": 2
+  },
+  "ad_interoceanic_link": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_naval_supply_network"
+    ],
+    "row": 14,
+    "slot": 5
+  },
+  "ad_melting_pot": {
+    "branch": "USA",
+    "requires": [
+      "ad_migration_centres"
+    ],
+    "row": 12,
+    "slot": 4
+  },
+  "ad_migration_centres": {
+    "branch": "USA",
+    "requires": [
+      "ad_public_education"
+    ],
+    "row": 10,
+    "slot": 4
+  },
+  "ad_military_academies": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_valley_forge"
+    ],
+    "row": 4,
+    "slot": 1
+  },
+  "ad_mobilization": {
+    "branch": "USA",
+    "requires": [
+      "ad_hist_guard"
+    ],
+    "row": 6,
+    "slot": 1
+  },
+  "ad_native_relations": {
+    "branch": "USA",
+    "requires": [
+      "ad_northwest_ordinance"
+    ],
+    "row": 8,
+    "slot": 1
+  },
+  "ad_naval_foundations": {
+    "branch": "USA",
+    "requires": [
+      "ad_hist_convoys"
+    ],
+    "row": 5,
+    "slot": 5
+  },
+  "ad_northwest_ordinance": {
+    "branch": "USA",
+    "requires": [
+      "ad_federal_laws"
+    ],
+    "row": 7,
+    "slot": 1
+  },
+  "ad_open_society": {
+    "branch": "USA",
+    "requires": [
+      "ad_civil_rights",
+      "ad_melting_pot"
+    ],
+    "row": 14,
+    "slot": 3
+  },
+  "ad_pacific_commerce": {
+    "branch": "USA",
+    "requires": [
+      "ad_blue_water_fleet"
+    ],
+    "row": 12,
+    "slot": 5
+  },
+  "ad_patent_system": {
+    "branch": "USA",
+    "requires": [
+      "ad_federal_district"
+    ],
+    "row": 8,
+    "slot": 4
+  },
+  "ad_public_credit": {
+    "branch": "USA",
+    "requires": [
+      "ad_declaration"
+    ],
+    "row": 2,
+    "slot": 2
+  },
+  "ad_public_education": {
+    "branch": "USA",
+    "requires": [
+      "ad_patent_system"
+    ],
+    "row": 9,
+    "slot": 4
+  },
+  "ad_recognition": {
+    "branch": "USA",
+    "requires": [
+      "ad_declaration"
+    ],
+    "row": 2,
+    "slot": 5
+  },
+  "ad_reconstruction": {
+    "branch": "USA",
+    "requires": [
+      "ad_emancipation"
+    ],
+    "row": 10,
+    "slot": 3
+  },
+  "ad_republic_defence": {
+    "branch": "USA",
+    "requires": [
+      "ad_declaration"
+    ],
+    "row": 2,
+    "slot": 1
+  },
+  "ad_research_network": {
+    "branch": "USA",
+    "requires": [
+      "ad_hist_smithsonian",
+      "ad_ext_land_grant_colleges"
+    ],
+    "row": 15,
+    "slot": 4
+  },
+  "ad_strategic_partnerships": {
+    "branch": "USA",
+    "requires": [
+      "ad_hemisphere_policy"
+    ],
+    "row": 7,
+    "slot": 5
+  },
+  "ad_union_tensions": {
+    "branch": "USA",
+    "requires": [
+      "ad_ext_federalist_debate"
+    ],
+    "row": 8,
+    "slot": 3
+  },
+  "ad_western_expeditions": {
+    "branch": "USA",
+    "requires": [
+      "ad_native_relations"
+    ],
+    "row": 9,
+    "slot": 1
+  }
+}

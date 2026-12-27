@@ -1,0 +1,48 @@
+{
+  "status": "STATIC PASS",
+  "scope": "validator sensitivity and regression only; synthetic inputs; not game acceptance",
+  "python": "3.12.16",
+  "pillow": "13.0.0",
+  "runner_unittests": 9,
+  "runner_cases": [
+    "automatic_discovery_requires_four",
+    "exp_transfer_count_requires_numeric_scope_and_recipient",
+    "layout_triplets",
+    "literal_sprite_lookup",
+    "no_old_zip_in_candidate_run",
+    "good_mutation_restored",
+    "case_collision",
+    "correct_mutation_restore",
+    "sha_mutation_restore"
+  ],
+  "regression_unittests": 9,
+  "regression_cases": [
+    "blocked_not_pass",
+    "cross_file_localisation",
+    "distro_manifest",
+    "duplicate_id",
+    "file_override",
+    "helper_member_mutation",
+    "historical_import",
+    "receipt",
+    "release_zip_crc"
+  ],
+  "script_mutation_triplets": {
+    "passed": 29,
+    "total": 29
+  },
+  "graphics_mutation_triplets": 20,
+  "graphics_boundary_controls": [
+    "vanilla sprite unresolved = BLOCKED, not FAIL",
+    "event without assigned custom art counted as fallback, not FAIL",
+    "missing GEKS map = BLOCKED, not PASS"
+  ],
+  "foch": {
+    "source": "https://github.com/Acture/foch/tree/25f5d836007d165d3ac3cf91b68f4ddb54ec37ee",
+    "cli_version": "foch-cli 0.0.3\ncwt-schema 65c982ce6fb8940ae2c10e244c22ba0bc67943b58ebfe6b7e2057ba7b161b5bf (embedded)",
+    "binary_sha256": "9304439e317cae2ff2ec456acbd2638ae9e005fc03de94d0cbe930a13cade3e8",
+    "compiler": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "license": "see original tools and reproduction docs",
+    "network_used_for": "public pinned toolchain sources and dependencies only; Foch runs offline, no game"
+  }
+}

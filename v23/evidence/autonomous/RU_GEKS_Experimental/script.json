@@ -1,0 +1,764 @@
+{
+  "tool": "ad-static",
+  "version": "1.0",
+  "mode": "static-only",
+  "catalog_source": "https://github.com/cwtools/cwtools-eu4-config/tree/a85622d368bbb7afca938ed70fdd5eda44aec769",
+  "files_parsed": 32,
+  "definitions": {
+    "decision": 224,
+    "event": 116,
+    "mission": 78,
+    "mission_series": 6,
+    "modifier": 204,
+    "trigger": 77
+  },
+  "literal_catalog_matches": {
+    "effect": [
+      "add_adm_power",
+      "add_army_tradition",
+      "add_base_production",
+      "add_base_tax",
+      "add_country_modifier",
+      "add_dip_power",
+      "add_inflation",
+      "add_mil_power",
+      "add_navy_tradition",
+      "add_prestige",
+      "add_province_modifier",
+      "add_republican_tradition",
+      "add_stability",
+      "add_treasury",
+      "add_war_exhaustion",
+      "cede_province",
+      "change_variable",
+      "clr_country_flag",
+      "country_event",
+      "custom_tooltip",
+      "remove_country_modifier",
+      "set_country_flag",
+      "set_province_flag",
+      "set_variable",
+      "swap_non_generic_missions"
+    ],
+    "modifier": [
+      "advisor_cost",
+      "army_tradition",
+      "build_cost",
+      "build_time",
+      "development_cost",
+      "diplomatic_reputation",
+      "global_autonomy",
+      "global_colonial_growth",
+      "global_ship_cost",
+      "global_tax_modifier",
+      "global_trade_goods_size_modifier",
+      "global_trade_power",
+      "global_unrest",
+      "governing_capacity",
+      "improve_relation_modifier",
+      "inflation_reduction",
+      "interest",
+      "land_maintenance_modifier",
+      "land_morale",
+      "local_defensiveness",
+      "local_development_cost",
+      "local_manpower_modifier",
+      "local_production_efficiency",
+      "local_tax_modifier",
+      "local_unrest",
+      "manpower_recovery_speed",
+      "movement_speed",
+      "naval_forcelimit_modifier",
+      "naval_maintenance_modifier",
+      "naval_morale",
+      "navy_tradition",
+      "num_accepted_cultures",
+      "prestige",
+      "production_efficiency",
+      "province_trade_power_modifier",
+      "stability_cost_modifier",
+      "state_maintenance_modifier",
+      "technology_cost",
+      "trade_efficiency",
+      "trade_steering"
+    ],
+    "trigger": [
+      "ai",
+      "alliance_with",
+      "always",
+      "area",
+      "army_size_percentage",
+      "army_tradition",
+      "base_manpower",
+      "base_production",
+      "calc_true_if",
+      "check_variable",
+      "colonial_region",
+      "continent",
+      "culture",
+      "custom_trigger_tooltip",
+      "development",
+      "exists",
+      "government",
+      "had_country_flag",
+      "has_building",
+      "has_country_flag",
+      "has_country_modifier",
+      "has_institution",
+      "has_port",
+      "has_province_flag",
+      "inflation",
+      "is_at_war",
+      "is_capital",
+      "is_city",
+      "is_colonial_nation",
+      "is_core",
+      "is_great_power",
+      "is_subject",
+      "liberty_desire",
+      "manpower_percentage",
+      "navy_size_percentage",
+      "navy_tradition",
+      "num_accepted_cultures",
+      "num_of_allies",
+      "num_of_centers_of_trade",
+      "num_of_heavy_ship",
+      "num_of_light_ship",
+      "num_of_loans",
+      "num_of_rebel_controlled_provinces",
+      "num_of_total_ports",
+      "owned_by",
+      "owns",
+      "owns_core_province",
+      "prestige",
+      "province_has_center_of_trade_of_level",
+      "province_id",
+      "republican_tradition",
+      "stability",
+      "tag",
+      "total_development",
+      "trade_goods",
+      "trade_income_percentage",
+      "treasury",
+      "war_exhaustion"
+    ]
+  },
+  "findings": [
+    {
+      "category": "events",
+      "status": "UNSUPPORTED",
+      "check": "event.hidden_without_option",
+      "file": "events/ad_v2_credit.txt",
+      "line": 79,
+      "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+    },
+    {
+      "category": "triggers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.trigger",
+      "file": "",
+      "line": 0,
+      "message": "58 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)"
+    },
+    {
+      "category": "effects",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.effect",
+      "file": "",
+      "line": 0,
+      "message": "25 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.modifier",
+      "file": "",
+      "line": 0,
+      "message": "40 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.allow",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.potential",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.decision",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.event",
+      "file": "",
+      "line": 0,
+      "message": "116/116 included instances passed"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission_series",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.namespace",
+      "file": "",
+      "line": 0,
+      "message": "116/116 included instances passed"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.option",
+      "file": "",
+      "line": 0,
+      "message": "115/115 included instances passed"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.id",
+      "file": "",
+      "line": 0,
+      "message": "116/116 included instances passed"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.name",
+      "file": "",
+      "line": 0,
+      "message": "312/312 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.acyclic",
+      "file": "",
+      "line": 0,
+      "message": "1/1 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.exists",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.literal",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.root_path",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.column",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.overlap",
+      "file": "",
+      "line": 0,
+      "message": "8/8 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.row",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.position",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.required_missions",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.slot",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.trigger",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.event",
+      "file": "",
+      "line": 0,
+      "message": "126/126 included instances passed"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.modifier",
+      "file": "",
+      "line": 0,
+      "message": "515/515 included instances passed"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.trigger",
+      "file": "",
+      "line": 0,
+      "message": "569/569 included instances passed"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_prestige",
+      "file": "",
+      "line": 0,
+      "message": "11/11 included instances passed"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_treasury",
+      "file": "",
+      "line": 0,
+      "message": "231/231 included instances passed"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.clr_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "73/73 included instances passed"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.has_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "817/817 included instances passed"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.set_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "587/587 included instances passed"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.tag",
+      "file": "",
+      "line": 0,
+      "message": "525/525 included instances passed"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.treasury",
+      "file": "",
+      "line": 0,
+      "message": "290/290 included instances passed"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "lexical.structure",
+      "file": "",
+      "line": 0,
+      "message": "32/32 included instances passed"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "top.assignment",
+      "file": "",
+      "line": 0,
+      "message": "424/424 included instances passed"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "engine.semantics",
+      "file": "",
+      "line": 0,
+      "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+    }
+  ],
+  "counts": {
+    "UNSUPPORTED": 5,
+    "STATIC PASS": 42
+  },
+  "checks_evaluated": [
+    {
+      "category": "decisions",
+      "check": "shape.allow",
+      "instances": 224,
+      "passed": 224
+    },
+    {
+      "category": "decisions",
+      "check": "shape.effect",
+      "instances": 224,
+      "passed": 224
+    },
+    {
+      "category": "decisions",
+      "check": "shape.potential",
+      "instances": 224,
+      "passed": 224
+    },
+    {
+      "category": "definitions",
+      "check": "block.modifier",
+      "instances": 204,
+      "passed": 204
+    },
+    {
+      "category": "definitions",
+      "check": "block.trigger",
+      "instances": 77,
+      "passed": 77
+    },
+    {
+      "category": "definitions",
+      "check": "unique.decision",
+      "instances": 224,
+      "passed": 224
+    },
+    {
+      "category": "definitions",
+      "check": "unique.event",
+      "instances": 116,
+      "passed": 116
+    },
+    {
+      "category": "definitions",
+      "check": "unique.mission",
+      "instances": 78,
+      "passed": 78
+    },
+    {
+      "category": "definitions",
+      "check": "unique.mission_series",
+      "instances": 6,
+      "passed": 6
+    },
+    {
+      "category": "definitions",
+      "check": "unique.modifier",
+      "instances": 204,
+      "passed": 204
+    },
+    {
+      "category": "definitions",
+      "check": "unique.trigger",
+      "instances": 77,
+      "passed": 77
+    },
+    {
+      "category": "events",
+      "check": "event.namespace",
+      "instances": 116,
+      "passed": 116
+    },
+    {
+      "category": "events",
+      "check": "event.option",
+      "instances": 115,
+      "passed": 115
+    },
+    {
+      "category": "events",
+      "check": "shape.id",
+      "instances": 116,
+      "passed": 116
+    },
+    {
+      "category": "events",
+      "check": "shape.name",
+      "instances": 312,
+      "passed": 312
+    },
+    {
+      "category": "missions",
+      "check": "dependency.acyclic",
+      "instances": 1,
+      "passed": 1
+    },
+    {
+      "category": "missions",
+      "check": "dependency.exists",
+      "instances": 87,
+      "passed": 87
+    },
+    {
+      "category": "missions",
+      "check": "dependency.literal",
+      "instances": 87,
+      "passed": 87
+    },
+    {
+      "category": "missions",
+      "check": "dependency.root_path",
+      "instances": 78,
+      "passed": 78
+    },
+    {
+      "category": "missions",
+      "check": "grid.column",
+      "instances": 6,
+      "passed": 6
+    },
+    {
+      "category": "missions",
+      "check": "grid.overlap",
+      "instances": 8,
+      "passed": 8
+    },
+    {
+      "category": "missions",
+      "check": "grid.row",
+      "instances": 78,
+      "passed": 78
+    },
+    {
+      "category": "missions",
+      "check": "shape.effect",
+      "instances": 78,
+      "passed": 78
+    },
+    {
+      "category": "missions",
+      "check": "shape.position",
+      "instances": 78,
+      "passed": 78
+    },
+    {
+      "category": "missions",
+      "check": "shape.required_missions",
+      "instances": 78,
+      "passed": 78
+    },
+    {
+      "category": "missions",
+      "check": "shape.slot",
+      "instances": 6,
+      "passed": 6
+    },
+    {
+      "category": "missions",
+      "check": "shape.trigger",
+      "instances": 78,
+      "passed": 78
+    },
+    {
+      "category": "references",
+      "check": "resolve.event",
+      "instances": 126,
+      "passed": 126
+    },
+    {
+      "category": "references",
+      "check": "resolve.modifier",
+      "instances": 515,
+      "passed": 515
+    },
+    {
+      "category": "references",
+      "check": "resolve.trigger",
+      "instances": 569,
+      "passed": 569
+    },
+    {
+      "category": "scope",
+      "check": "country_only.add_prestige",
+      "instances": 11,
+      "passed": 11
+    },
+    {
+      "category": "scope",
+      "check": "country_only.add_treasury",
+      "instances": 231,
+      "passed": 231
+    },
+    {
+      "category": "scope",
+      "check": "country_only.clr_country_flag",
+      "instances": 73,
+      "passed": 73
+    },
+    {
+      "category": "scope",
+      "check": "country_only.has_country_flag",
+      "instances": 817,
+      "passed": 817
+    },
+    {
+      "category": "scope",
+      "check": "country_only.set_country_flag",
+      "instances": 587,
+      "passed": 587
+    },
+    {
+      "category": "scope",
+      "check": "country_only.tag",
+      "instances": 525,
+      "passed": 525
+    },
+    {
+      "category": "scope",
+      "check": "country_only.treasury",
+      "instances": 290,
+      "passed": 290
+    },
+    {
+      "category": "syntax",
+      "check": "lexical.structure",
+      "instances": 32,
+      "passed": 32
+    },
+    {
+      "category": "syntax",
+      "check": "top.assignment",
+      "instances": 424,
+      "passed": 424
+    }
+  ]
+}

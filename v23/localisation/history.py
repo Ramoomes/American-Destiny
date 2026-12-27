@@ -33,7 +33,7 @@ def load_rows():
     if len({r['key'] for r in rows}) != len(rows):
         raise ValueError('Duplicate narrative keys')
     for r in rows:
-        if not KEY.fullmatch(r['key']) or not all(r.values()) or not re.fullmatch(r'HB-[A-K][0-9]{2}(;HB-[A-K][0-9]{2})*',r['source']):
+        if not KEY.fullmatch(r['key']) or not all(r.values()) or not re.fullmatch(r'(?:HB-[A-K][0-9]{2}|CO-[0-9]{2})(?:;(?:HB-[A-K][0-9]{2}|CO-[0-9]{2}))*',r['source']):
             raise ValueError(f'Bad narrative key/source: {r}')
         for v in (r['en'], r['ru']):
             if any(c in v for c in '"\r\n\t'):

@@ -1,0 +1,99 @@
+{
+  "Experimental": {
+    "current": {
+      "decision": 224,
+      "event": 116,
+      "mission": 78,
+      "modifier": 204,
+      "scripted_trigger": 77
+    },
+    "definition_changes": {
+      "art_only": 92,
+      "identical": 534,
+      "layout_or_prerequisites": 13,
+      "presentation_only": 8,
+      "script_change": 52
+    },
+    "effect_blocks": 618,
+    "mechanic_op_counts": {
+      "add_adm_power": 17,
+      "add_army_tradition": 1,
+      "add_base_production": 11,
+      "add_base_tax": 20,
+      "add_country_modifier": 181,
+      "add_dip_power": 13,
+      "add_inflation": 3,
+      "add_mil_power": 2,
+      "add_navy_tradition": 4,
+      "add_prestige": 11,
+      "add_province_modifier": 185,
+      "add_republican_tradition": 2,
+      "add_stability": 1,
+      "add_treasury": 231,
+      "add_war_exhaustion": 3,
+      "cede_province": 18,
+      "country_event": 126,
+      "remove_country_modifier": 22,
+      "swap_non_generic_missions": 1
+    },
+    "prior": {
+      "decision": 224,
+      "event": 116,
+      "mission": 78,
+      "modifier": 204,
+      "scripted_trigger": 77
+    },
+    "reference_sites": 1359,
+    "selected_effect_sites": 852,
+    "state_sites": 2140,
+    "state_symbols": 437
+  },
+  "Safe": {
+    "current": {
+      "decision": 215,
+      "event": 104,
+      "mission": 78,
+      "modifier": 204,
+      "scripted_trigger": 77
+    },
+    "definition_changes": {
+      "art_only": 89,
+      "identical": 524,
+      "layout_or_prerequisites": 13,
+      "presentation_only": 8,
+      "script_change": 44
+    },
+    "effect_blocks": 587,
+    "mechanic_op_counts": {
+      "add_adm_power": 17,
+      "add_army_tradition": 1,
+      "add_base_production": 11,
+      "add_base_tax": 20,
+      "add_country_modifier": 181,
+      "add_dip_power": 13,
+      "add_inflation": 3,
+      "add_mil_power": 2,
+      "add_navy_tradition": 4,
+      "add_prestige": 10,
+      "add_province_modifier": 185,
+      "add_republican_tradition": 2,
+      "add_stability": 1,
+      "add_treasury": 211,
+      "add_war_exhaustion": 3,
+      "country_event": 114,
+      "remove_country_modifier": 22,
+      "swap_non_generic_missions": 1
+    },
+    "prior": {
+      "decision": 215,
+      "event": 104,
+      "mission": 78,
+      "modifier": 204,
+      "scripted_trigger": 77
+    },
+    "reference_sites": 1344,
+    "selected_effect_sites": 801,
+    "state_sites": 2000,
+    "state_symbols": 410
+  }
+}

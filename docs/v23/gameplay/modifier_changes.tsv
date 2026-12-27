@@ -1,0 +1,5 @@
+id	old	new	event_choice_only
+ad_v2_customs	global_tax_modifier = 0.05 stability_cost_modifier = 0.05	global_tax_modifier = 0.05 stability_cost_modifier = 0.03	True
+ad_v2_deputies	global_unrest = -0.15 global_tax_modifier = -0.03	global_unrest = -0.15 global_tax_modifier = -0.02	True
+ad_v2_union	governing_capacity = 25	governing_capacity = 60	False
+ad_v2_power	prestige = 0.5	prestige = 0.5 diplomatic_reputation = 0.5	False

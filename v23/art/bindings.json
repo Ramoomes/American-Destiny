@@ -1,0 +1,507 @@
+[
+  {
+    "event": "ad_lab_v09.1",
+    "sprite": "ad_23_convoy_eventPicture",
+    "reason": "sea transport of foreign material aid"
+  },
+  {
+    "event": "american_destiny.110",
+    "sprite": "ad_23_coastal_fishing_eventPicture",
+    "reason": "fisheries and small craft"
+  },
+  {
+    "event": "american_destiny.111",
+    "sprite": "ad_23_workshop_eventPicture",
+    "reason": "furnace labour as a craft analogy"
+  },
+  {
+    "event": "american_destiny.117",
+    "sprite": "ad_23_canal_eventPicture",
+    "reason": "riverbank earthworks and water control"
+  },
+  {
+    "event": "american_destiny.125",
+    "sprite": "ad_23_silver_mine_eventPicture",
+    "reason": "western mining economy, not an image of Arizona"
+  },
+  {
+    "event": "american_destiny.152",
+    "sprite": "ad_23_river_steamer_eventPicture",
+    "reason": "a vessel that transports supplies; not a Pacific port photograph"
+  },
+  {
+    "event": "american_destiny.166",
+    "sprite": "ad_23_mountain_survey_eventPicture",
+    "reason": "western mountain claims"
+  },
+  {
+    "event": "american_destiny.171",
+    "sprite": "ad_23_workshop_eventPicture",
+    "reason": "a skilled workshop, not a precision instrument photograph"
+  },
+  {
+    "event": "american_destiny.180",
+    "sprite": "ad_23_capitol_eventPicture",
+    "reason": "seat of the federal government and its archives"
+  },
+  {
+    "event": "american_destiny.2010",
+    "sprite": "ad_23_lower_mississippi_eventPicture",
+    "reason": "New Orleans river landing"
+  },
+  {
+    "event": "american_destiny.2011",
+    "sprite": "ad_23_exchange_eventPicture",
+    "reason": "trade houses and negotiations"
+  },
+  {
+    "event": "american_destiny.2012",
+    "sprite": "ad_23_atlantic_port_eventPicture",
+    "reason": "negotiated access to a commercial landing"
+  },
+  {
+    "event": "american_destiny.2013",
+    "sprite": "ad_23_convoy_eventPicture",
+    "reason": "marine provisioning in the fisheries negotiations"
+  },
+  {
+    "event": "american_destiny.2020",
+    "sprite": "ad_23_convoy_eventPicture",
+    "reason": "maritime relief convoy"
+  },
+  {
+    "event": "american_destiny.2021",
+    "sprite": "ad_23_custom_house_eventPicture",
+    "reason": "custom-house accounting and an international claim"
+  },
+  {
+    "event": "american_destiny.2030",
+    "sprite": "ad_23_forge_eventPicture",
+    "reason": "manufactured goods acquired on credit"
+  },
+  {
+    "event": "american_destiny.2031",
+    "sprite": "ad_23_exchange_eventPicture",
+    "reason": "collection of a bill of exchange"
+  },
+  {
+    "event": "american_destiny.2032",
+    "sprite": "ad_23_court_eventPicture",
+    "reason": "claims and legal enforcement of debt"
+  },
+  {
+    "event": "american_destiny.21",
+    "sprite": "ad_23_forge_eventPicture",
+    "reason": "migrant craft workshops"
+  },
+  {
+    "event": "american_destiny.22",
+    "sprite": "ad_23_atlantic_port_eventPicture",
+    "reason": "overseas migrants arriving by water"
+  },
+  {
+    "event": "american_destiny.2200",
+    "sprite": "ad_23_atlantic_port_eventPicture",
+    "reason": "urban port congregations; a waterfront, not an ethnic portrait"
+  },
+  {
+    "event": "american_destiny.2201",
+    "sprite": "ad_23_schoolroom_eventPicture",
+    "reason": "education and schoolmasters"
+  },
+  {
+    "event": "american_destiny.2202",
+    "sprite": "ad_23_local_meeting_eventPicture",
+    "reason": "a local aid society in conversation; not an ethnic portrait"
+  },
+  {
+    "event": "american_destiny.2203",
+    "sprite": "ad_23_forge_eventPicture",
+    "reason": "workshops and trade associations, not a named ethnic portrait"
+  },
+  {
+    "event": "american_destiny.2204",
+    "sprite": "ad_23_court_eventPicture",
+    "reason": "court as a setting for conflicting land records"
+  },
+  {
+    "event": "american_destiny.2205",
+    "sprite": "ad_23_migration_eventPicture",
+    "reason": "western family settlement, not a Dutch group portrait"
+  },
+  {
+    "event": "american_destiny.2206",
+    "sprite": "ad_23_local_meeting_eventPicture",
+    "reason": "local discussion leading to petitions or council decisions"
+  },
+  {
+    "event": "american_destiny.2207",
+    "sprite": "ad_23_local_meeting_eventPicture",
+    "reason": "voluntary associations; not a depiction of the named community"
+  },
+  {
+    "event": "american_destiny.2208",
+    "sprite": "ad_23_silver_mine_eventPicture",
+    "reason": "a mining town landscape, not an ethnic portrait"
+  },
+  {
+    "event": "american_destiny.2209",
+    "sprite": "ad_23_local_meeting_eventPicture",
+    "reason": "informal cooperative discussion"
+  },
+  {
+    "event": "american_destiny.2210",
+    "sprite": "ad_23_schoolroom_eventPicture",
+    "reason": "reading and literacy; not a portrait of a community"
+  },
+  {
+    "event": "american_destiny.2211",
+    "sprite": "ad_23_atlantic_port_eventPicture",
+    "reason": "port of arrival for refugees, not a depiction of a particular community"
+  },
+  {
+    "event": "american_destiny.2212",
+    "sprite": "ad_23_atlantic_port_eventPicture",
+    "reason": "maritime arrival, not a Japanese portrait"
+  },
+  {
+    "event": "american_destiny.2213",
+    "sprite": "ad_21_event_2111_eventPicture",
+    "reason": "existing reconstruction/family-testimony panel; avoids substituting a stock family portrait"
+  },
+  {
+    "event": "american_destiny.2214",
+    "sprite": "ad_23_treaty_eventPicture",
+    "reason": "treaty diplomacy; Hicks’ retrospective Penn image is illustrative"
+  },
+  {
+    "event": "american_destiny.2215",
+    "sprite": "ad_23_lower_mississippi_eventPicture",
+    "reason": "communities of a Gulf port"
+  },
+  {
+    "event": "american_destiny.23",
+    "sprite": "ad_23_capitol_eventPicture",
+    "reason": "federal investment programme"
+  },
+  {
+    "event": "american_destiny.2300",
+    "sprite": "ad_23_schooners_eventPicture",
+    "reason": "coastal schooners in the repair trade"
+  },
+  {
+    "event": "american_destiny.2301",
+    "sprite": "ad_23_river_steamer_eventPicture",
+    "reason": "forwarding freight on inland waterways"
+  },
+  {
+    "event": "american_destiny.2302",
+    "sprite": "ad_23_harvest_eventPicture",
+    "reason": "the grain that is marketed after inspection"
+  },
+  {
+    "event": "american_destiny.2303",
+    "sprite": "ad_23_schooners_eventPicture",
+    "reason": "coastal commerce and small packets"
+  },
+  {
+    "event": "american_destiny.2304",
+    "sprite": "ad_23_rail_freight_eventPicture",
+    "reason": "heavy inland infrastructure and industry"
+  },
+  {
+    "event": "american_destiny.2305",
+    "sprite": "ad_23_canal_eventPicture",
+    "reason": "the towpath along a canal"
+  },
+  {
+    "event": "american_destiny.2306",
+    "sprite": "ad_23_flatboat_eventPicture",
+    "reason": "crew of an inland freight boat"
+  },
+  {
+    "event": "american_destiny.2307",
+    "sprite": "ad_23_harvest_eventPicture",
+    "reason": "grain grown for inland storage"
+  },
+  {
+    "event": "american_destiny.2308",
+    "sprite": "ad_23_mountain_survey_eventPicture",
+    "reason": "western terrain and its assay circuit"
+  },
+  {
+    "event": "american_destiny.2309",
+    "sprite": "ad_23_court_eventPicture",
+    "reason": "institutional adjudication of water claims"
+  },
+  {
+    "event": "american_destiny.2310",
+    "sprite": "ad_23_coastal_fishing_eventPicture",
+    "reason": "coastal pilotage"
+  },
+  {
+    "event": "american_destiny.2311",
+    "sprite": "ad_23_atlantic_port_eventPicture",
+    "reason": "coastal supply vessels"
+  },
+  {
+    "event": "american_destiny.24",
+    "sprite": "ad_23_capitol_eventPicture",
+    "reason": "the American end of a diplomatic exchange"
+  },
+  {
+    "event": "american_destiny.2400",
+    "sprite": "ad_23_woodland_eventPicture",
+    "reason": "the fur trade’s forest hinterland"
+  },
+  {
+    "event": "american_destiny.2402",
+    "sprite": "ad_23_textile_mill_eventPicture",
+    "reason": "an industrial works; not the Ford factory"
+  },
+  {
+    "event": "american_destiny.2403",
+    "sprite": "ad_23_rail_freight_eventPicture",
+    "reason": "freight network, not a depiction of Standard Oil"
+  },
+  {
+    "event": "american_destiny.241",
+    "sprite": "ad_23_harvest_eventPicture",
+    "reason": "cultivation supplying coastal trade, not a portrait of citrus species"
+  },
+  {
+    "event": "american_destiny.2500",
+    "sprite": "ad_23_lower_mississippi_eventPicture",
+    "reason": "a Louisiana river compact"
+  },
+  {
+    "event": "american_destiny.2501",
+    "sprite": "ad_23_exchange_eventPicture",
+    "reason": "commercial interests in the agreement"
+  },
+  {
+    "event": "american_destiny.2502",
+    "sprite": "ad_23_atlantic_port_eventPicture",
+    "reason": "sea traffic in a coastal compact"
+  },
+  {
+    "event": "american_destiny.2503",
+    "sprite": "ad_23_convoy_eventPicture",
+    "reason": "remote coastal fishing rights"
+  },
+  {
+    "event": "american_destiny.256",
+    "sprite": "ad_23_canal_eventPicture",
+    "reason": "canal engineering and water management"
+  },
+  {
+    "event": "american_destiny.2700",
+    "sprite": "ad_23_mountain_survey_eventPicture",
+    "reason": "mountain scenery on a western survey"
+  },
+  {
+    "event": "american_destiny.290",
+    "sprite": "ad_23_lower_mississippi_eventPicture",
+    "reason": "waterfront commerce; not a portrayal of Hawaiʻi"
+  },
+  {
+    "event": "american_destiny.308",
+    "sprite": "ad_23_harvest_eventPicture",
+    "reason": "summer crop surpluses"
+  },
+  {
+    "event": "american_destiny.311",
+    "sprite": "ad_23_silver_mine_eventPicture",
+    "reason": "a western silver mine"
+  },
+  {
+    "event": "american_destiny.319",
+    "sprite": "ad_23_harvest_eventPicture",
+    "reason": "grain cultivation"
+  },
+  {
+    "event": "american_destiny.32",
+    "sprite": "ad_23_court_eventPicture",
+    "reason": "a hearing on market power, illustrative courtroom"
+  },
+  {
+    "event": "american_destiny.321",
+    "sprite": "ad_23_flatboat_eventPicture",
+    "reason": "river transport for meat packing"
+  },
+  {
+    "event": "american_destiny.378",
+    "sprite": "ad_23_harvest_eventPicture",
+    "reason": "dry-farming grain economy"
+  },
+  {
+    "event": "american_destiny.384",
+    "sprite": "ad_23_livestock_eventPicture",
+    "reason": "raising horses on pasture"
+  },
+  {
+    "event": "american_destiny.386",
+    "sprite": "ad_23_lower_mississippi_eventPicture",
+    "reason": "sugar exchange and river commerce"
+  },
+  {
+    "event": "american_destiny.412",
+    "sprite": "ad_23_coastal_fishing_eventPicture",
+    "reason": "New England working sailors"
+  },
+  {
+    "event": "american_destiny.415",
+    "sprite": "ad_23_river_steamer_eventPicture",
+    "reason": "American river trade and the inspection of its cargo"
+  },
+  {
+    "event": "american_destiny.416",
+    "sprite": "ad_23_schooners_eventPicture",
+    "reason": "a Maine lumber vessel"
+  },
+  {
+    "event": "american_destiny.420",
+    "sprite": "ad_23_silver_mine_eventPicture",
+    "reason": "extractive industry; analogous silver works, not the named copper mine"
+  },
+  {
+    "event": "american_destiny.425",
+    "sprite": "ad_23_flatboat_eventPicture",
+    "reason": "river transport serving flour mills"
+  },
+  {
+    "event": "american_destiny.426",
+    "sprite": "ad_23_woodland_eventPicture",
+    "reason": "woodland trade depots"
+  },
+  {
+    "event": "american_destiny.430",
+    "sprite": "ad_23_flatboat_eventPicture",
+    "reason": "boats carrying timber from riverside landings"
+  },
+  {
+    "event": "american_destiny.431",
+    "sprite": "ad_23_silver_mine_eventPicture",
+    "reason": "a Montana works, not a copper-works portrait"
+  },
+  {
+    "event": "american_destiny.440",
+    "sprite": "ad_23_woodland_eventPicture",
+    "reason": "woodland resources and naval supplies"
+  },
+  {
+    "event": "american_destiny.441",
+    "sprite": "ad_23_harvest_eventPicture",
+    "reason": "seed stocks for the plains"
+  },
+  {
+    "event": "american_destiny.442",
+    "sprite": "ad_23_river_crossing_eventPicture",
+    "reason": "stock on an overland river crossing"
+  },
+  {
+    "event": "american_destiny.445",
+    "sprite": "ad_23_woodland_eventPicture",
+    "reason": "standing timber for masts"
+  },
+  {
+    "event": "american_destiny.447",
+    "sprite": "ad_23_river_crossing_eventPicture",
+    "reason": "crossing a river with agricultural loads"
+  },
+  {
+    "event": "american_destiny.450",
+    "sprite": "ad_23_canal_eventPicture",
+    "reason": "shared irrigation infrastructure, not a New Mexico site"
+  },
+  {
+    "event": "american_destiny.459",
+    "sprite": "ad_23_silver_mine_eventPicture",
+    "reason": "silver mining in the nineteenth-century West"
+  },
+  {
+    "event": "american_destiny.462",
+    "sprite": "ad_23_exchange_eventPicture",
+    "reason": "a commercial exchange; not a documentary fur auction"
+  },
+  {
+    "event": "american_destiny.471",
+    "sprite": "ad_23_flatboat_eventPicture",
+    "reason": "river grain freight"
+  },
+  {
+    "event": "american_destiny.474",
+    "sprite": "ad_23_livestock_eventPicture",
+    "reason": "livestock inspection and husbandry"
+  },
+  {
+    "event": "american_destiny.481",
+    "sprite": "ad_23_schooners_eventPicture",
+    "reason": "commercial timber shipping"
+  },
+  {
+    "event": "american_destiny.490",
+    "sprite": "ad_23_workshop_eventPicture",
+    "reason": "ironworking in a foundry economy"
+  },
+  {
+    "event": "american_destiny.550",
+    "sprite": "ad_23_textile_mill_eventPicture",
+    "reason": "early industrial spinning and water power"
+  },
+  {
+    "event": "american_destiny.570",
+    "sprite": "ad_23_harvest_eventPicture",
+    "reason": "cultivated land; not a direct depiction of indigo production"
+  },
+  {
+    "event": "american_destiny.571",
+    "sprite": "ad_23_harvest_eventPicture",
+    "reason": "insurance against harvest losses"
+  },
+  {
+    "event": "american_destiny.607",
+    "sprite": "ad_23_livestock_eventPicture",
+    "reason": "cattle as inland commerce"
+  },
+  {
+    "event": "american_destiny.617",
+    "sprite": "ad_23_livestock_eventPicture",
+    "reason": "raising livestock"
+  },
+  {
+    "event": "american_destiny.639",
+    "sprite": "ad_23_canal_eventPicture",
+    "reason": "water-management infrastructure"
+  },
+  {
+    "event": "american_destiny.646",
+    "sprite": "ad_23_lower_mississippi_eventPicture",
+    "reason": "busy wharves; New Orleans is a visual analogue"
+  },
+  {
+    "event": "american_destiny.665",
+    "sprite": "ad_23_maple_eventPicture",
+    "reason": "barrels and timber at a sugar camp"
+  },
+  {
+    "event": "american_destiny.672",
+    "sprite": "ad_23_coastal_fishing_eventPicture",
+    "reason": "a fisheries crew at sea"
+  },
+  {
+    "event": "american_destiny.680",
+    "sprite": "ad_23_livestock_eventPicture",
+    "reason": "cattle in a farm economy"
+  },
+  {
+    "event": "american_destiny.693",
+    "sprite": "ad_23_workshop_eventPicture",
+    "reason": "the heat and work of a furnace"
+  },
+  {
+    "event": "american_destiny.696",
+    "sprite": "ad_23_livestock_eventPicture",
+    "reason": "livestock in husbandry"
+  }
+]

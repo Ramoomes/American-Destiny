@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "scope": "unpacked_mod",
+  "edition": "RU_GEKS_Safe",
+  "metrics": {
+    "common/event_modifiers_files": 8,
+    "decisions_files": 13,
+    "entries_with_geks_glyphs": 1338,
+    "event.picture_references": 104,
+    "events": 104,
+    "events_files": 6,
+    "image_files": 119,
+    "images_decoded": 119,
+    "interface_files": 1,
+    "loc_refs_checked": 1336,
+    "loc_refs_resolved": 1336,
+    "localization_entries": 1338,
+    "localization_files": 1,
+    "mission.icon_references": 78,
+    "missions": 78,
+    "missions_files": 1,
+    "sprite_definitions": 119,
+    "sprite_refs_resolved": 182,
+    "texture_paths": 119,
+    "texture_paths_resolved": 119,
+    "unique_localization_keys": 1338
+  },
+  "formats": {
+    ".dds": 119
+  },
+  "counts": {
+    "BLOCKED": 1,
+    "STATIC PASS": 4
+  },
+  "findings": [
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "external.engine_sources",
+      "file": "",
+      "line": 0,
+      "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim."
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "sprite.resolve.summary",
+      "file": "",
+      "line": 0,
+      "message": "182 references resolved to local registrations"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.decode.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 raster files fully decoded; not rendered"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.paths.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 exact registered texture paths found"
+    },
+    {
+      "category": "localization",
+      "status": "STATIC PASS",
+      "check": "loc.references.summary",
+      "file": "",
+      "line": 0,
+      "message": "1336 references resolved to local keys"
+    }
+  ]
+}

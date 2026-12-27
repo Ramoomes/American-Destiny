@@ -1,0 +1,23 @@
+USA exclusions, formation refreshes inserted: {'missions': 0, 'decisions': 0}
+Theme-based local mission icon references: 0
+Проверьте содержимое перед отправкой: [synthetic temporary diagnostics ZIP]
+Откат выполнен. Текущая пара сохранена в AD23-backups.
+{
+  "status": "STATIC/MOCK PASS",
+  "wrong_hash_rejected": true,
+  "installed_inventory": 154,
+  "tamper_missing_extra_diagnosed": {
+    "missing": [
+      "american_destiny_v23/missions/ad_v2.txt"
+    ],
+    "extra": [
+      "american_destiny_v23/extra.txt"
+    ],
+    "changed": [
+      "american_destiny_v23/descriptor.mod"
+    ]
+  },
+  "rollback_prior_exact": true,
+  "v22_unchanged": true,
+  "actual_eu4": "NOT TESTED"
+}

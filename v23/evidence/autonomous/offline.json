@@ -1,0 +1,142 @@
+{
+  "tool": "Foch",
+  "expected_source_pin": "25f5d836007d165d3ac3cf91b68f4ddb54ec37ee",
+  "inputs": "isolated control mod, not claimed as v2.2 runtime proof",
+  "findings": [
+    {
+      "category": "simulation",
+      "check": "decision_reward_and_consumed_gate",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline: 7 assertions; explicit initial state, action and observed result.",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "delayed_event_chain",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline: 7 assertions; explicit initial state, action and observed result.",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "guarded_award_replayed",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline: 11 assertions; explicit initial state, action and observed result.",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "duplicate-award.triplet",
+      "status": "SIMULATION PASS",
+      "message": "Guard present: pass; removed: second-claim assertion fails in Foch; restored original bytes: pass. See all three raw runs.",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "unavailable_decision",
+      "status": "UNSUPPORTED",
+      "message": "take_decision ad_control_franchise: the country is not allowed to take — the decision's allow        block does not hold in the model",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "unsupported_income",
+      "status": "UNSUPPORTED",
+      "message": "tests/control.txt:13:14: add_years_of_income is a known game effect the offline model refuses to approximate",
+      "file": null,
+      "line": null
+    }
+  ],
+  "runs": [
+    {
+      "phase": "positive",
+      "exit": 0,
+      "raw": "run-y8a_op7_/positive/result.json",
+      "sha256": "52c7ed4b45946e7fb033ed6eefa0956b85f4cc702d8275aa4b2f8ae4b5c586f7",
+      "original_foch_json_sha256": "c4505d80b805fad6d846e8d674e6f9017e783f6194c6efacc239eb82e1fdd4bf",
+      "source_sha256": "e4ee6139e403acd0a5268691267c263f7878debd60ae809c9c24baf810fcf106",
+      "evidence": "unpinned",
+      "scope": {
+        "base": "missing",
+        "tags": "not_checked",
+        "events": "not_checked",
+        "detail": "Country tags and event definitions were not checked because no matching base was loaded. A vanilla tag or event is not reported as unknown."
+      },
+      "cases": {
+        "guarded_award_replayed": "pass",
+        "decision_reward_and_consumed_gate": "pass",
+        "delayed_event_chain": "pass"
+      }
+    },
+    {
+      "phase": "mutation",
+      "exit": 1,
+      "raw": "run-y8a_op7_/mutation/result.json",
+      "sha256": "83b431f8418a4159944a8269a048dc680f0a58d087f409a8180f539e36156bb0",
+      "original_foch_json_sha256": "df15668473e7d721822bee258649954060f9ded309903eae4d798a0f1c7271ca",
+      "source_sha256": "687fd72e9d32729ca1a741a3d721de3b00c7b89f487c018451ae1b337af9ea74",
+      "evidence": "unpinned",
+      "scope": {
+        "base": "missing",
+        "tags": "not_checked",
+        "events": "not_checked",
+        "detail": "Country tags and event definitions were not checked because no matching base was loaded. A vanilla tag or event is not reported as unknown."
+      },
+      "cases": {
+        "guarded_award_replayed": "fail",
+        "decision_reward_and_consumed_gate": "pass",
+        "delayed_event_chain": "pass"
+      }
+    },
+    {
+      "phase": "recovery",
+      "exit": 0,
+      "raw": "run-y8a_op7_/recovery/result.json",
+      "sha256": "1be16dc8e1c7762d5d0e4be5b1e3f746c59286a18b1f30fffc9fd1c5bb3d9624",
+      "original_foch_json_sha256": "a7cffae90c34fcbdb3192e3fcdc7693c11806c2d38a03a5507bbd18121f6ab38",
+      "source_sha256": "e4ee6139e403acd0a5268691267c263f7878debd60ae809c9c24baf810fcf106",
+      "evidence": "unpinned",
+      "scope": {
+        "base": "missing",
+        "tags": "not_checked",
+        "events": "not_checked",
+        "detail": "Country tags and event definitions were not checked because no matching base was loaded. A vanilla tag or event is not reported as unknown."
+      },
+      "cases": {
+        "guarded_award_replayed": "pass",
+        "decision_reward_and_consumed_gate": "pass",
+        "delayed_event_chain": "pass"
+      }
+    },
+    {
+      "phase": "boundaries",
+      "exit": 1,
+      "raw": "run-y8a_op7_/boundaries/result.json",
+      "sha256": "5cf12d1fa6a8fa4df656ceb20c2bd5f916622417dd3e5ea7e576b03a6ecfd741",
+      "original_foch_json_sha256": "2fa1ac22cf7028750ec549a109f36f8886f560996be605ab0c03f9b7587f1768",
+      "evidence": "unpinned",
+      "cases": {
+        "unavailable_decision": "unsupported",
+        "unsupported_income": "unsupported"
+      }
+    }
+  ],
+  "tool_version": "foch-cli 0.0.3\ncwt-schema 65c982ce6fb8940ae2c10e244c22ba0bc67943b58ebfe6b7e2057ba7b161b5bf (embedded)",
+  "binary_sha256": "9304439e317cae2ff2ec456acbd2638ae9e005fc03de94d0cbe930a13cade3e8",
+  "fixture_sha256": {
+    "decisions/ad_control.txt": "1c8c047c41969899dc3b240e57a5551478cb801ee57332524c600f6b4437f35b",
+    "descriptor.mod": "5730333aeb1cca11bf34e19df313815c1fce9eb4b161e3dc58ce011a9832de4b",
+    "events/ad_control.txt": "e4ee6139e403acd0a5268691267c263f7878debd60ae809c9c24baf810fcf106",
+    "tests/control.txt": "086b75c57840b8db64286a98bcc34e583027bb8bc4b94e8cd034568d8a205205"
+  },
+  "boundary_fixture_sha256": "61920e17b3b9feffaebb17fb126ec20fb3f13224999a16546155b735a1bb07ab",
+  "counts": {
+    "SIMULATION PASS": 4,
+    "UNSUPPORTED": 2
+  }
+}

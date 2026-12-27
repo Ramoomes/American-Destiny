@@ -1,3 +1,10 @@
+# American Destiny v2.3 RC1 — 27.12.2026
+Ветка feature/v23-historical-immersion, база 4d117e63fdd70dbf11cdd60577a09a8d57f5b05f; четыре v2.2 заморожены, G08 b11abe761fef9f1a71b40f9b616e6470e23480d3 не изменён.
+[Итоговый отчёт](v23/REPORT.md) · [четыре ZIP и Helper](../dist/) · [манифест](../v23/manifest.json) · [автономная приёмка](../v23/evidence/autonomous/REPORT.md) · [handoff v2.4](../v23/handoff/README.md).
+228 STATIC PASS / 34 SIMULATION PASS / 0 FAIL / 52 UNSUPPORTED / 22 BLOCKED / 5 NOT TESTED. Восемь прежних FAIL исправлены в проверенных финальных ZIP. 78 миссий, пять слотов USA; 119 DDS, 99/101 пар историко-утверждённого текста + 11 подсказок. Игровой ENGINE/VISUAL/GEKS PASS не получен. Архивы воспроизводимы из v23/build.py. В v2.4 не переходить без задания; G08 не повторять. Для следующего отдельного этапа использовать точные SHA в manifest и G08-DELTA. Чистая установка и игровые ворота отдельно.
+ 
+## История основания
+ 
 # American Destiny 2.2 · feature/v22-integrated
 База 2.1 051fd7e08c96eda9dcaf6b44f425768f34a7d0d1. G4-D — v22/Artwork.zip распаковать в v22. 78 миссий и 14 событий, включая 8 пилотов из feature/visual-production. Новые мастера отдельно в American_Destiny_22_Masters.zip. Листы mission.jpg, event.jpg. Без проверки в игре. Осталось 102 события EXP.
 G4/G6 · база 4412b8d6b3b3636de1a4d796d9010b14bd53f906. 92 DDS подключены. Safe 78/215/104/204/1327, EXP 78/224/116/204/1374. Проверены GEKS, граф, 14 пар переводов EXP, отключение графики на макете и повторные SHA-256. Добавлены изыскания, атлас, связь с предприятиями и кредитом. 

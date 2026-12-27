@@ -1,3 +1,8 @@
+# Актуальный статус · 27.12.2026 · v2.3 Historical Immersion RC1
+Автономная работа V23-A–F завершена; реальная игровая приёмка открыта. [Отчёт](v23/REPORT.md), [контрольная точка](WORK-CHECKPOINT.md), [rebuild](../v23/build.py), [handoff](../v23/handoff/README.md). Четыре проверенных кандидата, 228 STATIC PASS, 34 SIMULATION PASS, 0 FAIL; ограничения 52 UNSUPPORTED, 22 BLOCKED, 5 NOT TESTED. Это не релиз, принятый в игре. G08 завершён отдельно только как исследование; v2.4 не начата. Переход после отдельного поручения.
+ 
+## Исторические статусы
+ 
 # [2.2 Integrated Edition](WORK-CHECKPOINT.md) · 26.12.2026
 
 [Четыре сборки и Test Helper](../dist/) · [Инструкция](../v22/helper/START.md). 78 миссий, 92 DDS, 104 события Safe и 116 Experimental. Установка и откат проверены на макете. Следующий этап — живая проверка RU GEKS Safe на EU4 1.37.5. Сохранены контрольные 2.0 и 2.1.

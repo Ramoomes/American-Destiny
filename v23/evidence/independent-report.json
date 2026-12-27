@@ -1,0 +1,3139 @@
+{
+  "schema_version": 2,
+  "release_version": "2.3",
+  "groups": [
+    "archive",
+    "graphics",
+    "offline",
+    "regression",
+    "script"
+  ],
+  "utc": "2026-12-27T13:01:20.977866+00:00",
+  "seconds": 5.607,
+  "packages": [
+    {
+      "edition": "EN_Experimental",
+      "package": "American_Destiny_2.3_EN_Experimental.zip",
+      "sha256": "2d220cb7eee0926b97fe0994995cfd686f6cd7cbdfc98f28cd2e050804ba786d",
+      "counts": {
+        "STATIC PASS": 57,
+        "UNSUPPORTED": 13,
+        "BLOCKED": 5,
+        "NOT TESTED": 1,
+        "SIMULATION PASS": 8
+      }
+    },
+    {
+      "edition": "EN_Safe",
+      "package": "American_Destiny_2.3_EN_Safe.zip",
+      "sha256": "84c2a179967ed2c2fa1429743fc07b0e3fbab23e45b17de53a29e461a4ed69b6",
+      "counts": {
+        "STATIC PASS": 57,
+        "UNSUPPORTED": 12,
+        "BLOCKED": 5,
+        "NOT TESTED": 1,
+        "SIMULATION PASS": 7
+      }
+    },
+    {
+      "edition": "RU_GEKS_Experimental",
+      "package": "American_Destiny_2.3_RU_GEKS_Experimental.zip",
+      "sha256": "a4a370e2a51693e011c4cde8a895186e10e112cecfa02d5ac13d2b6a66349e81",
+      "counts": {
+        "STATIC PASS": 57,
+        "UNSUPPORTED": 13,
+        "BLOCKED": 5,
+        "NOT TESTED": 1,
+        "SIMULATION PASS": 8
+      }
+    },
+    {
+      "edition": "RU_GEKS_Safe",
+      "package": "American_Destiny_2.3_RU_GEKS_Safe.zip",
+      "sha256": "c19a0a680f8f3600df197928da076e898d5b31edb26d34e6f72e58f110f559ae",
+      "counts": {
+        "STATIC PASS": 57,
+        "UNSUPPORTED": 12,
+        "BLOCKED": 5,
+        "NOT TESTED": 1,
+        "SIMULATION PASS": 7
+      }
+    }
+  ],
+  "counts": {
+    "STATIC PASS": 228,
+    "UNSUPPORTED": 52,
+    "BLOCKED": 22,
+    "NOT TESTED": 5,
+    "SIMULATION PASS": 34
+  },
+  "findings": [
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "published_sha256",
+      "file": "American_Destiny_2.3_EN_Experimental.zip",
+      "line": 0,
+      "message": "2d220cb7eee0926b97fe0994995cfd686f6cd7cbdfc98f28cd2e050804ba786d",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "zip_crc_safe_paths",
+      "file": "American_Destiny_2.3_EN_Experimental.zip",
+      "line": 0,
+      "message": "158 members; 3191185 uncompressed bytes",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "single_payload_root",
+      "file": "",
+      "line": 0,
+      "message": "American_Destiny_2.3_EN_Experimental/american_destiny_v23",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.package_root",
+      "file": "American_Destiny_2.3_EN_Experimental.zip",
+      "line": 0,
+      "message": "ZIP has one versioned outer directory and an independent v2.3 mod root.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.descriptor_pair",
+      "file": "American_Destiny_2.3_EN_Experimental.zip",
+      "line": 0,
+      "message": "Descriptor pair must agree on v2.3 and EU4 1.37.5 and select the v23 path.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.required_members",
+      "file": "American_Destiny_2.3_EN_Experimental.zip",
+      "line": 0,
+      "message": "Missing exact required members: []",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.member_hashes",
+      "file": "American_Destiny_2.3_EN_Experimental.zip",
+      "line": 0,
+      "message": "157 manifest entries, malformed rows=[], missing=[], extra=[], wrong digests=[].",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_21.txt",
+      "line": 46,
+      "message": "ad_21_works_steel must retain its -0.025 effect under the corrected global_ship_cost modifier.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_v2.txt",
+      "line": 12,
+      "message": "ad_v2_yards must retain its -0.05 effect under the corrected global_ship_cost modifier.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.territorial_transfer_profile",
+      "file": "American_Destiny_2.3_EN_Experimental.zip",
+      "line": 0,
+      "message": "Expected exact province-scope transfers to USA: {'events/ad_21.txt': 14, 'events/ad_v2_external.txt': 4}; found {'events/ad_21.txt': 14, 'events/ad_v2_external.txt': 4}; malformed/historical=[].",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "UNSUPPORTED",
+      "check": "event.hidden_without_option",
+      "file": "events/ad_v2_credit.txt",
+      "line": 79,
+      "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "triggers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.trigger",
+      "file": "",
+      "line": 0,
+      "message": "58 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "effects",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.effect",
+      "file": "",
+      "line": 0,
+      "message": "25 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.modifier",
+      "file": "",
+      "line": 0,
+      "message": "40 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "canton; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "nippon; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "philippines; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.allow",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.potential",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.decision",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.event",
+      "file": "",
+      "line": 0,
+      "message": "116/116 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission_series",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.namespace",
+      "file": "",
+      "line": 0,
+      "message": "116/116 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.option",
+      "file": "",
+      "line": 0,
+      "message": "115/115 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.id",
+      "file": "",
+      "line": 0,
+      "message": "116/116 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.name",
+      "file": "",
+      "line": 0,
+      "message": "312/312 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.acyclic",
+      "file": "",
+      "line": 0,
+      "message": "1/1 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.exists",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.literal",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.root_path",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.column",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.overlap",
+      "file": "",
+      "line": 0,
+      "message": "8/8 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.row",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.position",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.required_missions",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.slot",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.trigger",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.event",
+      "file": "",
+      "line": 0,
+      "message": "126/126 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.modifier",
+      "file": "",
+      "line": 0,
+      "message": "515/515 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.trigger",
+      "file": "",
+      "line": 0,
+      "message": "569/569 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_prestige",
+      "file": "",
+      "line": 0,
+      "message": "11/11 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_treasury",
+      "file": "",
+      "line": 0,
+      "message": "231/231 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.clr_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "73/73 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.has_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "817/817 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.set_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "587/587 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.tag",
+      "file": "",
+      "line": 0,
+      "message": "525/525 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.treasury",
+      "file": "",
+      "line": 0,
+      "message": "290/290 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "lexical.structure",
+      "file": "",
+      "line": 0,
+      "message": "32/32 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "top.assignment",
+      "file": "",
+      "line": 0,
+      "message": "424/424 included instances passed",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "engine.semantics",
+      "file": "",
+      "line": 0,
+      "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "external.engine_sources",
+      "file": "",
+      "line": 0,
+      "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "sprite.resolve.summary",
+      "file": "",
+      "line": 0,
+      "message": "193 references resolved to local registrations",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.decode.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 raster files fully decoded; not rendered",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.paths.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 exact registered texture paths found",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "localization",
+      "status": "STATIC PASS",
+      "check": "loc.references.summary",
+      "file": "",
+      "line": 0,
+      "message": "1399 references resolved to local keys",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "package",
+      "status": "NOT TESTED",
+      "check": "release.archives",
+      "file": ".",
+      "line": null,
+      "message": "Not repository root; run separately on the pinned repository for archive provenance.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "package",
+      "status": "BLOCKED",
+      "check": "install.inventory",
+      "file": ".",
+      "line": null,
+      "message": "Independent post-install state.json and actual installed pair not supplied. A release archive does not certify an installation.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "historical_diagnostics",
+      "status": "BLOCKED",
+      "check": "diagnostics.input",
+      "file": "diagnostics.zip",
+      "line": null,
+      "message": "Original v2.2 Helper report/error.log not supplied. Historical symptoms are not independent engine evidence.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "STATIC PASS",
+      "check": "compat.duplicate_id",
+      "file": ".",
+      "line": null,
+      "message": "2131 distinct keys in supported definition namespaces; no duplicate keys there.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.vanilla",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.geks",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "UNSUPPORTED",
+      "check": "compat.engine",
+      "file": ".",
+      "line": null,
+      "message": "No engine/load-order/GUI, DLC archives, savegame, or runtime merge semantics validated.",
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_award_twice",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 11 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_underfunded",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 5 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_conditions",
+      "status": "UNSUPPORTED",
+      "message": "tests/candidate.txt:114:28: war_exhaustion is a known game trigger the offline model refuses to approximate",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_has_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 2 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_lacks_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 1 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_missing_core",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:38:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_owned_and_cored",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:30:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_decision",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 8 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_repeat_blocked",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: unavailable to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is unavailable to take — the decision's potential \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 2.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_underfunded",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: not allowed to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is not allowed to take — the decision's allow \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "louisiana_transfer_fragment",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 2 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "stale_support_cleanup_effect",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 3 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_event_choices",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.1 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "congress_delayed_chain",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.2100 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_guard_sensitivity",
+      "status": "SIMULATION PASS",
+      "message": "Source effect: first and second claim pass; removing exact guard makes second claim fail; restored bytes pass.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "published_sha256",
+      "file": "American_Destiny_2.3_EN_Safe.zip",
+      "line": 0,
+      "message": "84c2a179967ed2c2fa1429743fc07b0e3fbab23e45b17de53a29e461a4ed69b6",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "zip_crc_safe_paths",
+      "file": "American_Destiny_2.3_EN_Safe.zip",
+      "line": 0,
+      "message": "156 members; 3160764 uncompressed bytes",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "single_payload_root",
+      "file": "",
+      "line": 0,
+      "message": "American_Destiny_2.3_EN_Safe/american_destiny_v23",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.package_root",
+      "file": "American_Destiny_2.3_EN_Safe.zip",
+      "line": 0,
+      "message": "ZIP has one versioned outer directory and an independent v2.3 mod root.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.descriptor_pair",
+      "file": "American_Destiny_2.3_EN_Safe.zip",
+      "line": 0,
+      "message": "Descriptor pair must agree on v2.3 and EU4 1.37.5 and select the v23 path.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.required_members",
+      "file": "American_Destiny_2.3_EN_Safe.zip",
+      "line": 0,
+      "message": "Missing exact required members: []",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.member_hashes",
+      "file": "American_Destiny_2.3_EN_Safe.zip",
+      "line": 0,
+      "message": "155 manifest entries, malformed rows=[], missing=[], extra=[], wrong digests=[].",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_21.txt",
+      "line": 46,
+      "message": "ad_21_works_steel must retain its -0.025 effect under the corrected global_ship_cost modifier.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_v2.txt",
+      "line": 12,
+      "message": "ad_v2_yards must retain its -0.05 effect under the corrected global_ship_cost modifier.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.territorial_transfer_profile",
+      "file": "American_Destiny_2.3_EN_Safe.zip",
+      "line": 0,
+      "message": "Expected exact province-scope transfers to USA: {}; found {}; malformed/historical=[].",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "triggers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.trigger",
+      "file": "",
+      "line": 0,
+      "message": "56 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "effects",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.effect",
+      "file": "",
+      "line": 0,
+      "message": "24 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.modifier",
+      "file": "",
+      "line": 0,
+      "message": "40 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "canton; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "nippon; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "philippines; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.allow",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.potential",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.decision",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.event",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission_series",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.namespace",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.option",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.id",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.name",
+      "file": "",
+      "line": 0,
+      "message": "291/291 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.acyclic",
+      "file": "",
+      "line": 0,
+      "message": "1/1 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.exists",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.literal",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.root_path",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.column",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.overlap",
+      "file": "",
+      "line": 0,
+      "message": "8/8 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.row",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.position",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.required_missions",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.slot",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.trigger",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.event",
+      "file": "",
+      "line": 0,
+      "message": "114/114 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.modifier",
+      "file": "",
+      "line": 0,
+      "message": "512/512 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.trigger",
+      "file": "",
+      "line": 0,
+      "message": "569/569 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_prestige",
+      "file": "",
+      "line": 0,
+      "message": "10/10 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_treasury",
+      "file": "",
+      "line": 0,
+      "message": "211/211 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.clr_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "43/43 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.has_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "735/735 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.set_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "559/559 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.tag",
+      "file": "",
+      "line": 0,
+      "message": "488/488 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.treasury",
+      "file": "",
+      "line": 0,
+      "message": "261/261 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "lexical.structure",
+      "file": "",
+      "line": 0,
+      "message": "30/30 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "top.assignment",
+      "file": "",
+      "line": 0,
+      "message": "410/410 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "engine.semantics",
+      "file": "",
+      "line": 0,
+      "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "external.engine_sources",
+      "file": "",
+      "line": 0,
+      "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "sprite.resolve.summary",
+      "file": "",
+      "line": 0,
+      "message": "182 references resolved to local registrations",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.decode.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 raster files fully decoded; not rendered",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.paths.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 exact registered texture paths found",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "localization",
+      "status": "STATIC PASS",
+      "check": "loc.references.summary",
+      "file": "",
+      "line": 0,
+      "message": "1336 references resolved to local keys",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "package",
+      "status": "NOT TESTED",
+      "check": "release.archives",
+      "file": ".",
+      "line": null,
+      "message": "Not repository root; run separately on the pinned repository for archive provenance.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "package",
+      "status": "BLOCKED",
+      "check": "install.inventory",
+      "file": ".",
+      "line": null,
+      "message": "Independent post-install state.json and actual installed pair not supplied. A release archive does not certify an installation.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "historical_diagnostics",
+      "status": "BLOCKED",
+      "check": "diagnostics.input",
+      "file": "diagnostics.zip",
+      "line": null,
+      "message": "Original v2.2 Helper report/error.log not supplied. Historical symptoms are not independent engine evidence.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "STATIC PASS",
+      "check": "compat.duplicate_id",
+      "file": ".",
+      "line": null,
+      "message": "2063 distinct keys in supported definition namespaces; no duplicate keys there.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.vanilla",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.geks",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "UNSUPPORTED",
+      "check": "compat.engine",
+      "file": ".",
+      "line": null,
+      "message": "No engine/load-order/GUI, DLC archives, savegame, or runtime merge semantics validated.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_award_twice",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 11 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_underfunded",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 5 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_conditions",
+      "status": "UNSUPPORTED",
+      "message": "tests/candidate.txt:114:28: war_exhaustion is a known game trigger the offline model refuses to approximate",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_has_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 2 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_lacks_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 1 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_missing_core",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:38:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_owned_and_cored",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:30:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_decision",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 8 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_repeat_blocked",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: unavailable to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is unavailable to take — the decision's potential \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 2.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_underfunded",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: not allowed to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is not allowed to take — the decision's allow \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "stale_support_cleanup_effect",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 3 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_event_choices",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.1 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "congress_delayed_chain",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.2100 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_guard_sensitivity",
+      "status": "SIMULATION PASS",
+      "message": "Source effect: first and second claim pass; removing exact guard makes second claim fail; restored bytes pass.",
+      "file": "",
+      "line": 0,
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "published_sha256",
+      "file": "American_Destiny_2.3_RU_GEKS_Experimental.zip",
+      "line": 0,
+      "message": "a4a370e2a51693e011c4cde8a895186e10e112cecfa02d5ac13d2b6a66349e81",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "zip_crc_safe_paths",
+      "file": "American_Destiny_2.3_RU_GEKS_Experimental.zip",
+      "line": 0,
+      "message": "158 members; 3241076 uncompressed bytes",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "single_payload_root",
+      "file": "",
+      "line": 0,
+      "message": "American_Destiny_2.3_RU_GEKS_Experimental/american_destiny_v23",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.package_root",
+      "file": "American_Destiny_2.3_RU_GEKS_Experimental.zip",
+      "line": 0,
+      "message": "ZIP has one versioned outer directory and an independent v2.3 mod root.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.descriptor_pair",
+      "file": "American_Destiny_2.3_RU_GEKS_Experimental.zip",
+      "line": 0,
+      "message": "Descriptor pair must agree on v2.3 and EU4 1.37.5 and select the v23 path.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.required_members",
+      "file": "American_Destiny_2.3_RU_GEKS_Experimental.zip",
+      "line": 0,
+      "message": "Missing exact required members: []",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.member_hashes",
+      "file": "American_Destiny_2.3_RU_GEKS_Experimental.zip",
+      "line": 0,
+      "message": "157 manifest entries, malformed rows=[], missing=[], extra=[], wrong digests=[].",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_21.txt",
+      "line": 46,
+      "message": "ad_21_works_steel must retain its -0.025 effect under the corrected global_ship_cost modifier.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_v2.txt",
+      "line": 12,
+      "message": "ad_v2_yards must retain its -0.05 effect under the corrected global_ship_cost modifier.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.territorial_transfer_profile",
+      "file": "American_Destiny_2.3_RU_GEKS_Experimental.zip",
+      "line": 0,
+      "message": "Expected exact province-scope transfers to USA: {'events/ad_21.txt': 14, 'events/ad_v2_external.txt': 4}; found {'events/ad_21.txt': 14, 'events/ad_v2_external.txt': 4}; malformed/historical=[].",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "UNSUPPORTED",
+      "check": "event.hidden_without_option",
+      "file": "events/ad_v2_credit.txt",
+      "line": 79,
+      "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "triggers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.trigger",
+      "file": "",
+      "line": 0,
+      "message": "58 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "effects",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.effect",
+      "file": "",
+      "line": 0,
+      "message": "25 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.modifier",
+      "file": "",
+      "line": 0,
+      "message": "40 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "canton; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "nippon; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "philippines; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.allow",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.potential",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.decision",
+      "file": "",
+      "line": 0,
+      "message": "224/224 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.event",
+      "file": "",
+      "line": 0,
+      "message": "116/116 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission_series",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.namespace",
+      "file": "",
+      "line": 0,
+      "message": "116/116 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.option",
+      "file": "",
+      "line": 0,
+      "message": "115/115 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.id",
+      "file": "",
+      "line": 0,
+      "message": "116/116 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.name",
+      "file": "",
+      "line": 0,
+      "message": "312/312 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.acyclic",
+      "file": "",
+      "line": 0,
+      "message": "1/1 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.exists",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.literal",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.root_path",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.column",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.overlap",
+      "file": "",
+      "line": 0,
+      "message": "8/8 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.row",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.position",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.required_missions",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.slot",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.trigger",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.event",
+      "file": "",
+      "line": 0,
+      "message": "126/126 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.modifier",
+      "file": "",
+      "line": 0,
+      "message": "515/515 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.trigger",
+      "file": "",
+      "line": 0,
+      "message": "569/569 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_prestige",
+      "file": "",
+      "line": 0,
+      "message": "11/11 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_treasury",
+      "file": "",
+      "line": 0,
+      "message": "231/231 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.clr_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "73/73 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.has_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "817/817 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.set_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "587/587 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.tag",
+      "file": "",
+      "line": 0,
+      "message": "525/525 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.treasury",
+      "file": "",
+      "line": 0,
+      "message": "290/290 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "lexical.structure",
+      "file": "",
+      "line": 0,
+      "message": "32/32 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "top.assignment",
+      "file": "",
+      "line": 0,
+      "message": "424/424 included instances passed",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "engine.semantics",
+      "file": "",
+      "line": 0,
+      "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "external.engine_sources",
+      "file": "",
+      "line": 0,
+      "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "sprite.resolve.summary",
+      "file": "",
+      "line": 0,
+      "message": "193 references resolved to local registrations",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.decode.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 raster files fully decoded; not rendered",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.paths.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 exact registered texture paths found",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "localization",
+      "status": "STATIC PASS",
+      "check": "loc.references.summary",
+      "file": "",
+      "line": 0,
+      "message": "1399 references resolved to local keys",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "package",
+      "status": "NOT TESTED",
+      "check": "release.archives",
+      "file": ".",
+      "line": null,
+      "message": "Not repository root; run separately on the pinned repository for archive provenance.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "package",
+      "status": "BLOCKED",
+      "check": "install.inventory",
+      "file": ".",
+      "line": null,
+      "message": "Independent post-install state.json and actual installed pair not supplied. A release archive does not certify an installation.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "historical_diagnostics",
+      "status": "BLOCKED",
+      "check": "diagnostics.input",
+      "file": "diagnostics.zip",
+      "line": null,
+      "message": "Original v2.2 Helper report/error.log not supplied. Historical symptoms are not independent engine evidence.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "STATIC PASS",
+      "check": "compat.duplicate_id",
+      "file": ".",
+      "line": null,
+      "message": "2131 distinct keys in supported definition namespaces; no duplicate keys there.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.vanilla",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.geks",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "compatibility",
+      "status": "UNSUPPORTED",
+      "check": "compat.engine",
+      "file": ".",
+      "line": null,
+      "message": "No engine/load-order/GUI, DLC archives, savegame, or runtime merge semantics validated.",
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_award_twice",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 11 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_underfunded",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 5 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_conditions",
+      "status": "UNSUPPORTED",
+      "message": "tests/candidate.txt:114:28: war_exhaustion is a known game trigger the offline model refuses to approximate",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_has_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 2 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_lacks_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 1 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_missing_core",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:38:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_owned_and_cored",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:30:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_decision",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 8 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_repeat_blocked",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: unavailable to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is unavailable to take — the decision's potential \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 2.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_underfunded",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: not allowed to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is not allowed to take — the decision's allow \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "louisiana_transfer_fragment",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 2 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "stale_support_cleanup_effect",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 3 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_event_choices",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.1 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "congress_delayed_chain",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.2100 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_guard_sensitivity",
+      "status": "SIMULATION PASS",
+      "message": "Source effect: first and second claim pass; removing exact guard makes second claim fail; restored bytes pass.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Experimental"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "published_sha256",
+      "file": "American_Destiny_2.3_RU_GEKS_Safe.zip",
+      "line": 0,
+      "message": "c19a0a680f8f3600df197928da076e898d5b31edb26d34e6f72e58f110f559ae",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "zip_crc_safe_paths",
+      "file": "American_Destiny_2.3_RU_GEKS_Safe.zip",
+      "line": 0,
+      "message": "156 members; 3208441 uncompressed bytes",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "single_payload_root",
+      "file": "",
+      "line": 0,
+      "message": "American_Destiny_2.3_RU_GEKS_Safe/american_destiny_v23",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.package_root",
+      "file": "American_Destiny_2.3_RU_GEKS_Safe.zip",
+      "line": 0,
+      "message": "ZIP has one versioned outer directory and an independent v2.3 mod root.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.descriptor_pair",
+      "file": "American_Destiny_2.3_RU_GEKS_Safe.zip",
+      "line": 0,
+      "message": "Descriptor pair must agree on v2.3 and EU4 1.37.5 and select the v23 path.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.required_members",
+      "file": "American_Destiny_2.3_RU_GEKS_Safe.zip",
+      "line": 0,
+      "message": "Missing exact required members: []",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.member_hashes",
+      "file": "American_Destiny_2.3_RU_GEKS_Safe.zip",
+      "line": 0,
+      "message": "155 manifest entries, malformed rows=[], missing=[], extra=[], wrong digests=[].",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_21.txt",
+      "line": 46,
+      "message": "ad_21_works_steel must retain its -0.025 effect under the corrected global_ship_cost modifier.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_v2.txt",
+      "line": 12,
+      "message": "ad_v2_yards must retain its -0.05 effect under the corrected global_ship_cost modifier.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "candidate.territorial_transfer_profile",
+      "file": "American_Destiny_2.3_RU_GEKS_Safe.zip",
+      "line": 0,
+      "message": "Expected exact province-scope transfers to USA: {}; found {}; malformed/historical=[].",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "triggers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.trigger",
+      "file": "",
+      "line": 0,
+      "message": "56 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "effects",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.effect",
+      "file": "",
+      "line": 0,
+      "message": "24 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.modifier",
+      "file": "",
+      "line": 0,
+      "message": "40 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "canton; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "nippon; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1383,
+      "message": "philippines; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.allow",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.potential",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.decision",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.event",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission_series",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.namespace",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.option",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.id",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.name",
+      "file": "",
+      "line": 0,
+      "message": "291/291 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.acyclic",
+      "file": "",
+      "line": 0,
+      "message": "1/1 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.exists",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.literal",
+      "file": "",
+      "line": 0,
+      "message": "87/87 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.root_path",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.column",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.overlap",
+      "file": "",
+      "line": 0,
+      "message": "8/8 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.row",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.position",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.required_missions",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.slot",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.trigger",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.event",
+      "file": "",
+      "line": 0,
+      "message": "114/114 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.modifier",
+      "file": "",
+      "line": 0,
+      "message": "512/512 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.trigger",
+      "file": "",
+      "line": 0,
+      "message": "569/569 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_prestige",
+      "file": "",
+      "line": 0,
+      "message": "10/10 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_treasury",
+      "file": "",
+      "line": 0,
+      "message": "211/211 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.clr_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "43/43 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.has_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "735/735 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.set_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "559/559 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.tag",
+      "file": "",
+      "line": 0,
+      "message": "488/488 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.treasury",
+      "file": "",
+      "line": 0,
+      "message": "261/261 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "lexical.structure",
+      "file": "",
+      "line": 0,
+      "message": "30/30 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "top.assignment",
+      "file": "",
+      "line": 0,
+      "message": "410/410 included instances passed",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "engine.semantics",
+      "file": "",
+      "line": 0,
+      "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "external.engine_sources",
+      "file": "",
+      "line": 0,
+      "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "sprite.resolve.summary",
+      "file": "",
+      "line": 0,
+      "message": "182 references resolved to local registrations",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.decode.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 raster files fully decoded; not rendered",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "graphics",
+      "status": "STATIC PASS",
+      "check": "texture.paths.summary",
+      "file": "",
+      "line": 0,
+      "message": "119 exact registered texture paths found",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "localization",
+      "status": "STATIC PASS",
+      "check": "loc.references.summary",
+      "file": "",
+      "line": 0,
+      "message": "1336 references resolved to local keys",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "package",
+      "status": "NOT TESTED",
+      "check": "release.archives",
+      "file": ".",
+      "line": null,
+      "message": "Not repository root; run separately on the pinned repository for archive provenance.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "package",
+      "status": "BLOCKED",
+      "check": "install.inventory",
+      "file": ".",
+      "line": null,
+      "message": "Independent post-install state.json and actual installed pair not supplied. A release archive does not certify an installation.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "historical_diagnostics",
+      "status": "BLOCKED",
+      "check": "diagnostics.input",
+      "file": "diagnostics.zip",
+      "line": null,
+      "message": "Original v2.2 Helper report/error.log not supplied. Historical symptoms are not independent engine evidence.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "STATIC PASS",
+      "check": "compat.duplicate_id",
+      "file": ".",
+      "line": null,
+      "message": "2063 distinct keys in supported definition namespaces; no duplicate keys there.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.vanilla",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.geks",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "UNSUPPORTED",
+      "check": "compat.engine",
+      "file": ".",
+      "line": null,
+      "message": "No engine/load-order/GUI, DLC archives, savegame, or runtime merge semantics validated.",
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_award_twice",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 11 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_underfunded",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 5 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_conditions",
+      "status": "UNSUPPORTED",
+      "message": "tests/candidate.txt:114:28: war_exhaustion is a known game trigger the offline model refuses to approximate",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_has_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 2 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_allow_lacks_core",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 1 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_missing_core",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:38:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "delaware_owned_and_cored",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: provinces_to_highlight; observed unsupported: tests/candidate.txt:30:18: decision ad_v09_anchor_de_register has provinces_to_highlight, which the offline model does not execute. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_decision",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 8 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_repeat_blocked",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: unavailable to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is unavailable to take — the decision's potential \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 2.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "excise_underfunded",
+      "status": "UNSUPPORTED",
+      "message": "Expected targeted refusal: not allowed to take; observed unsupported: take_decision ad_v12_excise_settlement: the country is not allowed to take — the decision's allow \t\t\t\t\t\t block does not hold in the model. Assertions before refusal: 0.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "stale_support_cleanup_effect",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline, 3 assertions; source/fragment hashes and trace retained.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "convention_event_choices",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.1 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "congress_delayed_chain",
+      "status": "UNSUPPORTED",
+      "message": "american_destiny.2100 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation.real_scripts",
+      "check": "ballot_guard_sensitivity",
+      "status": "SIMULATION PASS",
+      "message": "Source effect: first and second claim pass; removing exact guard makes second claim fail; restored bytes pass.",
+      "file": "",
+      "line": 0,
+      "edition": "RU_GEKS_Safe"
+    },
+    {
+      "category": "simulation",
+      "check": "decision_reward_and_consumed_gate",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline: 7 assertions; explicit initial state, action and observed result.",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "delayed_event_chain",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline: 7 assertions; explicit initial state, action and observed result.",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "guarded_award_replayed",
+      "status": "SIMULATION PASS",
+      "message": "Foch offline: 11 assertions; explicit initial state, action and observed result.",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "duplicate-award.triplet",
+      "status": "SIMULATION PASS",
+      "message": "Guard present: pass; removed: second-claim assertion fails in Foch; restored original bytes: pass. See all three raw runs.",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "unavailable_decision",
+      "status": "UNSUPPORTED",
+      "message": "take_decision ad_control_franchise: the country is not allowed to take — the decision's allow        block does not hold in the model",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "simulation",
+      "check": "unsupported_income",
+      "status": "UNSUPPORTED",
+      "message": "tests/control.txt:13:14: add_years_of_income is a known game effect the offline model refuses to approximate",
+      "file": null,
+      "line": null
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "eu4_reference_base",
+      "file": "",
+      "line": 0,
+      "message": "No authorized EU4 1.37.5 file baseline supplied; no engine or full command/scope validation"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "geks_reference_base",
+      "file": "",
+      "line": 0,
+      "message": "No authorized GEKS mod file baseline supplied; full conflict comparison not confirmed"
+    },
+    {
+      "category": "engine",
+      "status": "NOT TESTED",
+      "check": "engine_and_visual",
+      "file": "",
+      "line": 0,
+      "message": "EU4 not installed/launched (explicit scope); no engine or visual pass asserted"
+    }
+  ],
+  "comparison": {
+    "unobserved_previous_failures": 0,
+    "new_failures": 0,
+    "retained_failures": 0,
+    "resolved_failures": 8
+  },
+  "engine_started": false
+}

@@ -1,0 +1,37 @@
+{
+  "repeat_build": "PASS byte-identical all five ZIP + release manifest + SHA list",
+  "files": {
+    "American_Destiny_2.3_EN_Experimental.zip": {
+      "bytes": 2267642,
+      "sha256": "2d220cb7eee0926b97fe0994995cfd686f6cd7cbdfc98f28cd2e050804ba786d"
+    },
+    "American_Destiny_2.3_EN_Safe.zip": {
+      "bytes": 2260758,
+      "sha256": "84c2a179967ed2c2fa1429743fc07b0e3fbab23e45b17de53a29e461a4ed69b6"
+    },
+    "American_Destiny_2.3_RU_GEKS_Experimental.zip": {
+      "bytes": 2276040,
+      "sha256": "a4a370e2a51693e011c4cde8a895186e10e112cecfa02d5ac13d2b6a66349e81"
+    },
+    "American_Destiny_2.3_RU_GEKS_Safe.zip": {
+      "bytes": 2268847,
+      "sha256": "c19a0a680f8f3600df197928da076e898d5b31edb26d34e6f72e58f110f559ae"
+    },
+    "American_Destiny_2.3_Test_Helper.zip": {
+      "bytes": 8964881,
+      "sha256": "b30be9f86725a2be016f76c54475fb1c2acafcc2e9d8b1ca83d8b1c0e9ca04d4"
+    }
+  },
+  "old_v22_sha256_verified": true,
+  "workbook": {
+    "sha256": "f9c6f12cffbaccbdbfa341b96be1bfd181f483038f6eb943b5edb9c56edca402",
+    "original_cell_changes": 9,
+    "new_core_rows": 1,
+    "new_journal_rows": 1,
+    "core_total": 13,
+    "core_completed": 3,
+    "crc_reopen_validation_freeze_merges_x14_data_bar": "PASS",
+    "native_excel": "NOT TESTED"
+  },
+  "actual_engine_started": false
+}

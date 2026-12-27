@@ -1,0 +1,9 @@
+profile	path	line	localisation_key	display_token
+EN_Safe	localisation/ad_v2_l_english.yml	38	ad_21_e2100_d	Root.ad_21_house
+EN_Safe	localisation/ad_v2_l_english.yml	38	ad_21_e2100_d	Root.ad_21_rift
+RU_GEKS_Safe	localisation/ad_v2_l_english.yml	38	ad_21_e2100_d	Root.ad_21_house
+RU_GEKS_Safe	localisation/ad_v2_l_english.yml	38	ad_21_e2100_d	Root.ad_21_rift
+EN_Experimental	localisation/ad_v2_l_english.yml	38	ad_21_e2100_d	Root.ad_21_house
+EN_Experimental	localisation/ad_v2_l_english.yml	38	ad_21_e2100_d	Root.ad_21_rift
+RU_GEKS_Experimental	localisation/ad_v2_l_english.yml	38	ad_21_e2100_d	Root.ad_21_house
+RU_GEKS_Experimental	localisation/ad_v2_l_english.yml	38	ad_21_e2100_d	Root.ad_21_rift

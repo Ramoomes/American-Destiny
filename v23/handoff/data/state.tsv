@@ -1,0 +1,848 @@
+edition	type	symbol	former_uses	current_uses	count_change
+Safe	country_flag	ad_21_academy_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_bond_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_break	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_compact_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_junction_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_mediation_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_network_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_chinese_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_dutch_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_english_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_freed_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_french_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_german_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_irish_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_italian_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_japanese_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_jewish_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_native_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_nordic_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_ocean_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_polish_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_scots_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_petition_spanish_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_rolls	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_route_bay_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_coast_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_delta_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_desert_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_divide_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_hudson_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_islands_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_lakes_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_pacific_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_prairie_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_sound_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_route_valley_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_scale_ford_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_scale_fur_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_scale_standard_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_scale_steel_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_signed_bay	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_coast	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_delta	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_desert	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_divide	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_hudson	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_islands	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_lakes	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_pacific	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_prairie	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_sound	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_signed_valley	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_21_stagecoach_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_21_survey_bill_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_22_counties	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_22_factory	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_22_science	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_allied_supply_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_appropriated	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_articles_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_atlantic_network_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_bill_of_rights_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_blue_water_fleet_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_boundary_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_circuit_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_civil_rights_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_close_note_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_colonial_assembly_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_colonial_charter_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_colonial_communities_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_colonial_defence_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_colonial_frontier_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_constitution_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_continental_routes_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_continental_union_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_coordinate_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_corporate_charters_rewarded	"{""read"": 11, ""set"": 1}"	"{""read"": 11, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_county_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_declaration_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_disbursed	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_early_industry_rewarded	"{""read"": 6, ""set"": 1}"	"{""read"": 6, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_emancipation_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_exp_slots_2	"{""read"": 11, ""set"": 1}"	"{""read"": 11, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_exp_slots_3	"{""read"": 13, ""set"": 1}"	"{""read"": 13, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_bank_reserves_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_buttonwood_exchange_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_california_prospecting_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_colonial_colleges_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_erie_link_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_federal_administration_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_federal_revenue_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_federalist_debate_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_florida_settlement_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_freedom_of_conscience_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_harbour_defences_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_industrial_standards_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_land_grant_colleges_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_louisiana_agreement_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_naval_supply_network_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_open_door_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_oregon_boundary_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_recovery_partnership_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_valley_forge_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_ext_whiskey_compromise_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_federal_compromise_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_federal_district_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_federal_laws_rewarded	"{""read"": 60, ""set"": 1}"	"{""read"": 60, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_financial_resilience_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_freedmen_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_g2_constitution_event_seen	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	country_flag	ad_g2_federal_act_done	"{""read"": 38, ""set"": 1}"	"{""read"": 38, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_g2_virginia_pilot_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_german_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_global_competition_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_global_markets_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_gold_and_settlement_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hemisphere_policy_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_ballot_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_banknotes_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_cities_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_convoys_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_cruise_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_fellows_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_guard_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_neutrality_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_smithsonian_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_hist_trusts_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_independence_preparation_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_inland_trade_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_inspection_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_interoceanic_link_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_mediation_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_melting_pot_rewarded	"{""read"": 5, ""set"": 1}"	"{""read"": 5, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_migration_centres_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_military_academies_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_mobilization_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_native_relations_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_naval_foundations_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_northwest_ordinance_rewarded	"{""read"": 40, ""set"": 1}"	"{""read"": 40, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_open_society_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_pacific_commerce_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_pacific_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_paris_due	"{""clear"": 3, ""read"": 3, ""set"": 1}"	"{""clear"": 3, ""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_paris_offer_done	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_patent_system_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_priority_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ak_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_al_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ar_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_az_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ca_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_co_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ct_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_dc_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_de_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_fl_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ga_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_hi_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ia_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_id_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_il_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_in_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ks_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ky_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_la_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ma_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_md_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_me_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_mi_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_mn_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_mo_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ms_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_mt_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_nc_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_nd_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ne_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_network	"{""read"": 16, ""set"": 102}"	"{""read"": 16, ""set"": 102}"	unchanged_count
+Safe	country_flag	ad_project_nh_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_nj_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_nm_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_nv_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ny_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_oh_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ok_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_or_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_pa_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ri_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_sc_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_sd_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_tn_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_tx_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_ut_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_va_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_vt_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_wa_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_wi_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_wv_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_project_wy_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_public_credit_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_public_education_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_receivable	"{""clear"": 4, ""read"": 4, ""set"": 1}"	"{""clear"": 4, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_recognition_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_reconstruction_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_repaid	"{""set"": 1}"	"{""set"": 1}"	unchanged_count
+Safe	country_flag	ad_republic_defence_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_research_network_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_schools_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_strategic_partnerships_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_survey_done	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_union_tensions_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_emancipation_act	"{""read"": 5, ""set"": 1}"	"{""read"": 5, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_expedition_completed	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_expedition_funded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_expedition_resolved	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v04_migration_centre_created	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_migration_expanded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_migration_funded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_migration_investment	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v04_migration_resolved	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v04_reconstruction_completed	"{""read"": 5, ""set"": 2}"	"{""read"": 5, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v04_reconstruction_started	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_rights_act	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_settlement_supported	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_union_choice	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v04_union_convention	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_union_crisis	"{""clear"": 1, ""read"": 3, ""set"": 1}"	"{""clear"": 1, ""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v04_union_resolved	"{""read"": 11, ""set"": 2}"	"{""read"": 11, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ak	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_al	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ar	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_az	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ca	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_co	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ct	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_de	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_fl	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ga	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_hi	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ia	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_id	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_il	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_in	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ks	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ky	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_la	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ma	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_md	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_me	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_mi	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_mn	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_mo	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ms	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_mt	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_nc	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_nd	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ne	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_nh	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_nj	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_nm	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_nv	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ny	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_oh	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ok	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_or	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_pa	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ri	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_sc	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_sd	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_tn	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_tx	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_ut	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_va	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_vt	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_wa	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_wi	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_wv	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_anchor_wy	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_frontier_invested	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_cas_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_cas_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_dan_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_dan_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_done	"{""read"": 17, ""set"": 2}"	"{""read"": 17, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v09_support_eng_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_eng_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_fra_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_fra_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_gbr_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_gbr_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_ned_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_ned_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_pending	"{""clear"": 5, ""read"": 17, ""set"": 10}"	"{""clear"": 5, ""read"": 17, ""set"": 10}"	unchanged_count
+Safe	country_flag	ad_v09_support_por_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_por_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_spa_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_spa_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_swe_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v09_support_swe_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v12_college_funded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v12_conscience_act	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v12_excise_settlement	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v12_federalist_program	"{""read"": 5, ""set"": 1}"	"{""read"": 5, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v12_republican_program	"{""read"": 5, ""set"": 1}"	"{""read"": 5, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_appeals_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_artisans_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_atlantic_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_commissioners	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_community_schools	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_harbour_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ak	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_al	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ar	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_az	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ca	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_co	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ct	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_de	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_fl	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ga	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_hi	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ia	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_id	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_il	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_in	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ks	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ky	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_la	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ma	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_md	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_me	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_mi	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_mn	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_mo	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ms	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_mt	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_nc	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_nd	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ne	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_nh	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_nj	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_nm	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_nv	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ny	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_oh	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ok	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_or	"{""read"": 3, ""set"": 2}"	"{""read"": 3, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_pa	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ri	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_sc	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_sd	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_tn	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_tx	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_ut	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_va	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_vt	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_wa	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_wi	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_wv	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_integrated_wy	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Safe	country_flag	ad_v2_interior_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_invest_ford_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_invest_fur_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_invest_standard_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_invest_steel_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_land_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_mint_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_press_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_refreshed	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_relief_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_relief_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_truce	"{""set"": 1}"	"{""set"": 1}"	unchanged_count
+Safe	country_flag	ad_v2_underwritten	"{""read"": 4, ""set"": 4}"	"{""read"": 4, ""set"": 4}"	unchanged_count
+Safe	country_flag	ad_v2_west_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Safe	country_flag	ad_western_expeditions_rewarded	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Safe	province_flag	ad_21_centre	"{""read"": 135, ""set"": 32}"	"{""read"": 135, ""set"": 32}"	unchanged_count
+Safe	province_flag	ad_21_chinese	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_dutch	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_english	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_freed	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_french	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_german	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_graduate	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	province_flag	ad_21_hub_bay	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_coast	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_delta	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_desert	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_divide	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_hudson	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_islands	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_lakes	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_pacific	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_prairie	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_sound	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_hub_valley	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_irish	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_italian	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_japanese	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_jewish	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_native	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_nordic	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_ocean	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_polish	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_scots	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_21_spanish	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Safe	province_flag	ad_german_centre	"{""set"": 1}"	"{""set"": 1}"	unchanged_count
+Safe	province_flag	ad_pacific_centre	"{""set"": 1}"	"{""set"": 1}"	unchanged_count
+Safe	province_flag	ad_v04_irish_centre	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Safe	province_flag	ad_v2_host	"{""read"": 9, ""set"": 3}"	"{""read"": 9, ""set"": 3}"	unchanged_count
+Safe	variable	ad_21_house	"{""change"": 68, ""read"": 87, ""set"": 13}"	"{""change"": 68, ""read"": 87, ""set"": 13}"	unchanged_count
+Safe	variable	ad_21_rift	"{""change"": 20, ""read"": 23, ""set"": 2}"	"{""change"": 20, ""read"": 23, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_academy_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_bond_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_break	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_compact_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_junction_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_mediation_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_network_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_chinese_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_dutch_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_english_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_freed_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_french_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_german_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_irish_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_italian_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_japanese_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_jewish_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_native_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_nordic_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_ocean_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_polish_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_scots_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_petition_spanish_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_rolls	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_route_bay_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_coast_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_delta_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_desert_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_divide_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_hudson_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_islands_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_lakes_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_pacific_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_prairie_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_sound_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_route_valley_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_scale_ford_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_scale_fur_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_scale_standard_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_scale_steel_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_signed_bay	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_coast	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_delta	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_desert	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_divide	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_hudson	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_islands	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_lakes	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_pacific	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_prairie	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_sound	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_signed_valley	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_21_stagecoach_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_survey_bill_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_treaty_alaska_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_treaty_alaska_pending	"{""clear"": 3, ""read"": 2, ""set"": 1}"	"{""clear"": 3, ""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_treaty_florida_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_treaty_florida_pending	"{""clear"": 3, ""read"": 2, ""set"": 1}"	"{""clear"": 3, ""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_treaty_louisiana_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_treaty_louisiana_pending	"{""clear"": 3, ""read"": 2, ""set"": 1}"	"{""clear"": 3, ""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_treaty_oregon_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_21_treaty_oregon_pending	"{""clear"": 3, ""read"": 2, ""set"": 1}"	"{""clear"": 3, ""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_22_counties	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_22_factory	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_22_science	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_allied_supply_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_appropriated	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_articles_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_atlantic_network_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_bill_of_rights_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_blue_water_fleet_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_boundary_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_circuit_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_civil_rights_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_close_note_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_colonial_assembly_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_colonial_charter_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_colonial_communities_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_colonial_defence_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_colonial_frontier_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_constitution_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_continental_routes_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_continental_union_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_coordinate_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_corporate_charters_rewarded	"{""read"": 11, ""set"": 1}"	"{""read"": 11, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_county_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_declaration_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_disbursed	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_early_industry_rewarded	"{""read"": 6, ""set"": 1}"	"{""read"": 6, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_emancipation_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_exp_slots_2	"{""read"": 11, ""set"": 1}"	"{""read"": 11, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_exp_slots_3	"{""read"": 13, ""set"": 1}"	"{""read"": 13, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_bank_reserves_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_buttonwood_exchange_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_california_prospecting_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_colonial_colleges_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_erie_link_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_federal_administration_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_federal_revenue_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_federalist_debate_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_florida_settlement_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_freedom_of_conscience_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_harbour_defences_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_industrial_standards_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_land_grant_colleges_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_louisiana_agreement_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_naval_supply_network_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_open_door_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_oregon_boundary_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_recovery_partnership_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_valley_forge_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_ext_whiskey_compromise_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_federal_compromise_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_federal_district_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_federal_laws_rewarded	"{""read"": 60, ""set"": 1}"	"{""read"": 60, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_financial_resilience_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_freedmen_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_g2_constitution_event_seen	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_g2_federal_act_done	"{""read"": 38, ""set"": 1}"	"{""read"": 38, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_g2_virginia_pilot_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_german_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_global_competition_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_global_markets_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_gold_and_settlement_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hemisphere_policy_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_ballot_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_banknotes_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_cities_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_convoys_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_cruise_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_fellows_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_guard_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_neutrality_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_smithsonian_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_hist_trusts_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_independence_preparation_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_inland_trade_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_inspection_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_interoceanic_link_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_mediation_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_melting_pot_rewarded	"{""read"": 5, ""set"": 1}"	"{""read"": 5, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_migration_centres_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_military_academies_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_mobilization_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_native_relations_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_naval_foundations_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_northwest_ordinance_rewarded	"{""read"": 40, ""set"": 1}"	"{""read"": 40, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_open_society_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_pacific_commerce_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_pacific_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_paris_due	"{""clear"": 3, ""read"": 3, ""set"": 1}"	"{""clear"": 3, ""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_paris_offer_done	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_patent_system_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_priority_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ak_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_al_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ar_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_az_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ca_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_co_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ct_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_dc_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_de_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_fl_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ga_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_hi_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ia_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_id_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_il_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_in_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ks_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ky_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_la_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ma_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_md_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_me_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_mi_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_mn_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_mo_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ms_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_mt_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_nc_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_nd_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ne_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_network	"{""read"": 16, ""set"": 102}"	"{""read"": 16, ""set"": 102}"	unchanged_count
+Experimental	country_flag	ad_project_nh_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_nj_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_nm_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_nv_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ny_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_oh_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ok_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_or_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_pa_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ri_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_sc_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_sd_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_tn_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_tx_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_ut_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_va_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_vt_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_wa_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_wi_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_wv_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_project_wy_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_public_credit_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_public_education_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_receivable	"{""clear"": 4, ""read"": 4, ""set"": 1}"	"{""clear"": 4, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_recognition_rewarded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_reconstruction_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_repaid	"{""set"": 1}"	"{""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_republic_defence_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_research_network_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_schools_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_strategic_partnerships_rewarded	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_survey_done	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_union_tensions_rewarded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_emancipation_act	"{""read"": 5, ""set"": 1}"	"{""read"": 5, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_expedition_completed	"{""read"": 7, ""set"": 1}"	"{""read"": 7, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_expedition_funded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_expedition_resolved	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v04_migration_centre_created	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_migration_expanded	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_migration_funded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_migration_investment	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v04_migration_resolved	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v04_reconstruction_completed	"{""read"": 5, ""set"": 2}"	"{""read"": 5, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v04_reconstruction_started	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_rights_act	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_settlement_supported	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_union_choice	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v04_union_convention	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_union_crisis	"{""clear"": 1, ""read"": 3, ""set"": 1}"	"{""clear"": 1, ""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v04_union_resolved	"{""read"": 11, ""set"": 2}"	"{""read"": 11, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ak	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_al	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ar	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_az	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ca	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_co	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ct	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_de	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_fl	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ga	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_hi	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ia	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_id	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_il	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_in	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ks	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ky	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_la	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ma	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_md	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_me	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_mi	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_mn	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_mo	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ms	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_mt	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_nc	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_nd	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ne	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_nh	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_nj	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_nm	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_nv	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ny	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_oh	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ok	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_or	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_pa	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ri	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_sc	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_sd	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_tn	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_tx	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_ut	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_va	"{""read"": 4, ""set"": 1}"	"{""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_vt	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_wa	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_wi	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_wv	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_anchor_wy	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_frontier_invested	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_cas_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_cas_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_dan_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_dan_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_done	"{""read"": 17, ""set"": 2}"	"{""read"": 17, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v09_support_eng_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_eng_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_fra_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_fra_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_gbr_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_gbr_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_ned_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_ned_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_pending	"{""clear"": 5, ""read"": 17, ""set"": 10}"	"{""clear"": 5, ""read"": 17, ""set"": 10}"	unchanged_count
+Experimental	country_flag	ad_v09_support_por_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_por_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_spa_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_spa_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_swe_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v09_support_swe_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v12_college_funded	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v12_conscience_act	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v12_excise_settlement	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v12_federalist_program	"{""read"": 5, ""set"": 1}"	"{""read"": 5, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v12_republican_program	"{""read"": 5, ""set"": 1}"	"{""read"": 5, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_appeals_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_artisans_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_atlantic_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_commissioners	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_community_schools	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_export_advanced	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_export_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_export_due	"{""clear"": 3, ""read"": 5, ""set"": 1}"	"{""clear"": 3, ""read"": 5, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_export_loss	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_export_open	"{""clear"": 3, ""read"": 3, ""set"": 1}"	"{""clear"": 3, ""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_export_paid	"{""set"": 1}"	"{""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_harbour_done	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_import_due	"{""clear"": 4, ""read"": 9, ""set"": 1}"	"{""clear"": 4, ""read"": 9, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ak	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_al	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ar	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_az	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ca	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_co	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ct	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_de	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_fl	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ga	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_hi	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ia	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_id	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_il	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_in	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ks	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ky	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_la	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ma	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_md	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_me	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_mi	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_mn	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_mo	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ms	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_mt	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_nc	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_nd	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ne	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_nh	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_nj	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_nm	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_nv	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ny	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_oh	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ok	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_or	"{""read"": 3, ""set"": 2}"	"{""read"": 3, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_pa	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ri	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_sc	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_sd	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_tn	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_tx	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_ut	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_va	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_vt	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_wa	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_wi	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_wv	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_integrated_wy	"{""read"": 2, ""set"": 2}"	"{""read"": 2, ""set"": 2}"	unchanged_count
+Experimental	country_flag	ad_v2_interior_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_invest_ford_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_invest_fur_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_invest_standard_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_invest_steel_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_land_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_mint_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_press_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_alaska_asked	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_alaska_paid	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_alaska_pending	"{""clear"": 2, ""read"": 4, ""set"": 1}"	"{""clear"": 2, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_florida_asked	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_florida_paid	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_florida_pending	"{""clear"": 2, ""read"": 4, ""set"": 1}"	"{""clear"": 2, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_louisiana_asked	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_louisiana_paid	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_louisiana_pending	"{""clear"": 2, ""read"": 4, ""set"": 1}"	"{""clear"": 2, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_oregon_asked	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_oregon_paid	"{""read"": 2, ""set"": 1}"	"{""read"": 2, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_purchase_oregon_pending	"{""clear"": 2, ""read"": 4, ""set"": 1}"	"{""clear"": 2, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_refreshed	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_relief_asked	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_relief_pending	"{""clear"": 3, ""read"": 4, ""set"": 1}"	"{""clear"": 3, ""read"": 4, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_truce	"{""set"": 1}"	"{""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_v2_underwritten	"{""read"": 4, ""set"": 4}"	"{""read"": 4, ""set"": 4}"	unchanged_count
+Experimental	country_flag	ad_v2_west_done	"{""read"": 1, ""set"": 1}"	"{""read"": 1, ""set"": 1}"	unchanged_count
+Experimental	country_flag	ad_western_expeditions_rewarded	"{""read"": 12, ""set"": 1}"	"{""read"": 12, ""set"": 1}"	unchanged_count
+Experimental	province_flag	ad_21_centre	"{""read"": 135, ""set"": 32}"	"{""read"": 135, ""set"": 32}"	unchanged_count
+Experimental	province_flag	ad_21_chinese	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_dutch	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_english	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_freed	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_french	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_german	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_graduate	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	province_flag	ad_21_hub_bay	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_coast	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_delta	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_desert	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_divide	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_hudson	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_islands	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_lakes	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_pacific	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_prairie	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_sound	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_hub_valley	"{""read"": 1, ""set"": 2}"	"{""read"": 1, ""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_irish	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_italian	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_japanese	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_jewish	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_native	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_nordic	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_ocean	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_polish	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_scots	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_21_spanish	"{""set"": 2}"	"{""set"": 2}"	unchanged_count
+Experimental	province_flag	ad_german_centre	"{""set"": 1}"	"{""set"": 1}"	unchanged_count
+Experimental	province_flag	ad_pacific_centre	"{""set"": 1}"	"{""set"": 1}"	unchanged_count
+Experimental	province_flag	ad_v04_irish_centre	"{""read"": 3, ""set"": 1}"	"{""read"": 3, ""set"": 1}"	unchanged_count
+Experimental	province_flag	ad_v2_host	"{""read"": 9, ""set"": 3}"	"{""read"": 9, ""set"": 3}"	unchanged_count
+Experimental	variable	ad_21_house	"{""change"": 68, ""read"": 87, ""set"": 13}"	"{""change"": 68, ""read"": 87, ""set"": 13}"	unchanged_count
+Experimental	variable	ad_21_rift	"{""change"": 20, ""read"": 23, ""set"": 2}"	"{""change"": 20, ""read"": 23, ""set"": 2}"	unchanged_count

@@ -1,0 +1,946 @@
+{
+  "active_rows": 193,
+  "cc0_originals": 27,
+  "distinct_textures": 119,
+  "edition": {
+    "EN_Experimental": {
+      "assignments_by_sprite": {
+        "ad_21_event_2100_eventPicture": 1,
+        "ad_21_event_2101_eventPicture": 1,
+        "ad_21_event_2102_eventPicture": 1,
+        "ad_21_event_2110_eventPicture": 1,
+        "ad_21_event_2111_eventPicture": 2,
+        "ad_21_event_2401_eventPicture": 1,
+        "ad_23_atlantic_port_eventPicture": 7,
+        "ad_23_canal_eventPicture": 5,
+        "ad_23_capitol_eventPicture": 3,
+        "ad_23_coastal_fishing_eventPicture": 4,
+        "ad_23_convoy_eventPicture": 4,
+        "ad_23_court_eventPicture": 4,
+        "ad_23_custom_house_eventPicture": 1,
+        "ad_23_exchange_eventPicture": 4,
+        "ad_23_flatboat_eventPicture": 5,
+        "ad_23_forge_eventPicture": 3,
+        "ad_23_harvest_eventPicture": 9,
+        "ad_23_livestock_eventPicture": 6,
+        "ad_23_local_meeting_eventPicture": 4,
+        "ad_23_lower_mississippi_eventPicture": 6,
+        "ad_23_maple_eventPicture": 1,
+        "ad_23_migration_eventPicture": 1,
+        "ad_23_mountain_survey_eventPicture": 3,
+        "ad_23_rail_freight_eventPicture": 2,
+        "ad_23_river_crossing_eventPicture": 2,
+        "ad_23_river_steamer_eventPicture": 3,
+        "ad_23_schoolroom_eventPicture": 2,
+        "ad_23_schooners_eventPicture": 4,
+        "ad_23_silver_mine_eventPicture": 6,
+        "ad_23_textile_mill_eventPicture": 2,
+        "ad_23_treaty_eventPicture": 1,
+        "ad_23_woodland_eventPicture": 4,
+        "ad_23_workshop_eventPicture": 4,
+        "ad_event_182_eventPicture": 1,
+        "ad_event_1_eventPicture": 1,
+        "ad_event_25_eventPicture": 1,
+        "ad_event_31_eventPicture": 1,
+        "ad_lab_v04_1_eventPicture": 1,
+        "ad_lab_v04_2_eventPicture": 1,
+        "ad_lab_v04_3_eventPicture": 1,
+        "ad_lab_v04_4_eventPicture": 1
+      },
+      "illustrated_visible": 115,
+      "internal_hidden_events": [
+        "american_destiny.2033"
+      ],
+      "missing_previously": 101,
+      "mission_icons": 78,
+      "new_DDS": 27,
+      "preserved_event_assignments": 14,
+      "preserved_original_dds": 92,
+      "unique_sprites": 119,
+      "visible_events": 115
+    },
+    "EN_Safe": {
+      "assignments_by_sprite": {
+        "ad_21_event_2100_eventPicture": 1,
+        "ad_21_event_2101_eventPicture": 1,
+        "ad_21_event_2102_eventPicture": 1,
+        "ad_21_event_2110_eventPicture": 1,
+        "ad_21_event_2111_eventPicture": 2,
+        "ad_21_event_2401_eventPicture": 1,
+        "ad_23_atlantic_port_eventPicture": 5,
+        "ad_23_canal_eventPicture": 5,
+        "ad_23_capitol_eventPicture": 3,
+        "ad_23_coastal_fishing_eventPicture": 4,
+        "ad_23_convoy_eventPicture": 2,
+        "ad_23_court_eventPicture": 3,
+        "ad_23_custom_house_eventPicture": 1,
+        "ad_23_exchange_eventPicture": 1,
+        "ad_23_flatboat_eventPicture": 5,
+        "ad_23_forge_eventPicture": 2,
+        "ad_23_harvest_eventPicture": 9,
+        "ad_23_livestock_eventPicture": 6,
+        "ad_23_local_meeting_eventPicture": 4,
+        "ad_23_lower_mississippi_eventPicture": 4,
+        "ad_23_maple_eventPicture": 1,
+        "ad_23_migration_eventPicture": 1,
+        "ad_23_mountain_survey_eventPicture": 3,
+        "ad_23_rail_freight_eventPicture": 2,
+        "ad_23_river_crossing_eventPicture": 2,
+        "ad_23_river_steamer_eventPicture": 3,
+        "ad_23_schoolroom_eventPicture": 2,
+        "ad_23_schooners_eventPicture": 4,
+        "ad_23_silver_mine_eventPicture": 6,
+        "ad_23_textile_mill_eventPicture": 2,
+        "ad_23_treaty_eventPicture": 1,
+        "ad_23_woodland_eventPicture": 4,
+        "ad_23_workshop_eventPicture": 4,
+        "ad_event_182_eventPicture": 1,
+        "ad_event_1_eventPicture": 1,
+        "ad_event_25_eventPicture": 1,
+        "ad_event_31_eventPicture": 1,
+        "ad_lab_v04_1_eventPicture": 1,
+        "ad_lab_v04_2_eventPicture": 1,
+        "ad_lab_v04_3_eventPicture": 1,
+        "ad_lab_v04_4_eventPicture": 1
+      },
+      "illustrated_visible": 104,
+      "internal_hidden_events": [],
+      "missing_previously": 90,
+      "mission_icons": 78,
+      "new_DDS": 27,
+      "preserved_event_assignments": 14,
+      "preserved_original_dds": 92,
+      "unique_sprites": 119,
+      "visible_events": 104
+    },
+    "RU_GEKS_Experimental": {
+      "assignments_by_sprite": {
+        "ad_21_event_2100_eventPicture": 1,
+        "ad_21_event_2101_eventPicture": 1,
+        "ad_21_event_2102_eventPicture": 1,
+        "ad_21_event_2110_eventPicture": 1,
+        "ad_21_event_2111_eventPicture": 2,
+        "ad_21_event_2401_eventPicture": 1,
+        "ad_23_atlantic_port_eventPicture": 7,
+        "ad_23_canal_eventPicture": 5,
+        "ad_23_capitol_eventPicture": 3,
+        "ad_23_coastal_fishing_eventPicture": 4,
+        "ad_23_convoy_eventPicture": 4,
+        "ad_23_court_eventPicture": 4,
+        "ad_23_custom_house_eventPicture": 1,
+        "ad_23_exchange_eventPicture": 4,
+        "ad_23_flatboat_eventPicture": 5,
+        "ad_23_forge_eventPicture": 3,
+        "ad_23_harvest_eventPicture": 9,
+        "ad_23_livestock_eventPicture": 6,
+        "ad_23_local_meeting_eventPicture": 4,
+        "ad_23_lower_mississippi_eventPicture": 6,
+        "ad_23_maple_eventPicture": 1,
+        "ad_23_migration_eventPicture": 1,
+        "ad_23_mountain_survey_eventPicture": 3,
+        "ad_23_rail_freight_eventPicture": 2,
+        "ad_23_river_crossing_eventPicture": 2,
+        "ad_23_river_steamer_eventPicture": 3,
+        "ad_23_schoolroom_eventPicture": 2,
+        "ad_23_schooners_eventPicture": 4,
+        "ad_23_silver_mine_eventPicture": 6,
+        "ad_23_textile_mill_eventPicture": 2,
+        "ad_23_treaty_eventPicture": 1,
+        "ad_23_woodland_eventPicture": 4,
+        "ad_23_workshop_eventPicture": 4,
+        "ad_event_182_eventPicture": 1,
+        "ad_event_1_eventPicture": 1,
+        "ad_event_25_eventPicture": 1,
+        "ad_event_31_eventPicture": 1,
+        "ad_lab_v04_1_eventPicture": 1,
+        "ad_lab_v04_2_eventPicture": 1,
+        "ad_lab_v04_3_eventPicture": 1,
+        "ad_lab_v04_4_eventPicture": 1
+      },
+      "illustrated_visible": 115,
+      "internal_hidden_events": [
+        "american_destiny.2033"
+      ],
+      "missing_previously": 101,
+      "mission_icons": 78,
+      "new_DDS": 27,
+      "preserved_event_assignments": 14,
+      "preserved_original_dds": 92,
+      "unique_sprites": 119,
+      "visible_events": 115
+    },
+    "RU_GEKS_Safe": {
+      "assignments_by_sprite": {
+        "ad_21_event_2100_eventPicture": 1,
+        "ad_21_event_2101_eventPicture": 1,
+        "ad_21_event_2102_eventPicture": 1,
+        "ad_21_event_2110_eventPicture": 1,
+        "ad_21_event_2111_eventPicture": 2,
+        "ad_21_event_2401_eventPicture": 1,
+        "ad_23_atlantic_port_eventPicture": 5,
+        "ad_23_canal_eventPicture": 5,
+        "ad_23_capitol_eventPicture": 3,
+        "ad_23_coastal_fishing_eventPicture": 4,
+        "ad_23_convoy_eventPicture": 2,
+        "ad_23_court_eventPicture": 3,
+        "ad_23_custom_house_eventPicture": 1,
+        "ad_23_exchange_eventPicture": 1,
+        "ad_23_flatboat_eventPicture": 5,
+        "ad_23_forge_eventPicture": 2,
+        "ad_23_harvest_eventPicture": 9,
+        "ad_23_livestock_eventPicture": 6,
+        "ad_23_local_meeting_eventPicture": 4,
+        "ad_23_lower_mississippi_eventPicture": 4,
+        "ad_23_maple_eventPicture": 1,
+        "ad_23_migration_eventPicture": 1,
+        "ad_23_mountain_survey_eventPicture": 3,
+        "ad_23_rail_freight_eventPicture": 2,
+        "ad_23_river_crossing_eventPicture": 2,
+        "ad_23_river_steamer_eventPicture": 3,
+        "ad_23_schoolroom_eventPicture": 2,
+        "ad_23_schooners_eventPicture": 4,
+        "ad_23_silver_mine_eventPicture": 6,
+        "ad_23_textile_mill_eventPicture": 2,
+        "ad_23_treaty_eventPicture": 1,
+        "ad_23_woodland_eventPicture": 4,
+        "ad_23_workshop_eventPicture": 4,
+        "ad_event_182_eventPicture": 1,
+        "ad_event_1_eventPicture": 1,
+        "ad_event_25_eventPicture": 1,
+        "ad_event_31_eventPicture": 1,
+        "ad_lab_v04_1_eventPicture": 1,
+        "ad_lab_v04_2_eventPicture": 1,
+        "ad_lab_v04_3_eventPicture": 1,
+        "ad_lab_v04_4_eventPicture": 1
+      },
+      "illustrated_visible": 104,
+      "internal_hidden_events": [],
+      "missing_previously": 90,
+      "mission_icons": 78,
+      "new_DDS": 27,
+      "preserved_event_assignments": 14,
+      "preserved_original_dds": 92,
+      "unique_sprites": 119,
+      "visible_events": 104
+    }
+  },
+  "files": {
+    "gfx/event_pictures/ad_21_event_2100.dds": {
+      "height": 132,
+      "sha256": "f0ef73a37495827d957503a7e2bc47f23225de85af96defb263084e04759d82f",
+      "sprite": "ad_21_event_2100_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_21_event_2101.dds": {
+      "height": 132,
+      "sha256": "3fc63eba457f882e2da99c3c3286e54cd60e40f5eed4034954facae1ac0426db",
+      "sprite": "ad_21_event_2101_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_21_event_2102.dds": {
+      "height": 132,
+      "sha256": "82a96c76c0fc08c26d48c75042b2003724d81dd31f7497ea87fe6429b8fd7773",
+      "sprite": "ad_21_event_2102_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_21_event_2110.dds": {
+      "height": 132,
+      "sha256": "8799ef3e79e2674bf90d88f165f77fe2207fe6ce7b5429f54ad9009845330be5",
+      "sprite": "ad_21_event_2110_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_21_event_2111.dds": {
+      "height": 132,
+      "sha256": "ac40f068d2cad89815d80fd0f251e5bbeb5e98ddfae96c2f67d467baa958c992",
+      "sprite": "ad_21_event_2111_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_21_event_2401.dds": {
+      "height": 132,
+      "sha256": "9fa0d7313818a035d58ea01b198834cd864a39371fb1106844c9d0be492b2231",
+      "sprite": "ad_21_event_2401_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_atlantic_port.dds": {
+      "height": 132,
+      "sha256": "1190dc237034c83834a366e4e43e604ea582de92d7eb32a58dd80b89a5288d3b",
+      "sprite": "ad_23_atlantic_port_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_canal.dds": {
+      "height": 132,
+      "sha256": "06122d59f355db943e5396b7d6571a2dad6ceb5d0db73e7825520560696fe214",
+      "sprite": "ad_23_canal_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_capitol.dds": {
+      "height": 132,
+      "sha256": "c46c4f36c8aa020d3091c5e9708bef59b607a50661d5dd86ba4dab39cdba50a3",
+      "sprite": "ad_23_capitol_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_coastal_fishing.dds": {
+      "height": 132,
+      "sha256": "273f765770756389c9b0f364572f56d20ca52d20f91a2a6e117b8949fde8ddc6",
+      "sprite": "ad_23_coastal_fishing_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_convoy.dds": {
+      "height": 132,
+      "sha256": "806f48b9839409f8b97068a7f39531fc562f855052da0aa104bc7bed2409f180",
+      "sprite": "ad_23_convoy_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_court.dds": {
+      "height": 132,
+      "sha256": "fb74f76449fcf637a33566fce8e0a80685076aec403361a3f4e7dfb4d0117a50",
+      "sprite": "ad_23_court_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_custom_house.dds": {
+      "height": 132,
+      "sha256": "ee65b9580c003fb2773a215686650b02fa1e47b372acb444fd6575c1d9d8ef76",
+      "sprite": "ad_23_custom_house_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_exchange.dds": {
+      "height": 132,
+      "sha256": "dfd931d74bffb364f84ea30292155ed959ca5f455b91131f6a677d73ed0c54e7",
+      "sprite": "ad_23_exchange_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_flatboat.dds": {
+      "height": 132,
+      "sha256": "26ac2a4d0e50f89162d701e950a450674e9b08c11dce001431ab766a9e03fedf",
+      "sprite": "ad_23_flatboat_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_forge.dds": {
+      "height": 132,
+      "sha256": "6734acc17cbbafe45a8a9a588f4878af1e1636ea991c7cd05acb52f432e25cc3",
+      "sprite": "ad_23_forge_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_harvest.dds": {
+      "height": 132,
+      "sha256": "7499f3c82f14463ef78a0b181a0461677e11b0fb3e7bcd4a983ac49b79f9454c",
+      "sprite": "ad_23_harvest_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_livestock.dds": {
+      "height": 132,
+      "sha256": "fa2add548f69b731385899bbaf0fde309b569c9406b1d7f162c809a16ab671ca",
+      "sprite": "ad_23_livestock_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_local_meeting.dds": {
+      "height": 132,
+      "sha256": "022a713d6b9b6e265b06abbcaff897d9c48af3dd383e9cf031520ea57dfb0fd1",
+      "sprite": "ad_23_local_meeting_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_lower_mississippi.dds": {
+      "height": 132,
+      "sha256": "f0d2aa1e661d31c018f54d044663f1b7b46cd455fa432b6ef68c588b6a8638fa",
+      "sprite": "ad_23_lower_mississippi_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_maple.dds": {
+      "height": 132,
+      "sha256": "1c19b0794faf3c41aef4e3d680d34b66a88cb691fe473c9b876d5152f434ed0f",
+      "sprite": "ad_23_maple_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_migration.dds": {
+      "height": 132,
+      "sha256": "b6138403928a40f058fb1a74411b4520ec7cf405466e415399c4792716dbd4de",
+      "sprite": "ad_23_migration_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_mountain_survey.dds": {
+      "height": 132,
+      "sha256": "7706d1326e75392ba24b73f93d07f640a924b77b58da424989b08ef036e59dfb",
+      "sprite": "ad_23_mountain_survey_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_rail_freight.dds": {
+      "height": 132,
+      "sha256": "cbf8eb23a857689df600cbd636fd7ed901a7ce33fb4486fb4857413ea58c5ddd",
+      "sprite": "ad_23_rail_freight_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_river_crossing.dds": {
+      "height": 132,
+      "sha256": "223799a8acda75fa43320c9ee8fc90cec3323c6d73c0b68d21184ec6ad7b1951",
+      "sprite": "ad_23_river_crossing_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_river_steamer.dds": {
+      "height": 132,
+      "sha256": "b693cbe40e4516b837491d75c3f940fddabe17e25f4dc0c12d46592b28321cb8",
+      "sprite": "ad_23_river_steamer_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_schoolroom.dds": {
+      "height": 132,
+      "sha256": "229c819c0da8257b9c0503788aade0bce50658e7b0b3557a1f15b250e838f0e1",
+      "sprite": "ad_23_schoolroom_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_schooners.dds": {
+      "height": 132,
+      "sha256": "49fa334bddf6c5ebf5bd151d710ebb84974c3267946b367443fa09a1ede701a2",
+      "sprite": "ad_23_schooners_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_silver_mine.dds": {
+      "height": 132,
+      "sha256": "eb496a7b18978efb6bf6aad33c03acc6fe1bc3d544375f45116d747b4404e58d",
+      "sprite": "ad_23_silver_mine_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_textile_mill.dds": {
+      "height": 132,
+      "sha256": "b3a2b6c2a7de8d24e23a245885f3c185672ec857e7bed977bd618809dd49baad",
+      "sprite": "ad_23_textile_mill_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_treaty.dds": {
+      "height": 132,
+      "sha256": "985f5e7477916cb0b49aa30f172f42ba9dc813d24660e1e2aa60ea854d3ed472",
+      "sprite": "ad_23_treaty_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_woodland.dds": {
+      "height": 132,
+      "sha256": "db334dd5cc5c92a62d112e4741eeb3999e28531bacbffeef83c9e00d24b79aae",
+      "sprite": "ad_23_woodland_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_23_workshop.dds": {
+      "height": 132,
+      "sha256": "a3cbd77fa436a1c169fa2bdf9d87ed5de260b01c6e4614e35250286739081484",
+      "sprite": "ad_23_workshop_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_event_1.dds": {
+      "height": 132,
+      "sha256": "c8830eb9575aee8d4a815b6e54a2b2b57c1aa483fcbd52c181aef7022d1d5786",
+      "sprite": "ad_event_1_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_event_182.dds": {
+      "height": 132,
+      "sha256": "40f5b1b04b321af7d6ef7d9befef4d158dc4f121c94ddec0fdf1baa73adf7762",
+      "sprite": "ad_event_182_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_event_25.dds": {
+      "height": 132,
+      "sha256": "815c2bcb94fa52c3bd326716d30848d1c9dec1c515ca86e87bc91a545ba30832",
+      "sprite": "ad_event_25_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_event_31.dds": {
+      "height": 132,
+      "sha256": "0e6f0b75b4fe5b448a3b7d300549b5a524e0954e856633ae5f021035a742da16",
+      "sprite": "ad_event_31_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_lab_v04_1.dds": {
+      "height": 132,
+      "sha256": "a2acfb354fcc446a40965992888bc6cee0fa5a02103aca2fc780f6196a6ef2c8",
+      "sprite": "ad_lab_v04_1_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_lab_v04_2.dds": {
+      "height": 132,
+      "sha256": "007e5d2ef0d5ee5216bddc5438ab0140b0fc9badfe49a4ee82d5813ca9d1ae3d",
+      "sprite": "ad_lab_v04_2_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_lab_v04_3.dds": {
+      "height": 132,
+      "sha256": "65ca9273cf43e73ef7f597e50e5350fade10d848d2227efebc6c2541c682aba5",
+      "sprite": "ad_lab_v04_3_eventPicture",
+      "width": 512
+    },
+    "gfx/event_pictures/ad_lab_v04_4.dds": {
+      "height": 132,
+      "sha256": "6ad5f33fa530fb3a2972ebd0dc0345fb882466d9193b4e705ad1be3b87ab3bc0",
+      "sprite": "ad_lab_v04_4_eventPicture",
+      "width": 512
+    },
+    "gfx/interface/missions/ad_allied_supply.dds": {
+      "height": 63,
+      "sha256": "0fc3629ce266616283c1e194bcc5e6a837bcf2fab2a477c7aa192a3505239952",
+      "sprite": "ad_allied_supply",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_articles.dds": {
+      "height": 63,
+      "sha256": "d6f55c8beb4a141a8dc92b7d182cc3f0d406d95ed461b7b6e4ec1520097e064a",
+      "sprite": "ad_articles",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_atlantic_network.dds": {
+      "height": 63,
+      "sha256": "e1095a737bc9453a14d566ff823dca9fa775161724f97ccc087483d8692382b6",
+      "sprite": "ad_atlantic_network",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_bill_of_rights.dds": {
+      "height": 63,
+      "sha256": "4f25653fb4b19b038ae37a7e351424209b9c741441bbf9f2878e75c9da0a013c",
+      "sprite": "ad_bill_of_rights",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_blue_water_fleet.dds": {
+      "height": 63,
+      "sha256": "7798c3b02912b44448d24f29958bbaf4a3b95298cc996daedb7bf2e49032fa49",
+      "sprite": "ad_blue_water_fleet",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_civil_rights.dds": {
+      "height": 63,
+      "sha256": "3adc0d5ea59e0fc3dbeb3b84ca49185cc4d541a24843a32bb37167d40e902468",
+      "sprite": "ad_civil_rights",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_colonial_assembly.dds": {
+      "height": 63,
+      "sha256": "20900386aa0ebfb34e7e01f36b65544161c0acd628782cd04868386e54d1abbb",
+      "sprite": "ad_colonial_assembly",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_colonial_charter.dds": {
+      "height": 63,
+      "sha256": "7cb47d91fc0a5e5c934e9f9f9ac0c17012c90f37ede69eaffede921252807bb7",
+      "sprite": "ad_colonial_charter",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_colonial_communities.dds": {
+      "height": 63,
+      "sha256": "7872b0292fc8d25d2d150931099113896a544b9c3a7896a05b7110287fd091a1",
+      "sprite": "ad_colonial_communities",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_colonial_defence.dds": {
+      "height": 63,
+      "sha256": "caa5ae1d8b03d8578db4f9b8d92d69b079962516d548374755121d9d17a4a4bd",
+      "sprite": "ad_colonial_defence",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_colonial_frontier.dds": {
+      "height": 63,
+      "sha256": "2ecaa0be2abc8bd5bbd9821344811c8598d44c72291faca559ef3c712c838174",
+      "sprite": "ad_colonial_frontier",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_constitution.dds": {
+      "height": 63,
+      "sha256": "543f2ce193683a72277232c3d057eb986c1a9b1169768d03a1199265e332f920",
+      "sprite": "ad_constitution",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_continental_routes.dds": {
+      "height": 63,
+      "sha256": "9a50d8f2e8b488a840d95c1df99be60175fe49cf52f3d04f6ac8c50f4ff7ba62",
+      "sprite": "ad_continental_routes",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_continental_union.dds": {
+      "height": 63,
+      "sha256": "4ad4ef94985020899f903280fd076713a254e5d811df6db9e759b893a264daee",
+      "sprite": "ad_continental_union",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_corporate_charters.dds": {
+      "height": 63,
+      "sha256": "b0d3416bb8d5aea119acecd39087275a5bed31a2220f3759dee7ed1104c32fa4",
+      "sprite": "ad_corporate_charters",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_declaration.dds": {
+      "height": 63,
+      "sha256": "f95f0ff43bfa22585c5e388278b346aa75e5b48fffd1771c3565a7bf8277a940",
+      "sprite": "ad_declaration",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_early_industry.dds": {
+      "height": 63,
+      "sha256": "9a26a79e248804d656908368d241ebb5ddf73a44fc5a6ebda11f6460ceac0a5a",
+      "sprite": "ad_early_industry",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_emancipation.dds": {
+      "height": 63,
+      "sha256": "8f85f3c1451e5bdfee9baccf73c54c29999cf324c1cfa06281393551b7e5a90d",
+      "sprite": "ad_emancipation",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_bank_reserves.dds": {
+      "height": 63,
+      "sha256": "adf335647471bc658fb1170e73f26857a892fc4d7ca99679c5b61f64dd42842f",
+      "sprite": "ad_ext_bank_reserves",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_buttonwood_exchange.dds": {
+      "height": 63,
+      "sha256": "496c903cd2fa423b893d2526688203d8989d986c0138d65c27b82d6ebcff0fdb",
+      "sprite": "ad_ext_buttonwood_exchange",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_california_prospecting.dds": {
+      "height": 63,
+      "sha256": "081534012fa8f70ec7fcba8fb8dcb723d0195bc0931e2e07da42534616a0838c",
+      "sprite": "ad_ext_california_prospecting",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_colonial_colleges.dds": {
+      "height": 63,
+      "sha256": "e6f3f9d6ce92c371185e798bddea7d69a0b1c790c79db01a0e837c743100cde3",
+      "sprite": "ad_ext_colonial_colleges",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_erie_link.dds": {
+      "height": 63,
+      "sha256": "0c223c539ede25e64a358a3f624a08dabf7662405124d366d02ddbeebedb64d2",
+      "sprite": "ad_ext_erie_link",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_federal_administration.dds": {
+      "height": 63,
+      "sha256": "0afbd74fb0d44b9f49b0a87bc6c408f702c473ed64b73ba5d7aba8475adcf723",
+      "sprite": "ad_ext_federal_administration",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_federal_revenue.dds": {
+      "height": 63,
+      "sha256": "6254fc5e3975f106683bf67bca17b6886177426b1c517994e9f3439f3ee3e9fc",
+      "sprite": "ad_ext_federal_revenue",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_federalist_debate.dds": {
+      "height": 63,
+      "sha256": "4b3f8d9e698289b9aa59e6baed8fa9121ce7cbb71ccf3aee78bf7a98c58ac9a7",
+      "sprite": "ad_ext_federalist_debate",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_florida_settlement.dds": {
+      "height": 63,
+      "sha256": "bb9b45306f9ca88693715469f14ca2e6d85469c52d3e7853263af6da72cf2ad4",
+      "sprite": "ad_ext_florida_settlement",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_freedom_of_conscience.dds": {
+      "height": 63,
+      "sha256": "743d9e17de54f39036c6d08482d39fa49c018ddc456952474a12c342dd9c5177",
+      "sprite": "ad_ext_freedom_of_conscience",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_harbour_defences.dds": {
+      "height": 63,
+      "sha256": "db6aab3ff27973892b557aff67b5d61abe3db3d723ec360446eb0c70c184a877",
+      "sprite": "ad_ext_harbour_defences",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_industrial_standards.dds": {
+      "height": 63,
+      "sha256": "1b0e7d5b41c00c20968b4c4c6247f2994260779bf4255b1054e60ef6e9afe61a",
+      "sprite": "ad_ext_industrial_standards",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_land_grant_colleges.dds": {
+      "height": 63,
+      "sha256": "818a3bbbb348e58214921bceff3a874a834e7913553ba07f49b9d56be164f14e",
+      "sprite": "ad_ext_land_grant_colleges",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_louisiana_agreement.dds": {
+      "height": 63,
+      "sha256": "737e8c7be2d659faa1e59ecf214605a7daed47d037cb311772292898c29ec317",
+      "sprite": "ad_ext_louisiana_agreement",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_naval_supply_network.dds": {
+      "height": 63,
+      "sha256": "fb82b879f3d2ef207698f75112c262ce2b305a086d768e63bde1f9ea88e9fc91",
+      "sprite": "ad_ext_naval_supply_network",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_open_door.dds": {
+      "height": 63,
+      "sha256": "754e75fc17f05d15927f3263a1a532eeadb5ddfd1f8529f6053c94bc06936276",
+      "sprite": "ad_ext_open_door",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_oregon_boundary.dds": {
+      "height": 63,
+      "sha256": "a1d989b0f716224164be0ffa3954626e54038906b21cc9dda503626b8f842ff0",
+      "sprite": "ad_ext_oregon_boundary",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_recovery_partnership.dds": {
+      "height": 63,
+      "sha256": "7d486fac9d4c1d192f16a31347496a38eb19a7a85f1bb96f6adf0c374fa314eb",
+      "sprite": "ad_ext_recovery_partnership",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_valley_forge.dds": {
+      "height": 63,
+      "sha256": "a800221370052712975dfda2a9e30afc1b5c28758df290b947baca9f87a25ebf",
+      "sprite": "ad_ext_valley_forge",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_ext_whiskey_compromise.dds": {
+      "height": 63,
+      "sha256": "9c9ff87a672e6e0b4eaafa6a2ae5357e5e6ca69100a917c9548628f388cdcb78",
+      "sprite": "ad_ext_whiskey_compromise",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_federal_compromise.dds": {
+      "height": 63,
+      "sha256": "ba15a5c4a23a235cc38a00b19c248fd3045606e8210dd9c3c4a4b082a076ca4e",
+      "sprite": "ad_federal_compromise",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_federal_district.dds": {
+      "height": 63,
+      "sha256": "319000d8af81b6a5588c36a3009f6cf932b3e374cf8b230b5e60147acefa8284",
+      "sprite": "ad_federal_district",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_federal_laws.dds": {
+      "height": 63,
+      "sha256": "d999fec4a9effe7f5ee3f07737bd6afd987d30c57cb83ed0b8fd9f751626f2f1",
+      "sprite": "ad_federal_laws",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_financial_resilience.dds": {
+      "height": 63,
+      "sha256": "745510aaa0a3b7695ef839ed011ab4fc51219c508c0682299f7e820045749f64",
+      "sprite": "ad_financial_resilience",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_global_competition.dds": {
+      "height": 63,
+      "sha256": "50c993ed359ebb35d142d501fc01ba81118f40f2938a0fb3858484b1f75690af",
+      "sprite": "ad_global_competition",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_global_markets.dds": {
+      "height": 63,
+      "sha256": "3127b4a362bb8a159ec7723335dfb1b19c103ba376e92b89352221a32b201e10",
+      "sprite": "ad_global_markets",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_gold_and_settlement.dds": {
+      "height": 63,
+      "sha256": "ce27fee950b68b904a854f2ad179c13eddadbcb853089772c20b960f30754165",
+      "sprite": "ad_gold_and_settlement",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hemisphere_policy.dds": {
+      "height": 63,
+      "sha256": "23ef37a241ddf420ab25228e5706d01462df7901071f4c2f7178c5b7caec918c",
+      "sprite": "ad_hemisphere_policy",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_ballot.dds": {
+      "height": 63,
+      "sha256": "88ffabd066aab4936332881689f1952ecc9fef8675038107db7e322d03ec36c6",
+      "sprite": "ad_hist_ballot",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_banknotes.dds": {
+      "height": 63,
+      "sha256": "5fd7dc3dfd7cdef0cf6b3d1654870e1310588f78b9b51f18011cf476b802c5a8",
+      "sprite": "ad_hist_banknotes",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_cities.dds": {
+      "height": 63,
+      "sha256": "b92b17deb4b0034861287497009d1c0200df2b6c220d6bec8e9e259ba382d877",
+      "sprite": "ad_hist_cities",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_convoys.dds": {
+      "height": 63,
+      "sha256": "ef21861b4deeda8fe7838f6dcb5f21aed82efcee7fed9f51912889a0b7d2de16",
+      "sprite": "ad_hist_convoys",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_cruise.dds": {
+      "height": 63,
+      "sha256": "03032049209c8da888b0cd58589ec97bd053309c3011ea3aba66611bdeea875f",
+      "sprite": "ad_hist_cruise",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_fellows.dds": {
+      "height": 63,
+      "sha256": "8b43a57b692fc28980ed4bfd5c98e6ae1f881fa1b0ae9fcae62d3994ded72e23",
+      "sprite": "ad_hist_fellows",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_guard.dds": {
+      "height": 63,
+      "sha256": "2c73e75451ee332769d5aea2d38e11cbdc92aaeb0ccdd84db7e9a578afbae219",
+      "sprite": "ad_hist_guard",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_neutrality.dds": {
+      "height": 63,
+      "sha256": "d6fb941f578495cd0a39afc28197fda9f3edd8b1561f36fa4d7aa72359df645c",
+      "sprite": "ad_hist_neutrality",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_smithsonian.dds": {
+      "height": 63,
+      "sha256": "9e75ffea312149e8b94bf2eca564206d2dae8d9b699c104953f1d27c16cebaea",
+      "sprite": "ad_hist_smithsonian",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_hist_trusts.dds": {
+      "height": 63,
+      "sha256": "dba0bbb3e3eb992b2cb4ded1d2567d238e8bc32e8103d2a7ab01bd60ab435731",
+      "sprite": "ad_hist_trusts",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_independence_preparation.dds": {
+      "height": 63,
+      "sha256": "86c5dad4050116e75542b78a9bd2f6274bfe3621143caaf0ea5edd437a7c235b",
+      "sprite": "ad_independence_preparation",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_inland_trade.dds": {
+      "height": 63,
+      "sha256": "d2aca9695fcbaadfe00970220167a659e3fb77deb510b002658ff8e461dca33a",
+      "sprite": "ad_inland_trade",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_interoceanic_link.dds": {
+      "height": 63,
+      "sha256": "7d43ad97369d90c3846bc0131c198bc562ccd6705e596b9e2810a87e2f1b2bb1",
+      "sprite": "ad_interoceanic_link",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_melting_pot.dds": {
+      "height": 63,
+      "sha256": "6a2440151a8da9f48d53af174a93c960a0a9c03ada035233f851e0ca86f336ba",
+      "sprite": "ad_melting_pot",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_migration_centres.dds": {
+      "height": 63,
+      "sha256": "6c8b21fd0d147a2fbf4ea8031a1619af3c4684282e6f2f0dc4a591da33e742a3",
+      "sprite": "ad_migration_centres",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_military_academies.dds": {
+      "height": 63,
+      "sha256": "430fd65756b38c1fea26edeb7bffdce8f14d7e8f716d2e4e67b31fdfbe8b34c8",
+      "sprite": "ad_military_academies",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_mobilization.dds": {
+      "height": 63,
+      "sha256": "cc269aeca5add5500bbfd506b223b7aad0e4693cb4ca9e488d36f1f31eb1f7ae",
+      "sprite": "ad_mobilization",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_native_relations.dds": {
+      "height": 63,
+      "sha256": "c38479a21bfb1a148c11ead999c4ba058566af17920604c3c3f04066f88770f3",
+      "sprite": "ad_native_relations",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_naval_foundations.dds": {
+      "height": 63,
+      "sha256": "b102c9eca5f29d6ed859e284ef42e34d12854202eec3081621aecabc5274808e",
+      "sprite": "ad_naval_foundations",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_northwest_ordinance.dds": {
+      "height": 63,
+      "sha256": "1e0a81aaa0e99460993fe586cb6a8f7054929d8b47d3d96176177b3ec60dcd86",
+      "sprite": "ad_northwest_ordinance",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_open_society.dds": {
+      "height": 63,
+      "sha256": "70e47fda0a8d56b0430010f4f79ff8194b611b83418ae8d57f23cb9fbeb4ae46",
+      "sprite": "ad_open_society",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_pacific_commerce.dds": {
+      "height": 63,
+      "sha256": "0480bf446f6e9cb822c38b61bf1666a982b053d990dcf7e8833159434bb61e3e",
+      "sprite": "ad_pacific_commerce",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_patent_system.dds": {
+      "height": 63,
+      "sha256": "31aff60a586234b390b2245a83beec94ab29dd274349e895cb899f6db95dec4c",
+      "sprite": "ad_patent_system",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_public_credit.dds": {
+      "height": 63,
+      "sha256": "da761ade7ddaab4cd78a39a22e1bfef729cf4f62ca7bbbd1d1c5e51e521a71df",
+      "sprite": "ad_public_credit",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_public_education.dds": {
+      "height": 63,
+      "sha256": "727dc186a5c2c09fb5b4408b57981c70e2d204fcdc6a4ae97829ad45fc7e7511",
+      "sprite": "ad_public_education",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_recognition.dds": {
+      "height": 63,
+      "sha256": "cf0c3c4c961ead14fc128c83ecd6a545470fa90513af7631c609d776ff071195",
+      "sprite": "ad_recognition",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_reconstruction.dds": {
+      "height": 63,
+      "sha256": "b63cfcd5189c264f3a44905960b0e486c8b8cce371bfcacdf82a4d86b4691129",
+      "sprite": "ad_reconstruction",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_republic_defence.dds": {
+      "height": 63,
+      "sha256": "35b94ce0aaa0b5bddbccb2d00e078eb7d6e4452f9f09b156e2b77ee074c0a168",
+      "sprite": "ad_republic_defence",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_research_network.dds": {
+      "height": 63,
+      "sha256": "b052df3536e74e006d30a997d3a29d95312469db8ea2aee34312af25a583cf1c",
+      "sprite": "ad_research_network",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_strategic_partnerships.dds": {
+      "height": 63,
+      "sha256": "b1dd092acd3584e7585d13a62601bf78f22dbb991c14224cde5ce57e8106c06f",
+      "sprite": "ad_strategic_partnerships",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_union_tensions.dds": {
+      "height": 63,
+      "sha256": "a1947f0709e85bf39572c52a1d775b6671f844eadd0cf80678bbbb98ea5aeead",
+      "sprite": "ad_union_tensions",
+      "width": 59
+    },
+    "gfx/interface/missions/ad_western_expeditions.dds": {
+      "height": 63,
+      "sha256": "e9fc664c1e36523f57df756c3e9f638a8c107e260ca199c711de036354b0fafd",
+      "sprite": "ad_western_expeditions",
+      "width": 59
+    }
+  },
+  "runtime": "NOT TESTED — no EU4, DLC, GEKS LITE, UI or GPU pipeline",
+  "scope": "actual final v2.3 ZIPs",
+  "unique_legacy_unchanged": 92
+}

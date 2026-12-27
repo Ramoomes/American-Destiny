@@ -73,6 +73,26 @@ def check(repo, candidates=None):
             lk=h._language(lang)
             assert all(v[r['key']]==r[lk] for r in rows if r['key'] in v)
             assert all(v[k]==pair[lk.upper()] for k,pair in notes.items())
+            # The company's game-facing title, modifier, branch, and charter all use
+            # one period designation. Names/dates of historical prototypes survive
+            # in the description only, not as corporations founded before their era.
+            labels = {
+                'ford': ('Assembly workshops','Сборочные мастерские','Ford Motor Company (1903)'),
+                'standard': ('Marine stores','Судовое снабжение','Standard Oil (1870)'),
+                'steel': ('Iron and steel works','Металлургические заводы','U.S. Steel (1901)'),
+            }
+            for f,(en,ru,inspiration) in labels.items():
+                label=en if lk=='en' else ru
+                assert v[f'ad_v2_invest_{f}_title']==label
+                assert v[f'ad_v2_{f}_capital']==label
+                assert v[f'ad_exp_company_{f}']==v[f'ad_exp_company_{f}_charter_title']==label
+                assert v[f'ad_21_works_{f}'].startswith(label)
+                assert inspiration in v[f'ad_exp_company_{f}_charter_desc']
+            for name in ('Ford Motor Company','Ford workshops','Standard Oil','U.S. Steel'):
+                assert not any(name in val for k,val in v.items() if not k.endswith('_charter_desc'))
+            # This option creates the centre for an existing Irish community; it does
+            # not recognise a centre that was already registered.
+            assert v['ad_v04_migration_existing']==('Establish an Irish community centre' if lk=='en' else 'Учредить ирландский общинный центр')
             assert all(not re.search(r'[а-яА-ЯЁё]',x) for x in v.values()) if lang=='EN' else all(re.search(r'[а-яА-ЯЁё]',v[k]) for k in changed)
             assert not any('TODO' in v[k] for k in changed)
             tokens=h._codec().TOKEN

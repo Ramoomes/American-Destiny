@@ -1,0 +1,15 @@
+edition	period	scope	key	v22_favorable_or_negative_min	v22_positive_max	v23_min	v23_max	sources_v23
+Safe	all	country	diplomatic_reputation	-1	1.00	-1	1.50	ad_ext_federalist_debate_bonus,ad_ext_recovery_partnership_bonus,ad_v2_delay,ad_v2_power,ad_v2_treaty
+Safe	all	country	global_tax_modifier	-0.425	0.18	-0.415	0.18	ad_21_arrival,ad_21_clerks,ad_21_compact,ad_21_conference,ad_21_excise,ad_21_guard,ad_21_impasse,ad_21_inspector,ad_21_post,ad_v2_classrooms,ad_v2_customs,ad_v2_deputies,ad_v2_injunction,ad_v2_intake,ad_v2_licensing,ad_v2_republican,ad_v2_tax,ad_v2_welcome,optional_tier2_max,optional_tier2_min
+Safe	all	country	governing_capacity	0	25	0	60	ad_v2_union
+Safe	all	country	stability_cost_modifier	-0.10	0.10	-0.10	0.08	ad_v2_council,ad_v2_customs,ad_v2_mandate,optional_tier2_max,optional_tier2_min
+Safe	permanent	country	diplomatic_reputation	0	0	0	0.5	ad_v2_power
+Safe	permanent	country	global_trade_power	0	0	0	0.015	ad_v2_world
+Safe	permanent	country	governing_capacity	0	25	0	60	ad_v2_union
+Experimental	all	country	diplomatic_reputation	-1	1.00	-1	1.50	ad_ext_federalist_debate_bonus,ad_ext_recovery_partnership_bonus,ad_v2_delay,ad_v2_power,ad_v2_treaty
+Experimental	all	country	global_tax_modifier	-0.425	0.18	-0.415	0.18	ad_21_arrival,ad_21_clerks,ad_21_compact,ad_21_conference,ad_21_excise,ad_21_guard,ad_21_impasse,ad_21_inspector,ad_21_post,ad_v2_classrooms,ad_v2_customs,ad_v2_deputies,ad_v2_injunction,ad_v2_intake,ad_v2_licensing,ad_v2_republican,ad_v2_tax,ad_v2_welcome,optional_tier2_max,optional_tier2_min
+Experimental	all	country	governing_capacity	0	25	0	60	ad_v2_union
+Experimental	all	country	stability_cost_modifier	-0.10	0.10	-0.10	0.08	ad_v2_council,ad_v2_customs,ad_v2_mandate,optional_tier2_max,optional_tier2_min
+Experimental	permanent	country	diplomatic_reputation	0	0	0	0.5	ad_v2_power
+Experimental	permanent	country	global_trade_power	0	0	0	0.015	ad_v2_world
+Experimental	permanent	country	governing_capacity	0	25	0	60	ad_v2_union

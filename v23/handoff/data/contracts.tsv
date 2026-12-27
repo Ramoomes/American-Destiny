@@ -1,0 +1,39 @@
+edition	finding	actual	interpretation
+Safe	ad_21_house uses: v2.2 → v2.3	168 → 168; 0 added / 0 removed	Compares operation, value, declarer and enclosing structural keys, not just total count.
+Safe	ad_21_rift uses: v2.2 → v2.3	45 → 45; 0 added / 0 removed	Compares operation, value, declarer and enclosing structural keys, not just total count.
+Safe	Congress .2100 → .2101 (delay days)	730	Static edge(s), not a timer observed in EU4.
+Safe	Congress .2101 → .2102 (delay days)	730	Static edge(s), not a timer observed in EU4.
+Safe	Congress .2102 → .2100 (delay days)	730	Static edge(s), not a timer observed in EU4.
+Safe	decision ad_21_petition_*	16	Count of distinct literal declarations.
+Safe	decision ad_v2_invest_*	4	Count of distinct literal declarations.
+Safe	decision ad_21_caucus_*	5	Count of distinct literal declarations.
+Safe	scripted_trigger ad_21_member_*	50	Count of distinct literal declarations.
+Safe	packed common/government_mechanics/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Safe	packed common/governments/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Safe	packed common/government_reforms/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Safe	packed common/parliament	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Safe	packed common/factions/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Safe	packed common/estates/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Safe	packed common/ideas/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Safe	packed common/disasters/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Safe	packed common/country_tags/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Safe	.gui files	0 → 0	Sprite .gfx files are not panels.
+Experimental	ad_21_house uses: v2.2 → v2.3	168 → 168; 0 added / 0 removed	Compares operation, value, declarer and enclosing structural keys, not just total count.
+Experimental	ad_21_rift uses: v2.2 → v2.3	45 → 45; 0 added / 0 removed	Compares operation, value, declarer and enclosing structural keys, not just total count.
+Experimental	Congress .2100 → .2101 (delay days)	730	Static edge(s), not a timer observed in EU4.
+Experimental	Congress .2101 → .2102 (delay days)	730	Static edge(s), not a timer observed in EU4.
+Experimental	Congress .2102 → .2100 (delay days)	730	Static edge(s), not a timer observed in EU4.
+Experimental	decision ad_21_petition_*	16	Count of distinct literal declarations.
+Experimental	decision ad_v2_invest_*	4	Count of distinct literal declarations.
+Experimental	decision ad_21_caucus_*	5	Count of distinct literal declarations.
+Experimental	scripted_trigger ad_21_member_*	50	Count of distinct literal declarations.
+Experimental	packed common/government_mechanics/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Experimental	packed common/governments/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Experimental	packed common/government_reforms/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Experimental	packed common/parliament	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Experimental	packed common/factions/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Experimental	packed common/estates/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Experimental	packed common/ideas/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Experimental	packed common/disasters/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Experimental	packed common/country_tags/	0 → 0	Archive inventory, not installer-generated local vanilla patches.
+Experimental	.gui files	0 → 0	Sprite .gfx files are not panels.

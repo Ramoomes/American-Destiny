@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "findings": [
+    {
+      "category": "package",
+      "status": "NOT TESTED",
+      "check": "release.archives",
+      "file": ".",
+      "line": null,
+      "message": "Not repository root; run separately on the pinned repository for archive provenance."
+    },
+    {
+      "category": "package",
+      "status": "BLOCKED",
+      "check": "install.inventory",
+      "file": ".",
+      "line": null,
+      "message": "Independent post-install state.json and actual installed pair not supplied. A release archive does not certify an installation."
+    },
+    {
+      "category": "historical_diagnostics",
+      "status": "BLOCKED",
+      "check": "diagnostics.input",
+      "file": "diagnostics.zip",
+      "line": null,
+      "message": "Original v2.2 Helper report/error.log not supplied. Historical symptoms are not independent engine evidence."
+    },
+    {
+      "category": "compatibility",
+      "status": "STATIC PASS",
+      "check": "compat.duplicate_id",
+      "file": ".",
+      "line": null,
+      "message": "2131 distinct keys in supported definition namespaces; no duplicate keys there."
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.vanilla",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.geks",
+      "file": ".",
+      "line": null,
+      "message": "not supplied/available"
+    },
+    {
+      "category": "compatibility",
+      "status": "UNSUPPORTED",
+      "check": "compat.engine",
+      "file": ".",
+      "line": null,
+      "message": "No engine/load-order/GUI, DLC archives, savegame, or runtime merge semantics validated."
+    }
+  ]
+}

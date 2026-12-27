@@ -155,6 +155,11 @@ def main():
         assert p.core(948,'add_base_production = 1') in settlement
         for k in ['ad_public_education','ad_ext_industrial_standards','ad_ext_land_grant_colleges']:
             assert b[k]['text'].count('is_core = ROOT is_city = yes')==2 and b[k]['text'].count('else = { add_adm_power = 15 }')==1,k
+        for k,delta in p.DEC_ONCE.items():
+            kk=p.blocks(new['decisions/ad_v2_domestic.txt'].decode())[k]
+            assert kk.count('set_country_flag = '+k+'_done '+delta)==1 and f'NOT = {{ has_country_flag = {k}_done }}' in kk
+        for opt,delta in p.EVENT_OPTIONS.items():
+            assert new['events/ad_lab.txt'].decode().count('option = { name = '+opt+' '+delta+' add_country_modifier')==1
         for k,(x,y) in p.MOD_CHANGES.items():assert (k+' = { '+y+' }') in new['common/event_modifiers/ad_v2.txt'].decode(),k
         stats=dict(old_graph=ga,new_graph=gb,cells_changed=sum((a[k]['slot'],a[k]['row'])!=(b[k]['slot'],b[k]['row']) for k in a),same_trigger_asts=78,same_reward_guards=78,transitive_closures_equal=78)
         receipt['editions'][label]=stats
@@ -172,6 +177,7 @@ def main():
         for (mode,sc,k) in sorted(set(bo)|set(bn)):
             bx=bo.get((mode,sc,k),[0,0,set()]);by=bn.get((mode,sc,k),[0,0,set()])
             row=[ed,mode,sc,k,*bx[:2],*by[:2],','.join(sorted(by[2]))];allrows.append(row)
+            if mode=='all' and (by[0]<bx[0] or by[1]>bx[1]):assert k in {'governing_capacity','diplomatic_reputation'},(k,bx[:2],by[:2])
             if list(bx[:2])!=list(by[:2]):changedbounds.append(row)
         if ed!='Safe':continue
         flat=lambda text:normal(text.split('effect = {',1)[1].rsplit('}',1)[0]).strip()
@@ -186,11 +192,12 @@ def main():
             for k,v in p.blocks(o.decode()).items():
                 n=p.blocks(new[path].decode())[k]
                 cut=lambda t:normal(t.split('effect = {',1)[1].split('ai_will_do',1)[0]);x=cut(v);y=cut(n);m=[i for i in p.MOD_CHANGES if 'name = '+i+' ' in y]
-                if x!=y or m:rows.append([k,path,x,y,','.join(m),p.NOTES['ad_v23_note_'+p.DECISIONS[k][2]]['RU'] if k in p.DECISIONS else 'Однократное решение: повышена отдача существующего модификатора; цена сохранена.'])
+                if x!=y or m:rows.append([k,path,x,y,','.join(m),p.NOTES['ad_v23_note_'+p.DECISIONS[k][2]]['RU'] if k in p.DECISIONS else 'Разовая отдача за уже оплаченное решение; цена и величина временного модификатора сохранены.'])
         write_tsv(out/'decision_changes.tsv',rows)
         for m in b.values():del m['text']
         (out/'graph.json').write_text(json.dumps(b,sort_keys=True,indent=2)+'\n')
     write_tsv(out/'stack_all.tsv',allrows);write_tsv(out/'stack_changed.tsv',changedbounds)
     write_tsv(out/'modifier_changes.tsv',[['id','old','new','event_choice_only']]+[[k,*x,k in {'ad_v2_customs','ad_v2_deputies','ad_v2_collection','ad_v2_exchange','ad_v2_injunction','ad_v2_licensing'}] for k,x in p.MOD_CHANGES.items()])
+    write_tsv(out/'event_options.tsv',[['event','option','prior_modifier_unchanged','new_one_time_effect']]+[[opt.split('_')[2],opt,{'ad_lab_31_opt0':'ad_v2_collection','ad_lab_31_opt1':'ad_v2_exchange','ad_lab_32_opt0':'ad_v2_injunction','ad_lab_32_opt1':'ad_v2_licensing'}[opt],delta] for opt,delta in p.EVENT_OPTIONS.items()])
     (out/'gameplay_receipt.json').write_text(json.dumps(receipt,indent=2,sort_keys=True)+'\n');print(json.dumps(receipt,indent=2,sort_keys=True))
 if __name__=='__main__':main()

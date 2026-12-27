@@ -1,0 +1,125 @@
+{
+  "cases": [
+    {
+      "ai": "off",
+      "alone_reason": {
+        "reason": "runner_unsupported"
+      },
+      "isolation": "dedicated",
+      "kind": "assertion",
+      "marks": {
+        "ignore": null,
+        "labels": [],
+        "requires_player": false,
+        "session": null,
+        "skip": null,
+        "xfail": null
+      },
+      "node_id": "American Destiny 2.3 Experimental RU::tests/candidate.txt::convention_event_choices",
+      "origin": {
+        "end": {
+          "column": 2,
+          "line": 6,
+          "offset": 160
+        },
+        "path": "tests/candidate.txt",
+        "start": {
+          "column": 1,
+          "line": 1,
+          "offset": 0
+        }
+      },
+      "session": 0,
+      "start": {
+        "date": "1776.7.4",
+        "tag": "USA"
+      }
+    },
+    {
+      "ai": "off",
+      "alone_reason": {
+        "reason": "runner_unsupported"
+      },
+      "isolation": "dedicated",
+      "kind": "assertion",
+      "marks": {
+        "ignore": null,
+        "labels": [],
+        "requires_player": false,
+        "session": null,
+        "skip": null,
+        "xfail": null
+      },
+      "node_id": "American Destiny 2.3 Experimental RU::tests/candidate.txt::congress_delayed_chain",
+      "origin": {
+        "end": {
+          "column": 2,
+          "line": 14,
+          "offset": 391
+        },
+        "path": "tests/candidate.txt",
+        "start": {
+          "column": 1,
+          "line": 7,
+          "offset": 161
+        }
+      },
+      "session": 1,
+      "start": {
+        "date": "1776.7.4",
+        "tag": "USA"
+      }
+    }
+  ],
+  "check_scope": {
+    "base": "missing",
+    "detail": "Country tags and event definitions were not checked because no matching base was loaded. A vanilla tag or event is not reported as unknown.",
+    "events": "not_checked",
+    "tags": "not_checked"
+  },
+  "diagnostics": [
+    {
+      "bypassable": false,
+      "code": "unsupported_target",
+      "message": "american_destiny.1 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "severity": "error",
+      "span": {
+        "end": {
+          "column": 27,
+          "line": 4,
+          "offset": 95
+        },
+        "path": "tests/candidate.txt",
+        "start": {
+          "column": 9,
+          "line": 4,
+          "offset": 77
+        }
+      }
+    },
+    {
+      "bypassable": false,
+      "code": "unsupported_target",
+      "message": "american_destiny.2100 must declare hidden = yes and is_triggered_only = yes to be fired",
+      "severity": "error",
+      "span": {
+        "end": {
+          "column": 30,
+          "line": 11,
+          "offset": 313
+        },
+        "path": "tests/candidate.txt",
+        "start": {
+          "column": 9,
+          "line": 11,
+          "offset": 292
+        }
+      }
+    }
+  ],
+  "not_run": [],
+  "playset": [
+    "Foch source mod"
+  ],
+  "unresolved_dependencies": []
+}

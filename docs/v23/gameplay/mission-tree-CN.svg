@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="399" height="1131" viewBox="0 0 399 1131" role="img"><title>American Destiny v2.3: колонии</title>
+<style>text {font-family:DejaVu Sans,sans-serif} .sub{fill:#5d615c;font-size:12px}.node{fill:#222c30;font-size:13px;font-weight:600}.tiny{fill:#59615f;font-size:9px}.col{font-size:12px;font-weight:600}</style>
+<rect width="100%" height="100%" fill="#f6f3e9"/>
+<text x="22" y="30" fill="#57685b" font-size="12" letter-spacing="2">AMERICAN DESTINY · 2.3</text>
+<text x="22" y="62" font-size="24" fill="#1d3c3c" font-weight="700">Колониальные миссии</text>
+<text class="sub" x="22" y="85">10 узлов · слот 5 · отдельно от дерева США</text>
+<text class="tiny" x="22" y="103">Офлайн-схема по скрипту. Не снимок интерфейса EU4.</text>
+<rect x="78" y="120" width="232" height="940" fill="#735681" opacity=".035"/>
+<text class="col" x="87" y="135" fill="#735681">СЛОТ 5</text>
+<text x="19" y="179" fill="#7b8179" font-size="12">01</text>
+<text x="19" y="273" fill="#7b8179" font-size="12">02</text>
+<text x="19" y="367" fill="#7b8179" font-size="12">03</text>
+<text x="19" y="461" fill="#7b8179" font-size="12">04</text>
+<text x="19" y="555" fill="#7b8179" font-size="12">05</text>
+<text x="19" y="649" fill="#7b8179" font-size="12">06</text>
+<text x="19" y="743" fill="#7b8179" font-size="12">07</text>
+<text x="19" y="837" fill="#7b8179" font-size="12">08</text>
+<text x="19" y="931" fill="#7b8179" font-size="12">09</text>
+<text x="19" y="1025" fill="#7b8179" font-size="12">10</text>
+<path d="M 194,298 V 332" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_colonial_communities → ad_atlantic_network</title></path>
+<path d="M 306,268 H 318 V 496 H 146 V 520" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_colonial_communities → ad_colonial_assembly</title></path>
+<path d="M 194,204 V 238" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_colonial_charter → ad_colonial_communities</title></path>
+<path d="M 306,456 H 318 V 590 H 146 V 614" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_colonial_frontier → ad_colonial_defence</title></path>
+<path d="M 306,268 H 318 V 402 H 146 V 426" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_colonial_communities → ad_colonial_frontier</title></path>
+<path d="M 306,268 H 318 V 872 H 146 V 896" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_colonial_communities → ad_ext_colonial_colleges</title></path>
+<path d="M 306,268 H 318 V 966 H 146 V 990" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_colonial_communities → ad_ext_freedom_of_conscience</title></path>
+<path d="M 306,362 H 318 V 778 H 146 V 802" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_atlantic_network → ad_ext_harbour_defences</title></path>
+<path d="M 306,362 H 318 V 684 H 146 V 708" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_atlantic_network → ad_independence_preparation</title></path>
+<path d="M 306,550 H 321 V 697 H 176 V 708" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_colonial_assembly → ad_independence_preparation</title></path>
+<path d="M 194,674 V 708" fill="none" stroke="#735681" stroke-width="1.65" stroke-linejoin="round" opacity=".72"><title>ad_colonial_defence → ad_independence_preparation</title></path>
+<g><title>Атлантическая сеть (ad_atlantic_network); зависимости: ad_colonial_communities</title>
+<rect x="82" y="333" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="342" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="349">Атлантическая сеть</text>
+<text class="tiny" x="94" y="386">ad_atlantic_network</text>
+</g>
+<g><title>Колониальные ассамблеи (ad_colonial_assembly); зависимости: ad_colonial_communities</title>
+<rect x="82" y="521" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="530" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="537">Колониальные ассамблеи</text>
+<text class="tiny" x="94" y="574">ad_colonial_assembly</text>
+</g>
+<g><title>Колониальная хартия (ad_colonial_charter); зависимости: нет</title>
+<rect x="82" y="145" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="154" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="161">Колониальная хартия</text>
+<text class="tiny" x="94" y="198">ad_colonial_charter</text>
+</g>
+<g><title>Общины Нового Света (ad_colonial_communities); зависимости: ad_colonial_charter</title>
+<rect x="82" y="239" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="248" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="255">Общины Нового Света</text>
+<text class="tiny" x="94" y="292">ad_colonial_communities</text>
+</g>
+<g><title>Континентальная армия (ad_colonial_defence); зависимости: ad_colonial_frontier</title>
+<rect x="82" y="615" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="624" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="631">Континентальная армия</text>
+<text class="tiny" x="94" y="668">ad_colonial_defence</text>
+</g>
+<g><title>Граница колоний (ad_colonial_frontier); зависимости: ad_colonial_communities</title>
+<rect x="82" y="427" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="436" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="443">Граница колоний</text>
+<text class="tiny" x="94" y="480">ad_colonial_frontier</text>
+</g>
+<g><title>Колониальные колледжи (ad_ext_colonial_colleges); зависимости: ad_colonial_communities</title>
+<rect x="82" y="897" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="906" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="913">Колониальные колледжи</text>
+<text class="tiny" x="94" y="950">ad_ext_colonial_colleges</text>
+</g>
+<g><title>Свобода совести (ad_ext_freedom_of_conscience); зависимости: ad_colonial_communities</title>
+<rect x="82" y="991" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="1000" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="1007">Свобода совести</text>
+<text class="tiny" x="94" y="1044">ad_ext_freedom_of_conscience</text>
+</g>
+<g><title>Защита атлантических гаваней (ad_ext_harbour_defences); зависимости: ad_atlantic_network</title>
+<rect x="82" y="803" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="812" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="819">Защита атлантических</text>
+<text class="node" x="94" y="834">гаваней</text>
+<text class="tiny" x="94" y="856">ad_ext_harbour_defences</text>
+</g>
+<g><title>Свобода колоний (ad_independence_preparation); зависимости: ad_atlantic_network, ad_colonial_assembly, ad_colonial_defence</title>
+<rect x="82" y="709" width="224" height="59" rx="7" fill="#fffdf5" stroke="#735681" stroke-width="1.3"/>
+<rect x="85" y="718" width="3" height="41" rx="1.5" fill="#735681"/>
+<text class="node" x="94" y="725">Свобода колоний</text>
+<text class="tiny" x="94" y="762">ad_independence_preparation</text>
+</g>
+<text class="tiny" x="22" y="1110">От верхних рядов к нижним. Линии = прямые зависимости.</text></svg>
