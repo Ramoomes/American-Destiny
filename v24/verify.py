@@ -39,7 +39,14 @@ def verify_scripts(files,original):
     assert seen==set(index)
     assert not any(p.endswith('.gui') or p.startswith(('common/custom_gui/','common/disasters/','common/country_tags/')) for p in files)
     for path,data in original.items():
-        if path==LOC: assert files[path].startswith(data.rstrip(b'\n')+b'\n')
+        if path==LOC:
+            prior=data.rstrip(b'\n').split(b'\n')
+            current=files[path].split(b'\n')
+            allowed={b' ad_21_compact_desc', b' ad_exp_law_federal_adopt_desc', b' ad_exp_law_commercial_adopt_desc'}
+            edits=[(a,b) for a,b in zip(prior,current) if a!=b]
+            assert {a.split(b':')[0] for a,b in edits}==allowed and len(edits)==3
+            assert all(a.split(b':')[0]==b.split(b':')[0] for a,b in edits)
+            assert b'13' in next(b for a,b in edits if b'ad_21_compact_desc' in a)
         elif not path.startswith('decisions/') and path!='descriptor.mod': assert files[path]==data,path
     actual=set()
     for path,data in original.items():

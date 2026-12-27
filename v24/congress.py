@@ -84,8 +84,8 @@ def generate():
           link(4091,'Annual business closed','Ассигнования недоступны',no(yes('federal'))+' '+no(yes('commercial')))])
     bond,compact = (flag(f'ad_21_{k}_done') for k in ('bond','compact'))
     page(4011,'Who will pay for the roads?','Кто заплатит за дороги?',
-         scales+'After Federal Laws each bill costs 80 once and returns influence to 2. Bonds need 3+ and Public Credit. The Senate accepts a compact below 2 with three registered states. Both last 1825 days.',
-         bars+'После федеральных законов каждый проект стоит 80, проходит один раз и возвращает влияние к 2. Для облигаций нужны 3 и государственный кредит. Сенат согласует пакт при влиянии ниже 2 и регистрации трёх штатов. Срок каждого 1825 дней.',
+         scales+'After Federal Laws each bill costs 80 once and returns influence to 2. Bonds need 3+ and Public Credit. The Senate accepts a compact below 2 with 3 of the original 13 states registered and all their anchors owned and cored. Both last 1825 days.',
+         bars+'После федеральных законов каждый проект стоит 80, проходит один раз и возвращает влияние к 2. Для облигаций нужны 3 и государственный кредит. Сенат согласует пакт при влиянии ниже 2 и регистрации 3 из первых 13 штатов. Все их опорные провинции должны принадлежать США и быть национальными. Срок каждого 1825 дней.',
          [link(4013,'Review bonds','Условия займа',no(bond)),link(4013,'Bonds · already issued','Облигации уже выпускались',bond),
           link(4014,'Review compact','Условия пакта',no(compact)),link(4014,'Compact · already signed','Пакт уже подписан',compact)])
     def bill(n,k,title,heading,desc,info,active):
@@ -198,6 +198,16 @@ def generate():
     return '\n\n'.join(pages)+'\n'+state_events,loc
 
 
+CLARIFICATIONS = {
+ 'ad_21_compact_desc': ('With influence below 2, register 3 of the original 13 states. Own and core all their anchor provinces. Pay 80 once. Influence returns to 2.',
+                        'При влиянии ниже 2 зарегистрируйте 3 из первых 13 штатов. Владейте всеми их опорными провинциями и сделайте их национальными. Разовая выплата 80. Влияние вернётся к 2.'),
+ 'ad_exp_law_federal_adopt_desc': ('Influence 2 or higher. Pay 25 to fund marshals for 365 days. Influence rises by one, up to 4. Wait for any active annual act to expire.',
+                                  'Влияние от 2. За 25 дукатов оплатите службу маршалов на 365 дней. Влияние вырастет на 1 до предела 4. Дождитесь окончания действующего годового акта.'),
+ 'ad_exp_law_commercial_adopt_desc': ('Influence 2 or lower. Pay 25 to set port charges for 365 days. Influence falls by one, down to 0. Wait for any active annual act to expire.',
+                                     'Влияние не выше 2. За 25 дукатов введите единые сборы на 365 дней. Влияние снизится на 1 до предела 0. Дождитесь окончания действующего годового акта.')
+}
+
+
 def apply(files,lang):
     ledger = factor(files,ACTIONS_24)
     events,loc = generate()
@@ -211,5 +221,8 @@ def apply(files,lang):
     }
 }
 ''').encode('ascii')
+    for key,pair in CLARIFICATIONS.items():
+        previous, = [line for line in files[LOC].split(b'\n') if line.startswith(b' '+key.encode()+b':0 ')]
+        files[LOC] = files[LOC].replace(previous,localise({key:pair},lang).rstrip(b'\n'))
     files[LOC] = files[LOC].rstrip(b'\n')+b'\n'+localise(loc,lang)
     return ledger

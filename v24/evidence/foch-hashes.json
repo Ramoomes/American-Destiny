@@ -1,0 +1,42 @@
+{
+  "EN_Experimental": {
+    "binary_sha256": "fe9b8cb5fc81899aa0cfe3a95d9e1b74cc73a61687c208f004fe8f175c1b4544",
+    "case_sha256": "fd8951c0ec551be9ab9f5cab1fd1784b6ec52c10196cf2a2b7949024eae678a0",
+    "counts": {
+      "SIMULATION PASS": 25,
+      "UNSUPPORTED": 9
+    },
+    "foch_evidence": "unpinned",
+    "trace_sha256": "fbbdccbe77ce7bd97471fa21c5d2363e878cb07434298e25c0491ae3772164c2"
+  },
+  "EN_Safe": {
+    "binary_sha256": "fe9b8cb5fc81899aa0cfe3a95d9e1b74cc73a61687c208f004fe8f175c1b4544",
+    "case_sha256": "0313f54f5bad0abe1e9d4db69b33489062aaba658a9d47574a8154194e40c4a9",
+    "counts": {
+      "SIMULATION PASS": 24,
+      "UNSUPPORTED": 9
+    },
+    "foch_evidence": "unpinned",
+    "trace_sha256": "3dc16c50c870e7b9d3c1d9d85d1df01ddc08f718de001c0df6bd183f898d4fa9"
+  },
+  "RU_GEKS_Experimental": {
+    "binary_sha256": "fe9b8cb5fc81899aa0cfe3a95d9e1b74cc73a61687c208f004fe8f175c1b4544",
+    "case_sha256": "fd8951c0ec551be9ab9f5cab1fd1784b6ec52c10196cf2a2b7949024eae678a0",
+    "counts": {
+      "SIMULATION PASS": 25,
+      "UNSUPPORTED": 9
+    },
+    "foch_evidence": "unpinned",
+    "trace_sha256": "8d5428ff4c8d8d7c16c970acaa798cb712d709cdd52260e4caa4458cd0e2398a"
+  },
+  "RU_GEKS_Safe": {
+    "binary_sha256": "fe9b8cb5fc81899aa0cfe3a95d9e1b74cc73a61687c208f004fe8f175c1b4544",
+    "case_sha256": "0313f54f5bad0abe1e9d4db69b33489062aaba658a9d47574a8154194e40c4a9",
+    "counts": {
+      "SIMULATION PASS": 24,
+      "UNSUPPORTED": 9
+    },
+    "foch_evidence": "unpinned",
+    "trace_sha256": "f7db4cd6909114f2ffd51d80a5f60249f2164d7f0e34949839f3f452392d7f65"
+  }
+}
