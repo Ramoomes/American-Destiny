@@ -22,3 +22,6 @@
 
 ## Прогресс для владельца
 [Панель и правила ведения](progress/README.md) · [Таблица пакетов (Excel-совместимый CSV)](progress/PROGRESS.csv) · [Журнал изменений](progress/CHANGE_LOG.csv). [Книга Excel](progress/American_Destiny_Progress.xlsx).
+
+## Автономное тестирование DOT v1.0
+[Запуск, доказательства и ограничения](tests/autonomous/README.md) · [Проверка четырёх реальных архивов 2.2](tests/autonomous/evidence/v22/REPORT.md). Инфраструктура не является игровым релизом.

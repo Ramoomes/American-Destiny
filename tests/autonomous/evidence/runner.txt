@@ -1,0 +1,8 @@
+test_case_collision (__main__.ArchiveTests.test_case_collision) ... ok
+test_correct_mutation_restore (__main__.ArchiveTests.test_correct_mutation_restore) ... ok
+test_sha_mutation_restore (__main__.ArchiveTests.test_sha_mutation_restore) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK

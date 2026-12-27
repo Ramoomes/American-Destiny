@@ -1,0 +1,15 @@
+test = {
+    name = unavailable_decision
+    time = 1776.7.4
+    tag = USA
+    expect = { NOT = { has_country_flag = ad_control_enabled } NOT = { has_country_flag = ad_control_law } }
+    take_decision = ad_control_franchise
+    expect = { has_country_flag = ad_control_law }
+}
+test = {
+    name = unsupported_income
+    time = 1776.7.4
+    tag = USA
+    effect = { add_years_of_income = 1 }
+    expect = { treasury = 1 }
+}

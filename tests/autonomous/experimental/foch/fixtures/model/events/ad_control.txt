@@ -1,0 +1,33 @@
+namespace = adcontrol
+country_event = {
+    id = adcontrol.1
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        set_country_flag = ad_control_start
+        country_event = { id = adcontrol.2 days = 2 }
+    }
+    option = { name = OK }
+}
+country_event = {
+    id = adcontrol.2
+    hidden = yes
+    is_triggered_only = yes
+    immediate = { set_country_flag = ad_control_finish clr_country_flag = ad_control_start }
+    option = { name = OK }
+}
+
+country_event = {
+    id = adcontrol.3
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+    if = {
+        limit = { NOT = { has_country_flag = ad_control_claimed } }
+        set_country_flag = ad_control_claimed
+        change_variable = { which = ad_control_points value = 3 }
+        add_adm_power = 10
+    }
+}
+    option = { name = OK }
+}

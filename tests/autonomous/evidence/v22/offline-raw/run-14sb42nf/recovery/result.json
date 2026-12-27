@@ -1,0 +1,491 @@
+{
+  "success": true,
+  "playset": [
+    "Foch source mod"
+  ],
+  "unresolved_dependencies": [],
+  "check_scope": {
+    "base": "missing",
+    "tags": "not_checked",
+    "events": "not_checked",
+    "detail": "Country tags and event definitions were not checked because no matching base was loaded. A vanilla tag or event is not reported as unknown."
+  },
+  "layer": "offline",
+  "evidence": "unpinned",
+  "run_id": "29_1798348898013536745",
+  "mod_name": "American Destiny isolated Foch controls",
+  "results": [
+    {
+      "index": 0,
+      "node": {
+        "mod_name": "American Destiny isolated Foch controls",
+        "path": "tests/control.txt",
+        "target": null,
+        "name": {
+          "named": "guarded_award_replayed"
+        },
+        "params": []
+      },
+      "content_id": "5fb4456fbfc6436cdbcef5d91031fd6de11ff9d373e8678424509b4c1b205274",
+      "origin": {
+        "path": "tests/control.txt",
+        "start": {
+          "offset": 0,
+          "line": 1,
+          "column": 1
+        },
+        "end": {
+          "offset": 723,
+          "line": 11,
+          "column": 2
+        }
+      },
+      "start": {
+        "date": "1776.7.4",
+        "tag": "USA"
+      },
+      "outcome": "pass",
+      "unsupported": [],
+      "failures": [],
+      "passed": [
+        "expect.1.0",
+        "expect.1.1",
+        "expect.3.0",
+        "expect.3.1",
+        "expect.3.2",
+        "expect.3.3",
+        "expect.3.4",
+        "expect.5.0",
+        "expect.5.1",
+        "expect.5.2",
+        "expect.5.3"
+      ],
+      "notes": [],
+      "trace": [
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "case_start"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 0,
+            "kind": "effect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "variable_set",
+            "which": "ad_control_points",
+            "value": 0.0
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_cleared",
+            "flag": "ad_control_claimed"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 1,
+            "kind": "expect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 2,
+            "kind": "fire"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "event_fired",
+            "event": "adcontrol.3"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_set",
+            "flag": "ad_control_claimed"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "variable_set",
+            "which": "ad_control_points",
+            "value": 3.0
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "adm_power",
+            "value": "10"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 3,
+            "kind": "expect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 4,
+            "kind": "fire"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "event_fired",
+            "event": "adcontrol.3"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 5,
+            "kind": "expect"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "node": {
+        "mod_name": "American Destiny isolated Foch controls",
+        "path": "tests/control.txt",
+        "target": null,
+        "name": {
+          "named": "decision_reward_and_consumed_gate"
+        },
+        "params": []
+      },
+      "content_id": "a74c6412738f5b94a0dab1c26a8c19d34973c5b7d289c1db16e0f6e8068e27df",
+      "origin": {
+        "path": "tests/control.txt",
+        "start": {
+          "offset": 724,
+          "line": 12,
+          "column": 1
+        },
+        "end": {
+          "offset": 1176,
+          "line": 20,
+          "column": 2
+        }
+      },
+      "start": {
+        "date": "1776.7.4",
+        "tag": "USA"
+      },
+      "outcome": "pass",
+      "unsupported": [],
+      "failures": [],
+      "passed": [
+        "expect.0.0",
+        "expect.0.1",
+        "expect.0.2",
+        "expect.3.0",
+        "expect.3.1",
+        "expect.3.2",
+        "expect.3.3"
+      ],
+      "notes": [],
+      "trace": [
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "case_start"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 0,
+            "kind": "expect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 1,
+            "kind": "effect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_set",
+            "flag": "ad_control_enabled"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 2,
+            "kind": "take_decision"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "decision",
+            "value": "ad_control_franchise"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_set",
+            "flag": "ad_control_law"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_cleared",
+            "flag": "ad_control_enabled"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "prestige",
+            "value": "4"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 3,
+            "kind": "expect"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "node": {
+        "mod_name": "American Destiny isolated Foch controls",
+        "path": "tests/control.txt",
+        "target": null,
+        "name": {
+          "named": "delayed_event_chain"
+        },
+        "params": []
+      },
+      "content_id": "431de181294acac6ccb9668354d06f0782e6aec07cca8d36ae69d989cd35c88a",
+      "origin": {
+        "path": "tests/control.txt",
+        "start": {
+          "offset": 1177,
+          "line": 21,
+          "column": 1
+        },
+        "end": {
+          "offset": 1691,
+          "line": 32,
+          "column": 2
+        }
+      },
+      "start": {
+        "date": "1776.7.4",
+        "tag": "USA"
+      },
+      "outcome": "pass",
+      "unsupported": [],
+      "failures": [],
+      "passed": [
+        "expect.0.0",
+        "expect.0.1",
+        "expect.2.0",
+        "expect.2.1",
+        "expect.4.0",
+        "expect.6.0",
+        "expect.6.1"
+      ],
+      "notes": [],
+      "trace": [
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "case_start"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 0,
+            "kind": "expect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 1,
+            "kind": "fire"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "event_fired",
+            "event": "adcontrol.1"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_set",
+            "flag": "ad_control_start"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "event_scheduled",
+            "event": "adcontrol.2",
+            "due": "1776.7.6"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 2,
+            "kind": "expect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 3,
+            "kind": "advance_days"
+          }
+        },
+        {
+          "date": "1776.7.5",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 4,
+            "kind": "expect"
+          }
+        },
+        {
+          "date": "1776.7.5",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 5,
+            "kind": "advance_days"
+          }
+        },
+        {
+          "date": "1776.7.6",
+          "scope": "USA",
+          "event": {
+            "action": "event_delivered",
+            "event": "adcontrol.2"
+          }
+        },
+        {
+          "date": "1776.7.6",
+          "scope": "USA",
+          "event": {
+            "action": "event_fired",
+            "event": "adcontrol.2"
+          }
+        },
+        {
+          "date": "1776.7.6",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_set",
+            "flag": "ad_control_finish"
+          }
+        },
+        {
+          "date": "1776.7.6",
+          "scope": "USA",
+          "event": {
+            "action": "country_flag_cleared",
+            "flag": "ad_control_start"
+          }
+        },
+        {
+          "date": "1776.7.6",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 6,
+            "kind": "expect"
+          }
+        }
+      ]
+    }
+  ],
+  "not_run": []
+}

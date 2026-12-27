@@ -1,0 +1,11 @@
+country_decisions = {
+    ad_control_franchise = {
+        potential = { tag = USA }
+        allow = { has_country_flag = ad_control_enabled }
+        effect = {
+            set_country_flag = ad_control_law
+            clr_country_flag = ad_control_enabled
+            add_prestige = 4
+        }
+    }
+}

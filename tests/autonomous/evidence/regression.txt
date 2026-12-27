@@ -1,0 +1,14 @@
+test_blocked_not_pass (__main__.Controls.test_blocked_not_pass) ... ok
+test_cross_file_localisation (__main__.Controls.test_cross_file_localisation) ... ok
+test_distro_manifest (__main__.Controls.test_distro_manifest) ... ok
+test_duplicate_id (__main__.Controls.test_duplicate_id) ... ok
+test_file_override (__main__.Controls.test_file_override) ... ok
+test_helper_member_mutation (__main__.Controls.test_helper_member_mutation) ... ok
+test_historical_import (__main__.Controls.test_historical_import) ... ok
+test_receipt (__main__.Controls.test_receipt) ... ok
+test_release_zip_crc (__main__.Controls.test_release_zip_crc) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.027s
+
+OK

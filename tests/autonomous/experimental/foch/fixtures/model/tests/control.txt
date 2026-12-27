@@ -1,0 +1,32 @@
+test = {
+    name = guarded_award_replayed
+    time = 1776.7.4
+    tag = USA
+    effect = { set_variable = { which = ad_control_points value = 0 } clr_country_flag = ad_control_claimed }
+    expect = { NOT = { has_country_flag = ad_control_claimed } NOT = { adm_power = 1 } }
+    fire = adcontrol.3
+    expect = { has_country_flag = ad_control_claimed adm_power = 10 NOT = { adm_power = 11 } check_variable = { which = ad_control_points value = 3 } NOT = { check_variable = { which = ad_control_points value = 4 } } }
+    fire = adcontrol.3
+    expect = { adm_power = 10 NOT = { adm_power = 11 } check_variable = { which = ad_control_points value = 3 } NOT = { check_variable = { which = ad_control_points value = 4 } } }
+}
+test = {
+    name = decision_reward_and_consumed_gate
+    time = 1776.7.4
+    tag = USA
+    expect = { NOT = { has_country_flag = ad_control_enabled } NOT = { has_country_flag = ad_control_law } NOT = { prestige = 1 } }
+    effect = { set_country_flag = ad_control_enabled }
+    take_decision = ad_control_franchise
+    expect = { has_country_flag = ad_control_law NOT = { has_country_flag = ad_control_enabled } prestige = 4 NOT = { prestige = 5 } }
+}
+test = {
+    name = delayed_event_chain
+    time = 1776.7.4
+    tag = USA
+    expect = { NOT = { has_country_flag = ad_control_finish } NOT = { has_country_flag = ad_control_start } }
+    fire = adcontrol.1
+    expect = { has_country_flag = ad_control_start NOT = { has_country_flag = ad_control_finish } }
+    advance_days = 1
+    expect = { NOT = { has_country_flag = ad_control_finish } }
+    advance_days = 1
+    expect = { has_country_flag = ad_control_finish NOT = { has_country_flag = ad_control_start } }
+}

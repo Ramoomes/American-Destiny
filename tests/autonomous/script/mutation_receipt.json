@@ -1,0 +1,510 @@
+{
+  "specificity": [
+    "Defined ad_ext_open_door accepted",
+    "Unindexed builtin reported UNSUPPORTED, not false FAIL",
+    "USA and colony can share cell",
+    "Quoted braces/hash not treated as syntax",
+    "hidden=yes without option is not flagged as visible; runtime UNSUPPORTED"
+  ],
+  "tool": "ad-script-mutation",
+  "fixtures": "temporary synthetic non-game content",
+  "cases": [
+    {
+      "name": "syntax braces",
+      "path": "decisions/test.txt",
+      "expected": "lexical.structure",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "syntax",
+        "status": "FAIL",
+        "check": "lexical.structure",
+        "file": "decisions/test.txt",
+        "line": 1,
+        "message": "Unclosed block"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "syntax quote",
+      "path": "events/test.txt",
+      "expected": "lexical.structure",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "syntax",
+        "status": "FAIL",
+        "check": "lexical.structure",
+        "file": "events/test.txt",
+        "line": 2,
+        "message": "Unterminated quoted string or unsupported token '\"'"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "bare trigger or absent assignment",
+      "path": "decisions/test.txt",
+      "expected": "statement.assignment",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "syntax",
+        "status": "FAIL",
+        "check": "statement.assignment",
+        "file": "decisions/test.txt",
+        "line": 2,
+        "message": "Bare token in a command block (missing assignment?)"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "duplicate ID",
+      "path": "missions/test.txt",
+      "expected": "unique.mission",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "definitions",
+        "status": "FAIL",
+        "check": "unique.mission",
+        "file": "missions/test.txt",
+        "line": 8,
+        "message": "ad_start already defined at missions/test.txt:4"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "missing mission dependency",
+      "path": "missions/test.txt",
+      "expected": "dependency.exists",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "missions",
+        "status": "FAIL",
+        "check": "dependency.exists",
+        "file": "missions/test.txt",
+        "line": 5,
+        "message": "ad_next requires missing mission ad_absent in this standalone AD mission set"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "requires cycle",
+      "path": "missions/test.txt",
+      "expected": "dependency.acyclic",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "missions",
+        "status": "FAIL",
+        "check": "dependency.acyclic",
+        "file": "missions/test.txt",
+        "line": 5,
+        "message": "ad_start -> ad_next -> ad_start"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "bad grid slot",
+      "path": "missions/test.txt",
+      "expected": "grid.column",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "missions",
+        "status": "FAIL",
+        "check": "grid.column",
+        "file": "missions/test.txt",
+        "line": 1,
+        "message": "ad_usa: invalid column '6'; AD layout uses 1..5"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "invalid grid row",
+      "path": "missions/test.txt",
+      "expected": "grid.row",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "missions",
+        "status": "FAIL",
+        "check": "grid.row",
+        "file": "missions/test.txt",
+        "line": 5,
+        "message": "ad_next: expected positive explicit row for AD layout"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "overlapping mission cells",
+      "path": "missions/test.txt",
+      "expected": "grid.overlap",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "missions",
+        "status": "FAIL",
+        "check": "grid.overlap",
+        "file": "missions/test.txt",
+        "line": 5,
+        "message": "Simultaneous position (5, 1): ad_start and ad_next"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "nested mission declaration",
+      "path": "missions/test.txt",
+      "expected": "nested.declaration",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "missions",
+        "status": "FAIL",
+        "check": "nested.declaration",
+        "file": "missions/test.txt",
+        "line": 5,
+        "message": "ad_shadow: mission-shaped AD declaration nested inside ad_next"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "missing reward",
+      "path": "missions/test.txt",
+      "expected": "shape.effect",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "missions",
+        "status": "FAIL",
+        "check": "shape.effect",
+        "file": "missions/test.txt",
+        "line": 5,
+        "message": "ad_next: expected one effect block (non-empty)"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "missing mission conditions",
+      "path": "missions/test.txt",
+      "expected": "shape.trigger",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "missions",
+        "status": "FAIL",
+        "check": "shape.trigger",
+        "file": "missions/test.txt",
+        "line": 5,
+        "message": "ad_next: expected one trigger block (non-empty)"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "mission dependency bad type",
+      "path": "missions/test.txt",
+      "expected": "dependency.literal",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "missions",
+        "status": "FAIL",
+        "check": "dependency.literal",
+        "file": "missions/test.txt",
+        "line": 5,
+        "message": "ad_next: dependency must be a literal mission ID"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "known invalid modifier",
+      "path": "common/event_modifiers/test.txt",
+      "expected": "invalid.ship_cost",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "modifiers",
+        "status": "FAIL",
+        "check": "invalid.ship_cost",
+        "file": "common/event_modifiers/test.txt",
+        "line": 1,
+        "message": "ship_cost is not the EU4 ship cost modifier; pinned CWT lists global_ship_cost"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "unknown custom trigger",
+      "path": "decisions/test.txt",
+      "expected": "resolve.trigger",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "references",
+        "status": "FAIL",
+        "check": "resolve.trigger",
+        "file": "decisions/test.txt",
+        "line": 3,
+        "message": "Undefined local trigger: ad_ext_open_door"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "unresolved custom effect",
+      "path": "missions/test.txt",
+      "expected": "resolve.effect",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "references",
+        "status": "FAIL",
+        "check": "resolve.effect",
+        "file": "missions/test.txt",
+        "line": 5,
+        "message": "Undefined local effect: ad_absent_reward"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "flag used as effect",
+      "path": "common/scripted_effects/test.txt",
+      "expected": "wrong.command_class",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "commands",
+        "status": "FAIL",
+        "check": "wrong.command_class",
+        "file": "common/scripted_effects/test.txt",
+        "line": 1,
+        "message": "has_country_flag: not valid in literal effect context"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "unresolved local modifier",
+      "path": "missions/test.txt",
+      "expected": "resolve.modifier",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "references",
+        "status": "FAIL",
+        "check": "resolve.modifier",
+        "file": "missions/test.txt",
+        "line": 4,
+        "message": "Undefined local modifier: ad_missing"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "event reference",
+      "path": "decisions/test.txt",
+      "expected": "resolve.event",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "references",
+        "status": "FAIL",
+        "check": "resolve.event",
+        "file": "decisions/test.txt",
+        "line": 4,
+        "message": "Undefined local event: american_destiny.909"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "event option missing",
+      "path": "events/test.txt",
+      "expected": "event.option",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "events",
+        "status": "FAIL",
+        "check": "event.option",
+        "file": "events/test.txt",
+        "line": 2,
+        "message": "american_destiny.1: visible event lacks an option"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "hidden event becomes visible without options",
+      "path": "events/test.txt",
+      "expected": "event.option",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "events",
+        "status": "FAIL",
+        "check": "event.option",
+        "file": "events/test.txt",
+        "line": 5,
+        "message": "american_destiny.2: visible event lacks an option"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "scope iterator nested trigger",
+      "path": "common/scripted_triggers/test.txt",
+      "expected": "country_only.has_country_flag",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "scope",
+        "status": "FAIL",
+        "check": "country_only.has_country_flag",
+        "file": "common/scripted_triggers/test.txt",
+        "line": 1,
+        "message": "has_country_flag: country-only trigger in explicit province scope"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "scope iterator limit unknown trigger",
+      "path": "common/scripted_effects/test.txt",
+      "expected": "resolve.trigger",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "references",
+        "status": "FAIL",
+        "check": "resolve.trigger",
+        "file": "common/scripted_effects/test.txt",
+        "line": 1,
+        "message": "Undefined local trigger: ad_absent_trigger"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "event namespace",
+      "path": "events/test.txt",
+      "expected": "event.namespace",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "events",
+        "status": "FAIL",
+        "check": "event.namespace",
+        "file": "events/test.txt",
+        "line": 2,
+        "message": "american_destiny.1: namespace not declared in same event file"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "missing reform definition",
+      "path": "decisions/test.txt",
+      "expected": "resolve.reform",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "references",
+        "status": "FAIL",
+        "check": "resolve.reform",
+        "file": "decisions/test.txt",
+        "line": 3,
+        "message": "Undefined local reform: ad_missing"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "wrong reform section shape",
+      "path": "common/government_reforms/test.txt",
+      "expected": "shape.modifiers",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "reforms",
+        "status": "FAIL",
+        "check": "shape.modifiers",
+        "file": "common/government_reforms/test.txt",
+        "line": 1,
+        "message": "ad_constitution: expected one modifiers block"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "unreachable literal decision",
+      "path": "decisions/test.txt",
+      "expected": "unreachable.always_no",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "decisions",
+        "status": "FAIL",
+        "check": "unreachable.always_no",
+        "file": "decisions/test.txt",
+        "line": 2,
+        "message": "ad_test: direct AND always = no in potential; cannot be displayed (intentional gates require review)"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "decision effect shape",
+      "path": "decisions/test.txt",
+      "expected": "shape.effect",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "decisions",
+        "status": "FAIL",
+        "check": "shape.effect",
+        "file": "decisions/test.txt",
+        "line": 4,
+        "message": "ad_test: expected one effect block (non-empty)"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    },
+    {
+      "name": "country command in explicit province",
+      "path": "decisions/test.txt",
+      "expected": "country_only.set_country_flag",
+      "before": "STATIC PASS",
+      "mutated": "FAIL",
+      "observed": {
+        "category": "scope",
+        "status": "FAIL",
+        "check": "country_only.set_country_flag",
+        "file": "decisions/test.txt",
+        "line": 4,
+        "message": "set_country_flag: country-only effect in explicit province scope"
+      },
+      "restored": "STATIC PASS",
+      "restored_sha256": "c181f0438668c685e00106f132248063eb3a3c349001a16ba7403f49a27e57fb"
+    }
+  ],
+  "counts": {
+    "passed": 29,
+    "total": 29
+  }
+}

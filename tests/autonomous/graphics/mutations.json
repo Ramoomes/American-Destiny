@@ -1,0 +1,312 @@
+{
+  "status": "STATIC PASS",
+  "mutation_triplets": 20,
+  "mutations": [
+    {
+      "case": "localization_mandatory_key",
+      "detector": "loc.mission",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "localization",
+        "status": "FAIL",
+        "check": "loc.mission",
+        "file": "missions/ad.txt",
+        "line": 1,
+        "message": "english: ad_a_title missing from project"
+      }
+    },
+    {
+      "case": "localization_inline_link",
+      "detector": "loc.inline",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "localization",
+        "status": "FAIL",
+        "check": "loc.inline",
+        "file": "localisation/ad_l_english.yml",
+        "line": 3,
+        "message": "english: ad_absent missing from project"
+      }
+    },
+    {
+      "case": "localization_duplicate",
+      "detector": "loc.duplicate",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "localization",
+        "status": "FAIL",
+        "check": "loc.duplicate",
+        "file": "localisation/ad_l_english.yml",
+        "line": 8,
+        "message": "ad_hint already declared in localisation/ad_l_english.yml:4"
+      }
+    },
+    {
+      "case": "localization_invalid_utf8",
+      "detector": "loc.encoding",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "localization",
+        "status": "FAIL",
+        "check": "loc.encoding",
+        "file": "localisation/ad_l_english.yml",
+        "line": 2,
+        "message": "Invalid UTF-8"
+      }
+    },
+    {
+      "case": "localization_missing_bom",
+      "detector": "loc.bom",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "localization",
+        "status": "FAIL",
+        "check": "loc.bom",
+        "file": "localisation/ad_l_english.yml",
+        "line": 1,
+        "message": "Missing UTF-8 BOM"
+      }
+    },
+    {
+      "case": "localization_unterminated_line",
+      "detector": "loc.line",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "localization",
+        "status": "FAIL",
+        "check": "loc.line",
+        "file": "localisation/ad_l_english.yml",
+        "line": 2,
+        "message": "Malformed key/version/quoted localization entry"
+      }
+    },
+    {
+      "case": "localization_unreplaced_marker",
+      "detector": "loc.placeholder",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "localization",
+        "status": "FAIL",
+        "check": "loc.placeholder",
+        "file": "localisation/ad_l_english.yml",
+        "line": 2,
+        "message": "Unreplaced technical key/placeholder: ad_a_title"
+      }
+    },
+    {
+      "case": "unregistered_mission_icon",
+      "detector": "mission.icon",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "mission.icon",
+        "file": "missions/ad.txt",
+        "line": 1,
+        "message": "Missing project sprite: GFX_ad_missing"
+      }
+    },
+    {
+      "case": "unregistered_event_picture",
+      "detector": "event.picture",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "event.picture",
+        "file": "events/ad.txt",
+        "line": 1,
+        "message": "Missing project sprite: GFX_ad_unknown"
+      }
+    },
+    {
+      "case": "removed_active_event_override",
+      "detector": "art.registry.binding",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "art.registry.binding",
+        "file": "events/ad.txt",
+        "line": 1,
+        "message": "american_destiny.100 expected ad_e, found (no override)"
+      }
+    },
+    {
+      "case": "gui_unknown_sprite",
+      "detector": "gui.sprite",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "gui.sprite",
+        "file": "interface/ad.gui",
+        "line": 1,
+        "message": "Missing project sprite: GFX_ad_missing"
+      }
+    },
+    {
+      "case": "gfx_duplicate_sprite",
+      "detector": "sprite.duplicate",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "sprite.duplicate",
+        "file": "interface/ad.gfx",
+        "line": 4,
+        "message": "GFX_ad_a also in interface/ad.gfx:2"
+      }
+    },
+    {
+      "case": "gui_unbalanced",
+      "detector": "asset.structure",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "asset.structure",
+        "file": "interface/ad.gui",
+        "line": 1,
+        "message": "line 1: unclosed block"
+      }
+    },
+    {
+      "case": "registered_texture_absent",
+      "detector": "texture.path",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "texture.path",
+        "file": "interface/ad.gfx",
+        "line": 4,
+        "message": "Project texture missing (case-sensitive path): gfx/interface/ad_absent.tga"
+      }
+    },
+    {
+      "case": "texture_tga_truncated",
+      "detector": "texture.decode",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "texture.decode",
+        "file": "gfx/interface/ad_gui.tga",
+        "line": 0,
+        "message": "image file is truncated (22 bytes not processed)"
+      }
+    },
+    {
+      "case": "texture_dds_truncated",
+      "detector": "texture.decode",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "texture.decode",
+        "file": "gfx/event_pictures/ad_e.dds",
+        "line": 0,
+        "message": "image file is truncated (0 bytes not processed)"
+      }
+    },
+    {
+      "case": "icon_wrong_dimensions",
+      "detector": "texture.dimensions",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "texture.dimensions",
+        "file": "gfx/interface/missions/ad_a.dds",
+        "line": 0,
+        "message": "v2.2 art contract (59, 63), found (58, 62)"
+      }
+    },
+    {
+      "case": "icon_without_transparency",
+      "detector": "texture.alpha",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "texture.alpha",
+        "file": "gfx/interface/missions/ad_a.dds",
+        "line": 0,
+        "message": "Project icon needs visible and transparent pixels"
+      }
+    },
+    {
+      "case": "format_mismatch",
+      "detector": "texture.decode",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "graphics",
+        "status": "FAIL",
+        "check": "texture.decode",
+        "file": "gfx/interface/ad_gui.tga",
+        "line": 0,
+        "message": ".tga contains DDS"
+      }
+    },
+    {
+      "case": "geks_unencoded_russian",
+      "detector": "geks.unencoded",
+      "good_rc": 0,
+      "bad_rc": 1,
+      "restored_rc": 0,
+      "finding": {
+        "category": "localization",
+        "status": "FAIL",
+        "check": "geks.unencoded",
+        "file": "localisation/ad_l_english.yml",
+        "line": 2,
+        "message": "Raw Cyrillic in GEKS edition: ad_a_title"
+      }
+    }
+  ],
+  "negative_controls": [
+    "vanilla sprite unresolved = BLOCKED, not FAIL",
+    "event without assigned custom art counted as fallback, not FAIL",
+    "missing GEKS map = BLOCKED, not PASS"
+  ],
+  "scope": "Self-tests of the offline validator only; no game, no GUI display or compatibility evidence."
+}

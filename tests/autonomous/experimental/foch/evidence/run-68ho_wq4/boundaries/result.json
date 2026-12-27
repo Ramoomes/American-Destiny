@@ -1,0 +1,134 @@
+{
+  "success": false,
+  "playset": [
+    "Foch source mod"
+  ],
+  "unresolved_dependencies": [],
+  "check_scope": {
+    "base": "missing",
+    "tags": "not_checked",
+    "events": "not_checked",
+    "detail": "Country tags and event definitions were not checked because no matching base was loaded. A vanilla tag or event is not reported as unknown."
+  },
+  "layer": "offline",
+  "evidence": "unpinned",
+  "run_id": "21_1798325575501096965",
+  "mod_name": "American Destiny isolated Foch controls",
+  "results": [
+    {
+      "index": 0,
+      "node": {
+        "mod_name": "American Destiny isolated Foch controls",
+        "path": "tests/control.txt",
+        "target": null,
+        "name": {
+          "named": "unavailable_decision"
+        },
+        "params": []
+      },
+      "content_id": "4958abe1159416feffb8ffda9ef7756fd0d649a431ff3ed956aab3bec30b9c25",
+      "origin": {
+        "path": "tests/control.txt",
+        "start": {
+          "offset": 0,
+          "line": 1,
+          "column": 1
+        },
+        "end": {
+          "offset": 277,
+          "line": 8,
+          "column": 2
+        }
+      },
+      "start": {
+        "date": "1776.7.4",
+        "tag": "USA"
+      },
+      "outcome": "unsupported",
+      "unsupported": [
+        "take_decision ad_control_franchise: the country is not allowed to take — the decision's allow \t\t\t\t\t\t block does not hold in the model"
+      ],
+      "failures": [],
+      "passed": [
+        "expect.0.0",
+        "expect.0.1"
+      ],
+      "notes": [],
+      "trace": [
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "case_start"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 0,
+            "kind": "expect"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "step",
+            "index": 1,
+            "kind": "take_decision"
+          }
+        },
+        {
+          "date": "1776.7.4",
+          "scope": "USA",
+          "event": {
+            "action": "slot_set",
+            "slot": "decision",
+            "value": "ad_control_franchise: not allowed to take"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "node": {
+        "mod_name": "American Destiny isolated Foch controls",
+        "path": "tests/control.txt",
+        "target": null,
+        "name": {
+          "named": "unsupported_income"
+        },
+        "params": []
+      },
+      "content_id": "994dfe79ff187938be76e6f82198c2772c9112bae3595699365093863b86470f",
+      "origin": {
+        "path": "tests/control.txt",
+        "start": {
+          "offset": 278,
+          "line": 9,
+          "column": 1
+        },
+        "end": {
+          "offset": 423,
+          "line": 15,
+          "column": 2
+        }
+      },
+      "start": {
+        "date": "1776.7.4",
+        "tag": "USA"
+      },
+      "outcome": "unsupported",
+      "unsupported": [
+        "tests/control.txt:13:14: add_years_of_income is a known game effect the offline model refuses to approximate"
+      ],
+      "failures": [],
+      "passed": [],
+      "notes": [],
+      "trace": []
+    }
+  ],
+  "not_run": []
+}

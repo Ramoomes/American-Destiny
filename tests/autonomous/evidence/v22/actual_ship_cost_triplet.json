@@ -1,0 +1,27 @@
+{
+  "scope": "temporary extracted RU_GEKS_Safe only; no release modification",
+  "original": {
+    "exit": 1,
+    "ship_cost_fail": 2,
+    "files_sha256": {
+      "common/event_modifiers/ad_21.txt": "cb3829ee4c2d94c28b47e811160b8f4d795d2ca89bb6eb25cc56ef64a0d5b1c3",
+      "common/event_modifiers/ad_v2.txt": "335aeb66393ddb651cc3eb049afc6302f51491959ffa7f3e8d8228f914df26ff"
+    }
+  },
+  "corrected_copy": {
+    "exit": 0,
+    "ship_cost_fail": 0,
+    "files_sha256": {
+      "common/event_modifiers/ad_21.txt": "86b1b43e9150a777cfd7e148fcb3fc2d3c58b42cbd273e11cc8f7785cf4d7767",
+      "common/event_modifiers/ad_v2.txt": "0028631c74cc511cebad115f7cd0f6f04786991e5d51f54903881c02a9c2b117"
+    }
+  },
+  "restored": {
+    "exit": 1,
+    "ship_cost_fail": 2,
+    "files_sha256": {
+      "common/event_modifiers/ad_21.txt": "cb3829ee4c2d94c28b47e811160b8f4d795d2ca89bb6eb25cc56ef64a0d5b1c3",
+      "common/event_modifiers/ad_v2.txt": "335aeb66393ddb651cc3eb049afc6302f51491959ffa7f3e8d8228f914df26ff"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "scope": "Real pinned archive and original Helper/installer; only synthetic temporary data; not game execution or the user's installation.",
+  "baseline_commit": "bf8ae89109de36afdf747ec9dcc2f6fee10a7d3c",
+  "wrong_hash_refused": true,
+  "real_archive_sha256": "cb5a839ca292d441bf1dfe267cb18baf261823d14c797ea03507344a9311f9cd",
+  "installed_files": 129,
+  "installed_dds": 92,
+  "synthetic_adaptations": {
+    "usa_removed_and_other_series_preserved": true,
+    "generic_excluded_usa": true,
+    "formation_refresh_added": true,
+    "synthetic_input_unchanged": true
+  },
+  "real_payload_integrity_triplet": [
+    {
+      "case": "original",
+      "findings": [
+        {
+          "category": "package",
+          "status": "STATIC PASS",
+          "check": "install.inventory",
+          "file": "state.json",
+          "line": null,
+          "message": "129 files in the installed AD pair match receipt exactly (no extras); integrity is relative to this receipt."
+        }
+      ]
+    },
+    {
+      "case": "altered",
+      "findings": [
+        {
+          "category": "package",
+          "status": "FAIL",
+          "check": "install.inventory",
+          "file": "american_destiny_v22/missions/ad_v2.txt",
+          "line": null,
+          "message": "Installed file SHA-256 differs from retained receipt."
+        }
+      ]
+    },
+    {
+      "case": "restored",
+      "findings": [
+        {
+          "category": "package",
+          "status": "STATIC PASS",
+          "check": "install.inventory",
+          "file": "state.json",
+          "line": null,
+          "message": "129 files in the installed AD pair match receipt exactly (no extras); integrity is relative to this receipt."
+        }
+      ]
+    }
+  ],
+  "rollback_preserved_original_pair": true
+}

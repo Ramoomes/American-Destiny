@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "findings": [
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.manifest",
+      "file": "v22/SHA256SUMS",
+      "line": null,
+      "message": "Four paths/digests agree with build commit bcb3527ef2358c0d8bd70ccaeda1515e5710cfd9."
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.archive_hash",
+      "file": "dist/American_Destiny_2.2_EN_Experimental.zip",
+      "line": null,
+      "message": "d77a9c07c9bf6e0943496d411720a6ffbf15a2be4f7484415f20ee8024677401"
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.zip",
+      "file": "dist/American_Destiny_2.2_EN_Experimental.zip",
+      "line": null,
+      "message": "130 files, bounded safe paths, readable CRCs and required entries; archive layout only."
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.archive_hash",
+      "file": "dist/American_Destiny_2.2_EN_Safe.zip",
+      "line": null,
+      "message": "c9320f64d91e668e0e7b97e9990d5d9f50e4f4dbe78f0ba00c5d54ace38c7c03"
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.zip",
+      "file": "dist/American_Destiny_2.2_EN_Safe.zip",
+      "line": null,
+      "message": "128 files, bounded safe paths, readable CRCs and required entries; archive layout only."
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.archive_hash",
+      "file": "dist/American_Destiny_2.2_RU_GEKS_Experimental.zip",
+      "line": null,
+      "message": "a7924b7556ed3c1a90af6de83e6587dd89558a4bfb9c9c46628a7eef0507feaf"
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.zip",
+      "file": "dist/American_Destiny_2.2_RU_GEKS_Experimental.zip",
+      "line": null,
+      "message": "130 files, bounded safe paths, readable CRCs and required entries; archive layout only."
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.archive_hash",
+      "file": "dist/American_Destiny_2.2_RU_GEKS_Safe.zip",
+      "line": null,
+      "message": "cb5a839ca292d441bf1dfe267cb18baf261823d14c797ea03507344a9311f9cd"
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.zip",
+      "file": "dist/American_Destiny_2.2_RU_GEKS_Safe.zip",
+      "line": null,
+      "message": "128 files, bounded safe paths, readable CRCs and required entries; archive layout only."
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.helper_hash",
+      "file": "dist/American_Destiny_2.2_Test_Helper.zip",
+      "line": null,
+      "message": "71e4d4fa3a3bf40fd28cbd9d88eabc012ab4809b8d42ac2d0ce23276c646adea"
+    },
+    {
+      "category": "package",
+      "status": "STATIC PASS",
+      "check": "release.helper",
+      "file": "dist/American_Destiny_2.2_Test_Helper.zip",
+      "line": null,
+      "message": "5 files, bounded safe paths, readable CRCs and required entries; all five embedded member SHA-256s and four hash rows match; no engine/installer run."
+    },
+    {
+      "category": "package",
+      "status": "BLOCKED",
+      "check": "install.inventory",
+      "file": ".",
+      "line": null,
+      "message": "Independent post-install state.json and actual installed pair not supplied. A release archive does not certify an installation."
+    },
+    {
+      "category": "historical_diagnostics",
+      "status": "BLOCKED",
+      "check": "diagnostics.input",
+      "file": "diagnostics.zip",
+      "line": null,
+      "message": "Original v2.2 Helper report/error.log not supplied. Historical symptoms are not independent engine evidence."
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "compat.mod_root",
+      "file": ".",
+      "line": null,
+      "message": "No unpacked EU4 mod root with a descriptor and content; compare an edition separately."
+    }
+  ]
+}

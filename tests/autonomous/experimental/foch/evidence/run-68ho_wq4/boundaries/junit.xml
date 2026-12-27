@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="foch-offline" tests="2" failures="0" errors="0" skipped="2" time="0.000">
+<testcase classname="tests/control.txt" name="tests/control.txt::unavailable_decision" time="0.000"><skipped message="Unsupported">take_decision ad_control_franchise: the country is not allowed to take — the decision's allow 						 block does not hold in the model</skipped></testcase>
+<testcase classname="tests/control.txt" name="tests/control.txt::unsupported_income" time="0.000"><skipped message="Unsupported">tests/control.txt:13:14: add_years_of_income is a known game effect the offline model refuses to approximate</skipped></testcase>
+</testsuite></testsuites>

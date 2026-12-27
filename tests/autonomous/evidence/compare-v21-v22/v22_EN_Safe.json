@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "utc": "2026-12-27T05:21:13.470688+00:00",
+  "seconds": 0.188,
+  "packages": [
+    {
+      "edition": "EN_Safe",
+      "package": "American_Destiny_2.2_EN_Safe.zip",
+      "sha256": "c9320f64d91e668e0e7b97e9990d5d9f50e4f4dbe78f0ba00c5d54ace38c7c03",
+      "counts": {
+        "STATIC PASS": 45,
+        "FAIL": 2,
+        "UNSUPPORTED": 4
+      }
+    }
+  ],
+  "counts": {
+    "STATIC PASS": 45,
+    "FAIL": 2,
+    "UNSUPPORTED": 4,
+    "BLOCKED": 2,
+    "NOT TESTED": 1
+  },
+  "findings": [
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "published_sha256",
+      "file": "American_Destiny_2.2_EN_Safe.zip",
+      "line": 0,
+      "message": "c9320f64d91e668e0e7b97e9990d5d9f50e4f4dbe78f0ba00c5d54ace38c7c03",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "zip_crc_safe_paths",
+      "file": "American_Destiny_2.2_EN_Safe.zip",
+      "line": 0,
+      "message": "128 members; 2201543 uncompressed bytes",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "archive",
+      "status": "STATIC PASS",
+      "check": "single_payload_root",
+      "file": "",
+      "line": 0,
+      "message": "American_Destiny_2.2_EN_Safe/american_destiny_v22",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "modifiers",
+      "status": "FAIL",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_21.txt",
+      "line": 46,
+      "message": "ship_cost is not the EU4 ship cost modifier; pinned CWT lists global_ship_cost",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "modifiers",
+      "status": "FAIL",
+      "check": "invalid.ship_cost",
+      "file": "common/event_modifiers/ad_v2.txt",
+      "line": 12,
+      "message": "ship_cost is not the EU4 ship cost modifier; pinned CWT lists global_ship_cost",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "triggers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.trigger",
+      "file": "",
+      "line": 0,
+      "message": "56 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "effects",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.effect",
+      "file": "",
+      "line": 0,
+      "message": "22 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "modifiers",
+      "status": "STATIC PASS",
+      "check": "catalog.recognized.modifier",
+      "file": "",
+      "line": 0,
+      "message": "39 distinct literal identifiers found in pinned CWT catalog (recognition, not execution)",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1398,
+      "message": "canton; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1398,
+      "message": "nippon; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "literal.trigger",
+      "file": "missions/ad_v2.txt",
+      "line": 1398,
+      "message": "philippines; not resolved by this partial static registry; not proof of an engine error",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.allow",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "decisions",
+      "status": "STATIC PASS",
+      "check": "shape.potential",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "block.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.decision",
+      "file": "",
+      "line": 0,
+      "message": "215/215 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.event",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.mission_series",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.modifier",
+      "file": "",
+      "line": 0,
+      "message": "204/204 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "definitions",
+      "status": "STATIC PASS",
+      "check": "unique.trigger",
+      "file": "",
+      "line": 0,
+      "message": "77/77 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.namespace",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "event.option",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.id",
+      "file": "",
+      "line": 0,
+      "message": "104/104 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "events",
+      "status": "STATIC PASS",
+      "check": "shape.name",
+      "file": "",
+      "line": 0,
+      "message": "291/291 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.acyclic",
+      "file": "",
+      "line": 0,
+      "message": "1/1 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.exists",
+      "file": "",
+      "line": 0,
+      "message": "89/89 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.literal",
+      "file": "",
+      "line": 0,
+      "message": "89/89 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "dependency.root_path",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.column",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.overlap",
+      "file": "",
+      "line": 0,
+      "message": "9/9 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "grid.row",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.effect",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.position",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.required_missions",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.slot",
+      "file": "",
+      "line": 0,
+      "message": "6/6 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "missions",
+      "status": "STATIC PASS",
+      "check": "shape.trigger",
+      "file": "",
+      "line": 0,
+      "message": "78/78 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.event",
+      "file": "",
+      "line": 0,
+      "message": "114/114 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.modifier",
+      "file": "",
+      "line": 0,
+      "message": "512/512 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "references",
+      "status": "STATIC PASS",
+      "check": "resolve.trigger",
+      "file": "",
+      "line": 0,
+      "message": "569/569 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_prestige",
+      "file": "",
+      "line": 0,
+      "message": "7/7 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.add_treasury",
+      "file": "",
+      "line": 0,
+      "message": "211/211 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.clr_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "43/43 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.has_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "735/735 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.set_country_flag",
+      "file": "",
+      "line": 0,
+      "message": "559/559 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.tag",
+      "file": "",
+      "line": 0,
+      "message": "488/488 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "scope",
+      "status": "STATIC PASS",
+      "check": "country_only.treasury",
+      "file": "",
+      "line": 0,
+      "message": "261/261 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "lexical.structure",
+      "file": "",
+      "line": 0,
+      "message": "30/30 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "syntax",
+      "status": "STATIC PASS",
+      "check": "top.assignment",
+      "file": "",
+      "line": 0,
+      "message": "410/410 included instances passed",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "coverage",
+      "status": "UNSUPPORTED",
+      "check": "engine.semantics",
+      "file": "",
+      "line": 0,
+      "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only.",
+      "edition": "EN_Safe"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "eu4_reference_base",
+      "file": "",
+      "line": 0,
+      "message": "No authorized EU4 1.37.5 file baseline supplied; no engine or full command/scope validation"
+    },
+    {
+      "category": "compatibility",
+      "status": "BLOCKED",
+      "check": "geks_reference_base",
+      "file": "",
+      "line": 0,
+      "message": "No authorized GEKS mod file baseline supplied; full conflict comparison not confirmed"
+    },
+    {
+      "category": "engine",
+      "status": "NOT TESTED",
+      "check": "engine_and_visual",
+      "file": "",
+      "line": 0,
+      "message": "EU4 not installed/launched (explicit scope); no engine or visual pass asserted"
+    }
+  ],
+  "comparison": {
+    "new_failures": 0,
+    "retained_failures": 2,
+    "resolved_failures": 0
+  },
+  "engine_started": false
+}

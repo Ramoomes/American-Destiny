@@ -1,0 +1,7 @@
+test_good_mutation_restored (__main__.Test.test_good_mutation_restored) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.705s
+
+OK
+End-to-end good → missing trigger FAIL → restored good; archive real ZIP + three actual validator processes
