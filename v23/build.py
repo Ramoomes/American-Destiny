@@ -115,6 +115,8 @@ def main():
     p.add_argument('--overlays',nargs='*',default=None,help='Developer staging only; default from pinned overlays.json')
     a=p.parse_args()
     overlays=json.loads((HERE/'overlays.json').read_text()) if a.overlays is None else a.overlays
+    if a.overlays is None and len(overlays)<4:
+        p.error('work-in-progress: default release build disabled until all four overlays are integrated')
     if a.overlays is not None and (a.out.resolve()==(ROOT/'dist').resolve() or a.metadata.resolve()==HERE):
         p.error('development overlay overrides require isolated --out and --metadata')
     build(a.out,a.metadata,overlays)

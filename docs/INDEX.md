@@ -1,3 +1,8 @@
+# feature/v23-historical-immersion
+
+## v2.3
+[Быстрый вход](../START_HERE.md) · [Контрольная точка](WORK-CHECKPOINT.md) · [Сборка и установка](../v23/README.md) · [Исторический G08 (pinned)](https://github.com/Ramoomes/American-Destiny/tree/b11abe761fef9f1a71b40f9b616e6470e23480d3/research/G08-government-v24).
+
 # feature/v22-integrated
 
 ## 2.2

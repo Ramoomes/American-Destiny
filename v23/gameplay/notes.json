@@ -1,0 +1,46 @@
+{
+  "ad_v23_note_federal_act": {
+    "EN": "The executive is constituted. The first congressional session is scheduled in 730 days; the vote is not taken today.",
+    "RU": "Исполнительная власть сформирована. Первый созыв Конгресса назначен через 730 дней; сегодня голосования не будет."
+  },
+  "ad_v23_note_college": {
+    "EN": "The endowment meets the funding requirement for Colonial Colleges. The college mission still has its own conditions.",
+    "RU": "Колледж получил содержание. Казённый взнос для миссии о колониальных колледжах засчитан; остальные условия миссии сохраняются."
+  },
+  "ad_v23_note_conscience": {
+    "EN": "The act meets the legal requirement for Freedom of Conscience; the other mission conditions still apply.",
+    "RU": "Акт принят. Законодательное условие миссии о свободе совести выполнено; остальные условия нужно выполнить отдельно."
+  },
+  "ad_v23_note_federalists": {
+    "EN": "This settles the party choice and opens the federal mint route. It does not guarantee the outcome of later votes.",
+    "RU": "Партийный выбор сделан: открыт путь к федеральному монетному двору. Исход будущих голосований не предрешён."
+  },
+  "ad_v23_note_republicans": {
+    "EN": "This settles the party choice and opens the farm mortgage route. It does not guarantee the outcome of later votes.",
+    "RU": "Партийный выбор сделан: открыт путь к ссудам под залог земли. Исход будущих голосований не предрешён."
+  },
+  "ad_v23_note_excise": {
+    "EN": "The settlement balances the chamber and eases a current sectional dispute by one step, if one remains.",
+    "RU": "Соглашение уравновешивает силы в палате и на одну ступень снижает напряжение между регионами, если оно ещё сохраняется."
+  },
+  "ad_v23_note_expedition": {
+    "EN": "Expect a report in 180 days. Retain a core at the eastern base until it returns; funding a survey does not transfer territory.",
+    "RU": "Отчёт ожидается через 180 дней. До его возвращения сохраните за собой национальную провинцию на восточной базе. Экспедиция не передаёт вам территории."
+  },
+  "ad_v23_note_settlement": {
+    "EN": "Supplies go to the designated core settlement. No province changes hands.",
+    "RU": "Припасы получит указанное поселение в вашей национальной провинции. Границы не меняются."
+  },
+  "ad_v23_note_emancipation": {
+    "EN": "The act starts a two-year transition. Reconstruction cannot begin until it ends.",
+    "RU": "Акт открывает двухлетний переходный период. Начать Реконструкцию можно лишь по его окончании."
+  },
+  "ad_v23_note_reconstruction": {
+    "EN": "The reconstruction settlement is scheduled in 730 days. Protection of voting rights also requires the later readmission hearings.",
+    "RU": "Через 730 дней предстоит выбрать программу Реконструкции. Для защиты избирательных прав требуются и последующие слушания о возвращении штатов."
+  },
+  "ad_v23_note_rights": {
+    "EN": "The act is now on the books. The Civil Rights mission can recognise it once its other conditions are met.",
+    "RU": "Акт вступил в силу. Его принятие засчитывается в миссии о гражданских правах; для её завершения нужны и остальные условия."
+  }
+}

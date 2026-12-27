@@ -25,7 +25,7 @@ class Test(unittest.TestCase):
                 manifest.write_text(sha(archive)+'  '+zipname+'\n')
             def run(label):
                 out=p/label
-                q=subprocess.run([sys.executable,str(HERE/'run.py'),'--repo',str(p),'--package',str(archive),'--manifest',str(manifest),'--out',str(out),'--group','script','--group','graphics','--group','regression'],text=True,capture_output=True)
+                q=subprocess.run([sys.executable,str(HERE/'run.py'),'--repo',str(p),'--version','2.2','--package',str(archive),'--manifest',str(manifest),'--out',str(out),'--group','script','--group','graphics','--group','regression'],text=True,capture_output=True)
                 assert (out/'report.json').exists(), (q.returncode, q.stdout, q.stderr)
                 return q.returncode,json.loads((out/'report.json').read_text())
             make();a,good=run('good');self.assertEqual(a,0,[x for x in good['findings'] if x['status']=='FAIL'])

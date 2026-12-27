@@ -1,0 +1,119 @@
+{
+  "method": "Pinned ZIP bytes + offline AST/mutation checks; EU4 not run.",
+  "profiles": {
+    "American_Destiny_2.2_EN_Experimental.zip": {
+      "sha256_v22": "d77a9c07c9bf6e0943496d411720a6ffbf15a2be4f7484415f20ee8024677401",
+      "identical_except_command_spelling": true,
+      "changed_files": [
+        "events/ad_21.txt",
+        "events/ad_v2_external.txt"
+      ],
+      "count": 18,
+      "structural_checks": {
+        "mission_count": 78,
+        "convention": {
+          "event": "american_destiny.1",
+          "choices": 2,
+          "triggered_only": true,
+          "start": "user completes mission; not an automatic date event"
+        },
+        "open_door_other_commands": [],
+        "guarded_transfers_by_event": {
+          "2500": 3,
+          "2501": 3,
+          "2502": 4,
+          "2503": 4,
+          "2010": 1,
+          "2011": 1,
+          "2012": 1,
+          "2013": 1
+        },
+        "status": "STATIC PASS"
+      }
+    },
+    "American_Destiny_2.2_EN_Safe.zip": {
+      "sha256_v22": "c9320f64d91e668e0e7b97e9990d5d9f50e4f4dbe78f0ba00c5d54ace38c7c03",
+      "identical_except_command_spelling": true,
+      "changed_files": [],
+      "count": 0,
+      "structural_checks": {
+        "mission_count": 78,
+        "convention": {
+          "event": "american_destiny.1",
+          "choices": 2,
+          "triggered_only": true,
+          "start": "user completes mission; not an automatic date event"
+        },
+        "open_door_other_commands": [],
+        "guarded_transfers_by_event": {},
+        "status": "STATIC PASS"
+      }
+    },
+    "American_Destiny_2.2_RU_GEKS_Experimental.zip": {
+      "sha256_v22": "a7924b7556ed3c1a90af6de83e6587dd89558a4bfb9c9c46628a7eef0507feaf",
+      "identical_except_command_spelling": true,
+      "changed_files": [
+        "events/ad_21.txt",
+        "events/ad_v2_external.txt"
+      ],
+      "count": 18,
+      "structural_checks": {
+        "mission_count": 78,
+        "convention": {
+          "event": "american_destiny.1",
+          "choices": 2,
+          "triggered_only": true,
+          "start": "user completes mission; not an automatic date event"
+        },
+        "open_door_other_commands": [],
+        "guarded_transfers_by_event": {
+          "2500": 3,
+          "2501": 3,
+          "2502": 4,
+          "2503": 4,
+          "2010": 1,
+          "2011": 1,
+          "2012": 1,
+          "2013": 1
+        },
+        "status": "STATIC PASS"
+      }
+    },
+    "American_Destiny_2.2_RU_GEKS_Safe.zip": {
+      "sha256_v22": "cb5a839ca292d441bf1dfe267cb18baf261823d14c797ea03507344a9311f9cd",
+      "identical_except_command_spelling": true,
+      "changed_files": [],
+      "count": 0,
+      "structural_checks": {
+        "mission_count": 78,
+        "convention": {
+          "event": "american_destiny.1",
+          "choices": 2,
+          "triggered_only": true,
+          "start": "user completes mission; not an automatic date event"
+        },
+        "open_door_other_commands": [],
+        "guarded_transfers_by_event": {},
+        "status": "STATIC PASS"
+      }
+    }
+  },
+  "negative_controls": {
+    "foreign recipient rejected before patch": "v23 territorial fix: wrong source province(s) in 2500",
+    "incorrect source province rejected": "v23 territorial fix: wrong source province(s) in 2500",
+    "post-patch recurrence of old command rejected": "old transfer spelling in events/ad_21.txt",
+    "territorial transfer in Safe rejected": "out-of-scope territorial transfer",
+    "fabricated trigger use detected": "Unexpected additional ad_ext_open_door command or declaration",
+    "lost one-shot guard rejected": "missing guard or multiple claim paths",
+    "unbound convention rejected": "constitution event binding"
+  },
+  "installer_same_line_fixture": {
+    "input": "synthetic same-line independent series",
+    "v22_visible_series": [],
+    "v23_visible_series": [
+      "other_series"
+    ],
+    "old_bug_reproduced": true,
+    "fixed_on_fixture": true
+  }
+}

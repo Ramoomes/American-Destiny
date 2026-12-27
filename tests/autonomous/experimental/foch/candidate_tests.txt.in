@@ -1,0 +1,97 @@
+# Exact mission fragments are substituted from the selected package without translating opcodes.
+test = {
+ name = excise_decision
+ time = 1776.7.4 tag = USA
+ effect = { add_treasury = 200 add_stability = 1 set_country_flag = ad_federal_laws_rewarded set_variable = { which = ad_21_house value = 4 } set_variable = { which = ad_21_rift value = 2 } }
+ expect = { NOT = { has_country_flag = ad_v12_excise_settlement } }
+ take_decision = ad_v12_excise_settlement
+ expect = { treasury = 125 NOT = { treasury = 126 } has_country_flag = ad_v12_excise_settlement check_variable = { which = ad_21_house value = 2 } NOT = { check_variable = { which = ad_21_house value = 3 } } check_variable = { which = ad_21_rift value = 1 } NOT = { check_variable = { which = ad_21_rift value = 2 } } }
+}
+test = {
+ name = excise_repeat_blocked
+ time = 1776.7.4 tag = USA
+ effect = { add_treasury = 200 add_stability = 1 set_country_flag = ad_federal_laws_rewarded set_variable = { which = ad_21_rift value = 1 } }
+ take_decision = ad_v12_excise_settlement
+ expect = { has_country_flag = ad_v12_excise_settlement treasury = 125 }
+ take_decision = ad_v12_excise_settlement
+ expect = { NOT = { has_country_flag = ad_v12_excise_settlement } }
+}
+test = {
+ name = excise_underfunded
+ time = 1776.7.4 tag = USA
+ effect = { add_treasury = 74 add_stability = 1 set_country_flag = ad_federal_laws_rewarded set_variable = { which = ad_21_rift value = 0 } }
+ take_decision = ad_v12_excise_settlement
+ expect = { has_country_flag = ad_v12_excise_settlement }
+}
+test = {
+ name = delaware_owned_and_cored
+ time = 1776.7.4 tag = USA
+ effect = { set_country_flag = ad_federal_laws_rewarded 957 = { cede_province = USA add_core = USA } }
+ expect = { owns_core_province = 957 NOT = { has_country_flag = ad_v09_anchor_de } }
+ take_decision = ad_v09_anchor_de_register
+ expect = { has_country_flag = ad_v09_anchor_de }
+}
+test = {
+ name = delaware_missing_core
+ time = 1776.7.4 tag = USA
+ effect = { set_country_flag = ad_federal_laws_rewarded 957 = { cede_province = USA add_core = FRA } }
+ expect = { NOT = { owns_core_province = 957 } }
+ take_decision = ad_v09_anchor_de_register
+ expect = { has_country_flag = ad_v09_anchor_de }
+}
+test = {
+ name = delaware_allow_has_core
+ time = 1776.7.4 tag = USA
+ effect = { 957 = { cede_province = USA add_core = USA } }
+ expect = @@DELAWARE_ALLOW@@
+}
+test = {
+ name = delaware_allow_lacks_core
+ time = 1776.7.4 tag = USA
+ effect = { 957 = { cede_province = USA add_core = FRA } }
+ expect = { NOT = @@DELAWARE_ALLOW@@ }
+}
+test = {
+ name = ballot_award_twice
+ time = 1776.7.4 tag = USA
+ effect = { add_treasury = 270 add_republican_tradition = 50 }
+ expect = { NOT = { has_country_flag = ad_hist_ballot_rewarded } }
+ effect = @@BALLOT_EFFECT@@
+ expect = { has_country_flag = ad_hist_ballot_rewarded treasury = 180 NOT = { treasury = 181 } republican_tradition = 53 NOT = { republican_tradition = 54 } }
+ effect = @@BALLOT_EFFECT@@
+ expect = { has_country_flag = ad_hist_ballot_rewarded treasury = 180 NOT = { treasury = 181 } republican_tradition = 53 NOT = { republican_tradition = 54 } }
+}
+test = {
+ name = ballot_underfunded
+ time = 1776.7.4 tag = USA
+ effect = { add_treasury = 89 add_republican_tradition = 50 }
+ effect = @@BALLOT_EFFECT@@
+ expect = { NOT = { has_country_flag = ad_hist_ballot_rewarded } treasury = 89 NOT = { treasury = 90 } republican_tradition = 50 NOT = { republican_tradition = 51 } }
+}
+test = {
+ name = stale_support_cleanup_effect
+ time = 1776.7.4 tag = USA
+ effect = { set_country_flag = ad_v09_support_pending set_country_flag = ad_v09_support_eng_pending set_country_flag = ad_v2_relief_pending }
+ effect = @@STALE_EFFECT@@
+ expect = { NOT = { has_country_flag = ad_v09_support_pending } NOT = { has_country_flag = ad_v09_support_eng_pending } NOT = { has_country_flag = ad_v2_relief_pending } }
+}
+test = {
+ name = convention_conditions
+ time = 1776.7.4 tag = USA
+ effect = { add_stability = 1 }
+ expect = @@CONVENTION_TRIGGER@@
+}
+test = {
+ name = convention_event_choices
+ time = 1776.7.4 tag = USA
+ fire = american_destiny.1
+ expect = { has_country_flag = ad_g2_constitution_event_seen }
+}
+test = {
+ name = congress_delayed_chain
+ time = 1776.7.4 tag = USA
+ effect = { set_country_flag = ad_g2_federal_act_done }
+ fire = american_destiny.2100
+ advance_days = 730
+ expect = { has_country_flag = ad_g2_federal_act_done }
+}

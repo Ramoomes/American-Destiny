@@ -59,7 +59,8 @@ def parse(s):
     return tree
 
 class Audit:
-    def __init__(self,root,edition='',mapping=None,registry=None):
+    def __init__(self,root,edition='',mapping=None,registry=None,literal=False):
+        self.literal=literal
         self.root=Path(root);self.edition=edition;self.mapping=mapping;self.registry=registry
         self.rows=[];self.metrics=Counter();self.types=Counter();self.loc={};self.sprites={};self.gfxrefs=[];self.texrefs=[]
         self.locrefs=[];self.sourceloc=[];self.owner_assets={};self.named_art={};self.seenfiles=set()
@@ -142,7 +143,7 @@ class Audit:
                             self.locrefs.append((n.v,r,n.line,'tooltip'))
     def resolve_art(self):
         for value,r,line,kind in self.gfxrefs:
-            name=value if value.startswith('GFX_') else 'GFX_'+value
+            name=value if self.literal or value.startswith('GFX_') else 'GFX_'+value
             self.metrics[kind+'_references']+=1
             if name in self.sprites: self.metrics['sprite_refs_resolved']+=1
             else:
@@ -159,15 +160,17 @@ class Audit:
                 own=any(OWN.match(piece) for piece in p.parts)
                 self.put('graphics',FAIL if own else BLOCK,'texture.path',r,line,
                          ('Project texture missing (case-sensitive path): ' if own else 'Non-project texture absent locally; base/DLC unavailable: ')+v)
+        if self.literal and not self.registry:
+            self.put('graphics',BLOCK,'art.registry.source','',0,'No version-matched v2.3 art registry; independent contract check not performed')
         if self.registry:
             with self.registry.open(encoding='utf-8-sig',newline='') as f:
                 for row in csv.DictReader(f):
-                    pair=(row['type'],row['id']);expected=row['sprite'];texture=row['path'];name='GFX_'+expected
+                    pair=(row['type'],row['id']);expected=row['sprite'];texture=row['path'];name=expected if self.literal else 'GFX_'+expected
                     if pair not in self.named_art:continue
                     # Registry includes artwork candidates never packed. Only enforce active art.
-                    if name not in self.sprites and texture not in self.seenfiles:continue
+                    if not self.literal and name not in self.sprites and texture not in self.seenfiles:continue
                     actual,r,line=self.named_art[pair]
-                    if actual.removeprefix('GFX_')!=expected:
+                    if (actual if self.literal else actual.removeprefix('GFX_'))!=expected:
                         self.put('graphics',FAIL,'art.registry.binding',r,line,
                                  f'{pair[1]} expected {expected}, found {actual or "(no override)"}')
                     if name in self.sprites and self.sprites[name][2].replace('\\','/')!=texture:
@@ -190,7 +193,7 @@ class Audit:
                     event=r.startswith('gfx/event_pictures/ad_') and suf=='.dds'
                     if mission or event:
                         exp=(59,63) if mission else (512,132)
-                        if im.size!=exp: self.put('graphics',FAIL,'texture.dimensions',r,0,f'v2.2 art contract {exp}, found {im.size}')
+                        if im.size!=exp: self.put('graphics',FAIL,'texture.dimensions',r,0,f'project art contract {exp}, found {im.size}')
                         with p.open('rb') as ff:h=ff.read(128)
                         if len(h)!=128 or h[:4]!=b'DDS ' or struct.unpack_from('<I',h,4)[0]!=124:raise ValueError('Invalid DDS header')
                         if mission:
@@ -290,8 +293,10 @@ def main():
     ap.add_argument('--root',type=Path,required=True);ap.add_argument('--json',type=Path,required=True)
     ap.add_argument('--edition',default='',help='e.g. RU_GEKS_Safe or EN_Experimental')
     ap.add_argument('--geks-map',type=Path,help='data/geks-lt-20261226-map.json')
-    ap.add_argument('--art-registry',type=Path,help='v22/visual.csv (may contain inactive candidate art)')
+    ap.add_argument('--art-registry',type=Path,help='v22 or v23/visual.csv for the selected release')
+    ap.add_argument('--release',choices=['2.2','2.3'],default='2.2',help='Candidate script icon and picture names must match registered names literally; historical 2.2 behavior is reproducible.')
     a=ap.parse_args();root=a.root
+    regpath='v'+a.release.replace('.','')+'/visual.csv'
     if not (root/'missions').is_dir():
         matches=list(root.glob('*/missions'))
         if len(matches)==1:root=matches[0].parent
@@ -300,10 +305,10 @@ def main():
              'findings':[dict(category='inputs',status=BLOCK,check='root.mod',file='',line=0,message='Pass the unpacked active edition (directory containing missions, events and interface).')]}
     else:
         # Try an adjacent repository only; do not scan unrelated folders.
-        local_repo=next((p for p in [Path(__file__).resolve().parent,*Path(__file__).resolve().parents[:4],root] if (p/'v22/visual.csv').is_file()),None)
+        local_repo=next((p for p in [Path(__file__).resolve().parent,*Path(__file__).resolve().parents[:4],root] if (p/regpath).is_file()),None)
         mapping=a.geks_map or (local_repo/'data/geks-lt-20261226-map.json' if local_repo else None)
-        registry=a.art_registry or (local_repo/'v22/visual.csv' if local_repo else None)
-        out=Audit(root,a.edition,mapping,registry).run()
+        registry=a.art_registry or (local_repo/regpath if local_repo else None)
+        out=Audit(root,a.edition,mapping,registry,literal=a.release=='2.3').run()
     a.json.parent.mkdir(parents=True,exist_ok=True)
     a.json.write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({'counts':out['counts'],'metrics':out['metrics']},sort_keys=True));return int(bool(out['counts'].get(FAIL)))

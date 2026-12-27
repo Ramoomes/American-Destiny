@@ -7,3 +7,9 @@ Base: 4d117e63fdd70dbf11cdd60577a09a8d57f5b05f (v2.2 + Autonomous v1.0); no v2.3
 - E: version-aware autonomous runner and independent checks in progress; no game/GEKS PASS.
 - F: consolidate G08 against actual candidate after integration; no implementation of v2.4.
 This checkpoint is not a release. The empty overlay list stages only root infrastructure; do not distribute generated base-test archives.
+
+## A+B source checkpoint
+- Four frozen archives SHA-pinned; both ship cost corrections are localized. Experimental 18 scoped province-transfer spellings fixed, independent AST/negative tests and installer inline-comment reproduction in v23/docs and v23/qa.
+- B: 78 paired narrative records (76 applicable to Safe), 43 linked source anchors, 11 gameplay feedback keys, BOM and GEKS roundtrip. Source files saved; final edition readback pending.
+- C: in progress; no release candidate promoted yet.
+- D/E/F: underway. Default release build disabled until all four overlays are integrated; overrides only to temporary isolated output.

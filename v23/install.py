@@ -138,8 +138,8 @@ def stock_icons(stage,game):
     available=set()
     for p in (game/'interface').glob('*.gfx'):
         raw=p.read_bytes()
-        if b'GFX_mission_' not in raw:continue
-        available.update(x.decode('ascii') for x in re.findall(rb'\bname\s*=\s*"?GFX_(mission_\w+)',re.sub(rb'#[^\r\n]*',b'',raw)))
+        if b'mission_' not in raw:continue
+        available.update(x.decode('ascii') for x in re.findall(rb'\bname\s*=\s*"?(?:GFX_)?(mission_\w+)',re.sub(rb'#[^\r\n]*',b'',raw)))
     candidates={
         0:'colon build develop discover explor',
         1:'explor colon frontier conquistador discover',
@@ -166,6 +166,9 @@ def stock_icons(stage,game):
                 if matches:
                     total+=1
                     return match[0].replace('mission_assemble_an_army',matches[0])
+            if available and 'mission_assemble_an_army' not in available:
+                total+=1
+                return match[0].replace('mission_assemble_an_army',sorted(available)[0])
             return match[0]
         section=re.sub(r'^    (ad_\w+) = \{\s*position = \d+\s*required_missions = \{[^}]*\}\s*icon = mission_assemble_an_army\b',select,section,flags=re.M)
         text=before+sep+section+nextmarker+tail
@@ -193,6 +196,8 @@ def verify_payload(root):
             raise ValueError('Payload SHA-256 mismatch: '+name)
         entries[name]=digest
     mod=root/'american_destiny_v23'
+    if mod.is_symlink() or any(p.is_symlink() for p in mod.rglob('*')):
+        raise ValueError('Symlinks are not permitted in package mod tree')
     actual={p.relative_to(root).as_posix() for p in mod.rglob('*') if p.is_file()}
     expected={p for p in entries if p.startswith('american_destiny_v23/')}
     if actual!=expected or not {'american_destiny_v23/descriptor.mod','american_destiny_v23.mod','install.py','README.md'} <= entries.keys():
