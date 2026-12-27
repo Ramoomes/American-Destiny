@@ -1,21 +1,56 @@
 """Candidate guardrails. Deliberately alter scratch fixtures only; no release ZIP is modified."""
 import hashlib,sys,unittest,tempfile,subprocess,json
 from pathlib import Path
-from candidate import verify_layout,MOD
+from candidate import verify_layout
 HERE=Path(__file__).resolve().parent
-def layout_fixture(t):
-    z=Path('American_Destiny_2.3_EN_Safe.zip');root=t/z.stem;mod=root/MOD
+def layout_fixture(t,version="2.3"):
+    MOD="american_destiny_v"+version.replace(".", "")
+    z=Path(f'American_Destiny_{version}_EN_Safe.zip');root=t/z.stem;mod=root/MOD
     descriptor=b'name="American Destiny 2.3 Safe EN"\nversion="2.3-rc1"\nsupported_version="1.37.5"\n'
+    descriptor=descriptor.replace(b'2.3',version.encode())
     contents={MOD+'.mod':descriptor+('path="mod/'+MOD+'"\n').encode(),MOD+'/descriptor.mod':descriptor,
               MOD+'/missions/ad_v2.txt':b'a = { }',MOD+'/localisation/ad_v2_l_english.yml':b'',
               MOD+'/common/event_modifiers/ad_21.txt':b'ad_21_works_steel = { global_ship_cost = -0.025 }',
               MOD+'/common/event_modifiers/ad_v2.txt':b'ad_v2_yards = { global_ship_cost = -0.05 }',
               MOD+'/events/e.txt':b'# cede_province = USA\n', 'install.py':b'', 'README.md':b''}
+    if version=="2.4":
+        contents[MOD+'/events/ad_24.txt']=b'country_event = { id = american_destiny.4000 option = { country_event = { id = american_destiny.4000 } } }'
+        contents[MOD+'/common/scripted_effects/ad_24.txt']=b'ad_24_do_bond = { }'
+        contents[MOD+'/common/scripted_triggers/ad_24.txt']=b'ad_24_can_bond = { }'
     for path,b in contents.items():
         p=root/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b)
     (root/'SHA256SUMS.txt').write_text(''.join(hashlib.sha256(b).hexdigest()+'  '+k+'\n' for k,b in contents.items()))
     return root,mod,z
 class Candidate(unittest.TestCase):
+    def test_v24_hub_and_version_substitution(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            t=Path(tmp);r,m,z=layout_fixture(t,'2.4')
+            def failures(version='2.4'):
+                return {x['check'] for x in verify_layout(t,m,z,'EN_Safe',version) if x['status']=='FAIL'}
+            self.assertFalse(failures())
+            self.assertTrue({'candidate.package_root','candidate.descriptor_pair'} <= failures('2.3'))
+            hub=m/'events/ad_24.txt';source=hub.read_bytes()
+            for content in (b'# '+source, source*2, source.replace(b'.4000',b'.4001',1)):
+                hub.write_bytes(content)
+                self.assertIn('candidate.congress_entry',failures())
+            hub.write_bytes(source);self.assertFalse(failures())
+
+    def test_relabelled_archive_is_rejected_even_with_matching_outer_hash(self):
+        import zipfile
+        with tempfile.TemporaryDirectory() as tmp:
+            t=Path(tmp);r,_,_=layout_fixture(t)
+            z=t/'American_Destiny_2.4_EN_Safe.zip'
+            with zipfile.ZipFile(z, 'w') as f:
+                for path in r.rglob('*'):
+                    if path.is_file(): f.write(path,path.relative_to(t))
+            (t/'v24').mkdir()
+            (t/'v24'/'SHA256SUMS').write_text(hashlib.sha256(z.read_bytes()).hexdigest()+'  '+z.name+'\n')
+            proc=subprocess.run([sys.executable,str(HERE/'run.py'),'--repo',t,'--version','2.4','--package',str(z),'--group','archive','--out',str(t/'out')],capture_output=True)
+            doc=json.loads((t/'out'/'report.json').read_text())
+            self.assertEqual(proc.returncode,1)
+            self.assertTrue({'candidate.package_root','candidate.descriptor_pair','candidate.congress_entry'} <= {x['check'] for x in doc['findings'] if x['status']=='FAIL'})
+            self.assertTrue(any(x['check']=='published_sha256' and x['status']=='STATIC PASS' for x in doc['findings']))
+
     def test_layout_triplets(self):
         with tempfile.TemporaryDirectory() as tmp:
             t=Path(tmp);r,m,z=layout_fixture(t)
@@ -46,7 +81,7 @@ class Candidate(unittest.TestCase):
             r=json.loads((out/'report.json').read_text());self.assertEqual(proc.returncode,1);self.assertEqual(r['packages'],[]);self.assertTrue(any(row['check']=='candidate.edition_set' and row['status']=='FAIL' for row in r['findings']))
     def test_automatic_discovery_requires_four(self):
         with tempfile.TemporaryDirectory() as t:
-            p=Path(t);out=p/'r';(p/'dist').mkdir();(p/'dist/American_Destiny_2.3_EN_Safe.zip').write_bytes(b'')
+            p=Path(t);out=p/'r';(p/'dist').mkdir();(p/'dist/American_Destiny_2.4_EN_Safe.zip').write_bytes(b'')
             subprocess.run([sys.executable,str(HERE/'run.py'),'--repo',t,'--group','archive','--out',str(out)],capture_output=True)
             r=json.loads((out/'report.json').read_text());self.assertTrue(any(x['status']=='FAIL' and x['check']=='candidate.edition_set' and 'RU_GEKS_Experimental' in x['message'] for x in r['findings']))
     def test_literal_sprite_lookup(self):

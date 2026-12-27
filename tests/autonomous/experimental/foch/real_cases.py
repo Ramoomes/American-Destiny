@@ -52,7 +52,7 @@ def make_casefile(root):
     if b'@@' in template:raise ValueError('unresolved candidate scenario input')
     return template,records
 def main():
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--root',type=Path,required=True);ap.add_argument('--json',type=Path,required=True);ap.add_argument('--foch',default=os.environ.get('FOCH_BIN') or shutil.which('foch'));a=ap.parse_args()
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--root',type=Path,required=True);ap.add_argument('--json',type=Path,required=True);ap.add_argument('--foch',default=os.environ.get('FOCH_BIN') or shutil.which('foch'));ap.add_argument('--government',action='store_true');a=ap.parse_args()
     root=a.root.resolve();dest=a.json.resolve();dest.parent.mkdir(parents=True,exist_ok=True)
     rows=[]
     def add(k,s,msg):rows.append(dict(category='simulation.real_scripts',check=k,status=s,message=msg,file='',line=0))
@@ -68,7 +68,14 @@ def main():
             model=p/'package';shutil.copytree(root,model)
             if (model/'tests').exists():raise ValueError('package contains test fixtures; independent scenario isolation requires manual review')
             (model/'tests').mkdir()
-            template,rec['fragments']=make_casefile(model);case=model/'tests'/'candidate.txt';case.write_bytes(template);rec['case_sha256']=sha(case)
+            template,rec['fragments']=make_casefile(model)
+            extra=set()
+            if a.government:
+                from congress import congress_cases
+                government,extra=congress_cases(model,block,rec['fragments'])
+                template+=government
+                rec['government_scope']='Direct decision and separate country fragments. Fragments omit tag/ai and timed modifiers; no claim of UI, full handler or AI support.'
+            case=model/'tests'/'candidate.txt';case.write_bytes(template);rec['case_sha256']=sha(case)
             rec['source_sha256']={f.relative_to(root).as_posix():sha(f) for folder in ('events','decisions','missions','common/scripted_effects','common/scripted_triggers') for f in sorted((root/folder).glob('*.txt'))}
             evidence=dest.with_name(dest.stem+'.trace.json')
             def execute(scratch,label,expected):
@@ -83,7 +90,7 @@ def main():
                 if not isinstance(doc.get('success'),bool) or proc.returncode!=int(not doc['success']):raise ValueError('Foch exit does not match results')
                 return proc.returncode,doc,results
             chunks={m[1].decode():m[0] for m in re.finditer(rb'(?ms)^test = \{\n name = ([a-z_]+)\b.*?^\}',template)}
-            case_names=METRICS|({'louisiana_transfer_fragment'} if 'LOUISIANA_TRANSFER' in rec['fragments'] else set())
+            case_names=METRICS|extra|({'louisiana_transfer_fragment'} if 'LOUISIANA_TRANSFER' in rec['fragments'] else set())
             if set(chunks)!=case_names|EXPECTED_REFUSAL.keys()|VISIBLE.keys():raise ValueError('template names inconsistent')
             case.write_bytes(b'\n'.join(v for k,v in chunks.items() if k not in VISIBLE)+b'\n')
             rc,doc,cs=execute(model,'positive',case_names|EXPECTED_REFUSAL.keys())
@@ -97,6 +104,26 @@ def main():
                 elif outcome=='pass' and hits:add(name,'SIMULATION PASS',f'Foch offline, {hits} assertions; source/fragment hashes and trace retained.')
                 elif outcome=='unsupported':add(name,'UNSUPPORTED',msg)
                 else:add(name,'FAIL',str(c.get('failures',[])))
+            if a.government:
+                # Mutate only the cash/flag fragment test in the temporary copy.
+                name='bond_fragment_once'
+                original=chunks[name]
+                guard=b'NOT = { has_country_flag = ad_21_bond_done }'
+                if original.count(guard)!=3:raise ValueError('unexpected bond flag guard count')
+                changed=original.replace(guard,b'always = yes')
+                case.write_bytes(changed)
+                code,trace,results=execute(model,'bond_mutated',{name})
+                failed={x['check'] for x in results[name]['failures']}
+                caught=code==1 and results[name]['outcome']=='fail' and 'expect.6.0' in failed and all(x.startswith('expect.6.') for x in failed)
+                path=dest.with_name(dest.stem+'.bond-mutation.json')
+                path.write_text(json.dumps(trace,ensure_ascii=False,indent=2)+'\n')
+                case.write_bytes(original)
+                code,_,results=execute(model,'bond_restored',{name})
+                recovered=code==0 and results[name]['outcome']=='pass'
+                rec['bond_sensitivity']=dict(trace=path.name,sha256=sha(path),guard_removed_sha256=hashlib.sha256(changed).hexdigest(),
+                                             original_sha256=sha(case),caught=caught,recovered=recovered)
+                add('bond_fragment_guard_sensitivity','SIMULATION PASS' if caught and recovered and cs[name]['outcome']=='pass' else 'FAIL',
+                    f'Fragment only. Removing the one-time guard changes treasury on a second attempt: {caught}. Restored case passes: {recovered}.')
             # Foch rejects visible-event direct firing at preflight, before writing result.json.
             # Keep those cases out of the interpretable run and retain the actual diagnostics.
             case.write_bytes(b'\n'.join(chunks[k] for k in VISIBLE)+b'\n')

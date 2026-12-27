@@ -161,7 +161,7 @@ class Audit:
                 self.put('graphics',FAIL if own else BLOCK,'texture.path',r,line,
                          ('Project texture missing (case-sensitive path): ' if own else 'Non-project texture absent locally; base/DLC unavailable: ')+v)
         if self.literal and not self.registry:
-            self.put('graphics',BLOCK,'art.registry.source','',0,'No version-matched v2.3 art registry; independent contract check not performed')
+            self.put('graphics',BLOCK,'art.registry.source','',0,'No version-matched art registry; independent contract check not performed')
         if self.registry:
             with self.registry.open(encoding='utf-8-sig',newline='') as f:
                 for row in csv.DictReader(f):
@@ -293,8 +293,8 @@ def main():
     ap.add_argument('--root',type=Path,required=True);ap.add_argument('--json',type=Path,required=True)
     ap.add_argument('--edition',default='',help='e.g. RU_GEKS_Safe or EN_Experimental')
     ap.add_argument('--geks-map',type=Path,help='data/geks-lt-20261226-map.json')
-    ap.add_argument('--art-registry',type=Path,help='v22 or v23/visual.csv for the selected release')
-    ap.add_argument('--release',choices=['2.2','2.3'],default='2.2',help='Candidate script icon and picture names must match registered names literally; historical 2.2 behavior is reproducible.')
+    ap.add_argument('--art-registry',type=Path,help='v22, v23 or v24/visual.csv for the selected release')
+    ap.add_argument('--release',choices=['2.2','2.3','2.4'],default='2.2',help='Candidate script icon and picture names must match registered names literally; historical 2.2 behavior is reproducible.')
     a=ap.parse_args();root=a.root
     regpath='v'+a.release.replace('.','')+'/visual.csv'
     if not (root/'missions').is_dir():
@@ -308,7 +308,7 @@ def main():
         local_repo=next((p for p in [Path(__file__).resolve().parent,*Path(__file__).resolve().parents[:4],root] if (p/regpath).is_file()),None)
         mapping=a.geks_map or (local_repo/'data/geks-lt-20261226-map.json' if local_repo else None)
         registry=a.art_registry or (local_repo/regpath if local_repo else None)
-        out=Audit(root,a.edition,mapping,registry,literal=a.release=='2.3').run()
+        out=Audit(root,a.edition,mapping,registry,literal=a.release!='2.2').run()
     a.json.parent.mkdir(parents=True,exist_ok=True)
     a.json.write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({'counts':out['counts'],'metrics':out['metrics']},sort_keys=True));return int(bool(out['counts'].get(FAIL)))

@@ -94,8 +94,8 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--repo",type=Path,default=HERE.parents[1] if HERE.name=="autonomous" else Path.cwd())
     p.add_argument("--package",type=Path,action="append",help="Explicit generated ZIP(s), or all four matching the selected version")
-    p.add_argument("--version",choices=("2.2","2.3"),default="2.3",help="Candidate by default. Use 2.2 explicitly to reproduce the original baseline.")
-    p.add_argument("--manifest",type=Path,help="Override archive SHA256SUMS. Default: v22 or v23/SHA256SUMS according to the selected version.")
+    p.add_argument("--version",choices=("2.2","2.3","2.4"),default="2.4",help="Select the payload version. Historical checks require explicit 2.2 or 2.3.")
+    p.add_argument("--manifest",type=Path,help="Override archive SHA256SUMS. Default: v22, v23 or v24/SHA256SUMS according to the selected version.")
     p.add_argument("--group",choices=["archive","script","graphics","regression","offline","all"],default=None,action="append")
     p.add_argument("--out",type=Path,default=Path("test-results/autonomous"))
     p.add_argument("--timeout",type=int,default=120)
@@ -105,11 +105,11 @@ def main():
     p.add_argument("--foch",type=Path,help="Pinned Foch executable; offline control and candidate-script cases")
     p.add_argument("--previous",type=Path,help="Prior aggregate report.json to compare by stable finding identity")
     a=p.parse_args()
-    if a.version=="2.3" and (a.state or a.diagnostics):p.error("--state/--diagnostics refer to v2.2 only; do not attach an old receipt to v2.3.")
+    if a.version!="2.2" and (a.state or a.diagnostics):p.error("--state/--diagnostics refer to v2.2 only; do not attach an old receipt to later versions.")
     repo=a.repo.resolve();out=a.out.resolve();out.mkdir(parents=True,exist_ok=True)
     groups=set(a.group or ["all"]); groups={"archive","script","graphics","regression","offline"} if "all" in groups else groups
     if not groups:groups={"archive","script","graphics","regression","offline"}
-    needs_packages=bool(groups-{"offline"}) or a.version=="2.3"
+    needs_packages=bool(groups-{"offline"}) or a.version!="2.2"
     slug="v"+a.version.replace(".","")
     packages=([x.resolve() for x in a.package] if a.package else sorted(p for p in (repo/"dist").glob("American_Destiny_"+a.version+"_*.zip") if EDITION_RE.fullmatch(p.name))) if needs_packages else []
     rows=[];reports=[];start=time.monotonic()
@@ -119,14 +119,14 @@ def main():
       try:expected=manifest(manifest_path)
       except (OSError,ValueError) as exc:rows.append(finding("archive","BLOCKED","provenance_manifest",message=str(exc)))
       if not packages:rows.append(finding("archive","BLOCKED","package_discovery",message="No selected package ZIPs"))
-    if needs_packages and a.version=="2.3":
-      expected_names={"American_Destiny_2.3_"+ed+".zip" for ed in EDITIONS}
+    if needs_packages and a.version!="2.2":
+      expected_names={f"American_Destiny_{a.version}_{ed}.zip" for ed in EDITIONS}
       names=[p.name for p in packages]
       miss=expected_names-set(names)
       invalid=set(names)-expected_names
       if invalid or len(names)!=len(set(names)) or (not a.package and miss):
         rows.append(finding("archive","FAIL","candidate.edition_set",message=f"missing={sorted(miss)}; noncandidate={sorted(invalid)}; duplicate={len(names)!=len(set(names))}"))
-      # Even when a user explicitly selects a single package, never treat v2.2 controls as candidate evidence.
+      # Even when a user explicitly selects a single package, never treat other releases as candidate evidence.
       packages=[p for p in packages if p.name in expected_names]
     for package in packages:
       edition=EDITION_RE.fullmatch(package.name);edition=edition.group("edition") if edition else package.stem
@@ -140,14 +140,14 @@ def main():
         want=expected.get(rel,expected.get("dist/"+package.name,expected.get(package.name)))
         if want and want!=digest:rr.append(finding("archive","FAIL","published_sha256",package.name,message=f"expected {want}, got {digest}"))
         elif want:rr.append(finding("archive","STATIC PASS","published_sha256",package.name,message=digest))
-        else:rr.append(finding("archive","FAIL" if a.version=="2.3" else "BLOCKED","published_sha256",package.name,message="No matching published manifest entry"))
+        else:rr.append(finding("archive","FAIL" if a.version!="2.2" else "BLOCKED","published_sha256",package.name,message="No matching published manifest entry"))
         with tempfile.TemporaryDirectory(prefix="ad_audit_") as d:
           target=Path(d)
           n,b=safe_extract(package,target);rr.append(finding("archive","STATIC PASS","zip_crc_safe_paths",package.name,message=f"{n} members; {b} uncompressed bytes"))
           mod=locate_mod(target);rr.append(finding("archive","STATIC PASS","single_payload_root",message=str(mod.relative_to(target))))
-          if a.version=="2.3":
+          if a.version!="2.2":
             from candidate import verify_layout
-            rr+=verify_layout(target,mod,package,edition)
+            rr+=verify_layout(target,mod,package,edition,a.version)
           # If archive hash fails, still audit the isolated payload; it must not be reported as a verified published archive.
           adapters={
              "script":(HERE/"script"/"static.py",[]),
@@ -156,8 +156,8 @@ def main():
           }
           for name,(adapter,extra) in adapters.items():
             if name in groups:rr+=invoke_group(name,adapter,mod,ed_dir,extra,a.timeout)
-          if "offline" in groups and a.version=="2.3":
-            rr+=invoke_group("foch_candidate",HERE/"experimental"/"foch"/"real_cases.py",mod,ed_dir,(["--foch",str(a.foch.resolve())] if a.foch else []),a.timeout)
+          if "offline" in groups and a.version!="2.2":
+            rr+=invoke_group("foch_candidate",HERE/"experimental"/"foch"/"real_cases.py",mod,ed_dir,(["--foch",str(a.foch.resolve())] if a.foch else [])+(["--government"] if a.version=="2.4" else []),a.timeout)
       except (OSError,ValueError,zipfile.BadZipFile,RuntimeError) as exc:rr.append(finding("archive","FAIL","extract_or_structure",package.name,message=str(exc)))
       for item in rr:item["edition"]=edition
       rows+=rr;reports.append(dict(edition=edition,package=package.name,sha256=digest,counts=summarize(rr)))
@@ -188,7 +188,7 @@ def main():
     else:diff=None
     report=dict(schema_version=2,release_version=a.version,groups=sorted(groups),utc=datetime.now(timezone.utc).isoformat(),seconds=round(time.monotonic()-start,3),packages=reports,counts=summarize(rows),findings=rows,comparison=diff,engine_started=False)
     (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
-    lines=["# American Destiny autonomous test run","",f"UTC: {report['utc']}",f"Time: {report['seconds']} s","", "## Counts"]+[f"- {k}: {v}" for k,v in sorted(report["counts"].items())]+["","## Findings (non-pass)"]
+    lines=[f"# American Destiny {a.version} autonomous test run","",f"UTC: {report['utc']}",f"Time: {report['seconds']} s","", "## Counts"]+[f"- {k}: {v}" for k,v in sorted(report["counts"].items())]+["","## Findings (non-pass)"]
     lines+=[f"- {f['status']} [{f.get('edition','global')}/{f.get('category','')}/{f['check']}] {f.get('file','')}:{f.get('line',0)} {f.get('message','')}" for f in rows if not f["status"].endswith("PASS")]
     (out/"REPORT.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     print(json.dumps(report["counts"],ensure_ascii=False));print(out/"REPORT.md")

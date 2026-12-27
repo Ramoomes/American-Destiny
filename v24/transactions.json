@@ -1,0 +1,226 @@
+{
+  "bond": {
+    "allow": "check_variable = { which = ad_21_house value = 3 } has_country_flag = ad_public_credit_rewarded treasury = 80",
+    "decision": "ad_21_bond",
+    "effect": "set_country_flag = ad_21_bond_done add_treasury = -80 set_variable = { which = ad_21_house value = 2 } add_country_modifier = { name = ad_21_bond duration = 1825 }",
+    "path": "decisions/ad_21.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_21_bond_done }",
+    "support": ""
+  },
+  "caucus_0": {
+    "allow": "treasury = 60 is_at_war = no NOT = { has_country_modifier = ad_21_conference }",
+    "decision": "ad_21_caucus_0",
+    "effect": "add_treasury = -60 set_variable = { which = ad_21_house value = 2 } if = { limit = { check_variable = { which = ad_21_rift value = 1 } } change_variable = { which = ad_21_rift value = -1 } } add_country_modifier = { name = ad_21_conference duration = 1825 }",
+    "path": "decisions/ad_21.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_g2_federal_act_done  NOT = { check_variable = { which = ad_21_house value = 1 } }",
+    "support": ""
+  },
+  "caucus_1": {
+    "allow": "treasury = 60 is_at_war = no NOT = { has_country_modifier = ad_21_conference }",
+    "decision": "ad_21_caucus_1",
+    "effect": "add_treasury = -60 set_variable = { which = ad_21_house value = 2 } if = { limit = { check_variable = { which = ad_21_rift value = 1 } } change_variable = { which = ad_21_rift value = -1 } } add_country_modifier = { name = ad_21_conference duration = 1825 }",
+    "path": "decisions/ad_21.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_g2_federal_act_done check_variable = { which = ad_21_house value = 1 } NOT = { check_variable = { which = ad_21_house value = 2 } }",
+    "support": ""
+  },
+  "caucus_2": {
+    "allow": "treasury = 60 is_at_war = no NOT = { has_country_modifier = ad_21_conference } check_variable = { which = ad_21_rift value = 1 }",
+    "decision": "ad_21_caucus_2",
+    "effect": "add_treasury = -60 set_variable = { which = ad_21_house value = 2 } if = { limit = { check_variable = { which = ad_21_rift value = 1 } } change_variable = { which = ad_21_rift value = -1 } } add_country_modifier = { name = ad_21_conference duration = 1825 }",
+    "path": "decisions/ad_21.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_g2_federal_act_done check_variable = { which = ad_21_house value = 2 } NOT = { check_variable = { which = ad_21_house value = 3 } }",
+    "support": ""
+  },
+  "caucus_3": {
+    "allow": "treasury = 60 is_at_war = no NOT = { has_country_modifier = ad_21_conference }",
+    "decision": "ad_21_caucus_3",
+    "effect": "add_treasury = -60 set_variable = { which = ad_21_house value = 2 } if = { limit = { check_variable = { which = ad_21_rift value = 1 } } change_variable = { which = ad_21_rift value = -1 } } add_country_modifier = { name = ad_21_conference duration = 1825 }",
+    "path": "decisions/ad_21.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_g2_federal_act_done check_variable = { which = ad_21_house value = 3 } NOT = { check_variable = { which = ad_21_house value = 4 } }",
+    "support": ""
+  },
+  "caucus_4": {
+    "allow": "treasury = 60 is_at_war = no NOT = { has_country_modifier = ad_21_conference }",
+    "decision": "ad_21_caucus_4",
+    "effect": "add_treasury = -60 set_variable = { which = ad_21_house value = 2 } if = { limit = { check_variable = { which = ad_21_rift value = 1 } } change_variable = { which = ad_21_rift value = -1 } } add_country_modifier = { name = ad_21_conference duration = 1825 }",
+    "path": "decisions/ad_21.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_g2_federal_act_done check_variable = { which = ad_21_house value = 4 } NOT = { check_variable = { which = ad_21_house value = 5 } }",
+    "support": ""
+  },
+  "charter_ford": {
+    "allow": "treasury = 50\n            is_at_war = no\n            NOT = { has_country_modifier = ad_exp_company_ford }\n            NOT = { has_country_modifier = ad_exp_company_ford_cooldown }\n            any_owned_province = { is_core = ROOT is_city = yes trade_goods = cloth }\n            OR = {\n                AND = { NOT = { has_country_flag = ad_exp_slots_2 } NOT = { has_country_flag = ad_exp_slots_3 } NOT = { AND = { has_country_modifier = ad_exp_company_fur } } NOT = { AND = { has_country_modifier = ad_exp_company_steel } } NOT = { AND = { has_country_modifier = ad_exp_company_standard } } }\n                AND = { has_country_flag = ad_exp_slots_2 NOT = { has_country_flag = ad_exp_slots_3 } NOT = { AND = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_steel } } NOT = { AND = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_standard } } NOT = { AND = { has_country_modifier = ad_exp_company_steel has_country_modifier = ad_exp_company_standard } } }\n                AND = { has_country_flag = ad_exp_slots_3 NOT = { AND = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_steel has_country_modifier = ad_exp_company_standard } } }\n            }",
+    "decision": "ad_exp_company_ford_charter",
+    "effect": "add_treasury = -50 add_country_modifier = { name = ad_exp_company_ford duration = 365 } country_event = { id = american_destiny.2402 days = 270 } if = { limit = { has_country_flag = ad_21_scale_ford_done NOT = { num_of_loans = 3 } } add_country_modifier = { name = ad_21_works_ford duration = 365 } }",
+    "path": "decisions/ad_institutions.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_corporate_charters_rewarded has_country_flag = ad_g2_federal_act_done",
+    "support": ""
+  },
+  "charter_fur": {
+    "allow": "treasury = 40\n            is_at_war = no\n            NOT = { has_country_modifier = ad_exp_company_fur }\n            NOT = { has_country_modifier = ad_exp_company_fur_cooldown }\n            any_owned_province = { is_core = ROOT is_city = yes trade_goods = fur }\n            OR = {\n                AND = { NOT = { has_country_flag = ad_exp_slots_2 } NOT = { has_country_flag = ad_exp_slots_3 } NOT = { AND = { has_country_modifier = ad_exp_company_steel } } NOT = { AND = { has_country_modifier = ad_exp_company_ford } } NOT = { AND = { has_country_modifier = ad_exp_company_standard } } }\n                AND = { has_country_flag = ad_exp_slots_2 NOT = { has_country_flag = ad_exp_slots_3 } NOT = { AND = { has_country_modifier = ad_exp_company_steel has_country_modifier = ad_exp_company_ford } } NOT = { AND = { has_country_modifier = ad_exp_company_steel has_country_modifier = ad_exp_company_standard } } NOT = { AND = { has_country_modifier = ad_exp_company_ford has_country_modifier = ad_exp_company_standard } } }\n                AND = { has_country_flag = ad_exp_slots_3 NOT = { AND = { has_country_modifier = ad_exp_company_steel has_country_modifier = ad_exp_company_ford has_country_modifier = ad_exp_company_standard } } }\n            }",
+    "decision": "ad_exp_company_fur_charter",
+    "effect": "add_treasury = -40 add_country_modifier = { name = ad_exp_company_fur duration = 365 } country_event = { id = american_destiny.2400 days = 270 } if = { limit = { has_country_flag = ad_21_scale_fur_done NOT = { num_of_loans = 3 } } add_country_modifier = { name = ad_21_works_fur duration = 365 } }",
+    "path": "decisions/ad_institutions.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_corporate_charters_rewarded has_country_flag = ad_g2_federal_act_done",
+    "support": ""
+  },
+  "charter_standard": {
+    "allow": "treasury = 50\n            is_at_war = no\n            NOT = { has_country_modifier = ad_exp_company_standard }\n            NOT = { has_country_modifier = ad_exp_company_standard_cooldown }\n            any_owned_province = { is_core = ROOT is_city = yes trade_goods = naval_supplies }\n            OR = {\n                AND = { NOT = { has_country_flag = ad_exp_slots_2 } NOT = { has_country_flag = ad_exp_slots_3 } NOT = { AND = { has_country_modifier = ad_exp_company_fur } } NOT = { AND = { has_country_modifier = ad_exp_company_steel } } NOT = { AND = { has_country_modifier = ad_exp_company_ford } } }\n                AND = { has_country_flag = ad_exp_slots_2 NOT = { has_country_flag = ad_exp_slots_3 } NOT = { AND = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_steel } } NOT = { AND = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_ford } } NOT = { AND = { has_country_modifier = ad_exp_company_steel has_country_modifier = ad_exp_company_ford } } }\n                AND = { has_country_flag = ad_exp_slots_3 NOT = { AND = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_steel has_country_modifier = ad_exp_company_ford } } }\n            }",
+    "decision": "ad_exp_company_standard_charter",
+    "effect": "add_treasury = -50 add_country_modifier = { name = ad_exp_company_standard duration = 365 } country_event = { id = american_destiny.2403 days = 270 } if = { limit = { has_country_flag = ad_21_scale_standard_done NOT = { num_of_loans = 3 } } add_country_modifier = { name = ad_21_works_standard duration = 365 } }",
+    "path": "decisions/ad_institutions.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_corporate_charters_rewarded has_country_flag = ad_g2_federal_act_done",
+    "support": ""
+  },
+  "charter_steel": {
+    "allow": "treasury = 50\n            is_at_war = no\n            NOT = { has_country_modifier = ad_exp_company_steel }\n            NOT = { has_country_modifier = ad_exp_company_steel_cooldown }\n            any_owned_province = { is_core = ROOT is_city = yes trade_goods = iron }\n            OR = {\n                AND = { NOT = { has_country_flag = ad_exp_slots_2 } NOT = { has_country_flag = ad_exp_slots_3 } NOT = { AND = { has_country_modifier = ad_exp_company_fur } } NOT = { AND = { has_country_modifier = ad_exp_company_ford } } NOT = { AND = { has_country_modifier = ad_exp_company_standard } } }\n                AND = { has_country_flag = ad_exp_slots_2 NOT = { has_country_flag = ad_exp_slots_3 } NOT = { AND = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_ford } } NOT = { AND = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_standard } } NOT = { AND = { has_country_modifier = ad_exp_company_ford has_country_modifier = ad_exp_company_standard } } }\n                AND = { has_country_flag = ad_exp_slots_3 NOT = { AND = { has_country_modifier = ad_exp_company_fur has_country_modifier = ad_exp_company_ford has_country_modifier = ad_exp_company_standard } } }\n            }",
+    "decision": "ad_exp_company_steel_charter",
+    "effect": "add_treasury = -50 add_country_modifier = { name = ad_exp_company_steel duration = 365 } country_event = { id = american_destiny.2401 days = 270 } if = { limit = { has_country_flag = ad_21_scale_steel_done NOT = { num_of_loans = 3 } } add_country_modifier = { name = ad_21_works_steel duration = 365 } }",
+    "path": "decisions/ad_institutions.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_corporate_charters_rewarded has_country_flag = ad_g2_federal_act_done",
+    "support": ""
+  },
+  "commercial": {
+    "allow": "is_at_war = no\n            stability = 1\n            treasury = 25\n            NOT = { has_country_modifier = ad_exp_law_federal }\n            NOT = { has_country_modifier = ad_exp_law_commercial }",
+    "decision": "ad_exp_law_commercial_adopt",
+    "effect": "add_treasury = -25 if = { limit = { check_variable = { which = ad_21_house value = 1 } } change_variable = { which = ad_21_house value = -1 } } add_country_modifier = { name = ad_exp_law_commercial duration = 365 }",
+    "path": "decisions/ad_institutions.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_g2_federal_act_done",
+    "support": "NOT = { check_variable = { which = ad_21_house value = 3 } }"
+  },
+  "compact": {
+    "allow": "NOT = { check_variable = { which = ad_21_house value = 2 } } ad_v09_registered_3 = yes treasury = 80",
+    "decision": "ad_21_compact",
+    "effect": "set_country_flag = ad_21_compact_done add_treasury = -80 set_variable = { which = ad_21_house value = 2 } add_country_modifier = { name = ad_21_compact duration = 1825 }",
+    "path": "decisions/ad_21.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_federal_laws_rewarded NOT = { has_country_flag = ad_21_compact_done }",
+    "support": ""
+  },
+  "emancipation": {
+    "allow": "NOT = { has_country_modifier = ad_v2_delay }\n            is_at_war = no\n            treasury = 100\n            stability = 1",
+    "decision": "ad_v04_emancipation",
+    "effect": "set_country_flag = ad_v04_emancipation_act custom_tooltip = ad_v23_note_emancipation set_variable = { which = ad_21_rift value = 0 }\n            add_treasury = -100\n            add_country_modifier = { name = ad_v04_emancipation_transition duration = 730 }",
+    "path": "decisions/ad_v04_crisis.txt",
+    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_emancipation_act }\n            has_country_flag = ad_v04_union_resolved",
+    "support": ""
+  },
+  "federal": {
+    "allow": "is_at_war = no\n            stability = 1\n            treasury = 25\n            NOT = { has_country_modifier = ad_exp_law_federal }\n            NOT = { has_country_modifier = ad_exp_law_commercial }",
+    "decision": "ad_exp_law_federal_adopt",
+    "effect": "add_treasury = -25 if = { limit = { NOT = { check_variable = { which = ad_21_house value = 4 } } } change_variable = { which = ad_21_house value = 1 } } add_country_modifier = { name = ad_exp_law_federal duration = 365 }",
+    "path": "decisions/ad_institutions.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_g2_federal_act_done",
+    "support": "check_variable = { which = ad_21_house value = 2 }"
+  },
+  "federalist": {
+    "allow": "is_at_war = no\n            treasury = 75\n            stability = 1",
+    "decision": "ad_v12_federalist_program",
+    "effect": "add_treasury = -75 set_country_flag = ad_v12_federalist_program custom_tooltip = ad_v23_note_federalists if = { limit = { NOT = { check_variable = { which = ad_21_house value = 4 } } } change_variable = { which = ad_21_house value = 1 } } add_country_modifier = { name = ad_v2_federalist duration = 3650 }",
+    "path": "decisions/ad_v12_programmes.txt",
+    "potential": "tag = USA\n            has_country_flag = ad_federal_laws_rewarded\n            NOT = { has_country_flag = ad_v12_federalist_program }\n            NOT = { has_country_flag = ad_v12_republican_program }",
+    "support": ""
+  },
+  "invest_ford": {
+    "allow": "treasury = 150 num_of_owned_provinces_with = { value = 1 is_city = yes is_core = ROOT trade_goods = cloth }",
+    "decision": "ad_v2_invest_ford",
+    "effect": "set_country_flag = ad_v2_invest_ford_done add_treasury = -150 set_country_flag = ad_v2_underwritten if = { limit = { num_of_loans = 3 } add_country_modifier = { name = ad_v2_squeeze duration = 1095 } } else = { add_country_modifier = { name = ad_v2_ford_capital duration = 3650 } }",
+    "path": "decisions/ad_v2_domestic.txt",
+    "potential": "tag = USA ai = no NOT = { has_country_flag = ad_v2_invest_ford_done } has_country_modifier = ad_exp_company_ford NOT = { has_country_flag = ad_v2_underwritten }",
+    "support": ""
+  },
+  "invest_fur": {
+    "allow": "treasury = 150 num_of_owned_provinces_with = { value = 1 is_city = yes is_core = ROOT trade_goods = fur }",
+    "decision": "ad_v2_invest_fur",
+    "effect": "set_country_flag = ad_v2_invest_fur_done add_treasury = -150 set_country_flag = ad_v2_underwritten if = { limit = { num_of_loans = 3 } add_country_modifier = { name = ad_v2_squeeze duration = 1095 } } else = { add_country_modifier = { name = ad_v2_fur_capital duration = 3650 } }",
+    "path": "decisions/ad_v2_domestic.txt",
+    "potential": "tag = USA ai = no NOT = { has_country_flag = ad_v2_invest_fur_done } has_country_modifier = ad_exp_company_fur NOT = { has_country_flag = ad_v2_underwritten }",
+    "support": ""
+  },
+  "invest_standard": {
+    "allow": "treasury = 150 num_of_owned_provinces_with = { value = 1 is_city = yes is_core = ROOT trade_goods = naval_supplies }",
+    "decision": "ad_v2_invest_standard",
+    "effect": "set_country_flag = ad_v2_invest_standard_done add_treasury = -150 set_country_flag = ad_v2_underwritten if = { limit = { num_of_loans = 3 } add_country_modifier = { name = ad_v2_squeeze duration = 1095 } } else = { add_country_modifier = { name = ad_v2_standard_capital duration = 3650 } }",
+    "path": "decisions/ad_v2_domestic.txt",
+    "potential": "tag = USA ai = no NOT = { has_country_flag = ad_v2_invest_standard_done } has_country_modifier = ad_exp_company_standard NOT = { has_country_flag = ad_v2_underwritten }",
+    "support": ""
+  },
+  "invest_steel": {
+    "allow": "treasury = 150 num_of_owned_provinces_with = { value = 1 is_city = yes is_core = ROOT trade_goods = iron }",
+    "decision": "ad_v2_invest_steel",
+    "effect": "set_country_flag = ad_v2_invest_steel_done add_treasury = -150 set_country_flag = ad_v2_underwritten if = { limit = { num_of_loans = 3 } add_country_modifier = { name = ad_v2_squeeze duration = 1095 } } else = { add_country_modifier = { name = ad_v2_steel_capital duration = 3650 } }",
+    "path": "decisions/ad_v2_domestic.txt",
+    "potential": "tag = USA ai = no NOT = { has_country_flag = ad_v2_invest_steel_done } has_country_modifier = ad_exp_company_steel NOT = { has_country_flag = ad_v2_underwritten }",
+    "support": ""
+  },
+  "mediation": {
+    "allow": "check_variable = { which = ad_21_rift value = 2 } treasury = 90 is_at_war = no",
+    "decision": "ad_21_mediation",
+    "effect": "set_country_flag = ad_21_mediation_done add_treasury = -90 if = { limit = { check_variable = { which = ad_21_rift value = 1 } } change_variable = { which = ad_21_rift value = -1 } } if = { limit = { check_variable = { which = ad_21_rift value = 1 } } change_variable = { which = ad_21_rift value = -1 } } set_variable = { which = ad_21_house value = 2 }",
+    "path": "decisions/ad_21.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_g2_federal_act_done NOT = { has_country_flag = ad_v04_union_convention } NOT = { has_country_flag = ad_21_mediation_done }",
+    "support": ""
+  },
+  "migration_expand": {
+    "allow": "is_at_war = no\n            treasury = 120\n            owns_core_province = 965\n            965 = { culture = irish development = 20 has_province_flag = ad_v04_irish_centre }",
+    "decision": "ad_v04_migration_expand",
+    "effect": "set_country_flag = ad_v04_migration_expanded\n            add_treasury = -120\n            965 = { add_province_modifier = { name = ad_v04_integration duration = 730 } }",
+    "path": "decisions/ad_v04_migration.txt",
+    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_migration_expanded }\n            has_country_flag = ad_v04_migration_centre_created",
+    "support": ""
+  },
+  "migration_fund": {
+    "allow": "is_at_war = no\n            treasury = 80\n            owns_core_province = 965",
+    "decision": "ad_v04_migration_fund",
+    "effect": "set_country_flag = ad_v04_migration_funded\n            add_treasury = -80\n            country_event = { id = ad_lab_v04.1 }",
+    "path": "decisions/ad_v04_migration.txt",
+    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_migration_funded }",
+    "support": ""
+  },
+  "reconstruction": {
+    "allow": "is_at_war = no\n            treasury = 150\n            stability = 1\n            NOT = { has_country_modifier = ad_v04_emancipation_transition }",
+    "decision": "ad_v04_reconstruction",
+    "effect": "set_country_flag = ad_v04_reconstruction_started custom_tooltip = ad_v23_note_reconstruction\n            add_treasury = -150\n            add_country_modifier = { name = ad_v04_reconstruction_a duration = 730 }\n            country_event = { id = ad_lab_v04.4 days = 730 }",
+    "path": "decisions/ad_v04_crisis.txt",
+    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_reconstruction_started }\n            has_country_flag = ad_v04_emancipation_act",
+    "support": ""
+  },
+  "republican": {
+    "allow": "is_at_war = no\n            treasury = 75\n            stability = 1",
+    "decision": "ad_v12_republican_program",
+    "effect": "add_treasury = -75 set_country_flag = ad_v12_republican_program custom_tooltip = ad_v23_note_republicans if = { limit = { check_variable = { which = ad_21_house value = 1 } } change_variable = { which = ad_21_house value = -1 } } add_country_modifier = { name = ad_v2_republican duration = 3650 }",
+    "path": "decisions/ad_v12_programmes.txt",
+    "potential": "tag = USA\n            has_country_flag = ad_federal_laws_rewarded\n            NOT = { has_country_flag = ad_v12_republican_program }\n            NOT = { has_country_flag = ad_v12_federalist_program }",
+    "support": ""
+  },
+  "rights": {
+    "allow": "is_at_war = no\n            treasury = 75\n            stability = 1",
+    "decision": "ad_v04_rights",
+    "effect": "set_country_flag = ad_v04_rights_act custom_tooltip = ad_v23_note_rights if = { limit = { has_country_flag = ad_v2_commissioners } add_prestige = 3 } else = { add_adm_power = 15 }\n            add_treasury = -75\n            add_country_modifier = { name = ad_v04_rights duration = 730 }",
+    "path": "decisions/ad_v04_crisis.txt",
+    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_rights_act }\n            has_country_flag = ad_v04_reconstruction_completed\n            has_country_flag = ad_21_rolls",
+    "support": ""
+  },
+  "survey_bill": {
+    "allow": "treasury = 125 is_at_war = no has_country_flag = ad_v04_expedition_completed OR = { any_owned_province = { is_core = ROOT is_city = yes continent = north_america has_province_flag = ad_21_centre OR = { has_building = workshop has_building = counting_house } } OR = { ad_21_live_pacific = yes ad_21_live_divide = yes ad_21_live_prairie = yes } }",
+    "decision": "ad_21_survey_bill",
+    "effect": "set_country_flag = ad_21_survey_bill_done add_treasury = -125 country_event = { id = american_destiny.2700 }",
+    "path": "decisions/ad_21.txt",
+    "potential": "tag = USA ai = no has_country_flag = ad_western_expeditions_rewarded has_country_flag = ad_patent_system_rewarded NOT = { has_country_flag = ad_21_survey_bill_done }",
+    "support": ""
+  },
+  "union_convention": {
+    "allow": "is_at_war = no\n            treasury = 100\n            stability = 1",
+    "decision": "ad_v04_union_convention",
+    "effect": "set_country_flag = ad_v04_union_convention if = { limit = { check_variable = { which = ad_21_rift value = 3 } } set_country_flag = ad_21_break }\n            add_treasury = -100\n            country_event = { id = ad_lab_v04.3 }",
+    "path": "decisions/ad_v04_crisis.txt",
+    "potential": "tag = USA\n            has_country_flag = ad_ext_federalist_debate_rewarded\n            NOT = { has_country_flag = ad_v04_union_convention }",
+    "support": ""
+  },
+  "union_settlement": {
+    "allow": "is_at_war = no\n            treasury = 150\n            stability = 1\n            NOT = { has_country_modifier = ad_v04_union_pressure }",
+    "decision": "ad_v04_union_settlement",
+    "effect": "set_country_flag = ad_v04_union_resolved\n            add_treasury = -150\n            clr_country_flag = ad_v04_union_crisis add_country_modifier = { name = ad_v2_mandate duration = 1825 }",
+    "path": "decisions/ad_v04_crisis.txt",
+    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_union_resolved }\n            NOT = { has_country_flag = ad_v04_union_resolved }\n            has_country_flag = ad_v04_union_crisis",
+    "support": ""
+  }
+}
