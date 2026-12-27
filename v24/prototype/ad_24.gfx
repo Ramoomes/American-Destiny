@@ -1,0 +1,4 @@
+spriteTypes = {
+    spriteType = { name = "GFX_ad_24_plate" texturefile = "gfx/interface/ad_24_plate.dds" }
+    spriteType = { name = "GFX_ad_24_brass" texturefile = "gfx/interface/ad_24_brass.dds" }
+}

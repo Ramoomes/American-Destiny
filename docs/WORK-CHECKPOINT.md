@@ -1,3 +1,8 @@
+# G09 · v2.4 · в работе
+[Журнал](v24/REPORT.md) · [Выбор архитектуры](v24/ARCHITECTURE.md). A/B, модель и изолированный прототип, без игрового подтверждения. Далее C–E.
+
+## Предыдущие версии
+
 # American Destiny v2.3 RC1 — 27.12.2026
 Ветка feature/v23-historical-immersion, база 4d117e63fdd70dbf11cdd60577a09a8d57f5b05f; четыре v2.2 заморожены, G08 b11abe761fef9f1a71b40f9b616e6470e23480d3 не изменён.
 [Итоговый отчёт](v23/REPORT.md) · [четыре ZIP и Helper](../dist/) · [манифест](../v23/manifest.json) · [автономная приёмка](../v23/evidence/autonomous/REPORT.md) · [handoff v2.4](../v23/handoff/README.md).

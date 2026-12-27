@@ -1,0 +1,16 @@
+custom_window = {
+    name = ad_24_congress_window
+    potential = { tag = USA ai = no has_country_flag = ad_g2_federal_act_done }
+}
+custom_text_box = {
+    name = ad_24_readout
+    potential = { tag = USA }
+    tooltip = ad_24_readout_tt
+}
+custom_button = {
+    name = ad_24_broker
+    potential = { tag = USA ai = no }
+    trigger = { ad_24_can_mediation = yes }
+    effect = { ad_24_do_mediation = yes }
+    tooltip = ad_24_broker_tt
+}

@@ -1,3 +1,6 @@
+# American Destiny · feature/v24-government-overhaul
+[G09](docs/v24/REPORT.md) · [D022](docs/v24/ARCHITECTURE.md) · [Статус](docs/STATUS.md) · [Трекер](progress/README.md). Следовать AGENTS.md. Прежнее требование нового поручения для v2.4 выполнено. Ниже история v2.3.
+
 # American Destiny — v2.3
 - [AGENTS.md](AGENTS.md), [STATUS](docs/STATUS.md), [WORK-CHECKPOINT](docs/WORK-CHECKPOINT.md), [трекер](progress/README.md).
 - Рабочая основа v2.3: отдельная ветка feature/v23-historical-immersion от 4d117e63; v2.2 и её ZIP сохранены без изменений.

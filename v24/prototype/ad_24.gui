@@ -1,0 +1,17 @@
+windowType = {
+    name = "ad_24_congress_window"
+    scripted = yes
+    position = { x = 535 y = 64 }
+    size = { x = 360 y = 124 }
+    iconType = { name = "ad_24_plate" spriteType = "GFX_ad_24_plate" position = { x = 0 y = 0 } }
+    instantTextBoxType = {
+        name = "ad_24_readout" scripted = yes
+        position = { x = 12 y = 14 } font = "vic_18" text = "ad_24_readout_label"
+        maxWidth = 336 maxHeight = 52 format = centre
+    }
+    guiButtonType = {
+        name = "ad_24_broker" scripted = yes
+        position = { x = 33 y = 73 } quadTextureSprite = "GFX_ad_24_brass"
+        buttonText = "ad_24_broker_label" buttonFont = "vic_18"
+    }
+}
