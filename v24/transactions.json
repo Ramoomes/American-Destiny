@@ -100,7 +100,7 @@
     "decision": "ad_v04_emancipation",
     "effect": "set_country_flag = ad_v04_emancipation_act custom_tooltip = ad_v23_note_emancipation set_variable = { which = ad_21_rift value = 0 }\n            add_treasury = -100\n            add_country_modifier = { name = ad_v04_emancipation_transition duration = 730 }",
     "path": "decisions/ad_v04_crisis.txt",
-    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_emancipation_act }\n            has_country_flag = ad_v04_union_resolved",
+    "potential": "ai = no \n            tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_emancipation_act }\n            has_country_flag = ad_v04_union_resolved",
     "support": ""
   },
   "federal": {
@@ -116,7 +116,7 @@
     "decision": "ad_v12_federalist_program",
     "effect": "add_treasury = -75 set_country_flag = ad_v12_federalist_program custom_tooltip = ad_v23_note_federalists if = { limit = { NOT = { check_variable = { which = ad_21_house value = 4 } } } change_variable = { which = ad_21_house value = 1 } } add_country_modifier = { name = ad_v2_federalist duration = 3650 }",
     "path": "decisions/ad_v12_programmes.txt",
-    "potential": "tag = USA\n            has_country_flag = ad_federal_laws_rewarded\n            NOT = { has_country_flag = ad_v12_federalist_program }\n            NOT = { has_country_flag = ad_v12_republican_program }",
+    "potential": "ai = no \n            tag = USA\n            has_country_flag = ad_federal_laws_rewarded\n            NOT = { has_country_flag = ad_v12_federalist_program }\n            NOT = { has_country_flag = ad_v12_republican_program }",
     "support": ""
   },
   "invest_ford": {
@@ -164,7 +164,7 @@
     "decision": "ad_v04_migration_expand",
     "effect": "set_country_flag = ad_v04_migration_expanded\n            add_treasury = -120\n            965 = { add_province_modifier = { name = ad_v04_integration duration = 730 } }",
     "path": "decisions/ad_v04_migration.txt",
-    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_migration_expanded }\n            has_country_flag = ad_v04_migration_centre_created",
+    "potential": "ai = no \n            tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_migration_expanded }\n            has_country_flag = ad_v04_migration_centre_created",
     "support": ""
   },
   "migration_fund": {
@@ -172,7 +172,7 @@
     "decision": "ad_v04_migration_fund",
     "effect": "set_country_flag = ad_v04_migration_funded\n            add_treasury = -80\n            country_event = { id = ad_lab_v04.1 }",
     "path": "decisions/ad_v04_migration.txt",
-    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_migration_funded }",
+    "potential": "ai = no \n            tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_migration_funded }",
     "support": ""
   },
   "reconstruction": {
@@ -180,7 +180,7 @@
     "decision": "ad_v04_reconstruction",
     "effect": "set_country_flag = ad_v04_reconstruction_started custom_tooltip = ad_v23_note_reconstruction\n            add_treasury = -150\n            add_country_modifier = { name = ad_v04_reconstruction_a duration = 730 }\n            country_event = { id = ad_lab_v04.4 days = 730 }",
     "path": "decisions/ad_v04_crisis.txt",
-    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_reconstruction_started }\n            has_country_flag = ad_v04_emancipation_act",
+    "potential": "ai = no \n            tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_reconstruction_started }\n            has_country_flag = ad_v04_emancipation_act",
     "support": ""
   },
   "republican": {
@@ -188,7 +188,7 @@
     "decision": "ad_v12_republican_program",
     "effect": "add_treasury = -75 set_country_flag = ad_v12_republican_program custom_tooltip = ad_v23_note_republicans if = { limit = { check_variable = { which = ad_21_house value = 1 } } change_variable = { which = ad_21_house value = -1 } } add_country_modifier = { name = ad_v2_republican duration = 3650 }",
     "path": "decisions/ad_v12_programmes.txt",
-    "potential": "tag = USA\n            has_country_flag = ad_federal_laws_rewarded\n            NOT = { has_country_flag = ad_v12_republican_program }\n            NOT = { has_country_flag = ad_v12_federalist_program }",
+    "potential": "ai = no \n            tag = USA\n            has_country_flag = ad_federal_laws_rewarded\n            NOT = { has_country_flag = ad_v12_republican_program }\n            NOT = { has_country_flag = ad_v12_federalist_program }",
     "support": ""
   },
   "rights": {
@@ -196,7 +196,7 @@
     "decision": "ad_v04_rights",
     "effect": "set_country_flag = ad_v04_rights_act custom_tooltip = ad_v23_note_rights if = { limit = { has_country_flag = ad_v2_commissioners } add_prestige = 3 } else = { add_adm_power = 15 }\n            add_treasury = -75\n            add_country_modifier = { name = ad_v04_rights duration = 730 }",
     "path": "decisions/ad_v04_crisis.txt",
-    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_rights_act }\n            has_country_flag = ad_v04_reconstruction_completed\n            has_country_flag = ad_21_rolls",
+    "potential": "ai = no \n            tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_rights_act }\n            has_country_flag = ad_v04_reconstruction_completed\n            has_country_flag = ad_21_rolls",
     "support": ""
   },
   "survey_bill": {
@@ -212,7 +212,7 @@
     "decision": "ad_v04_union_convention",
     "effect": "set_country_flag = ad_v04_union_convention if = { limit = { check_variable = { which = ad_21_rift value = 3 } } set_country_flag = ad_21_break }\n            add_treasury = -100\n            country_event = { id = ad_lab_v04.3 }",
     "path": "decisions/ad_v04_crisis.txt",
-    "potential": "tag = USA\n            has_country_flag = ad_ext_federalist_debate_rewarded\n            NOT = { has_country_flag = ad_v04_union_convention }",
+    "potential": "ai = no \n            tag = USA\n            has_country_flag = ad_ext_federalist_debate_rewarded\n            NOT = { has_country_flag = ad_v04_union_convention }",
     "support": ""
   },
   "union_settlement": {
@@ -220,7 +220,7 @@
     "decision": "ad_v04_union_settlement",
     "effect": "set_country_flag = ad_v04_union_resolved\n            add_treasury = -150\n            clr_country_flag = ad_v04_union_crisis add_country_modifier = { name = ad_v2_mandate duration = 1825 }",
     "path": "decisions/ad_v04_crisis.txt",
-    "potential": "tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_union_resolved }\n            NOT = { has_country_flag = ad_v04_union_resolved }\n            has_country_flag = ad_v04_union_crisis",
+    "potential": "ai = no \n            tag = USA\n            has_country_flag = ad_g2_federal_act_done\n            NOT = { has_country_flag = ad_v04_union_resolved }\n            NOT = { has_country_flag = ad_v04_union_resolved }\n            has_country_flag = ad_v04_union_crisis",
     "support": ""
   }
 }

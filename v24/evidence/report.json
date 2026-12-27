@@ -8,13 +8,13 @@
     "regression",
     "script"
   ],
-  "utc": "2026-12-27T19:18:05.967315+00:00",
-  "seconds": 8.112,
+  "utc": "2026-12-27T19:20:15.490002+00:00",
+  "seconds": 8.029,
   "packages": [
     {
       "edition": "EN_Experimental",
       "package": "American_Destiny_2.4_EN_Experimental.zip",
-      "sha256": "cccec6cdc135dfd89c8d2751fafd06eb32442312749ef8c884bf69eabffd485b",
+      "sha256": "7c61a8a285af8e372f9197adc9f2207b254f054c6edae30deca15c6387b7e550",
       "counts": {
         "STATIC PASS": 61,
         "UNSUPPORTED": 15,
@@ -26,7 +26,7 @@
     {
       "edition": "EN_Safe",
       "package": "American_Destiny_2.4_EN_Safe.zip",
-      "sha256": "95e3e7deffcfda90517cb6539375b98b690f974ec3f21c87274a9445ff932667",
+      "sha256": "3bc2286b59c2e4946eec3e9611af25833ef4456a1a80cb69e9e73b74614bea78",
       "counts": {
         "STATIC PASS": 61,
         "UNSUPPORTED": 14,
@@ -38,7 +38,7 @@
     {
       "edition": "RU_GEKS_Experimental",
       "package": "American_Destiny_2.4_RU_GEKS_Experimental.zip",
-      "sha256": "86cd738f33d16d3cd14f1a31f5ad4177081ee5e83b8a76095a0d9b20eb13601c",
+      "sha256": "553b2b0fa9b6b7e292ce5d9019a4acec5609959a823d0baadb07f838411a7bcf",
       "counts": {
         "STATIC PASS": 61,
         "UNSUPPORTED": 15,
@@ -50,7 +50,7 @@
     {
       "edition": "RU_GEKS_Safe",
       "package": "American_Destiny_2.4_RU_GEKS_Safe.zip",
-      "sha256": "e1e8642f91037543a053f5640c93eb61c80e6887f20d2077fc14340077db4352",
+      "sha256": "6314c1f659ef8038dadca5ab28f936bd554b5dfe3cd25331c84fdad2763f1571",
       "counts": {
         "STATIC PASS": 61,
         "UNSUPPORTED": 14,
@@ -74,7 +74,7 @@
       "check": "published_sha256",
       "file": "American_Destiny_2.4_EN_Experimental.zip",
       "line": 0,
-      "message": "cccec6cdc135dfd89c8d2751fafd06eb32442312749ef8c884bf69eabffd485b",
+      "message": "7c61a8a285af8e372f9197adc9f2207b254f054c6edae30deca15c6387b7e550",
       "edition": "EN_Experimental"
     },
     {
@@ -83,7 +83,7 @@
       "check": "zip_crc_safe_paths",
       "file": "American_Destiny_2.4_EN_Experimental.zip",
       "line": 0,
-      "message": "162 members; 3392918 uncompressed bytes",
+      "message": "162 members; 3393188 uncompressed bytes",
       "edition": "EN_Experimental"
     },
     {
@@ -1037,7 +1037,7 @@
       "check": "published_sha256",
       "file": "American_Destiny_2.4_EN_Safe.zip",
       "line": 0,
-      "message": "95e3e7deffcfda90517cb6539375b98b690f974ec3f21c87274a9445ff932667",
+      "message": "3bc2286b59c2e4946eec3e9611af25833ef4456a1a80cb69e9e73b74614bea78",
       "edition": "EN_Safe"
     },
     {
@@ -1046,7 +1046,7 @@
       "check": "zip_crc_safe_paths",
       "file": "American_Destiny_2.4_EN_Safe.zip",
       "line": 0,
-      "message": "160 members; 3362497 uncompressed bytes",
+      "message": "160 members; 3362767 uncompressed bytes",
       "edition": "EN_Safe"
     },
     {
@@ -1982,7 +1982,7 @@
       "check": "published_sha256",
       "file": "American_Destiny_2.4_RU_GEKS_Experimental.zip",
       "line": 0,
-      "message": "86cd738f33d16d3cd14f1a31f5ad4177081ee5e83b8a76095a0d9b20eb13601c",
+      "message": "553b2b0fa9b6b7e292ce5d9019a4acec5609959a823d0baadb07f838411a7bcf",
       "edition": "RU_GEKS_Experimental"
     },
     {
@@ -1991,7 +1991,7 @@
       "check": "zip_crc_safe_paths",
       "file": "American_Destiny_2.4_RU_GEKS_Experimental.zip",
       "line": 0,
-      "message": "162 members; 3458759 uncompressed bytes",
+      "message": "162 members; 3459029 uncompressed bytes",
       "edition": "RU_GEKS_Experimental"
     },
     {
@@ -2945,7 +2945,7 @@
       "check": "published_sha256",
       "file": "American_Destiny_2.4_RU_GEKS_Safe.zip",
       "line": 0,
-      "message": "e1e8642f91037543a053f5640c93eb61c80e6887f20d2077fc14340077db4352",
+      "message": "6314c1f659ef8038dadca5ab28f936bd554b5dfe3cd25331c84fdad2763f1571",
       "edition": "RU_GEKS_Safe"
     },
     {
@@ -2954,7 +2954,7 @@
       "check": "zip_crc_safe_paths",
       "file": "American_Destiny_2.4_RU_GEKS_Safe.zip",
       "line": 0,
-      "message": "160 members; 3426124 uncompressed bytes",
+      "message": "160 members; 3426394 uncompressed bytes",
       "edition": "RU_GEKS_Safe"
     },
     {

@@ -35,6 +35,13 @@ def factor(files, actions):
         potential, allow, reward = (body(d, x) for x in ('potential','allow','effect'))
         if 'tag = USA' not in potential or '#' in d or '"' in d:
             raise ValueError(name)
+        # A player may hand control back to AI with an event still open.
+        if 'ai = no' not in potential:
+            if body(d,'ai_will_do') != 'factor = 0':
+                raise ValueError('review AI policy for '+name)
+            a,b = block(d,'potential')
+            d = d[:a]+' ai = no '+d[a:]
+            potential = body(d,'potential')
         support = {'federal': HOUSE % 2, 'commercial': 'NOT = { '+HOUSE % 3+' }'}.get(key,'')
         if support:
             a,b = block(d,'allow')

@@ -4,82 +4,82 @@
     "dist/American_Destiny_2.4_EN_Experimental.zip": {
       "base": "dist/American_Destiny_2.3_EN_Experimental.zip",
       "base_sha256": "2d220cb7eee0926b97fe0994995cfd686f6cd7cbdfc98f28cd2e050804ba786d",
-      "bytes": 2286295,
+      "bytes": 2286330,
       "changed": {
         "common/scripted_effects/ad_24.txt": "cd9eb6806c312f1238b81bafd16f1b2182c127651de0a0f8abc75bc72a3d5bcb",
-        "common/scripted_triggers/ad_24.txt": "6af90e6aef697962735846d8f355400b51bfd0430bcb56064d394867086cb71e",
+        "common/scripted_triggers/ad_24.txt": "84bfcb5afc426b7c79bc6ae3137a47fa4be1ccf2054f6cd98b43945d2a27db77",
         "decisions/ad_21.txt": "c422d6bd7a1cfc2e5e25e76f00474dc6e47d75aeb9429b382235655ba9a4863a",
         "decisions/ad_24.txt": "daf06b3eefcefa03126cefa45314a3089ce7556385de8062f1671aa1b2564ead",
         "decisions/ad_institutions.txt": "11a2e6b2885328985c96e1f37d6395336a15a0cc5276f1f5e98dd5a5726ac544",
-        "decisions/ad_v04_crisis.txt": "6bdda88d3f24e18e885ae6a99d67ffa632e0cacffed2cb2f219dc0cc839d835d",
-        "decisions/ad_v04_migration.txt": "0bd87102828afcaef485d87760b50c009c8b5b74dbfee0424293fb857a2e7ac2",
-        "decisions/ad_v12_programmes.txt": "07fc4b373efddd297f552e8d4c34b942dc5faec2887dc0f23c6aa8e4a6b3f93b",
+        "decisions/ad_v04_crisis.txt": "ede348099b189b0b2050e90d5958bd43e380cd20200981441a8a5aa6760a7b6a",
+        "decisions/ad_v04_migration.txt": "272be4c657427946a27b6ab30f51f1667011be0f39cf4829d7cbdffdb9aecb21",
+        "decisions/ad_v12_programmes.txt": "a099e62b02b7feb761d548c0655878c1bdb0aa0c4b5c671e1692f8ff0083fe61",
         "decisions/ad_v2_domestic.txt": "90c02082f5c158adbdb59604f7219546e978399f270bc47934a52593a74e6d03",
         "descriptor.mod": "d02a4496b3c90b9db66560271032007368072a7b86212f45fc0be4797c43f5fb",
         "events/ad_24.txt": "4fbe1e2f8ba9f45c7101cfa90f6732c3a675c5c734548958f1886392a186524a",
         "localisation/ad_v2_l_english.yml": "3932fb64ff688a0eb1d8c78de6233259ae0f431b5199bee030a102fc49897ec1"
       },
-      "sha256": "cccec6cdc135dfd89c8d2751fafd06eb32442312749ef8c884bf69eabffd485b"
+      "sha256": "7c61a8a285af8e372f9197adc9f2207b254f054c6edae30deca15c6387b7e550"
     },
     "dist/American_Destiny_2.4_EN_Safe.zip": {
       "base": "dist/American_Destiny_2.3_EN_Safe.zip",
       "base_sha256": "84c2a179967ed2c2fa1429743fc07b0e3fbab23e45b17de53a29e461a4ed69b6",
-      "bytes": 2279363,
+      "bytes": 2279400,
       "changed": {
         "common/scripted_effects/ad_24.txt": "cd9eb6806c312f1238b81bafd16f1b2182c127651de0a0f8abc75bc72a3d5bcb",
-        "common/scripted_triggers/ad_24.txt": "6af90e6aef697962735846d8f355400b51bfd0430bcb56064d394867086cb71e",
+        "common/scripted_triggers/ad_24.txt": "84bfcb5afc426b7c79bc6ae3137a47fa4be1ccf2054f6cd98b43945d2a27db77",
         "decisions/ad_21.txt": "1537c0d10e8c914a386c16e959941b32d5916c645d5e84b9673b1680140f8a10",
         "decisions/ad_24.txt": "daf06b3eefcefa03126cefa45314a3089ce7556385de8062f1671aa1b2564ead",
         "decisions/ad_institutions.txt": "11a2e6b2885328985c96e1f37d6395336a15a0cc5276f1f5e98dd5a5726ac544",
-        "decisions/ad_v04_crisis.txt": "6bdda88d3f24e18e885ae6a99d67ffa632e0cacffed2cb2f219dc0cc839d835d",
-        "decisions/ad_v04_migration.txt": "0bd87102828afcaef485d87760b50c009c8b5b74dbfee0424293fb857a2e7ac2",
-        "decisions/ad_v12_programmes.txt": "07fc4b373efddd297f552e8d4c34b942dc5faec2887dc0f23c6aa8e4a6b3f93b",
+        "decisions/ad_v04_crisis.txt": "ede348099b189b0b2050e90d5958bd43e380cd20200981441a8a5aa6760a7b6a",
+        "decisions/ad_v04_migration.txt": "272be4c657427946a27b6ab30f51f1667011be0f39cf4829d7cbdffdb9aecb21",
+        "decisions/ad_v12_programmes.txt": "a099e62b02b7feb761d548c0655878c1bdb0aa0c4b5c671e1692f8ff0083fe61",
         "decisions/ad_v2_domestic.txt": "90c02082f5c158adbdb59604f7219546e978399f270bc47934a52593a74e6d03",
         "descriptor.mod": "cde4a19f8551bb69fcbbe572a16a0b8931703ceadbd6fab00239c813151d362b",
         "events/ad_24.txt": "4fbe1e2f8ba9f45c7101cfa90f6732c3a675c5c734548958f1886392a186524a",
         "localisation/ad_v2_l_english.yml": "e34b74c92b08c7992807e0c48b6e0e8f6c4043c819c86d617d4b371b18a1e618"
       },
-      "sha256": "95e3e7deffcfda90517cb6539375b98b690f974ec3f21c87274a9445ff932667"
+      "sha256": "3bc2286b59c2e4946eec3e9611af25833ef4456a1a80cb69e9e73b74614bea78"
     },
     "dist/American_Destiny_2.4_RU_GEKS_Experimental.zip": {
       "base": "dist/American_Destiny_2.3_RU_GEKS_Experimental.zip",
       "base_sha256": "a4a370e2a51693e011c4cde8a895186e10e112cecfa02d5ac13d2b6a66349e81",
-      "bytes": 2296104,
+      "bytes": 2296137,
       "changed": {
         "common/scripted_effects/ad_24.txt": "cd9eb6806c312f1238b81bafd16f1b2182c127651de0a0f8abc75bc72a3d5bcb",
-        "common/scripted_triggers/ad_24.txt": "6af90e6aef697962735846d8f355400b51bfd0430bcb56064d394867086cb71e",
+        "common/scripted_triggers/ad_24.txt": "84bfcb5afc426b7c79bc6ae3137a47fa4be1ccf2054f6cd98b43945d2a27db77",
         "decisions/ad_21.txt": "c422d6bd7a1cfc2e5e25e76f00474dc6e47d75aeb9429b382235655ba9a4863a",
         "decisions/ad_24.txt": "daf06b3eefcefa03126cefa45314a3089ce7556385de8062f1671aa1b2564ead",
         "decisions/ad_institutions.txt": "11a2e6b2885328985c96e1f37d6395336a15a0cc5276f1f5e98dd5a5726ac544",
-        "decisions/ad_v04_crisis.txt": "6bdda88d3f24e18e885ae6a99d67ffa632e0cacffed2cb2f219dc0cc839d835d",
-        "decisions/ad_v04_migration.txt": "0bd87102828afcaef485d87760b50c009c8b5b74dbfee0424293fb857a2e7ac2",
-        "decisions/ad_v12_programmes.txt": "07fc4b373efddd297f552e8d4c34b942dc5faec2887dc0f23c6aa8e4a6b3f93b",
+        "decisions/ad_v04_crisis.txt": "ede348099b189b0b2050e90d5958bd43e380cd20200981441a8a5aa6760a7b6a",
+        "decisions/ad_v04_migration.txt": "272be4c657427946a27b6ab30f51f1667011be0f39cf4829d7cbdffdb9aecb21",
+        "decisions/ad_v12_programmes.txt": "a099e62b02b7feb761d548c0655878c1bdb0aa0c4b5c671e1692f8ff0083fe61",
         "decisions/ad_v2_domestic.txt": "90c02082f5c158adbdb59604f7219546e978399f270bc47934a52593a74e6d03",
         "descriptor.mod": "36639ade92a2f5b9fec12cd58f0cd79fb38f604848a9cb864b4d0f6b0de3c939",
         "events/ad_24.txt": "4fbe1e2f8ba9f45c7101cfa90f6732c3a675c5c734548958f1886392a186524a",
         "localisation/ad_v2_l_english.yml": "4a28849f925b8dfcf6af28dd6230b46e9636c21b843657cc3b8fda47f2237b6c"
       },
-      "sha256": "86cd738f33d16d3cd14f1a31f5ad4177081ee5e83b8a76095a0d9b20eb13601c"
+      "sha256": "553b2b0fa9b6b7e292ce5d9019a4acec5609959a823d0baadb07f838411a7bcf"
     },
     "dist/American_Destiny_2.4_RU_GEKS_Safe.zip": {
       "base": "dist/American_Destiny_2.3_RU_GEKS_Safe.zip",
       "base_sha256": "c19a0a680f8f3600df197928da076e898d5b31edb26d34e6f72e58f110f559ae",
-      "bytes": 2288849,
+      "bytes": 2288885,
       "changed": {
         "common/scripted_effects/ad_24.txt": "cd9eb6806c312f1238b81bafd16f1b2182c127651de0a0f8abc75bc72a3d5bcb",
-        "common/scripted_triggers/ad_24.txt": "6af90e6aef697962735846d8f355400b51bfd0430bcb56064d394867086cb71e",
+        "common/scripted_triggers/ad_24.txt": "84bfcb5afc426b7c79bc6ae3137a47fa4be1ccf2054f6cd98b43945d2a27db77",
         "decisions/ad_21.txt": "1537c0d10e8c914a386c16e959941b32d5916c645d5e84b9673b1680140f8a10",
         "decisions/ad_24.txt": "daf06b3eefcefa03126cefa45314a3089ce7556385de8062f1671aa1b2564ead",
         "decisions/ad_institutions.txt": "11a2e6b2885328985c96e1f37d6395336a15a0cc5276f1f5e98dd5a5726ac544",
-        "decisions/ad_v04_crisis.txt": "6bdda88d3f24e18e885ae6a99d67ffa632e0cacffed2cb2f219dc0cc839d835d",
-        "decisions/ad_v04_migration.txt": "0bd87102828afcaef485d87760b50c009c8b5b74dbfee0424293fb857a2e7ac2",
-        "decisions/ad_v12_programmes.txt": "07fc4b373efddd297f552e8d4c34b942dc5faec2887dc0f23c6aa8e4a6b3f93b",
+        "decisions/ad_v04_crisis.txt": "ede348099b189b0b2050e90d5958bd43e380cd20200981441a8a5aa6760a7b6a",
+        "decisions/ad_v04_migration.txt": "272be4c657427946a27b6ab30f51f1667011be0f39cf4829d7cbdffdb9aecb21",
+        "decisions/ad_v12_programmes.txt": "a099e62b02b7feb761d548c0655878c1bdb0aa0c4b5c671e1692f8ff0083fe61",
         "decisions/ad_v2_domestic.txt": "90c02082f5c158adbdb59604f7219546e978399f270bc47934a52593a74e6d03",
         "descriptor.mod": "7394dfc33002fc701f7384310c283ffed34291d0055ece26e02fcde1bffcb408",
         "events/ad_24.txt": "4fbe1e2f8ba9f45c7101cfa90f6732c3a675c5c734548958f1886392a186524a",
         "localisation/ad_v2_l_english.yml": "fc8f2f3d37e7a86a3dd347c7dc871ec16b0be2f3067326fe2636391194e97bb6"
       },
-      "sha256": "e1e8642f91037543a053f5640c93eb61c80e6887f20d2077fc14340077db4352"
+      "sha256": "6314c1f659ef8038dadca5ab28f936bd554b5dfe3cd25331c84fdad2763f1571"
     }
   },
   "version": "2.4-dev1"
