@@ -212,4 +212,4 @@ def check(modes=('war',)):
                     verify(root,mode)
                 print(profile,mode,'offline OK')
         assert before==snapshot(game)
-if __name__=='__main__':check()
+if __name__=='__main__':check(('war','law','estate'))
