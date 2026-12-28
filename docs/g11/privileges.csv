@@ -1,0 +1,15 @@
+reference,context,effect_used,condition_or_cost,certainty,url
+Strong Duchies,дворяне / монархии с вассалами,+2 отношения / -10% желание свободы,нужны подданные / проверять парламент и утрату последнего подданного,вторичный ориентир,https://www.reddit.com/r/eu4/comments/1kyos0w
+French Strong Duchies,FRA / уделы,+3 отношения в старой версии,зависит от уделов и версии / исключено из потолка,исторический пример 1.31,https://www.reddit.com/r/eu4/comments/okovse
+A House Divided,HAB / дворяне,конфликт внутри династии,исторический старт / изменение через наследование,вторичный пересказ без подтверждения ID,https://gist.ly/youtube-summarizer/eu4-austria-guide-easiest-world-conquest-one-faith
+Fugger Family Privileges,HAB / горожане,гипотеза для сверки,нет подтверждения точной формулы или условий / исключено,вторичный пересказ,https://gist.ly/youtube-summarizer/eu4-austria-guide-easiest-world-conquest-one-faith
+Austrian Nobility Privileges,HUN / провинция,не переносить на всю страну,изменение локального штрафа,патч 1.37.3 / не доказательство шкалы,https://steamdb.info/patchnotes/15577293/
+Control over Monetary Policy,горожане / пример HAB,+5% производство / +0.15 снижение инфляции / -0.5 процентная ставка,+5% затраты очков монарха в описанном варианте,исторический вторичный пример / версия не закреплена,https://steamcommunity.com/sharedfiles/filedetails/?id=2351503837
+Grant New World Charters,горожане / POR CAS SPA ENG GBR с колонизацией,+10 поселенцев в год,требует колониального пути / ценность исчезает с фронтиром,вторичный ориентир,https://www.fandomspot.com/eu4-expand-colonies/
+Enforced Interfaith Dialog,горожане / многоконфессиональная республика,+2 к обоим видам терпимости,имеет смысл до насыщения,вторичный ориентир,https://www.reddit.com/r/eu4/comments/1kyos0w
+Religious Diplomats,духовенство / католические державы и другие,+1 дипломатическая репутация,проверить наличие духовенства,вторичный ориентир,https://www.reddit.com/r/eu4/comments/1hblf6r
+Clerical Advisory Council,духовенство / общая,-25% цена административного советника,собственная политическая цена / не складывать без сверки,справочно 1.33,https://www.reddit.com/r/eu4/comments/v1rbdy
+Commercial Advisory Board,горожане / торговые республики,-25% цена дипломатического советника,борьба за слот горожан,справочно 1.33,https://www.reddit.com/r/eu4/comments/v1rbdy
+Aristocratic Counselors,дворяне / парламент может их отключить,-25% цена военного советника,отсутствующее сословие исключает право,справочно 1.33,https://www.reddit.com/r/eu4/comments/v1rbdy
+Factionalist Nobility,CAS,ограничение видимости,зависимость от Domination / не обобщать на SPA,патч 1.35.3,https://steamdb.info/patchnotes/11162380/
+Maratha Military Leadership,маратхи после реформы совета,до +10% дисциплины / -15% налог,доля земли / не влияние,вторичная таблица T3,https://eu4cn.win/?p=738

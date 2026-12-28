@@ -146,7 +146,11 @@ def war(root):
         w.fire('emancipation');w.blocked('reconstruction')
         del s['mods']['ad_v04_emancipation_transition']
         w.blocked('reconstruction')
+        funds=s['treasury']
+        if path!='exile':
+            s['treasury']=0;w.act(path,False);s['treasury']=funds
         w.act(path);w.act(path,False)
+        assert funds-s['treasury']=={'exile':0,'state_courts':40,'district_command':120}[path]
         assert w.match(w.t.first('ad_24_can_reconstruction'))
         s['flags'].update(['ad_v04_reconstruction_started','ad_v04_reconstruction_completed','ad_21_rolls','ad_freedmen_done','ad_schools_done'])
         w.blocked('rights');w.act('petition');w.choose(i);w.act('petition',False)
@@ -156,6 +160,12 @@ def war(root):
         assert all(0<days<=3650 and p in s['usa'] for (p,k),days in s['damage'].items())
         s['damage']={k:d-3650 for k,d in s['damage'].items() if d>3650}
         assert not s['damage']
+    # Declining protection, without Bureau or schools, must never require money.
+    s['flags'].difference_update(['ad_g11_e5110_done','ad_g11_hearing','ad_freedmen_done','ad_schools_done'])
+    s['flags'].add('ad_g11_pending')
+    s['treasury']=0
+    ev=w.events['american_destiny.5110']
+    assert [w.match(op.first('trigger')) for op in ev.children('option')]==[False,False,True]
     print('Territorial fixture: 243 partitions, 27 recovery runs (including repeated routes), dual guards OK')
 
 def layers(root,variant,lang):
@@ -222,8 +232,32 @@ def layers(root,variant,lang):
 def main():
     assert __debug__
     check.main()
+    for mode in ['civic','ports']:
+        assert sum(len(s) for _,s,*_ in ideas(mode))==10
+        assert len(ideas(mode))==9
+    from PIL import ImageFont
+    from inventory import inventory
+    fonts=sorted(Path('/usr/share/fonts').rglob('LiberationSerif-Regular.ttf'))
+    if fonts:
+        _,_,_,labels,layout=panel.panel()
+        for scale in (1,1.25,1.5):
+            slack=[]
+            for name,kind,x,y,w,h,tex in layout:
+                if kind=='icon':continue
+                size=16 if kind=='button' else 19 if 'title' in name else 15
+                font=ImageFont.truetype(str(fonts[0]),round(size*scale))
+                for line in labels[name+'_label']:
+                    a,b,c,d=font.getbbox(line)
+                    assert d-b<=h*scale and c-a<=(w-(20 if kind=='button' else 0))*scale,(name,line)
+                    slack.append(w*scale-c+a)
+            print('Preview proxy',scale,'minimum horizontal slack',min(slack))
+    else: print('SKIP preview metrics: Liberation Serif unavailable')
+
     with tempfile.TemporaryDirectory() as d:
         tmp=Path(d);game=synthetic(tmp);before=snapshot(game)
+        inv=inventory(game)
+        assert not inv['missing'] and {inv['reforms'][k]['tier'] for k in ['bb','cc']}=={2,3}
+        assert 'USA_ideas' in inv['ideas'] and 'old_church' in inv['privileges']
         for profile in PINS:
             for variant in ['civic','ports','institutions','privileges','scaled','federal','mercantile','split']:
                 out=tmp/(profile+variant)

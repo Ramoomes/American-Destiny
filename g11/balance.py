@@ -54,7 +54,9 @@ def catalog():
         for i,(k,_,en,ru,*_) in enumerate(ideas(v)):
             rows.append(('NI',v,i,v+'.start' if not i else k,ru,en,'retain USA ideas'))
     for t,k,g,_,title,_ in institution_data():
-        en,ru=title or (k,k)
+        en,ru=title or {'ad_v2_county_reform':('County conventions','Съезды округов'),
+                        'ad_v2_joint_reform':('Joint appropriations committee','Согласительная бюджетная комиссия'),
+                        'ad_v2_treasury_reform':('Treasury-led federation','Федерация казначейства')}[k]
         rows.append(('T'+str(t),'republic',t,k,ru,en,g))
     for est,k,g,land,loyal,power,en,ru,*_ in PRIVS:
         rows.append(('Estate',est,'-',k,ru,en,f'{g} / land {land} loyalty {loyal} influence {power} absolutism -5'))
@@ -117,6 +119,12 @@ def export():
         rows[v+'.txt']='USA_ideas = {'+body.decode()+'}\n';labels.update(terms)
     rows['split.txt'],terms=scripts();labels.update(terms)
     rows['events.txt'],rows['modifiers.txt'],terms=content();labels.update(terms)
+    for t,key,gate,mod,title,desc in institution_data():
+        if title:labels[key]=title
+        labels[key+'_desc']=desc
+    for _,key,_,_,_,_,en,ru,d,u in PRIVS:
+        labels['ad_g10_'+key]=en,ru
+        labels['ad_g10_'+key+'_desc']=d,u
     rows['labels.json']=json.dumps(labels,ensure_ascii=False,indent=1,sort_keys=True)+'\n'
     for k,v in rows.items():(folder/k).write_bytes(v.encode())
 if __name__=='__main__':catalog();stack();export()

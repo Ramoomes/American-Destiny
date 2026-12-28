@@ -1,3 +1,5 @@
+# G11 · [Отчёт](g11/REPORT.md) · [Источники и реформы](g11/reforms.csv) · [Тесты](g11/TESTS.md) · [Код](../g11/) · [Баланс](../g11/balance.csv)
+
 # G10 · [Отчёт](g10/REPORT.md) · [Проверки](g10/TESTS.md) · [Исходники](../g10/) · [Числа](../g10/balance.csv)
 
 # v2.4 · [G09](v24/REPORT.md) · [D022](v24/ARCHITECTURE.md) · [DOT](v24/DOT.md) · [Проверки](WORK-CHECKPOINT.md)

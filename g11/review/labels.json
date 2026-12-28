@@ -7,6 +7,14 @@
   "Confederate",
   "Конфедеративн."
  ],
+ "ad_g10_appointments": [
+  "Executive appointments",
+  "Назначения президента"
+ ],
+ "ad_g10_appointments_desc": [
+  "The executive appoints salaried officers. Envoys coordinate the territories. Requires public credit.",
+  "Президент назначает служащих. Посланники координируют управление территориями. Нужен государственный кредит."
+ ],
  "ad_g10_bench": [
   "Circuit courts",
   "Выездные суды"
@@ -35,6 +43,14 @@
   "Shares spread the cost of locks among merchants with an interest in cheaper freight.",
   "Купцы вкладывают деньги в шлюзы, рассчитывая снизить цену перевозки грузов."
  ],
+ "ad_g10_circuit": [
+  "Circuit review",
+  "Окружной надзор"
+ ],
+ "ad_g10_circuit_desc": [
+  "Circuit judges hear appeals against officials in newly admitted districts. Requires strain below 3.",
+  "В новых округах судьи разбирают жалобы на чиновников. Нужен раскол ниже 3."
+ ],
  "ad_g10_compact_rights": [
   "The Bill of Rights",
   "Билль о правах"
@@ -54,6 +70,14 @@
  "ad_g10_compactterm2_label": [
   "Road pact · pending",
   "Пакт о дорогах · проект"
+ ],
+ "ad_g10_county": [
+  "County delegations",
+  "Делегации округов"
+ ],
+ "ad_g10_county_desc": [
+  "State envoys recruit militia officers and keep foreign missions staffed.",
+  "Представители штатов набирают офицеров и направляют секретарей в дипломатические миссии."
  ],
  "ad_g10_courts_desc": [
   "Seat the delegates of all five districts. Congress must still fund the settlement.",
@@ -611,6 +635,14 @@
   "Union strain   4/4",
   "Раскол Союза   4/4"
  ],
+ "ad_g10_schools": [
+  "Community schools",
+  "Общинные школы"
+ ],
+ "ad_g10_schools_desc": [
+  "Congregations train clerks and open classrooms to children of other faiths.",
+  "Общины готовят писарей и принимают в школы детей другого вероисповедания."
+ ],
  "ad_g10_secede_desc": [
   "Slaveholding interests demand secession in South Carolina and Georgia to preserve slavery. This test risks losing five provinces. Ignore it to keep the ordinary crisis.",
   "Сторонники сохранения рабства требуют отделения Южной Каролины и Джорджии. Вы рискуете потерять пять провинций. Пропустите решение, чтобы сохранить обычный кризис."
@@ -618,6 +650,14 @@
  "ad_g10_secede_title": [
   "LAB · Secession in the Lower South",
   "Тест · Отделение двух штатов"
+ ],
+ "ad_g10_shop": [
+  "Mechanics societies",
+  "Общества ремесленников"
+ ],
+ "ad_g10_shop_desc": [
+  "Workshop banks extend credit against inspected goods instead of speculative notes.",
+  "Кассы мастерских выдают ссуды под залог проверенных товаров и ограничивают выпуск необеспеченных бумаг."
  ],
  "ad_g10_state_courts_desc": [
   "Pay 40. Local judges reopen the courts. Industry recovers slowly and local elites retain control for four years.",
@@ -667,6 +707,14 @@
   "A compromise is still possible",
   "Компромисс ещё возможен"
  ],
+ "ad_g10_wharf": [
+  "Port commissions",
+  "Портовые комиссии"
+ ],
+ "ad_g10_wharf_desc": [
+  "Port agents recruit settlers and interpreters for the frontier.",
+  "Портовые агенты нанимают переводчиков и помогают переселенцам добраться до границы."
+ ],
  "ad_g10_withdraw_desc": [
   "Two years after the rights act, review protection at the polls and the withdrawal of troops.",
   "Через два года после закона о правах решите, как защитить избирателей при выводе войск."
@@ -686,6 +734,22 @@
  "ad_g11_codes": [
   "Discriminatory labour codes",
   "Дискриминация в трудовых законах"
+ ],
+ "ad_g11_customhouse": [
+  "Customs union",
+  "Таможенный союз"
+ ],
+ "ad_g11_customhouse_desc": [
+  "A common tariff gives the port collectors a single ledger.",
+  "Единый тариф связывает таможни портов общей отчётностью."
+ ],
+ "ad_g11_defence": [
+  "State militia rolls",
+  "Списки ополчения"
+ ],
+ "ad_g11_defence_desc": [
+  "County rolls supply officers and recruits to the militia.",
+  "Округа ведут списки офицеров и новобранцев ополчения."
  ],
  "ad_g11_devolution": [
   "County administration",
@@ -731,9 +795,25 @@
   "The last detachment",
   "Последний отряд"
  ],
+ "ad_g11_foundries": [
+  "Federal contracts",
+  "Федеральные заказы"
+ ],
+ "ad_g11_foundries_desc": [
+  "Armouries order interchangeable parts from small workshops.",
+  "Арсеналы заказывают взаимозаменяемые детали у небольших мастерских."
+ ],
  "ad_g11_garrison": [
   "Military district",
   "Военный округ"
+ ],
+ "ad_g11_patrol": [
+  "Revenue cutters",
+  "Таможенные катера"
+ ],
+ "ad_g11_patrol_desc": [
+  "Coastal crews patrol harbours for the Treasury.",
+  "Прибрежные команды охраняют гавани по поручению казначейства."
  ],
  "ad_g11_protection": [
   "Federal election observers",
@@ -750,5 +830,17 @@
  "ad_g11_withdrawal": [
   "Intimidation at the polls",
   "Запугивание на выборах"
+ ],
+ "ad_v2_county_reform_desc": [
+  "After the debate, a state majority or Republicans at parity can delegate collection to county assemblies.",
+  "После дебатов сборы можно передать округам при перевесе штатов или при равновесии с программой республиканцев."
+ ],
+ "ad_v2_joint_reform_desc": [
+  "Equal power and federal laws permit joint review of appropriations.",
+  "При равновесии и федеральных законах расходы проверяет совместная комиссия."
+ ],
+ "ad_v2_treasury_reform_desc": [
+  "After the debate, a federal majority or Federalists at parity can centralise collection.",
+  "После дебатов сборы можно передать центру при его перевесе или при равновесии с программой федералистов."
  ]
 }
