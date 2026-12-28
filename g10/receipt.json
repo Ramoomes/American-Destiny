@@ -1,0 +1,126 @@
+{
+  "export": [
+    "Review fragments match current generators."
+  ],
+  "check": [
+    "American_Destiny_2.4_EN_Experimental 119 bindings 127 labels 250 projection cases",
+    "American_Destiny_2.4_EN_Safe 119 bindings 127 labels 250 projection cases",
+    "American_Destiny_2.4_RU_GEKS_Experimental 119 bindings 127 labels 250 projection cases",
+    "American_Destiny_2.4_RU_GEKS_Safe 119 bindings 127 labels 250 projection cases",
+    "H11 static and finite simulation OK. Synthetic host only."
+  ],
+  "check_native": [
+    "EN civic OK 14 new keys",
+    "EN ports OK 14 new keys",
+    "EN institutions OK 4 new keys",
+    "EN privileges OK 8 new keys",
+    "EN split OK 10 new keys",
+    "RU civic OK 14 new keys",
+    "RU ports OK 14 new keys",
+    "RU institutions OK 4 new keys",
+    "RU privileges OK 8 new keys",
+    "RU split OK 10 new keys",
+    "All native fixtures OK. No engine, war or territorial simulation."
+  ],
+  "balance": [
+    "Balance: 20 registered keys, 4 packages x 5 economic/defence/cultural totals verified."
+  ],
+  "foch_cases": [
+    "settle {'pass': 4}",
+    "reform {'pass': 150}",
+    "display {'pass': 50}"
+  ],
+  "dev1": {
+    "counts": {
+      "STATIC PASS": 244,
+      "UNSUPPORTED": 60,
+      "BLOCKED": 22,
+      "NOT TESTED": 5,
+      "SIMULATION PASS": 102
+    },
+    "packages": [
+      {
+        "edition": "EN_Experimental",
+        "package": "American_Destiny_2.4_EN_Experimental.zip",
+        "sha256": "b9001cd636565bf9d75df0f271b9c72c1119b26e817c73690739f195cda65abf",
+        "counts": {
+          "STATIC PASS": 61,
+          "UNSUPPORTED": 15,
+          "BLOCKED": 5,
+          "NOT TESTED": 1,
+          "SIMULATION PASS": 25
+        }
+      },
+      {
+        "edition": "EN_Safe",
+        "package": "American_Destiny_2.4_EN_Safe.zip",
+        "sha256": "6a432128dbe4525b1381136417adee1af9886449dccdee2b3c0682327a22d463",
+        "counts": {
+          "STATIC PASS": 61,
+          "UNSUPPORTED": 14,
+          "BLOCKED": 5,
+          "NOT TESTED": 1,
+          "SIMULATION PASS": 24
+        }
+      },
+      {
+        "edition": "RU_GEKS_Experimental",
+        "package": "American_Destiny_2.4_RU_GEKS_Experimental.zip",
+        "sha256": "a106d0d38e12fd25a1d125ded902a5c69b561a5f7f2a313fd23e1cc5460d59fd",
+        "counts": {
+          "STATIC PASS": 61,
+          "UNSUPPORTED": 15,
+          "BLOCKED": 5,
+          "NOT TESTED": 1,
+          "SIMULATION PASS": 25
+        }
+      },
+      {
+        "edition": "RU_GEKS_Safe",
+        "package": "American_Destiny_2.4_RU_GEKS_Safe.zip",
+        "sha256": "e549d67b40aac3ee5444f94ec345788af2781db41110ce6fe39ac2902bab7d52",
+        "counts": {
+          "STATIC PASS": 61,
+          "UNSUPPORTED": 14,
+          "BLOCKED": 5,
+          "NOT TESTED": 1,
+          "SIMULATION PASS": 24
+        }
+      }
+    ],
+    "engine_started": false,
+    "identical_findings": 433,
+    "raw_report_sha256": "f6e722679f17e1bb0cf17f4b1e39b65b926c95d390f0b843c185008dfb866679",
+    "utc": "2026-12-28T18:34:54.288708+00:00"
+  },
+  "inputs": {
+    "g10/art/ad_g10_bill.dds": "b9ba605c401037f7e8fd4748287466b4d7a61cbffc549854f25470749da7f29c",
+    "g10/art/ad_g10_board.dds": "f2ab9e33df6dff4d613e5db4abf882077d657f5ee625b32c4e0e682dcf1d5662",
+    "g10/art/ad_g10_house0.dds": "0c1a505e19f1d715a1527c2740a5cfbe61f1d24d9aac8ba112c91d2d979c18b5",
+    "g10/art/ad_g10_house1.dds": "b41c7114df7d47920c0e4ea0906b2c1e959136cd5c40dde385a0d2214987b37c",
+    "g10/art/ad_g10_house2.dds": "ee3d71b66b7823ec04198c23ef6769135b4107732cf2592571c168fbf96701b2",
+    "g10/art/ad_g10_house3.dds": "a1987f50d318eb11da7083f96793f40a0c892d89a1e2be2c875a530c577dedfd",
+    "g10/art/ad_g10_house4.dds": "7d0aceb87a359cfa28d156c6d9f3810e29363a3c5855dd9db74103021cf93b19",
+    "g10/art/ad_g10_link.dds": "f94eca45e0147e0ca8aa99257176c9597bef34a7bb9cbfaf9cde0f716b68a83a",
+    "g10/art/ad_g10_rift0.dds": "c21e2ea9ef65c0cadb29f67d4a40c87180078d2460a0dcb07090d94cd6f9eb74",
+    "g10/art/ad_g10_rift1.dds": "7572b1b1352bf74b08bd3a5f8a5bc94471f4b8372a97501a7caef8db5c3e4f72",
+    "g10/art/ad_g10_rift2.dds": "1ca00bb1a8b20d690d7a0e4d31c0870676bc1c1b1267a67b335516f34586e5b5",
+    "g10/art/ad_g10_rift3.dds": "28c093a36343ab49d461a428cfacbe1c9ac903773fb4a784845146182cb4bf6e",
+    "g10/art/ad_g10_rift4.dds": "94f62c79a9af6196c0c369a65d55abc70ad552b43b7a5cca54c997a8154f1e9b",
+    "g10/art.py": "7fcc4f11caa81aad108eb69bef2f3765727789783b842b62b57256f10809ac16",
+    "g10/balance.csv": "06f32c9a2b45861ac8597ce9e0f5174b07fb9fddf158e041afe2b80dbab8d54e",
+    "g10/balance.py": "6a607eb2b723667db454dabfb7f7d115090135bfbd995096fcb9014c26c218aa",
+    "g10/check.py": "6e524874303969cea0762b0b8ab690652b5a4fed0800d11ddcc5946a650fb6bc",
+    "g10/check_native.py": "b0c404df3b24a8c5a6c3f3adc32dd05999e2e5c8acd233d1bc1bc2e2a65e8094",
+    "g10/export.py": "834da303bd53acf5b20e4c35b92c95db6f85d182bf251b3b1af74de26c274770",
+    "g10/foch.json": "b9831b29238760c0cda75b2374d59e3782fbc33c7dbe2c0d863487221d5dbd38",
+    "g10/foch_cases.py": "8f5771f81cfe842371d37197d8cadf1dc98f66d590a95b69d59285d3071ee1ae",
+    "g10/native.py": "77d29959f44ea6dbf23d5916d5e0225b40950536a9964c766a8996b634a9f375",
+    "g10/panel.py": "560f30677fdbcf7a316d1b8b181dc4d72b19ed1c19b9bb6b02c55ec96d643907",
+    "g10/preview.svg": "197e4b61e140de696be807d64ba85ba8f4c39365c1606b54eeccc3fe9b14bdab",
+    "g10/run.py": "2e8c83653eda843d3aa830676239077ba2e64ed1374b7e9f773cf753050e0b9b",
+    "g10/stage.py": "245a04bdfaac7d761b9bdfb3373d03a4f41524f5f16971e426f13a3131a02832",
+    "g10/union.py": "e9f78062541bf9f624acaf02e1d519d6813a4e294a5ab444d17bc6803981afe5",
+    "v24/SHA256SUMS": "bcb8a6d119211c09419571692369244e5215dc0caf8837dfd3bb3dacaf66ee9d"
+  }
+}

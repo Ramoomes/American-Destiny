@@ -1,0 +1,21 @@
+modifier,USA public reference,civic,ports,ad_v2_treasury_reform,ad_v2_county_reform,ad_v2_joint_reform,ad_g10_circuit,ad_g10_appointments,ad_g10_county,ad_g10_wharf,ad_g10_shop,ad_g10_schools,EXP floor incl temporary,EXP ceiling incl temporary,civic floor,civic ceiling,ports floor,ports ceiling,AD sources (envelope)
+allowed_marine_fraction,0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+build_cost,0,0,-0.05,0,0,0,0,0,0,0,0,0,-0.075,0,-0.075,0,-0.125,-0.05,"ad_housing,ad_priority_0,ad_v2_mill,ad_v2_steel_capital"
+colonists,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,
+global_autonomy,-0.025,0,0,0,0,0,0,0,0,0,0,0,-0.02,0.04,-0.02,0.04,-0.02,0.04,"ad_v2_courts,ad_v2_delay"
+global_colonial_growth,0,0,10,0,0,0,0,0,0,0,0,0,0,10,0,10,10,20,ad_v2_survey
+global_tax_modifier,0,0,0,0.05,-0.03,-0.015,0,0,-0.03,-0.03,0,0,-0.415,0.18,-0.415,0.18,-0.415,0.18,"ad_21_arrival,ad_21_clerks,ad_21_compact,ad_21_conference,ad_21_excise,ad_21_guard,ad_21_impasse,ad_21_inspector,ad_21_post,ad_v2_classrooms,ad_v2_customs,ad_v2_deputies,ad_v2_injunction,ad_v2_intake,ad_v2_licensing,ad_v2_republican,ad_v2_tax,ad_v2_welcome,optional_tier2_max,optional_tier2_min"
+global_trade_goods_size_modifier,0.15,0.075,0,0,0,0,0,0,0,0,0,0,0,0.05,0.075,0.125,0,0.05,ad_ext_industrial_standards_bonus
+global_unrest,-2,-1,0,0,0,0,-0.25,0.25,0,0,0,-0.25,-2.00,5.0,-3.00,4.0,-2.00,5.0,"ad_21_exclusion,ad_21_impasse,ad_county_term,ad_exp_law_federal,ad_ext_freedom_of_conscience_bonus,ad_legal_aid,ad_mediators,ad_v04_emancipation_transition,ad_v04_reconstruction_a,ad_v04_reconstruction_b,ad_v04_rights,ad_v04_union_pressure,ad_v2_deputies,ad_v2_federalist,ad_v2_freedom,ad_v2_jury,ad_v2_republican,ad_v2_voice"
+improve_relation_modifier,0,0,0,0,0.1,0.05,0,0,0,0,0,0,0,0.27,0,0.27,0,0.27,"ad_21_quota,ad_v2_envoys,ad_v2_exchange,optional_tier2_max,optional_tier2_min"
+land_morale,0.1,0.075,0.075,0,0,0,0,0,0,0,0,0,0,0.03,0.075,0.105,0.075,0.105,ad_21_regulars
+merchants,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,
+min_autonomy_in_territories,-0.1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+num_accepted_cultures,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,2,0,1,ad_v2_culture
+prestige,1,0,0,0,0,0,0,0,0,0,0,0,0,1.00,0,1.00,0,1.00,"ad_v2_collection,ad_v2_geology,ad_v2_power"
+production_efficiency,0,0,0.05,0,0,0,0,0,0,0,0.025,0,0,0.05,0,0.05,0.05,0.10,"ad_exp_company_ford,ad_exp_company_steel,ad_v2_ford_capital,ad_v2_interior_compact,ad_v2_invent"
+republican_tradition,0.3,0.2,0.2,0,0,0,0,0,0,0,0,0,0,0,0.2,0.2,0.2,0.2,
+stability_cost_modifier,0,-0.05,0,0.05,0,0,0,0,0,0,0,0,-0.10,0.08,-0.15,0.03,-0.10,0.08,"ad_v2_council,ad_v2_customs,ad_v2_mandate,optional_tier2_max,optional_tier2_min"
+state_maintenance_modifier,0,-0.05,-0.05,0,0,0,0.05,-0.05,-0.04,0,0,0.04,-0.095,0.03,-0.145,-0.02,-0.145,-0.02,"ad_21_accounts,ad_21_excise,ad_21_tolls,ad_circuit_term"
+tolerance_heretic,5,2,2,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,
+trade_efficiency,0,0,0.05,0,0,0,0,0,0,0.025,-0.025,0,0,0.100,0,0.100,0.05,0.150,"ad_exp_company_standard,ad_exp_law_commercial,ad_ext_open_door_bonus,ad_v2_trade"

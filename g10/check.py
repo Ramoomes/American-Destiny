@@ -1,8 +1,8 @@
 """Offline assertions against actual game package bytes and the generated controls."""
-import io, itertools, tempfile, copy, re, json, sys
+import itertools, tempfile, copy
 from pathlib import Path
 from PIL import Image
-from panel import HERE,ROOT,ASSETS,LEDGER,loc,panel
+from panel import ASSETS,loc,panel
 from art import Screen
 from stage import PINS, stage, digest, MOD, LAYOUT, attach
 from verify import parse, T,E,H, simulate

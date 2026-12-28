@@ -1,0 +1,638 @@
+{
+  "ADS": [
+    "Confederate States",
+    "Конфедеративные Штаты"
+  ],
+  "ADS_ADJ": [
+    "Confederate",
+    "Конфедеративн."
+  ],
+  "ad_g10_bench": [
+    "Circuit courts",
+    "Выездные суды"
+  ],
+  "ad_g10_bench_desc": [
+    "Under the Judiciary Act of 1789, judges ride circuit to hear federal cases far from the capital.",
+    "Закон 1789 года направил судей в округа. Теперь федеральные дела разбирают и вдали от столицы."
+  ],
+  "ad_g10_bondterm0_label": [
+    "Bonds · active",
+    "Облигации · в силе"
+  ],
+  "ad_g10_bondterm1_label": [
+    "Bonds · expired",
+    "Облигации · истёк"
+  ],
+  "ad_g10_bondterm2_label": [
+    "Bonds · pending",
+    "Облигации · проект"
+  ],
+  "ad_g10_canals": [
+    "Canal subscriptions",
+    "Подписка на каналы"
+  ],
+  "ad_g10_canals_desc": [
+    "Shares spread the cost of locks among merchants with an interest in cheaper freight.",
+    "Купцы вкладывают деньги в шлюзы, рассчитывая снизить цену перевозки грузов."
+  ],
+  "ad_g10_compact_rights": [
+    "The Bill of Rights",
+    "Билль о правах"
+  ],
+  "ad_g10_compact_rights_desc": [
+    "The amendments of 1791 limit federal power and protect petitions and worship. Their promises still exclude many inhabitants.",
+    "Поправки 1791 года ограничили власть центра и защитили право на петиции и свободу веры. Многие жители по-прежнему лишены этих гарантий."
+  ],
+  "ad_g10_compactterm0_label": [
+    "Road pact · active",
+    "Пакт о дорогах · в силе"
+  ],
+  "ad_g10_compactterm1_label": [
+    "Road pact · expired",
+    "Пакт о дорогах · истёк"
+  ],
+  "ad_g10_compactterm2_label": [
+    "Road pact · pending",
+    "Пакт о дорогах · проект"
+  ],
+  "ad_g10_courts_desc": [
+    "Audit control of all five districts. The existing Union settlement still requires its own appropriation.",
+    "Проверьте контроль над пятью округами. Урегулирование по-прежнему требует отдельного ассигнования."
+  ],
+  "ad_g10_courts_title": [
+    "LAB · Restore the district courts",
+    "Тест · Восстановить суды"
+  ],
+  "ad_g10_customs": [
+    "Customs districts",
+    "Таможенные округа"
+  ],
+  "ad_g10_customs_desc": [
+    "Collectors at the ports keep a common tariff ledger under the law of 1789.",
+    "По закону 1789 года портовые сборщики ведут книги по единому тарифу."
+  ],
+  "ad_g10_go_4000_label": [
+    "Record",
+    "Журнал"
+  ],
+  "ad_g10_go_4000_tt": [
+    "Open the record at no cost.",
+    "Открыть раздел бесплатно."
+  ],
+  "ad_g10_go_4002_label": [
+    "Union",
+    "Союз"
+  ],
+  "ad_g10_go_4002_tt": [
+    "Open the record at no cost.",
+    "Открыть раздел бесплатно."
+  ],
+  "ad_g10_go_4012_label": [
+    "Surveys",
+    "Изыскания"
+  ],
+  "ad_g10_go_4012_tt": [
+    "Open the record at no cost.",
+    "Открыть раздел бесплатно."
+  ],
+  "ad_g10_go_4030_label": [
+    "Charters",
+    "Хартии"
+  ],
+  "ad_g10_go_4030_tt": [
+    "Open the record at no cost.",
+    "Открыть раздел бесплатно."
+  ],
+  "ad_g10_go_4031_label": [
+    "Migration",
+    "Миграция"
+  ],
+  "ad_g10_go_4031_tt": [
+    "Open the record at no cost.",
+    "Открыть раздел бесплатно."
+  ],
+  "ad_g10_go_4500_label": [
+    "States",
+    "Штаты"
+  ],
+  "ad_g10_go_4500_tt": [
+    "Open the record at no cost.",
+    "Открыть раздел бесплатно."
+  ],
+  "ad_g10_housevalue0_label": [
+    "Federal power   0/4",
+    "Влияние центра   0/4"
+  ],
+  "ad_g10_housevalue1_label": [
+    "Federal power   1/4",
+    "Влияние центра   1/4"
+  ],
+  "ad_g10_housevalue2_label": [
+    "Federal power   2/4",
+    "Влияние центра   2/4"
+  ],
+  "ad_g10_housevalue3_label": [
+    "Federal power   3/4",
+    "Влияние центра   3/4"
+  ],
+  "ad_g10_housevalue4_label": [
+    "Federal power   4/4",
+    "Влияние центра   4/4"
+  ],
+  "ad_g10_law0_label": [
+    "In force · Federal marshals",
+    "В силе · Маршалы"
+  ],
+  "ad_g10_law1_label": [
+    "In force · Port duties",
+    "В силе · Портовые сборы"
+  ],
+  "ad_g10_law2_label": [
+    "No annual act in force",
+    "Годовой акт не принят"
+  ],
+  "ad_g10_majority0_label": [
+    "House in deadlock",
+    "Тупик в Палате"
+  ],
+  "ad_g10_majority1_label": [
+    "Federal majority",
+    "Перевес центра"
+  ],
+  "ad_g10_majority2_label": [
+    "Divided House",
+    "Равновесие"
+  ],
+  "ad_g10_majority3_label": [
+    "State majority",
+    "Перевес штатов"
+  ],
+  "ad_g10_naturalisation": [
+    "Petitions for citizenship",
+    "Прошения о гражданстве"
+  ],
+  "ad_g10_naturalisation_desc": [
+    "Local courts hear petitions from immigrants. The racial restrictions of the 1790 law leave many residents outside the system.",
+    "Местные суды принимают заявления переселенцев. Расовые ограничения закона 1790 года оставляют многих жителей за пределами этой системы."
+  ],
+  "ad_g10_ordinance": [
+    "Northwest Ordinance",
+    "Северо-Западный ордонанс"
+  ],
+  "ad_g10_ordinance_desc": [
+    "Congress laid down a path to statehood in 1787. Surveys and settlement also intensified conflict over Native lands.",
+    "В 1787 году Конгресс определил порядок вступления территорий в Союз. Межевание и переселение обострили конфликты за земли коренных народов."
+  ],
+  "ad_g10_party0_label": [
+    "Federalists",
+    "Федералисты"
+  ],
+  "ad_g10_party1_label": [
+    "Dem. Republicans",
+    "Республиканцы"
+  ],
+  "ad_g10_party2_label": [
+    "No programme",
+    "Нет программы"
+  ],
+  "ad_g10_paterson": [
+    "The falls of the Passaic",
+    "Водопады Пассеика"
+  ],
+  "ad_g10_paterson_desc": [
+    "In Paterson, a manufacturing society channels the river to power mills. Subscribers bear the cost of canals and machinery.",
+    "В Патерсоне промышленное общество направляет речную воду к фабрикам. Вкладчики оплачивают каналы и машины."
+  ],
+  "ad_g10_pay_bond_label": [
+    "Issue bonds · 80",
+    "Заём · 80"
+  ],
+  "ad_g10_pay_bond_tt": [
+    "Faster construction at higher interest for 1825 days. Power returns to 2.",
+    "На 1825 дней ускоряет стройку и повышает ставку. Влияние вернётся к 2."
+  ],
+  "ad_g10_pay_caucus_0_label": [
+    "Conference · 60",
+    "Совещание · 60"
+  ],
+  "ad_g10_pay_caucus_0_tt": [
+    "Power returns to 2. Strain -1, tax -1% for 1825 days.",
+    "Влияние вернётся к 2. Раскол -1, налог -1% на 1825 дней."
+  ],
+  "ad_g10_pay_caucus_1_label": [
+    "Conference · 60",
+    "Совещание · 60"
+  ],
+  "ad_g10_pay_caucus_1_tt": [
+    "Power returns to 2. Strain -1, tax -1% for 1825 days.",
+    "Влияние вернётся к 2. Раскол -1, налог -1% на 1825 дней."
+  ],
+  "ad_g10_pay_caucus_2_label": [
+    "Conference · 60",
+    "Совещание · 60"
+  ],
+  "ad_g10_pay_caucus_2_tt": [
+    "Power returns to 2. Strain -1, tax -1% for 1825 days.",
+    "Влияние вернётся к 2. Раскол -1, налог -1% на 1825 дней."
+  ],
+  "ad_g10_pay_caucus_3_label": [
+    "Conference · 60",
+    "Совещание · 60"
+  ],
+  "ad_g10_pay_caucus_3_tt": [
+    "Power returns to 2. Strain -1, tax -1% for 1825 days.",
+    "Влияние вернётся к 2. Раскол -1, налог -1% на 1825 дней."
+  ],
+  "ad_g10_pay_caucus_4_label": [
+    "Conference · 60",
+    "Совещание · 60"
+  ],
+  "ad_g10_pay_caucus_4_tt": [
+    "Power returns to 2. Strain -1, tax -1% for 1825 days.",
+    "Влияние вернётся к 2. Раскол -1, налог -1% на 1825 дней."
+  ],
+  "ad_g10_pay_commercial_label": [
+    "Port duties · 25",
+    "Сборы · 25"
+  ],
+  "ad_g10_pay_commercial_tt": [
+    "Power -1. Trade efficiency +2.5% for 365 days.",
+    "Влияние -1. Эффективность торговли +2,5% на 365 дней."
+  ],
+  "ad_g10_pay_compact_label": [
+    "Road pact · 80",
+    "Пакт о дорогах · 80"
+  ],
+  "ad_g10_pay_compact_tt": [
+    "Three qualifying original states. Faster movement, lower tax for 1825 days. Power returns to 2.",
+    "Нужны три первых штата с национальными опорами. На 1825 дней движение быстрее, налог ниже. Влияние вернётся к 2."
+  ],
+  "ad_g10_pay_federal_label": [
+    "Marshals · 25",
+    "Маршалы · 25"
+  ],
+  "ad_g10_pay_federal_tt": [
+    "Power +1. Lower unrest for 365 days.",
+    "Влияние +1. Меньше беспорядков на 365 дней."
+  ],
+  "ad_g10_pay_federalist_label": [
+    "Federalists · 75",
+    "Федералисты · 75"
+  ],
+  "ad_g10_pay_federalist_tt": [
+    "One choice. Power +1.",
+    "Один выбор. Влияние +1."
+  ],
+  "ad_g10_pay_mediation_label": [
+    "Mediation · 90",
+    "Посредничество · 90"
+  ],
+  "ad_g10_pay_mediation_tt": [
+    "Once before the convention. Power returns to 2, strain -2.",
+    "Один раз до конвента. Влияние вернётся к 2, раскол -2."
+  ],
+  "ad_g10_pay_republican_label": [
+    "Republicans · 75",
+    "Республиканцы · 75"
+  ],
+  "ad_g10_pay_republican_tt": [
+    "One choice. Power -1.",
+    "Один выбор. Влияние -1."
+  ],
+  "ad_g10_post": [
+    "Post roads",
+    "Почтовые тракты"
+  ],
+  "ad_g10_post_desc": [
+    "The postal law of 1792 connects county seats. Courts, printers and customs officers can exchange papers on a schedule.",
+    "Почтовый закон 1792 года связал центры округов. Суды, типографии и таможни получили регулярную доставку бумаг."
+  ],
+  "ad_g10_reason0_0_label": [
+    "Ready",
+    "Доступно"
+  ],
+  "ad_g10_reason0_1_label": [
+    "Pass federal laws",
+    "Нужны законы"
+  ],
+  "ad_g10_reason0_2_label": [
+    "Annual act in force",
+    "Уже есть акт"
+  ],
+  "ad_g10_reason0_3_label": [
+    "At war",
+    "Идёт война"
+  ],
+  "ad_g10_reason0_4_label": [
+    "Stability below 1",
+    "Стабильность ниже 1"
+  ],
+  "ad_g10_reason0_5_label": [
+    "Power below 2",
+    "Влияние ниже 2"
+  ],
+  "ad_g10_reason0_6_label": [
+    "Short of funds",
+    "Мало денег"
+  ],
+  "ad_g10_reason0_7_label": [
+    "Check requirements",
+    "См. условия"
+  ],
+  "ad_g10_reason1_0_label": [
+    "Ready",
+    "Доступно"
+  ],
+  "ad_g10_reason1_1_label": [
+    "Pass federal laws",
+    "Нужны законы"
+  ],
+  "ad_g10_reason1_2_label": [
+    "Annual act in force",
+    "Уже есть акт"
+  ],
+  "ad_g10_reason1_3_label": [
+    "At war",
+    "Идёт война"
+  ],
+  "ad_g10_reason1_4_label": [
+    "Stability below 1",
+    "Стабильность ниже 1"
+  ],
+  "ad_g10_reason1_5_label": [
+    "Power above 2",
+    "Влияние выше 2"
+  ],
+  "ad_g10_reason1_6_label": [
+    "Short of funds",
+    "Мало денег"
+  ],
+  "ad_g10_reason1_7_label": [
+    "Check requirements",
+    "См. условия"
+  ],
+  "ad_g10_reason2_0_label": [
+    "Ready",
+    "Доступно"
+  ],
+  "ad_g10_reason2_1_label": [
+    "Pass federal laws",
+    "Нужны законы"
+  ],
+  "ad_g10_reason2_2_label": [
+    "Already issued",
+    "Уже выпущены"
+  ],
+  "ad_g10_reason2_3_label": [
+    "Need public credit",
+    "Нужен госкредит"
+  ],
+  "ad_g10_reason2_4_label": [
+    "Power below 3",
+    "Влияние ниже 3"
+  ],
+  "ad_g10_reason2_5_label": [
+    "Short of funds",
+    "Мало денег"
+  ],
+  "ad_g10_reason2_6_label": [
+    "Check requirements",
+    "См. условия"
+  ],
+  "ad_g10_reason3_0_label": [
+    "Ready",
+    "Доступно"
+  ],
+  "ad_g10_reason3_1_label": [
+    "Pass federal laws",
+    "Нужны законы"
+  ],
+  "ad_g10_reason3_2_label": [
+    "Already signed",
+    "Уже подписан"
+  ],
+  "ad_g10_reason3_3_label": [
+    "Need power 0 or 1",
+    "Нужно 0 или 1"
+  ],
+  "ad_g10_reason3_4_label": [
+    "Check three states",
+    "Проверьте 3 штата"
+  ],
+  "ad_g10_reason3_5_label": [
+    "Short of funds",
+    "Мало денег"
+  ],
+  "ad_g10_reason3_6_label": [
+    "Check requirements",
+    "См. условия"
+  ],
+  "ad_g10_reason4_0_label": [
+    "Ready",
+    "Доступно"
+  ],
+  "ad_g10_reason4_1_label": [
+    "Already chosen",
+    "Выбор сделан"
+  ],
+  "ad_g10_reason4_2_label": [
+    "Pass federal laws",
+    "Нужны законы"
+  ],
+  "ad_g10_reason4_3_label": [
+    "At war",
+    "Идёт война"
+  ],
+  "ad_g10_reason4_4_label": [
+    "Stability below 1",
+    "Стабильность ниже 1"
+  ],
+  "ad_g10_reason4_5_label": [
+    "Short of funds",
+    "Мало денег"
+  ],
+  "ad_g10_reason4_6_label": [
+    "Check requirements",
+    "См. условия"
+  ],
+  "ad_g10_reason5_0_label": [
+    "Ready",
+    "Доступно"
+  ],
+  "ad_g10_reason5_1_label": [
+    "Already chosen",
+    "Выбор сделан"
+  ],
+  "ad_g10_reason5_2_label": [
+    "Pass federal laws",
+    "Нужны законы"
+  ],
+  "ad_g10_reason5_3_label": [
+    "At war",
+    "Идёт война"
+  ],
+  "ad_g10_reason5_4_label": [
+    "Stability below 1",
+    "Стабильность ниже 1"
+  ],
+  "ad_g10_reason5_5_label": [
+    "Short of funds",
+    "Мало денег"
+  ],
+  "ad_g10_reason5_6_label": [
+    "Check requirements",
+    "См. условия"
+  ],
+  "ad_g10_reason6_0_label": [
+    "Ready",
+    "Доступно"
+  ],
+  "ad_g10_reason6_1_label": [
+    "At war",
+    "Идёт война"
+  ],
+  "ad_g10_reason6_2_label": [
+    "In recess",
+    "Перерыв"
+  ],
+  "ad_g10_reason6_3_label": [
+    "No dispute",
+    "Спора нет"
+  ],
+  "ad_g10_reason6_4_label": [
+    "Short of funds",
+    "Мало денег"
+  ],
+  "ad_g10_reason6_5_label": [
+    "Check requirements",
+    "См. условия"
+  ],
+  "ad_g10_reason7_0_label": [
+    "Ready",
+    "Доступно"
+  ],
+  "ad_g10_reason7_1_label": [
+    "Too late",
+    "После конвента"
+  ],
+  "ad_g10_reason7_2_label": [
+    "Already used",
+    "Уже проведено"
+  ],
+  "ad_g10_reason7_3_label": [
+    "At war",
+    "Идёт война"
+  ],
+  "ad_g10_reason7_4_label": [
+    "Strain below 2",
+    "Раскол ниже 2"
+  ],
+  "ad_g10_reason7_5_label": [
+    "Short of funds",
+    "Мало денег"
+  ],
+  "ad_g10_reason7_6_label": [
+    "Check requirements",
+    "См. условия"
+  ],
+  "ad_g10_recognise_desc": [
+    "Accept the present frontier at a loss of 10 prestige. Emancipation will apply only in the Union.",
+    "Признайте нынешнюю границу ценой 10 престижа. Освобождение будет действовать только в Союзе."
+  ],
+  "ad_g10_recognise_title": [
+    "LAB · Recognise separation",
+    "Тест · Признать отделение"
+  ],
+  "ad_g10_reconquest_desc": [
+    "Contest the loss of the arsenals. A truce prevents an attack. Recover the five districts by treaty.",
+    "Оспорьте потерю арсеналов. До истечения перемирия удар невозможен. Верните пять округов по мирному договору."
+  ],
+  "ad_g10_reconquest_title": [
+    "LAB · Fight for reunion",
+    "Тест · Война за Союз"
+  ],
+  "ad_g10_refuge": [
+    "Passage inland",
+    "Путь в глубь страны"
+  ],
+  "ad_g10_refuge_desc": [
+    "Boatmen carry families and their tools down the Ohio. New arrivals depend on river landings.",
+    "Лодочники везут семьи и их инструменты вниз по Огайо. От речных пристаней зависит снабжение поселений."
+  ],
+  "ad_g10_riftvalue0_label": [
+    "Union strain   0/4",
+    "Раскол Союза   0/4"
+  ],
+  "ad_g10_riftvalue1_label": [
+    "Union strain   1/4",
+    "Раскол Союза   1/4"
+  ],
+  "ad_g10_riftvalue2_label": [
+    "Union strain   2/4",
+    "Раскол Союза   2/4"
+  ],
+  "ad_g10_riftvalue3_label": [
+    "Union strain   3/4",
+    "Раскол Союза   3/4"
+  ],
+  "ad_g10_riftvalue4_label": [
+    "Union strain   4/4",
+    "Раскол Союза   4/4"
+  ],
+  "ad_g10_secede_desc": [
+    "Slaveholding interests demand secession in South Carolina and Georgia to preserve slavery. This test risks losing five provinces. Ignore it to keep the ordinary crisis.",
+    "Сторонники сохранения рабства требуют отделения Южной Каролины и Джорджии. Вы рискуете потерять пять провинций. Пропустите решение, чтобы сохранить обычный кризис."
+  ],
+  "ad_g10_secede_title": [
+    "LAB · Secession in the Lower South",
+    "Тест · Отделение двух штатов"
+  ],
+  "ad_g10_title_label": [
+    "CONGRESS",
+    "КОНГРЕСС США"
+  ],
+  "ad_g10_title_tt": [
+    "One sitting every 730 days. At either extreme the next sitting opens in deadlock.",
+    "Созыв каждые 730 дней. При влиянии 0 или 4 следующее заседание начнётся с тупика."
+  ],
+  "ad_g10_valley": [
+    "The Valley Forge drill",
+    "Учения в Вэлли-Фордж"
+  ],
+  "ad_g10_valley_desc": [
+    "In 1778 von Steuben trained a model company. Officers carried its drills back to their regiments.",
+    "В 1778 году фон Штойбен обучил образцовую роту. Офицеры перенесли этот опыт в свои полки."
+  ],
+  "ad_g10_warning0_label": [
+    "Union settlement reached",
+    "Кризис урегулирован"
+  ],
+  "ad_g10_warning1_label": [
+    "Crisis in progress. Review the settlement.",
+    "Кризис Союза. Проверьте условия мира."
+  ],
+  "ad_g10_warning2_label": [
+    "The convention has locked in the split",
+    "Конвент закрепил раскол"
+  ],
+  "ad_g10_warning3_label": [
+    "Convention convened",
+    "Конвент созван"
+  ],
+  "ad_g10_warning4_label": [
+    "Danger of rupture at the convention",
+    "На конвенте грозит раскол"
+  ],
+  "ad_g10_warning5_label": [
+    "A compromise is still possible",
+    "Компромисс ещё возможен"
+  ],
+  "ad_g10_yards": [
+    "Private yards",
+    "Частные верфи"
+  ],
+  "ad_g10_yards_desc": [
+    "The naval contracts of the 1790s put shipwrights, rope makers and sawmills to work in several ports.",
+    "Морские заказы 1790-х годов дали работу корабелам, канатным дворам и лесопилкам в нескольких портах."
+  ]
+}
