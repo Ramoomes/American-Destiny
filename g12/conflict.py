@@ -26,7 +26,13 @@ def returns():
         effects.append(guard(f'owns = {p} '+no(mark),
             f'set_country_flag = ad_g11_roll_{p} '+province(p,
             guard(no('is_core = USA'),'add_core = USA')+' add_local_autonomy = 15 '+timed('ruin',1825))))
+    # Defer politics to a sitting, never delay the provincial penalties.
     return guard(BASE+' '+SPLIT,' '.join(effects))
+
+def resistance():
+    contested=any_of(holds(p)+' '+marked(p)+' '+province(p,'is_core = ADS has_province_modifier = ad_g11_ruin') for p in IDS)
+    return guard(ENTRY+' '+PEACE+' '+no(flag('ad_12_examined'))+' '+contested,
+        'set_country_flag = ad_12_examined random = { chance = 40 '+event(5203)+' }')
 
 def war_effect():
     aims=[province(p,'owned_by = ADS controlled_by = ADS is_core = USA') for p in IDS]
@@ -54,7 +60,7 @@ def clock():
       guard(warning,'random = { chance = 30 set_country_flag = ad_12_warned '+event(5200)+' }'),
       guard(auto,'set_country_flag = ad_v04_union_convention set_country_flag = ad_21_break country_event = { id = ad_lab_v04.3 }'),
       'ad_12_escalate = yes',
-      guard(BASE+' '+SPLIT,'ad_12_recover = yes '+guard(OPEN+' war_with = ADS','set_country_flag = ad_12_fought')+' '+
+      guard(BASE+' '+SPLIT,'ad_12_recover = yes '+resistance()+' '+guard(OPEN+' war_with = ADS','set_country_flag = ad_12_fought')+' '+
         guard(OPEN+' '+PEACE+' '+RECOVER+' '+READY,'set_country_flag = ad_g10_readmitted')+' '+
         guard(OPEN+' '+no(WAR),'ad_12_open_war = yes'))])
 
@@ -138,6 +144,14 @@ def render():
         ('War damages are automatic. Choose a frontier settlement, local works, or a hearing. Emergency rule ends once local restrictions expire.',
          'Ущерб от войны учитывается автоматически. Выберите мирный путь, местные работы или слушания. Чрезвычайное управление завершится после снятия местных ограничений.'),
         ENTRY+' '+SPLIT,options)
+    pending=ENTRY+' '+SPLIT+' '+flag('ad_12_examined')+' '+no(flag('ad_12_testimony'))
+    events+=country(5203,('Threats at the courthouse','Угрозы у здания суда'),
+        ('Witnesses report threats by former secessionists. Pay for protected hearings or let the inquiry collapse and lose 5 prestige.',
+         'Свидетелям угрожают бывшие сторонники отделения. Обеспечьте охрану слушаний либо закройте дело с потерей 5 престижа.'),
+        pending,[(label('ad_12_escort','Protect witnesses for 30','Защитить свидетелей за 30'),'treasury = 30',
+          guard(pending+' treasury = 30','set_country_flag = ad_12_testimony add_treasury = -30')),
+          (label('ad_12_dismiss','Dismiss the case','Закрыть дело'),'always = yes',
+          guard(pending,'set_country_flag = ad_12_testimony add_prestige = -5'))])
     label('ad_12_concede','Allow slavery to persist under state law','Оставить рабство в ведении штатов')
     label('ad_12_concession','The cost of the slavery compromise','Цена компромисса о рабстве')
     hooks='''on_province_owner_change = { if = { limit = { owned_by = USA '''+DISTRICT+''' } USA = { ad_12_recover = yes } } }
@@ -161,6 +175,9 @@ def wire(root):
     i=s.index('id = ad_lab_v04.3\n');j=s.index('\n}',i)
     piece=s[i:j]
     assert piece.count('name = ad_v04_union_crisis_choice')==1
+    label('ad_12_debate','The expansion of slavery divides the states. Before the break a truce delays emancipation for five years. At strain 3 a concession costs stability and ten years of restrictions. At 4, secession follows mobilisation if both states are ready.',
+          'Штаты расколоты из-за распространения рабства. До разрыва перемирие отложит освобождение на пять лет. При расколе 3 уступка обойдётся в стабильность и десять лет ограничений. При 4 мобилизация ведёт к отделению, если оба штата готовы.')
+    piece=piece.replace('desc = ad_v04_union_d','desc = ad_12_debate')
     end=piece.rindex('}')
     piece=piece[:end]+' ad_12_escalate = yes '+piece[end:]
     # Freeze the terminal state on opening the convention, before other windows change the meter.
@@ -168,7 +185,7 @@ def wire(root):
     gate=ENTRY+' '+BREAK+' '+no(flag('ad_12_terminal'))+' '+no(RIFT%4)+' '+no(flag('ad_v04_union_choice'))
     compromise='set_country_flag = ad_v04_union_choice set_country_flag = ad_v04_union_resolved set_country_flag = ad_v2_truce add_stability = -1 add_country_modifier = { name = ad_v2_delay duration = 3650 } '+mod('concession',3650)
     p.write_text(s[:i]+piece+'\n    option = { name = ad_12_concede trigger = { '+gate+' } '+guard(gate,compromise)+' }'+s[j:])
-    patchgate(root,'union_settlement','NOT = { has_country_flag = ad_12_bound }')
+    patchgate(root,'union_settlement',no(BOUND)+' '+no('AND = { '+FINAL+' }'))
 
     # The P3 completion flag admits legal actions. Only the last hearing closes the mission.
     p=root/'missions/ad_v2.txt'

@@ -132,6 +132,11 @@ def scenarios(root):
         assert s['budget']==80 and len(s['troops'])==3 and s['regime']=='republic'
         assert s['goal']==932 and 'ad_12_fought' in s['flags'] and (s.get('player')=='ADS')==bool(i)
         before=copy.deepcopy(s);w.run('depart');w.run('tick');assert s==before
+    delayed=f.fork();delayed.s['truce']=True
+    delayed.option('american_destiny.5201',0)
+    assert 'goal' not in delayed.s
+    delayed.s['truce']=False;delayed.run('tick')
+    assert delayed.s['goal']==932
     f.option('american_destiny.5201',0)
     for who,key,threshold in [('USA','union',70),('ADS','independence',60)]:
         t=f.terms.first('ad_12_'+key)
@@ -149,6 +154,14 @@ def scenarios(root):
     f.s.update(is_at_war='no')
     f.blocked('union_settlement')
     del f.s['mods']['ad_v04_union_pressure']
+    for retained,roll in itertools.product([True,False],[0,40]):
+        w=f.fork();s=w.s;s.update(usa={932},ads=set(IDS)-{932},roll=roll)
+        if not retained:s['enemy'].discard(932)
+        w.run('tick')
+        assert (s['event']=='american_destiny.5203')==(retained and roll==0)
+        if retained and roll==0:
+            w.option(s['event'],0);money=s['treasury'];w.run('tick')
+            assert money==1970 and s['treasury']==money and s['autonomy']=={932:15}
     for owners in itertools.product('UAT',repeat=5):
         w=f.fork();s=w.s
         u,a=[{p for p,o in zip(IDS,owners) if o==tag} for tag in 'UA']

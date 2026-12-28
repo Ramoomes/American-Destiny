@@ -1,0 +1,19 @@
+Источник,Ключ,Значение EU4,Доступ,Продолжительность,Совместимость и ограничение,Основание
+Quality,discipline,0.05,завершена группа,пока сохранена,совместимо с Economic,https://www.fandomspot.com/eu4-best-military-ideas/
+Weapon Quality Standards,discipline,0.05,закрыты Quality и Economic,пока действует политика,слот и возможная цена MIL,https://www.fandomspot.com/eu4-best-military-ideas/
+Holy Sacraments,discipline,0.025,протестантизм и доступ к аспектам,пока выбран аспект,не считать вместе с кармой или сикхским учением,https://www.fandomspot.com/eu4-how-to-get-discipline/
+Alhambra III,administrative_efficiency,0.05,контроль Гранады и доступный активный памятник III уровня,пока доступен,проверить требования версии и DLC без захвата не учитывать,https://www.reddit.com/r/eu4/comments/1ejw6v3
+Administrative,core_creation,проверить,третий этап группы по дневнику 1.35,пока сохранена,сравнить с US-D01,https://devtrackers.gg/europa-universalis/p/669153c6-developer-diary-1-35-free-content-government-mechanics
+Humanist,global_unrest tolerance_heretic tolerance_heathen,проверить,открытые идеи группы,пока сохранена,сравнить с US-A05 US-C03 US-F04 и религией,common/ideas
+Religious,tolerance_own,проверить,идея и доступная религия,условно,проверять отдельно от терпимости к иноверцам,common/ideas
+Exploration и Expansion,colonists,проверить,открытые идеи двух групп,пока сохранены,US-D10 и занятые слоты групп,common/ideas
+Diplomatic,diplomatic_reputation,проверить,открытые идеи группы,пока сохранена,проверить с US-H01 и ad_v2_power,common/ideas
+Innovative,technology_cost advisor_cost,проверить,открытые идеи группы,пока сохранена,проверить вместе с US-J01 US-J02 и одним типом советника,common/ideas
+Политики и иные группы,все 18,индекс vanilla12.py,группы доступны и закрыты плюс слот и условия,пока приняты,не складывать политики одного занятого слота,common/policies
+Вероисповедания и аспекты,все 18,индекс vanilla12.py,одна активная вера плюс её условия,пока применимы,исключать альтернативные веры и невыбранные аспекты,common/religions + common/church_aspects
+Великие проекты,все 18,индекс vanilla12.py,провинция владелец культура религия DLC по конкретному объекту,пока применимы,только действующий уровень и допустимая область,common/great_projects
+Administrative · Adaptability,core_creation,-0.25,группа и нужный этап,пока сохранена,на верхней границе US-D01 вместе −40% до прочих источников,https://www.fandomspot.com/eu4-how-to-form-italy/
+Humanist · Local Traditions,global_unrest,-2,идея группы,пока сохранена,старый пример только для проверки риска,https://charliemrcr.wordpress.com/2017/11/18/eu4-lesson-4-ideas-part-2/
+Innovative · Scientific Revolution,technology_cost,-0.10,идея группы,пока сохранена,с US-J02 −15% до институтов,https://www.reddit.com/r/eu4/comments/1m9uasn
+Diplomatic · Experienced Diplomats,diplomatic_reputation,2,идея группы,пока сохранена,старый пример сверить без назначения президентом,https://charliemrcr.wordpress.com/2017/11/24/eu4-lesson-4-ideas-part-3/
+Religious × Trade × Quantity,global_trade_goods_size_modifier,вне модели,три закрытые группы и соответствующие политики,пока приняты,устаревший пример проверить состав и цену до применения,https://www.reddit.com/r/eu4/comments/uab2e1
