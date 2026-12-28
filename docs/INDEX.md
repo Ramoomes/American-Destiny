@@ -1,3 +1,5 @@
+# G12 · [Отчёт](g12/REPORT.md) · [События](g12/events.csv) · [Исторические идеи](g12/ideas.xlsx) · [Реформы](g12/reforms.csv) · [Привилегии](g12/estates.csv) · [Реестр](g12/sources.csv) · [Сравнение](g12/campaign.csv) · [Тесты](g12/TESTS.md)
+
 # G11 · [Отчёт](g11/REPORT.md) · [Источники и реформы](g11/reforms.csv) · [Тесты](g11/TESTS.md) · [Код](../g11/) · [Баланс](../g11/balance.csv)
 
 # G10 · [Отчёт](g10/REPORT.md) · [Проверки](g10/TESTS.md) · [Исходники](../g10/) · [Числа](../g10/balance.csv)
