@@ -1,0 +1,7 @@
+ad_g11_ruin = { local_tax_modifier = -0.20 local_production_efficiency = -0.25 local_unrest = 3 }
+ad_g11_garrison = { local_tax_modifier = -0.10 local_unrest = 1 local_production_efficiency = -0.10 }
+ad_g11_devolution = { local_production_efficiency = -0.15 local_unrest = 2 }
+ad_g11_codes = { local_unrest = 3 local_production_efficiency = -0.10 }
+ad_g11_survey = { local_tax_modifier = -0.10 local_unrest = 1 }
+ad_g11_protection = { local_unrest = -1 }
+ad_g11_withdrawal = { local_unrest = 2 local_tax_modifier = -0.10 }

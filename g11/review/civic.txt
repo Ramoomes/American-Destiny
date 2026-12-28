@@ -1,0 +1,13 @@
+USA_ideas = {
+    trigger = { tag = USA }
+    free = yes
+    start = { tolerance_heretic = 5 tolerance_heathen = 2 }
+    ad_g10_compact_rights = { global_unrest = -2 }
+    ad_g10_valley = { land_morale = 0.1 }
+    ad_g10_ordinance = { colonists = 1 }
+    ad_g10_naturalisation = { num_accepted_cultures = 2 }
+    ad_g10_paterson = { global_trade_goods_size_modifier = 0.15 }
+    ad_g10_post = { state_maintenance_modifier = -0.15 }
+    ad_g10_bench = { stability_cost_modifier = -0.1 }
+    bonus = { republican_tradition = 0.3 }
+}

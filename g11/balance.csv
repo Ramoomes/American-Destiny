@@ -1,0 +1,47 @@
+source,variant,slot,key,RU,EN,condition,modifier,Balanced,Strong,Historical Maximum
+NI,civic,0,civic.start,Федеральные традиции,Federal traditions,retain USA ideas,tolerance_heretic,3,5,5
+NI,civic,0,civic.start,Федеральные традиции,Federal traditions,retain USA ideas,tolerance_heathen,1,2,3
+NI,civic,1,compact_rights,Билль о правах,The Bill of Rights,retain USA ideas,global_unrest,-1,-2,-2
+NI,civic,2,valley,Учения в Вэлли-Фордж,The Valley Forge drill,retain USA ideas,land_morale,0.1,0.1,0.1
+NI,civic,3,ordinance,Северо-Западный ордонанс,Northwest Ordinance,retain USA ideas,colonists,1,1,1
+NI,civic,4,naturalisation,Прошения о гражданстве,Petitions for citizenship,retain USA ideas,num_accepted_cultures,1,2,2
+NI,civic,5,paterson,Водопады Пассеика,The falls of the Passaic,retain USA ideas,global_trade_goods_size_modifier,0.1,0.15,0.2
+NI,civic,6,post,Почтовые тракты,Post roads,retain USA ideas,state_maintenance_modifier,-0.1,-0.15,-0.25
+NI,civic,7,bench,Выездные суды,Circuit courts,retain USA ideas,stability_cost_modifier,-0.1,-0.1,-0.1
+NI,civic,8,bonus,Мирная передача власти,Peaceful transfer of office,retain USA ideas,republican_tradition,0.2,0.3,0.3
+NI,ports,0,ports.start,Федеральные традиции,Federal traditions,retain USA ideas,merchants,1,1,1
+NI,ports,0,ports.start,Федеральные традиции,Federal traditions,retain USA ideas,tolerance_heretic,2,3,5
+NI,ports,1,customs,Таможенные округа,Customs districts,retain USA ideas,trade_efficiency,0.1,0.15,0.2
+NI,ports,2,valley,Учения в Вэлли-Фордж,The Valley Forge drill,retain USA ideas,land_morale,0.1,0.1,0.1
+NI,ports,3,ordinance,Северо-Западный ордонанс,Northwest Ordinance,retain USA ideas,colonists,1,1,1
+NI,ports,4,refuge,Путь в глубь страны,Passage inland,retain USA ideas,global_colonial_growth,15,20,25
+NI,ports,5,yards,Частные верфи,Private yards,retain USA ideas,production_efficiency,0.1,0.15,0.2
+NI,ports,6,post,Почтовые тракты,Post roads,retain USA ideas,state_maintenance_modifier,-0.1,-0.15,-0.25
+NI,ports,7,canals,Подписка на каналы,Canal subscriptions,retain USA ideas,build_cost,-0.1,-0.1,-0.15
+NI,ports,8,bonus,Мирная передача власти,Peaceful transfer of office,retain USA ideas,republican_tradition,0.2,0.3,0.3
+T2,republic,2,ad_v2_treasury_reform,ad_v2_treasury_reform,ad_v2_treasury_reform,has_country_flag = ad_ext_federalist_debate_rewarded OR = { check_variable = { which = ad_21_house value = 3 } AND = { check_variable = { which = ad_21_house value = 2 } NOT = { check_variable = { which = ad_21_house value = 3 } } has_country_flag = ad_v12_federalist_program } },governing_capacity_modifier,0.05,0.1,0.15
+T2,republic,2,ad_v2_treasury_reform,ad_v2_treasury_reform,ad_v2_treasury_reform,has_country_flag = ad_ext_federalist_debate_rewarded OR = { check_variable = { which = ad_21_house value = 3 } AND = { check_variable = { which = ad_21_house value = 2 } NOT = { check_variable = { which = ad_21_house value = 3 } } has_country_flag = ad_v12_federalist_program } },build_cost,-0.05,-0.1,-0.1
+T2,republic,2,ad_v2_county_reform,ad_v2_county_reform,ad_v2_county_reform,has_country_flag = ad_ext_federalist_debate_rewarded OR = { NOT = { check_variable = { which = ad_21_house value = 2 } } AND = { check_variable = { which = ad_21_house value = 2 } NOT = { check_variable = { which = ad_21_house value = 3 } } has_country_flag = ad_v12_republican_program } },num_accepted_cultures,1,1,2
+T2,republic,2,ad_v2_county_reform,ad_v2_county_reform,ad_v2_county_reform,has_country_flag = ad_ext_federalist_debate_rewarded OR = { NOT = { check_variable = { which = ad_21_house value = 2 } } AND = { check_variable = { which = ad_21_house value = 2 } NOT = { check_variable = { which = ad_21_house value = 3 } } has_country_flag = ad_v12_republican_program } },global_manpower_modifier,0.05,0.1,0.1
+T2,republic,2,ad_v2_joint_reform,ad_v2_joint_reform,ad_v2_joint_reform,has_country_flag = ad_federal_laws_rewarded check_variable = { which = ad_21_house value = 2 } NOT = { check_variable = { which = ad_21_house value = 3 } },republican_tradition,0.1,0.2,0.2
+T2,republic,2,ad_v2_joint_reform,ad_v2_joint_reform,ad_v2_joint_reform,has_country_flag = ad_federal_laws_rewarded check_variable = { which = ad_21_house value = 2 } NOT = { check_variable = { which = ad_21_house value = 3 } },global_unrest,-1,-1,-1
+T3,republic,3,ad_g10_circuit,Окружной надзор,Circuit review,has_country_flag = ad_federal_laws_rewarded NOT = { check_variable = { which = ad_21_rift value = 3 } },years_of_nationalism,-3,-5,-5
+T3,republic,3,ad_g10_circuit,Окружной надзор,Circuit review,has_country_flag = ad_federal_laws_rewarded NOT = { check_variable = { which = ad_21_rift value = 3 } },yearly_corruption,-0.05,-0.1,-0.25
+T3,republic,3,ad_g10_appointments,Назначения президента,Executive appointments,has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_public_credit_rewarded,governing_capacity,100,150,250
+T3,republic,3,ad_g10_appointments,Назначения президента,Executive appointments,has_country_flag = ad_federal_laws_rewarded has_country_flag = ad_public_credit_rewarded,improve_relation_modifier,0.05,0.1,0.15
+T2,republic,2,ad_g11_customhouse,Таможенный союз,Customs union,has_country_flag = ad_federal_laws_rewarded,trade_efficiency,0.05,0.1,0.1
+T2,republic,2,ad_g11_customhouse,Таможенный союз,Customs union,has_country_flag = ad_federal_laws_rewarded,global_trade_power,0.05,0.05,0.1
+T2,republic,2,ad_g11_foundries,Федеральные заказы,Federal contracts,has_country_flag = ad_patent_system_rewarded,production_efficiency,0.05,0.1,0.1
+T2,republic,2,ad_g11_foundries,Федеральные заказы,Federal contracts,has_country_flag = ad_patent_system_rewarded,global_trade_goods_size_modifier,0.05,0.05,0.05
+T2,republic,2,ad_g11_defence,Списки ополчения,State militia rolls,has_country_flag = ad_federal_laws_rewarded,global_manpower_modifier,0.05,0.1,0.1
+T2,republic,2,ad_g11_defence,Списки ополчения,State militia rolls,has_country_flag = ad_federal_laws_rewarded,land_maintenance_modifier,-0.05,-0.05,-0.05
+T2,republic,2,ad_g11_patrol,Таможенные катера,Revenue cutters,has_country_flag = ad_federal_laws_rewarded,global_sailors_modifier,0.05,0.1,0.1
+T2,republic,2,ad_g11_patrol,Таможенные катера,Revenue cutters,has_country_flag = ad_federal_laws_rewarded,naval_morale,0.05,0.05,0.1
+Estate,nobles,-,county,Делегации округов,County delegations,NOT = { check_variable = { which = ad_21_house value = 3 } } / land 2 loyalty 5 influence 10 absolutism -5,diplomatic_upkeep,1,1,2
+Estate,nobles,-,county,Делегации округов,County delegations,NOT = { check_variable = { which = ad_21_house value = 3 } } / land 2 loyalty 5 influence 10 absolutism -5,mil_advisor_cost,-0.1,-0.15,-0.25
+Estate,burghers,-,wharf,Портовые комиссии,Port commissions,has_country_flag = ad_federal_laws_rewarded / land 2 loyalty 5 influence 10 absolutism -5,global_colonial_growth,5,10,10
+Estate,burghers,-,wharf,Портовые комиссии,Port commissions,has_country_flag = ad_federal_laws_rewarded / land 2 loyalty 5 influence 10 absolutism -5,dip_advisor_cost,-0.1,-0.15,-0.25
+Estate,burghers,-,shop,Общества ремесленников,Mechanics societies,has_country_flag = ad_patent_system_rewarded / land 2 loyalty 5 influence 10 absolutism -5,production_efficiency,0.05,0.05,0.05
+Estate,burghers,-,shop,Общества ремесленников,Mechanics societies,has_country_flag = ad_patent_system_rewarded / land 2 loyalty 5 influence 10 absolutism -5,inflation_reduction,0.05,0.1,0.15
+Estate,church,-,schools,Общинные школы,Community schools,NOT = { check_variable = { which = ad_21_rift value = 3 } } / land 1 loyalty 5 influence 10 absolutism -5,adm_advisor_cost,-0.1,-0.15,-0.25
+Estate,church,-,schools,Общинные школы,Community schools,NOT = { check_variable = { which = ad_21_rift value = 3 } } / land 1 loyalty 5 influence 10 absolutism -5,tolerance_heathen,1,1,2

@@ -1,0 +1,181 @@
+set,level,key,ideas,G11_min,G11_max,with_AD_permanent_min,with_AD_permanent_max,incl_timed_min,incl_timed_max,AD_reference_sources
+civic,Balanced,adm_advisor_cost,0,-0.1,0,-0.1,0,-0.1,0,
+civic,Balanced,build_cost,0,-0.05,0,-0.05,0,-0.125,0,"ad_housing,ad_priority_0,ad_v2_mill,ad_v2_steel_capital"
+civic,Balanced,colonists,1,1,1,1,1,1,1,
+civic,Balanced,dip_advisor_cost,0,-0.1,0,-0.1,0,-0.1,0,
+civic,Balanced,diplomatic_upkeep,0,0,1,0,1,0,1,
+civic,Balanced,global_colonial_growth,0,0,5,0,5,0,15,ad_v2_survey
+civic,Balanced,global_manpower_modifier,0,0,0.05,0,0.05,0,0.05,
+civic,Balanced,global_sailors_modifier,0,0,0.05,0,0.05,0,0.05,
+civic,Balanced,global_trade_goods_size_modifier,0.1,0.1,0.15,0.1,0.15,0.1,0.20,ad_ext_industrial_standards_bonus
+civic,Balanced,global_trade_power,0,0,0.05,0,0.065,0,0.125,"ad_exp_company_fur,ad_ext_erie_link_bonus,ad_v2_atlantic_compact,ad_v2_world"
+civic,Balanced,global_unrest,-1,-2,-1,-2,-1,-4.00,4.0,"ad_21_exclusion,ad_21_impasse,ad_county_term,ad_exp_law_federal,ad_ext_freedom_of_conscience_bonus,ad_legal_aid,ad_mediators,ad_v04_emancipation_transition,ad_v04_reconstruction_a,ad_v04_reconstruction_b,ad_v04_rights,ad_v04_union_pressure,ad_v2_deputies,ad_v2_federalist,ad_v2_freedom,ad_v2_jury,ad_v2_republican,ad_v2_voice"
+civic,Balanced,governing_capacity,0,0,100,0,160,0,160,ad_v2_union
+civic,Balanced,governing_capacity_modifier,0,0,0.05,0,0.05,0,0.05,
+civic,Balanced,improve_relation_modifier,0,0,0.05,0,0.05,0,0.22,"ad_21_quota,ad_v2_envoys,ad_v2_exchange"
+civic,Balanced,inflation_reduction,0,0,0.05,0,0.05,-0.05,0.100,"ad_fiscal_window,ad_v2_specie,ad_v2_squeeze"
+civic,Balanced,land_maintenance_modifier,0,-0.05,0,-0.05,0,-0.09,0.13,"ad_21_regulars,ad_21_roll,ad_v2_supply"
+civic,Balanced,land_morale,0.1,0.1,0.1,0.1,0.1,0.1,0.13,ad_21_regulars
+civic,Balanced,merchants,0,0,0,0,0,0,0,
+civic,Balanced,mil_advisor_cost,0,-0.1,0,-0.1,0,-0.1,0,
+civic,Balanced,naval_morale,0,0,0.05,0,0.05,0,0.10,ad_ext_harbour_defences_bonus
+civic,Balanced,num_accepted_cultures,1,1,2,1,2,1,3,ad_v2_culture
+civic,Balanced,production_efficiency,0,0,0.10,0,0.10,0,0.15,"ad_exp_company_ford,ad_exp_company_steel,ad_v2_ford_capital,ad_v2_interior_compact,ad_v2_invent"
+civic,Balanced,republican_tradition,0.2,0.2,0.3,0.2,0.3,0.2,0.3,
+civic,Balanced,stability_cost_modifier,-0.1,-0.1,-0.1,-0.1,-0.10,-0.20,-0.07,"ad_v2_council,ad_v2_customs,ad_v2_mandate"
+civic,Balanced,state_maintenance_modifier,-0.1,-0.1,-0.1,-0.1,-0.1,-0.195,-0.07,"ad_21_accounts,ad_21_excise,ad_21_tolls,ad_circuit_term"
+civic,Balanced,tolerance_heathen,1,1,2,1,2,1,2,
+civic,Balanced,tolerance_heretic,3,3,3,3,3,3,3,
+civic,Balanced,trade_efficiency,0,0,0.05,0,0.05,0,0.150,"ad_exp_company_standard,ad_exp_law_commercial,ad_ext_open_door_bonus,ad_v2_trade"
+civic,Balanced,yearly_corruption,0,-0.05,0,-0.05,0,-0.05,0,
+civic,Balanced,years_of_nationalism,0,-3,0,-3,0,-3,0,
+civic,Strong,adm_advisor_cost,0,-0.15,0,-0.15,0,-0.15,0,
+civic,Strong,build_cost,0,-0.1,0,-0.1,0,-0.175,0,"ad_housing,ad_priority_0,ad_v2_mill,ad_v2_steel_capital"
+civic,Strong,colonists,1,1,1,1,1,1,1,
+civic,Strong,dip_advisor_cost,0,-0.15,0,-0.15,0,-0.15,0,
+civic,Strong,diplomatic_upkeep,0,0,1,0,1,0,1,
+civic,Strong,global_colonial_growth,0,0,10,0,10,0,20,ad_v2_survey
+civic,Strong,global_manpower_modifier,0,0,0.1,0,0.1,0,0.1,
+civic,Strong,global_sailors_modifier,0,0,0.1,0,0.1,0,0.1,
+civic,Strong,global_trade_goods_size_modifier,0.15,0.15,0.20,0.15,0.20,0.15,0.25,ad_ext_industrial_standards_bonus
+civic,Strong,global_trade_power,0,0,0.05,0,0.065,0,0.125,"ad_exp_company_fur,ad_ext_erie_link_bonus,ad_v2_atlantic_compact,ad_v2_world"
+civic,Strong,global_unrest,-2,-3,-2,-3,-2,-5.00,3.0,"ad_21_exclusion,ad_21_impasse,ad_county_term,ad_exp_law_federal,ad_ext_freedom_of_conscience_bonus,ad_legal_aid,ad_mediators,ad_v04_emancipation_transition,ad_v04_reconstruction_a,ad_v04_reconstruction_b,ad_v04_rights,ad_v04_union_pressure,ad_v2_deputies,ad_v2_federalist,ad_v2_freedom,ad_v2_jury,ad_v2_republican,ad_v2_voice"
+civic,Strong,governing_capacity,0,0,150,0,210,0,210,ad_v2_union
+civic,Strong,governing_capacity_modifier,0,0,0.1,0,0.1,0,0.1,
+civic,Strong,improve_relation_modifier,0,0,0.1,0,0.10,0,0.27,"ad_21_quota,ad_v2_envoys,ad_v2_exchange"
+civic,Strong,inflation_reduction,0,0,0.1,0,0.1,-0.05,0.150,"ad_fiscal_window,ad_v2_specie,ad_v2_squeeze"
+civic,Strong,land_maintenance_modifier,0,-0.05,0,-0.05,0,-0.09,0.13,"ad_21_regulars,ad_21_roll,ad_v2_supply"
+civic,Strong,land_morale,0.1,0.1,0.1,0.1,0.1,0.1,0.13,ad_21_regulars
+civic,Strong,merchants,0,0,0,0,0,0,0,
+civic,Strong,mil_advisor_cost,0,-0.15,0,-0.15,0,-0.15,0,
+civic,Strong,naval_morale,0,0,0.05,0,0.05,0,0.10,ad_ext_harbour_defences_bonus
+civic,Strong,num_accepted_cultures,2,2,3,2,3,2,4,ad_v2_culture
+civic,Strong,production_efficiency,0,0,0.15,0,0.15,0,0.20,"ad_exp_company_ford,ad_exp_company_steel,ad_v2_ford_capital,ad_v2_interior_compact,ad_v2_invent"
+civic,Strong,republican_tradition,0.3,0.3,0.5,0.3,0.5,0.3,0.5,
+civic,Strong,stability_cost_modifier,-0.1,-0.1,-0.1,-0.1,-0.10,-0.20,-0.07,"ad_v2_council,ad_v2_customs,ad_v2_mandate"
+civic,Strong,state_maintenance_modifier,-0.15,-0.15,-0.15,-0.15,-0.15,-0.245,-0.12,"ad_21_accounts,ad_21_excise,ad_21_tolls,ad_circuit_term"
+civic,Strong,tolerance_heathen,2,2,3,2,3,2,3,
+civic,Strong,tolerance_heretic,5,5,5,5,5,5,5,
+civic,Strong,trade_efficiency,0,0,0.1,0,0.1,0,0.200,"ad_exp_company_standard,ad_exp_law_commercial,ad_ext_open_door_bonus,ad_v2_trade"
+civic,Strong,yearly_corruption,0,-0.1,0,-0.1,0,-0.1,0,
+civic,Strong,years_of_nationalism,0,-5,0,-5,0,-5,0,
+civic,Historical Maximum,adm_advisor_cost,0,-0.25,0,-0.25,0,-0.25,0,
+civic,Historical Maximum,build_cost,0,-0.1,0,-0.1,0,-0.175,0,"ad_housing,ad_priority_0,ad_v2_mill,ad_v2_steel_capital"
+civic,Historical Maximum,colonists,1,1,1,1,1,1,1,
+civic,Historical Maximum,dip_advisor_cost,0,-0.25,0,-0.25,0,-0.25,0,
+civic,Historical Maximum,diplomatic_upkeep,0,0,2,0,2,0,2,
+civic,Historical Maximum,global_colonial_growth,0,0,10,0,10,0,20,ad_v2_survey
+civic,Historical Maximum,global_manpower_modifier,0,0,0.1,0,0.1,0,0.1,
+civic,Historical Maximum,global_sailors_modifier,0,0,0.1,0,0.1,0,0.1,
+civic,Historical Maximum,global_trade_goods_size_modifier,0.2,0.2,0.25,0.2,0.25,0.2,0.30,ad_ext_industrial_standards_bonus
+civic,Historical Maximum,global_trade_power,0,0,0.1,0,0.115,0,0.175,"ad_exp_company_fur,ad_ext_erie_link_bonus,ad_v2_atlantic_compact,ad_v2_world"
+civic,Historical Maximum,global_unrest,-2,-3,-2,-3,-2,-5.00,3.0,"ad_21_exclusion,ad_21_impasse,ad_county_term,ad_exp_law_federal,ad_ext_freedom_of_conscience_bonus,ad_legal_aid,ad_mediators,ad_v04_emancipation_transition,ad_v04_reconstruction_a,ad_v04_reconstruction_b,ad_v04_rights,ad_v04_union_pressure,ad_v2_deputies,ad_v2_federalist,ad_v2_freedom,ad_v2_jury,ad_v2_republican,ad_v2_voice"
+civic,Historical Maximum,governing_capacity,0,0,250,0,310,0,310,ad_v2_union
+civic,Historical Maximum,governing_capacity_modifier,0,0,0.15,0,0.15,0,0.15,
+civic,Historical Maximum,improve_relation_modifier,0,0,0.15,0,0.15,0,0.32,"ad_21_quota,ad_v2_envoys,ad_v2_exchange"
+civic,Historical Maximum,inflation_reduction,0,0,0.15,0,0.15,-0.05,0.200,"ad_fiscal_window,ad_v2_specie,ad_v2_squeeze"
+civic,Historical Maximum,land_maintenance_modifier,0,-0.05,0,-0.05,0,-0.09,0.13,"ad_21_regulars,ad_21_roll,ad_v2_supply"
+civic,Historical Maximum,land_morale,0.1,0.1,0.1,0.1,0.1,0.1,0.13,ad_21_regulars
+civic,Historical Maximum,merchants,0,0,0,0,0,0,0,
+civic,Historical Maximum,mil_advisor_cost,0,-0.25,0,-0.25,0,-0.25,0,
+civic,Historical Maximum,naval_morale,0,0,0.1,0,0.1,0,0.15,ad_ext_harbour_defences_bonus
+civic,Historical Maximum,num_accepted_cultures,2,2,4,2,4,2,5,ad_v2_culture
+civic,Historical Maximum,production_efficiency,0,0,0.15,0,0.15,0,0.20,"ad_exp_company_ford,ad_exp_company_steel,ad_v2_ford_capital,ad_v2_interior_compact,ad_v2_invent"
+civic,Historical Maximum,republican_tradition,0.3,0.3,0.5,0.3,0.5,0.3,0.5,
+civic,Historical Maximum,stability_cost_modifier,-0.1,-0.1,-0.1,-0.1,-0.10,-0.20,-0.07,"ad_v2_council,ad_v2_customs,ad_v2_mandate"
+civic,Historical Maximum,state_maintenance_modifier,-0.25,-0.25,-0.25,-0.25,-0.25,-0.345,-0.22,"ad_21_accounts,ad_21_excise,ad_21_tolls,ad_circuit_term"
+civic,Historical Maximum,tolerance_heathen,3,3,5,3,5,3,5,
+civic,Historical Maximum,tolerance_heretic,5,5,5,5,5,5,5,
+civic,Historical Maximum,trade_efficiency,0,0,0.1,0,0.1,0,0.200,"ad_exp_company_standard,ad_exp_law_commercial,ad_ext_open_door_bonus,ad_v2_trade"
+civic,Historical Maximum,yearly_corruption,0,-0.25,0,-0.25,0,-0.25,0,
+civic,Historical Maximum,years_of_nationalism,0,-5,0,-5,0,-5,0,
+ports,Balanced,adm_advisor_cost,0,-0.1,0,-0.1,0,-0.1,0,
+ports,Balanced,build_cost,-0.1,-0.15,-0.1,-0.15,-0.1,-0.225,-0.1,"ad_housing,ad_priority_0,ad_v2_mill,ad_v2_steel_capital"
+ports,Balanced,colonists,1,1,1,1,1,1,1,
+ports,Balanced,dip_advisor_cost,0,-0.1,0,-0.1,0,-0.1,0,
+ports,Balanced,diplomatic_upkeep,0,0,1,0,1,0,1,
+ports,Balanced,global_colonial_growth,15,15,20,15,20,15,30,ad_v2_survey
+ports,Balanced,global_manpower_modifier,0,0,0.05,0,0.05,0,0.05,
+ports,Balanced,global_sailors_modifier,0,0,0.05,0,0.05,0,0.05,
+ports,Balanced,global_trade_goods_size_modifier,0,0,0.05,0,0.05,0,0.10,ad_ext_industrial_standards_bonus
+ports,Balanced,global_trade_power,0,0,0.05,0,0.065,0,0.125,"ad_exp_company_fur,ad_ext_erie_link_bonus,ad_v2_atlantic_compact,ad_v2_world"
+ports,Balanced,global_unrest,0,-1,0,-1,0,-3.00,5.0,"ad_21_exclusion,ad_21_impasse,ad_county_term,ad_exp_law_federal,ad_ext_freedom_of_conscience_bonus,ad_legal_aid,ad_mediators,ad_v04_emancipation_transition,ad_v04_reconstruction_a,ad_v04_reconstruction_b,ad_v04_rights,ad_v04_union_pressure,ad_v2_deputies,ad_v2_federalist,ad_v2_freedom,ad_v2_jury,ad_v2_republican,ad_v2_voice"
+ports,Balanced,governing_capacity,0,0,100,0,160,0,160,ad_v2_union
+ports,Balanced,governing_capacity_modifier,0,0,0.05,0,0.05,0,0.05,
+ports,Balanced,improve_relation_modifier,0,0,0.05,0,0.05,0,0.22,"ad_21_quota,ad_v2_envoys,ad_v2_exchange"
+ports,Balanced,inflation_reduction,0,0,0.05,0,0.05,-0.05,0.100,"ad_fiscal_window,ad_v2_specie,ad_v2_squeeze"
+ports,Balanced,land_maintenance_modifier,0,-0.05,0,-0.05,0,-0.09,0.13,"ad_21_regulars,ad_21_roll,ad_v2_supply"
+ports,Balanced,land_morale,0.1,0.1,0.1,0.1,0.1,0.1,0.13,ad_21_regulars
+ports,Balanced,merchants,1,1,1,1,1,1,1,
+ports,Balanced,mil_advisor_cost,0,-0.1,0,-0.1,0,-0.1,0,
+ports,Balanced,naval_morale,0,0,0.05,0,0.05,0,0.10,ad_ext_harbour_defences_bonus
+ports,Balanced,num_accepted_cultures,0,0,1,0,1,0,2,ad_v2_culture
+ports,Balanced,production_efficiency,0.1,0.1,0.20,0.1,0.20,0.1,0.25,"ad_exp_company_ford,ad_exp_company_steel,ad_v2_ford_capital,ad_v2_interior_compact,ad_v2_invent"
+ports,Balanced,republican_tradition,0.2,0.2,0.3,0.2,0.3,0.2,0.3,
+ports,Balanced,stability_cost_modifier,0,0,0,0,0.00,-0.10,0.03,"ad_v2_council,ad_v2_customs,ad_v2_mandate"
+ports,Balanced,state_maintenance_modifier,-0.1,-0.1,-0.1,-0.1,-0.1,-0.195,-0.07,"ad_21_accounts,ad_21_excise,ad_21_tolls,ad_circuit_term"
+ports,Balanced,tolerance_heathen,0,0,1,0,1,0,1,
+ports,Balanced,tolerance_heretic,2,2,2,2,2,2,2,
+ports,Balanced,trade_efficiency,0.1,0.1,0.15,0.1,0.15,0.1,0.250,"ad_exp_company_standard,ad_exp_law_commercial,ad_ext_open_door_bonus,ad_v2_trade"
+ports,Balanced,yearly_corruption,0,-0.05,0,-0.05,0,-0.05,0,
+ports,Balanced,years_of_nationalism,0,-3,0,-3,0,-3,0,
+ports,Strong,adm_advisor_cost,0,-0.15,0,-0.15,0,-0.15,0,
+ports,Strong,build_cost,-0.1,-0.2,-0.1,-0.2,-0.1,-0.275,-0.1,"ad_housing,ad_priority_0,ad_v2_mill,ad_v2_steel_capital"
+ports,Strong,colonists,1,1,1,1,1,1,1,
+ports,Strong,dip_advisor_cost,0,-0.15,0,-0.15,0,-0.15,0,
+ports,Strong,diplomatic_upkeep,0,0,1,0,1,0,1,
+ports,Strong,global_colonial_growth,20,20,30,20,30,20,40,ad_v2_survey
+ports,Strong,global_manpower_modifier,0,0,0.1,0,0.1,0,0.1,
+ports,Strong,global_sailors_modifier,0,0,0.1,0,0.1,0,0.1,
+ports,Strong,global_trade_goods_size_modifier,0,0,0.05,0,0.05,0,0.10,ad_ext_industrial_standards_bonus
+ports,Strong,global_trade_power,0,0,0.05,0,0.065,0,0.125,"ad_exp_company_fur,ad_ext_erie_link_bonus,ad_v2_atlantic_compact,ad_v2_world"
+ports,Strong,global_unrest,0,-1,0,-1,0,-3.00,5.0,"ad_21_exclusion,ad_21_impasse,ad_county_term,ad_exp_law_federal,ad_ext_freedom_of_conscience_bonus,ad_legal_aid,ad_mediators,ad_v04_emancipation_transition,ad_v04_reconstruction_a,ad_v04_reconstruction_b,ad_v04_rights,ad_v04_union_pressure,ad_v2_deputies,ad_v2_federalist,ad_v2_freedom,ad_v2_jury,ad_v2_republican,ad_v2_voice"
+ports,Strong,governing_capacity,0,0,150,0,210,0,210,ad_v2_union
+ports,Strong,governing_capacity_modifier,0,0,0.1,0,0.1,0,0.1,
+ports,Strong,improve_relation_modifier,0,0,0.1,0,0.10,0,0.27,"ad_21_quota,ad_v2_envoys,ad_v2_exchange"
+ports,Strong,inflation_reduction,0,0,0.1,0,0.1,-0.05,0.150,"ad_fiscal_window,ad_v2_specie,ad_v2_squeeze"
+ports,Strong,land_maintenance_modifier,0,-0.05,0,-0.05,0,-0.09,0.13,"ad_21_regulars,ad_21_roll,ad_v2_supply"
+ports,Strong,land_morale,0.1,0.1,0.1,0.1,0.1,0.1,0.13,ad_21_regulars
+ports,Strong,merchants,1,1,1,1,1,1,1,
+ports,Strong,mil_advisor_cost,0,-0.15,0,-0.15,0,-0.15,0,
+ports,Strong,naval_morale,0,0,0.05,0,0.05,0,0.10,ad_ext_harbour_defences_bonus
+ports,Strong,num_accepted_cultures,0,0,1,0,1,0,2,ad_v2_culture
+ports,Strong,production_efficiency,0.15,0.15,0.30,0.15,0.30,0.15,0.35,"ad_exp_company_ford,ad_exp_company_steel,ad_v2_ford_capital,ad_v2_interior_compact,ad_v2_invent"
+ports,Strong,republican_tradition,0.3,0.3,0.5,0.3,0.5,0.3,0.5,
+ports,Strong,stability_cost_modifier,0,0,0,0,0.00,-0.10,0.03,"ad_v2_council,ad_v2_customs,ad_v2_mandate"
+ports,Strong,state_maintenance_modifier,-0.15,-0.15,-0.15,-0.15,-0.15,-0.245,-0.12,"ad_21_accounts,ad_21_excise,ad_21_tolls,ad_circuit_term"
+ports,Strong,tolerance_heathen,0,0,1,0,1,0,1,
+ports,Strong,tolerance_heretic,3,3,3,3,3,3,3,
+ports,Strong,trade_efficiency,0.15,0.15,0.25,0.15,0.25,0.15,0.350,"ad_exp_company_standard,ad_exp_law_commercial,ad_ext_open_door_bonus,ad_v2_trade"
+ports,Strong,yearly_corruption,0,-0.1,0,-0.1,0,-0.1,0,
+ports,Strong,years_of_nationalism,0,-5,0,-5,0,-5,0,
+ports,Historical Maximum,adm_advisor_cost,0,-0.25,0,-0.25,0,-0.25,0,
+ports,Historical Maximum,build_cost,-0.15,-0.25,-0.15,-0.25,-0.15,-0.325,-0.15,"ad_housing,ad_priority_0,ad_v2_mill,ad_v2_steel_capital"
+ports,Historical Maximum,colonists,1,1,1,1,1,1,1,
+ports,Historical Maximum,dip_advisor_cost,0,-0.25,0,-0.25,0,-0.25,0,
+ports,Historical Maximum,diplomatic_upkeep,0,0,2,0,2,0,2,
+ports,Historical Maximum,global_colonial_growth,25,25,35,25,35,25,45,ad_v2_survey
+ports,Historical Maximum,global_manpower_modifier,0,0,0.1,0,0.1,0,0.1,
+ports,Historical Maximum,global_sailors_modifier,0,0,0.1,0,0.1,0,0.1,
+ports,Historical Maximum,global_trade_goods_size_modifier,0,0,0.05,0,0.05,0,0.10,ad_ext_industrial_standards_bonus
+ports,Historical Maximum,global_trade_power,0,0,0.1,0,0.115,0,0.175,"ad_exp_company_fur,ad_ext_erie_link_bonus,ad_v2_atlantic_compact,ad_v2_world"
+ports,Historical Maximum,global_unrest,0,-1,0,-1,0,-3.00,5.0,"ad_21_exclusion,ad_21_impasse,ad_county_term,ad_exp_law_federal,ad_ext_freedom_of_conscience_bonus,ad_legal_aid,ad_mediators,ad_v04_emancipation_transition,ad_v04_reconstruction_a,ad_v04_reconstruction_b,ad_v04_rights,ad_v04_union_pressure,ad_v2_deputies,ad_v2_federalist,ad_v2_freedom,ad_v2_jury,ad_v2_republican,ad_v2_voice"
+ports,Historical Maximum,governing_capacity,0,0,250,0,310,0,310,ad_v2_union
+ports,Historical Maximum,governing_capacity_modifier,0,0,0.15,0,0.15,0,0.15,
+ports,Historical Maximum,improve_relation_modifier,0,0,0.15,0,0.15,0,0.32,"ad_21_quota,ad_v2_envoys,ad_v2_exchange"
+ports,Historical Maximum,inflation_reduction,0,0,0.15,0,0.15,-0.05,0.200,"ad_fiscal_window,ad_v2_specie,ad_v2_squeeze"
+ports,Historical Maximum,land_maintenance_modifier,0,-0.05,0,-0.05,0,-0.09,0.13,"ad_21_regulars,ad_21_roll,ad_v2_supply"
+ports,Historical Maximum,land_morale,0.1,0.1,0.1,0.1,0.1,0.1,0.13,ad_21_regulars
+ports,Historical Maximum,merchants,1,1,1,1,1,1,1,
+ports,Historical Maximum,mil_advisor_cost,0,-0.25,0,-0.25,0,-0.25,0,
+ports,Historical Maximum,naval_morale,0,0,0.1,0,0.1,0,0.15,ad_ext_harbour_defences_bonus
+ports,Historical Maximum,num_accepted_cultures,0,0,2,0,2,0,3,ad_v2_culture
+ports,Historical Maximum,production_efficiency,0.2,0.2,0.35,0.2,0.35,0.2,0.40,"ad_exp_company_ford,ad_exp_company_steel,ad_v2_ford_capital,ad_v2_interior_compact,ad_v2_invent"
+ports,Historical Maximum,republican_tradition,0.3,0.3,0.5,0.3,0.5,0.3,0.5,
+ports,Historical Maximum,stability_cost_modifier,0,0,0,0,0.00,-0.10,0.03,"ad_v2_council,ad_v2_customs,ad_v2_mandate"
+ports,Historical Maximum,state_maintenance_modifier,-0.25,-0.25,-0.25,-0.25,-0.25,-0.345,-0.22,"ad_21_accounts,ad_21_excise,ad_21_tolls,ad_circuit_term"
+ports,Historical Maximum,tolerance_heathen,0,0,2,0,2,0,2,
+ports,Historical Maximum,tolerance_heretic,5,5,5,5,5,5,5,
+ports,Historical Maximum,trade_efficiency,0.2,0.2,0.3,0.2,0.3,0.2,0.400,"ad_exp_company_standard,ad_exp_law_commercial,ad_ext_open_door_bonus,ad_v2_trade"
+ports,Historical Maximum,yearly_corruption,0,-0.25,0,-0.25,0,-0.25,0,
+ports,Historical Maximum,years_of_nationalism,0,-5,0,-5,0,-5,0,

@@ -1,0 +1,15 @@
+spriteTypes = {
+    spriteType = { name = "GFX_ad_g10_board" texturefile = "gfx/interface/ad_g10_board.dds" }
+    spriteType = { name = "GFX_ad_g10_bill" texturefile = "gfx/interface/ad_g10_bill.dds" }
+    spriteType = { name = "GFX_ad_g10_link" texturefile = "gfx/interface/ad_g10_link.dds" }
+    spriteType = { name = "GFX_ad_g10_house0" texturefile = "gfx/interface/ad_g10_house0.dds" }
+    spriteType = { name = "GFX_ad_g10_house1" texturefile = "gfx/interface/ad_g10_house1.dds" }
+    spriteType = { name = "GFX_ad_g10_house2" texturefile = "gfx/interface/ad_g10_house2.dds" }
+    spriteType = { name = "GFX_ad_g10_house3" texturefile = "gfx/interface/ad_g10_house3.dds" }
+    spriteType = { name = "GFX_ad_g10_house4" texturefile = "gfx/interface/ad_g10_house4.dds" }
+    spriteType = { name = "GFX_ad_g10_rift0" texturefile = "gfx/interface/ad_g10_rift0.dds" }
+    spriteType = { name = "GFX_ad_g10_rift1" texturefile = "gfx/interface/ad_g10_rift1.dds" }
+    spriteType = { name = "GFX_ad_g10_rift2" texturefile = "gfx/interface/ad_g10_rift2.dds" }
+    spriteType = { name = "GFX_ad_g10_rift3" texturefile = "gfx/interface/ad_g10_rift3.dds" }
+    spriteType = { name = "GFX_ad_g10_rift4" texturefile = "gfx/interface/ad_g10_rift4.dds" }
+}
