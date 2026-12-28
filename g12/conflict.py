@@ -45,7 +45,7 @@ def departure():
     success='set_country_flag = ad_g10_departed clr_country_flag = ad_12_bound '+setup+' ad_12_open_war = yes'
     # If release produced a subject or wrong territory set, quarantine instead of issuing a second release.
     release=add+' release = ADS '+fix+' '+guard('exists = ADS',guard(check,success)+' else = { set_country_flag = ad_12_quarantine }')+' else = { '+rollback+' }'
-    return guard(FINAL+' '+BOUND+' '+SENT,release)+' clr_country_flag = ad_12_notice'
+    return guard(BOUND+' '+SENT,guard(FINAL,release)+' clr_country_flag = ad_12_notice clr_country_flag = ad_12_bound')
 
 def clock():
     auto=' '.join([ENTRY,no(CONV),no(DONE),RIFT%3,START])
@@ -95,7 +95,7 @@ def desk():
         needs='OR = { has_province_modifier = ad_g11_ruin has_province_modifier = ad_g11_devolution }'
         eligible=[holds(p)+' '+marked(p)+' '+province(p,needs) for p in ids]
         key='works_'+state
-        cond=ENTRY+' '+SPLIT+' '+PEACE+' treasury = 50 '+no(flag('ad_12_'+key))+' '+any_of(eligible)
+        cond=ENTRY+' '+SPLIT+' '+PEACE+' has_country_flag = ad_g11_admin treasury = 50 '+no(flag('ad_12_'+key))+' '+any_of(eligible)
         action=f'set_country_flag = ad_12_{key} add_treasury = -50 '
         for p,c in zip(ids,eligible):
             action+=guard(c,province(p,'remove_province_modifier = ad_g11_ruin remove_province_modifier = ad_g11_devolution '+timed('garrison',365)))+' '
@@ -163,7 +163,16 @@ def wire(root):
     assert piece.count('name = ad_v04_union_crisis_choice')==1
     end=piece.rindex('}')
     piece=piece[:end]+' ad_12_escalate = yes '+piece[end:]
-    gate=ENTRY+' '+BREAK+' '+no(RIFT%4)+' '+no(flag('ad_v04_union_choice'))
+    # Freeze the terminal state on opening the convention, before other windows change the meter.
+    piece=piece.replace('    option = {','    immediate = { '+guard(RIFT%4,'set_country_flag = ad_12_terminal')+' }\n    option = {',1)
+    gate=ENTRY+' '+BREAK+' '+no(flag('ad_12_terminal'))+' '+no(RIFT%4)+' '+no(flag('ad_v04_union_choice'))
     compromise='set_country_flag = ad_v04_union_choice set_country_flag = ad_v04_union_resolved set_country_flag = ad_v2_truce add_stability = -1 add_country_modifier = { name = ad_v2_delay duration = 3650 } '+mod('concession',3650)
     p.write_text(s[:i]+piece+'\n    option = { name = ad_12_concede trigger = { '+gate+' } '+guard(gate,compromise)+' }'+s[j:])
     patchgate(root,'union_settlement','NOT = { has_country_flag = ad_12_bound }')
+
+    # The P3 completion flag admits legal actions. Only the last hearing closes the mission.
+    p=root/'missions/ad_v2.txt'
+    s=p.read_text()
+    a,b=block(s,'ad_reconstruction')
+    entry=block(s[a:b],'trigger')[0]+a
+    p.write_text(s[:entry]+' OR = { NOT = { has_country_flag = ad_g10_departed } has_country_flag = ad_g11_e5111_done } '+s[entry:])

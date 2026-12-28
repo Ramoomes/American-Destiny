@@ -70,6 +70,8 @@ class World(Districts):
             elif k=='add_treasury' and self.scope=='ADS':s['budget']+=int(v)
             elif k=='change_government':s['regime']=v
             elif k=='infantry':s['troops'].append(int(v))
+            elif k=='remove_country_modifier':s['mods'].pop(v,None)
+            elif k=='add_adm_power':s['adm']=s.get('adm',0)+int(v)
             elif k=='switch_tag':s['player']=v
             elif k=='add_casus_belli':s['cb']=ch.scalar('type')
             elif k=='declare_war_with_cb':
@@ -114,6 +116,13 @@ def scenarios(root):
                 assert not s['ads'] and s['mods']['ad_12_concession']==3650 and s['add_stability']==-1
     for k,v in [('capital',932),('cores',set()),('occupied',{932}),('enemy',{932}),('tag','FRA'),('ai','yes')]:
         w=f.fork();w.s[k]=v;w.run('tick');assert 'event' not in w.s
+    terminal=f.fork()
+    terminal.s['ad_21_rift']=4
+    terminal.run('tick')
+    conv=terminal.events['ad_lab_v04.3']
+    terminal.apply(conv.first('immediate'))
+    terminal.s['ad_21_rift']=3
+    assert not terminal.match(conv.children('option')[2].first('trigger'))
     f.run('tick');f.option('ad_lab_v04.3',1)
     f.blocked('union_settlement')
     for i in (0,1):
@@ -176,13 +185,16 @@ def scenarios(root):
             assert before-s['treasury']==50 and s['damage'][932,'ad_g11_garrison']==365 and (2537,'ad_g11_devolution') in s['damage']
         w.fire('reconstruction');w.blocked('reconstruction')
         assert 'ad_v04_reconstruction_started' in s['flags']
-        s['flags'].update(['ad_v04_reconstruction_completed','ad_21_rolls','ad_freedmen_done','ad_schools_done'])
+        w.option('ad_lab_v04.4',i%2)
+        w.option('american_destiny.2111',i%2)
+        s['flags'].update(['ad_freedmen_done','ad_schools_done'])
         w.blocked('rights');w.act('petition');w.choose(i);w.act('petition',False)
         assert w.match(w.t.first('ad_24_can_rights'))
-        s['flags'].add('ad_v04_rights_act');s['mods']['ad_v04_rights']=730
+        w.fire('rights');w.blocked('rights');assert s['mods']['ad_v04_rights']==730
         w.act('withdraw',False);s['mods'].clear()
         if s['damage']:w.act('withdraw',False)
         s['damage'].clear();w.act('withdraw');w.choose(j if i<2 or j else 1);w.act('withdraw',False)
+        assert 'ad_g11_e5111_done' in s['flags']
 
 def check(modes=('war',)):
     with tempfile.TemporaryDirectory() as d:

@@ -1,0 +1,36 @@
+Сценарий,Только проверяемые идеи,Реформа,Права,Временные,Ключ,Без временных,Добавка,Окно совпадения
+Промышленность,US-G03 + US-J04,ad_g11_foundries,shop mint,,global_trade_goods_size_modifier,0.25,0,0.25
+Промышленность,US-G03 + US-J04,ad_g11_foundries,shop mint,,inflation_reduction,0.1,0,0.1
+Промышленность,US-G03 + US-J04,ad_g11_foundries,shop mint,,production_efficiency,0.4,0,0.4
+Закон и рынок,US-H02,ad_g11_customhouse,wharf,ad_exp_law_commercial ad_exp_company_standard,dip_advisor_cost,-0.2,0,-0.2
+Закон и рынок,US-H02,ad_g11_customhouse,wharf,ad_exp_law_commercial ad_exp_company_standard,global_trade_power,0.1,0,0.1
+Закон и рынок,US-H02,ad_g11_customhouse,wharf,ad_exp_law_commercial ad_exp_company_standard,trade_efficiency,0.3,0.05,0.35
+Кредит,US-G01,ad_v2_treasury_reform,clearing,ad_21_bond,build_cost,-0.1,0,-0.1
+Кредит,US-G01,ad_v2_treasury_reform,clearing,ad_21_bond,build_time,0,-0.05,-0.05
+Кредит,US-G01,ad_v2_treasury_reform,clearing,ad_21_bond,governing_capacity_modifier,0.1,0,0.1
+Кредит,US-G01,ad_v2_treasury_reform,clearing,ad_21_bond,inflation_reduction,0.15,0,0.15
+Кредит,US-G01,ad_v2_treasury_reform,clearing,ad_21_bond,interest,-0.5,0.25,-0.25
+Порядок,US-C03,ad_v2_joint_reform,schools,ad_exp_law_federal,adm_advisor_cost,-0.15,0,-0.15
+Порядок,US-C03,ad_v2_joint_reform,schools,ad_exp_law_federal,global_unrest,-3,-0.15,-3.15
+Порядок,US-C03,ad_v2_joint_reform,schools,ad_exp_law_federal,republican_tradition,0.2,0,0.2
+Порядок,US-C03,ad_v2_joint_reform,schools,ad_exp_law_federal,tolerance_heathen,1,0,1
+Традиция,US-C06,ad_v2_joint_reform,county,,dip_advisor_cost,-0.1,0,-0.1
+Традиция,US-C06,ad_v2_joint_reform,county,,diplomatic_upkeep,1,0,1
+Традиция,US-C06,ad_v2_joint_reform,county,,global_unrest,-1,0,-1
+Традиция,US-C06,ad_v2_joint_reform,county,,republican_tradition,0.5,0,0.5
+Советник,US-J01,ad_g10_appointments,college archives,ad_v2_schools,adm_advisor_cost,-0.35,0,-0.35
+Советник,US-J01,ad_g10_appointments,college archives,ad_v2_schools,advisor_cost,-0.1,-0.015,-0.115
+Советник,US-J01,ad_g10_appointments,college archives,ad_v2_schools,global_colonial_growth,10,0,10
+Советник,US-J01,ad_g10_appointments,college archives,ad_v2_schools,governing_capacity,150,0,150
+Советник,US-J01,ad_g10_appointments,college archives,ad_v2_schools,improve_relation_modifier,0.1,0,0.1
+Допуск культур,US-F02,ad_v2_county_reform,relief,,global_manpower_modifier,0.1,0,0.1
+Допуск культур,US-F02,ad_v2_county_reform,relief,,num_accepted_cultures,3,0,3
+Допуск культур,US-F02,ad_v2_county_reform,relief,,tolerance_heathen,2,0,2
+Инфраструктура,US-G05,ad_v2_treasury_reform,clearing,ad_v2_steel_capital,build_cost,-0.25,-0.01,-0.26
+Инфраструктура,US-G05,ad_v2_treasury_reform,clearing,ad_v2_steel_capital,governing_capacity_modifier,0.1,0,0.1
+Инфраструктура,US-G05,ad_v2_treasury_reform,clearing,ad_v2_steel_capital,inflation_reduction,0.15,0,0.15
+Дипломатия,US-H01,ad_g10_appointments,county,,dip_advisor_cost,-0.1,0,-0.1
+Дипломатия,US-H01,ad_g10_appointments,county,,diplomatic_reputation,2,0,2
+Дипломатия,US-H01,ad_g10_appointments,county,,diplomatic_upkeep,1,0,1
+Дипломатия,US-H01,ad_g10_appointments,county,,governing_capacity,150,0,150
+Дипломатия,US-H01,ad_g10_appointments,county,,improve_relation_modifier,0.1,0,0.1

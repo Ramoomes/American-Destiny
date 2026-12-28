@@ -1,0 +1,505 @@
+ID,Ключ,Ед. EU4,Область,Класс,Дней,Путь вызова,Условия,Совместимость,Файл стенда
+ad_v2_tax,global_tax_modifier,0.04,страна,временный,1825,ad_v2_series_0 → ad_colonial_charter → if,G001,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_schools,advisor_cost,-0.015,страна,временный,1825,ad_v2_series_0 → ad_colonial_communities → if,G002,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_trade,trade_efficiency,0.02,страна,временный,1825,ad_v2_series_0 → ad_atlantic_network → if,G003,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_roads,movement_speed,0.04,страна,временный,1825,ad_v2_series_0 → ad_colonial_frontier → if,G004,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_voice,global_unrest,-0.15,страна,временный,1825,ad_v2_series_0 → ad_colonial_assembly → if,G005,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_drill,army_tradition,0.3,страна,временный,1825,ad_v2_series_0 → ad_colonial_defence → if,G006,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_supply,land_maintenance_modifier,-0.04,страна,временный,1825,ad_v2_series_0 → ad_independence_preparation → if,G007,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_harbour_defences_bonus,naval_morale,0.05,страна,временный,1825,ad_v2_series_0 → ad_ext_harbour_defences → if,G008,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_colonial_colleges_bonus,advisor_cost,-0.035,страна,временный,1825,ad_v2_series_0 → ad_ext_colonial_colleges → if,G009,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_freedom_of_conscience_bonus,global_unrest,-0.15,страна,временный,1825,ad_v2_series_0 → ad_ext_freedom_of_conscience → if,G010,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_supply,land_maintenance_modifier,-0.04,страна,временный,1825,ad_v2_series_1 → ad_republic_defence → if,G011,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_valley_forge_bonus,manpower_recovery_speed,0.05,страна,временный,1825,ad_v2_series_1 → ad_ext_valley_forge → if,G012,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_drill,army_tradition,0.3,страна,временный,1825,ad_v2_series_1 → ad_military_academies → if,G013,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_reserve,manpower_recovery_speed,0.05,страна,временный,1825,ad_v2_series_1 → ad_hist_guard → if,G014,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_reserve,manpower_recovery_speed,0.05,страна,временный,1825,ad_v2_series_1 → ad_mobilization → if,G015,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_survey,global_colonial_growth,10,страна,временный,1825,ad_v2_series_1 → ad_northwest_ordinance → if,G016,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_envoys,improve_relation_modifier,0.08,страна,временный,1825,ad_v2_series_1 → ad_native_relations → if,G017,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_survey,global_colonial_growth,10,страна,временный,1825,ad_v2_series_1 → ad_western_expeditions → if,G018,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_roads,movement_speed,0.04,страна,временный,1825,ad_v2_series_1 → ad_continental_routes → if,G019,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_delta,province_trade_power_modifier,0.10,провинция,временный,7300,ad_v2_series_1 → ad_ext_louisiana_agreement → if → if → 893,G020,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_oregon,local_production_efficiency,0.15,провинция,временный,7300,ad_v2_series_1 → ad_ext_oregon_boundary → if → if → 872,G021,не суммировать повторы ID,missions/ad_v2.txt
+ad_mine_circuit,local_unrest,-1,провинция,временный,1825,ad_v2_series_1 → ad_ext_california_prospecting → if → if → 868,G022,не суммировать повторы ID,missions/ad_v2.txt
+ad_mine_circuit,local_unrest,-1,провинция,временный,1825,ad_v2_series_1 → ad_ext_california_prospecting → if → else_if → 869,G023,не суммировать повторы ID,missions/ad_v2.txt
+ad_mine_circuit,local_unrest,-1,провинция,временный,1825,ad_v2_series_1 → ad_ext_california_prospecting → if → else_if → 870,G024,не суммировать повторы ID,missions/ad_v2.txt
+ad_mine_circuit,local_unrest,-1,провинция,временный,1825,ad_v2_series_1 → ad_ext_california_prospecting → if → else_if → 871,G025,не суммировать повторы ID,missions/ad_v2.txt
+ad_mine_circuit,local_unrest,-1,провинция,временный,1825,ad_v2_series_1 → ad_ext_california_prospecting → if → else_if → 4637,G026,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_geology,prestige,0.25,страна,временный,1825,ad_v2_series_1 → ad_ext_california_prospecting → if → else,G027,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_union,governing_capacity,60,страна,постоянный,-1,ad_v2_series_1 → ad_continental_union → if,G028,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_credit,interest,-0.25,страна,временный,1825,ad_v2_series_2 → ad_public_credit → if,G029,не суммировать повторы ID,missions/ad_v2.txt
+ad_fiscal_window,inflation_reduction,0.025,страна,временный,1825,ad_v2_series_2 → ad_ext_federal_revenue → if,G030,не суммировать повторы ID,missions/ad_v2.txt
+ad_broker_network,province_trade_power_modifier,0.15,провинция,временный,3650,ad_v2_series_2 → ad_ext_buttonwood_exchange → if → 965,G031,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_trade,trade_efficiency,0.02,страна,временный,1825,ad_v2_series_2 → ad_inland_trade → if,G032,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_erie_link_bonus,global_trade_power,0.02,страна,временный,3650,ad_v2_series_2 → ad_ext_erie_link → if,G033,не суммировать повторы ID,missions/ad_v2.txt
+ad_fiscal_window,inflation_reduction,0.025,страна,временный,1825,ad_v2_series_2 → ad_ext_bank_reserves → if,G034,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_tax,global_tax_modifier,0.04,страна,временный,1825,ad_v2_series_2 → ad_ext_whiskey_compromise → if,G035,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_mill,build_cost,-0.015,страна,временный,1825,ad_v2_series_2 → ad_early_industry → if,G036,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_charter,trade_steering,0.05,страна,временный,1825,ad_v2_series_2 → ad_corporate_charters → if,G037,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_industrial_standards_bonus,global_trade_goods_size_modifier,0.05,страна,временный,3650,ad_v2_series_2 → ad_ext_industrial_standards → if,G038,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_credit,interest,-0.25,страна,временный,1825,ad_v2_series_2 → ad_financial_resilience → if,G039,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_world,global_trade_power,0.015,страна,постоянный,-1,ad_v2_series_2 → ad_global_markets → if,G040,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_voice,global_unrest,-0.15,страна,временный,1825,ad_v2_series_3 → ad_declaration → if,G041,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_tax,global_tax_modifier,0.04,страна,временный,1825,ad_v2_series_3 → ad_articles → if,G042,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_voice,global_unrest,-0.15,страна,временный,1825,ad_v2_series_3 → ad_bill_of_rights → if,G043,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_council,stability_cost_modifier,-0.04,страна,временный,1825,ad_v2_series_3 → ad_federal_compromise → if,G044,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_courts,global_autonomy,-0.02,страна,временный,1825,ad_v2_series_3 → ad_federal_laws → if,G045,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_federalist_debate_bonus,diplomatic_reputation,0.25,страна,временный,1825,ad_v2_series_3 → ad_ext_federalist_debate → if,G046,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_council,stability_cost_modifier,-0.04,страна,временный,1825,ad_v2_series_3 → ad_union_tensions → if,G047,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_freedom,global_unrest,-0.15,страна,временный,1825,ad_v2_series_3 → ad_emancipation → if,G048,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_repair,build_time,-0.1,страна,временный,1825,ad_v2_series_3 → ad_reconstruction → if,G049,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_council,stability_cost_modifier,-0.04,страна,временный,1825,ad_v2_series_3 → ad_ext_federal_administration → if,G050,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_courts,global_autonomy,-0.02,страна,временный,3650,ad_v2_series_3 → ad_civil_rights → if,G051,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_science,technology_cost,-0.025,страна,временный,1825,ad_v2_series_3 → ad_open_society → if,G052,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_power,prestige,0.5,страна,постоянный,-1,ad_v2_series_3 → ad_global_competition → if,G053,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_power,diplomatic_reputation,0.5,страна,постоянный,-1,ad_v2_series_3 → ad_global_competition → if,G053,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_district,local_tax_modifier,0.05,провинция,временный,7300,ad_v2_series_4 → ad_federal_district → if → capital_scope,G054,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_district,local_development_cost,-0.05,провинция,временный,7300,ad_v2_series_4 → ad_federal_district → if → capital_scope,G054,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_invent,production_efficiency,0.01,страна,временный,3650,ad_v2_series_4 → ad_patent_system → if,G055,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_schools,advisor_cost,-0.015,страна,временный,1825,ad_v2_series_4 → ad_public_education → if,G056,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_welcome,global_tax_modifier,0.03,страна,временный,1825,ad_v2_series_4 → ad_migration_centres → if,G057,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_land_grant_colleges_bonus,development_cost,-0.03,страна,временный,1825,ad_v2_series_4 → ad_ext_land_grant_colleges → if,G058,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_culture,num_accepted_cultures,1,страна,временный,3650,ad_v2_series_4 → ad_melting_pot → if,G059,не суммировать повторы ID,missions/ad_v2.txt
+ad_housing,build_cost,-0.025,страна,временный,1095,ad_v2_series_4 → ad_hist_cities → if,G060,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_science,technology_cost,-0.025,страна,временный,1825,ad_v2_series_4 → ad_research_network → if,G061,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_science,technology_cost,-0.025,страна,временный,1825,ad_v2_series_4 → ad_hist_fellows → if,G062,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_envoys,improve_relation_modifier,0.08,страна,временный,1825,ad_v2_series_5 → ad_recognition → if,G063,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_florida,local_defensiveness,0.10,провинция,временный,7300,ad_v2_series_5 → ad_ext_florida_settlement → if → 926,G064,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_yards,global_ship_cost,-0.05,страна,временный,1825,ad_v2_series_5 → ad_naval_foundations → if,G065,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_envoys,improve_relation_modifier,0.08,страна,временный,1825,ad_v2_series_5 → ad_hemisphere_policy → if,G066,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_treaty,diplomatic_reputation,0.5,страна,временный,1825,ad_v2_series_5 → ad_strategic_partnerships → if,G067,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_supply,land_maintenance_modifier,-0.04,страна,временный,1825,ad_v2_series_5 → ad_allied_supply → if,G068,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_recovery_partnership_bonus,diplomatic_reputation,0.25,страна,временный,3650,ad_v2_series_5 → ad_ext_recovery_partnership → if,G069,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_sea,navy_tradition,0.4,страна,временный,1825,ad_v2_series_5 → ad_blue_water_fleet → if,G070,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_trade,trade_efficiency,0.02,страна,временный,1825,ad_v2_series_5 → ad_pacific_commerce → if,G071,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_naval_supply_network_bonus,naval_forcelimit_modifier,0.1,страна,временный,3650,ad_v2_series_5 → ad_ext_naval_supply_network → if,G072,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_link,trade_steering,0.06,страна,временный,3650,ad_v2_series_5 → ad_interoceanic_link → if,G073,не суммировать повторы ID,missions/ad_v2.txt
+ad_ext_open_door_bonus,trade_efficiency,0.03,страна,временный,3650,ad_v2_series_5 → ad_ext_open_door → if,G074,не суммировать повторы ID,missions/ad_v2.txt
+ad_v2_sea,navy_tradition,0.4,страна,временный,1825,ad_v2_series_5 → ad_hist_cruise → if,G075,не суммировать повторы ID,missions/ad_v2.txt
+ad_21_impasse,global_unrest,1,страна,временный,730,american_destiny.2100 → if,G076,не суммировать повторы ID,events/ad_21.txt
+ad_21_impasse,global_tax_modifier,-0.05,страна,временный,730,american_destiny.2100 → if,G076,не суммировать повторы ID,events/ad_21.txt
+ad_21_post,movement_speed,0.025,страна,временный,730,american_destiny.2100 → option ad_21_e2100_o0,G077,один ответ за вызов,events/ad_21.txt
+ad_21_post,global_tax_modifier,-0.02,страна,временный,730,american_destiny.2100 → option ad_21_e2100_o0,G077,один ответ за вызов,events/ad_21.txt
+ad_21_excise,state_maintenance_modifier,-0.025,страна,временный,730,american_destiny.2100 → option ad_21_e2100_o1,G077,один ответ за вызов,events/ad_21.txt
+ad_21_excise,global_tax_modifier,-0.03,страна,временный,730,american_destiny.2100 → option ad_21_e2100_o1,G077,один ответ за вызов,events/ad_21.txt
+ad_21_regulars,land_maintenance_modifier,0.1,страна,временный,1095,american_destiny.2110 → option ad_21_e2110_o0,G078,один ответ за вызов,events/ad_21.txt
+ad_21_regulars,land_morale,0.03,страна,временный,1095,american_destiny.2110 → option ad_21_e2110_o0,G078,один ответ за вызов,events/ad_21.txt
+ad_21_guard,global_tax_modifier,-0.07,страна,временный,1095,american_destiny.2110 → option ad_21_e2110_o1,G079,один ответ за вызов,events/ad_21.txt
+ad_21_guard,manpower_recovery_speed,-0.05,страна,временный,1095,american_destiny.2110 → option ad_21_e2110_o1,G079,один ответ за вызов,events/ad_21.txt
+ad_21_clerks,global_tax_modifier,-0.03,страна,временный,3650,american_destiny.2111 → option ad_21_e2111_o0,G080,один ответ за вызов,events/ad_21.txt
+ad_21_schools,advisor_cost,0.03,страна,временный,3650,american_destiny.2111 → option ad_21_e2111_o1,G081,один ответ за вызов,events/ad_21.txt
+ad_21_impasse,global_unrest,1,страна,временный,730,american_destiny.2101 → if,G076,не суммировать повторы ID,events/ad_21.txt
+ad_21_impasse,global_tax_modifier,-0.05,страна,временный,730,american_destiny.2101 → if,G076,не суммировать повторы ID,events/ad_21.txt
+ad_21_inspector,interest,-0.05,страна,временный,730,american_destiny.2101 → option ad_21_e2101_o0,G077,один ответ за вызов,events/ad_21.txt
+ad_21_inspector,global_tax_modifier,-0.015,страна,временный,730,american_destiny.2101 → option ad_21_e2101_o0,G077,один ответ за вызов,events/ad_21.txt
+ad_21_tolls,trade_steering,0.015,страна,временный,730,american_destiny.2101 → option ad_21_e2101_o1,G077,один ответ за вызов,events/ad_21.txt
+ad_21_tolls,state_maintenance_modifier,0.03,страна,временный,730,american_destiny.2101 → option ad_21_e2101_o1,G077,один ответ за вызов,events/ad_21.txt
+ad_21_impasse,global_unrest,1,страна,временный,730,american_destiny.2102 → if,G076,не суммировать повторы ID,events/ad_21.txt
+ad_21_impasse,global_tax_modifier,-0.05,страна,временный,730,american_destiny.2102 → if,G076,не суммировать повторы ID,events/ad_21.txt
+ad_21_roll,land_maintenance_modifier,0.03,страна,временный,730,american_destiny.2102 → option ad_21_e2102_o0,G077,один ответ за вызов,events/ad_21.txt
+ad_21_roll,army_tradition,0.15,страна,временный,730,american_destiny.2102 → option ad_21_e2102_o0,G077,один ответ за вызов,events/ad_21.txt
+ad_21_quota,manpower_recovery_speed,-0.03,страна,временный,730,american_destiny.2102 → option ad_21_e2102_o1,G077,один ответ за вызов,events/ad_21.txt
+ad_21_quota,improve_relation_modifier,0.04,страна,временный,730,american_destiny.2102 → option ad_21_e2102_o1,G077,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2200 → option ad_21_e2200_o0 → if → random_owned_province,G082,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2200 → option ad_21_e2200_o1 → if → random_owned_province,G083,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2200 → option ad_21_e2200_o2,G084,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2201 → option ad_21_e2201_o0 → if → random_owned_province,G085,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2201 → option ad_21_e2201_o1 → if → random_owned_province,G086,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2201 → option ad_21_e2201_o2,G087,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2202 → option ad_21_e2202_o0 → if → random_owned_province,G088,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2202 → option ad_21_e2202_o1 → if → random_owned_province,G089,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2202 → option ad_21_e2202_o2,G090,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2203 → option ad_21_e2203_o0 → if → random_owned_province,G091,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2203 → option ad_21_e2203_o1 → if → random_owned_province,G092,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2203 → option ad_21_e2203_o2,G093,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2204 → option ad_21_e2204_o0 → if → random_owned_province,G094,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2204 → option ad_21_e2204_o1 → if → random_owned_province,G095,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2204 → option ad_21_e2204_o2,G096,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2205 → option ad_21_e2205_o0 → if → random_owned_province,G097,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2205 → option ad_21_e2205_o1 → if → random_owned_province,G098,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2205 → option ad_21_e2205_o2,G099,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2206 → option ad_21_e2206_o0 → if → random_owned_province,G100,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2206 → option ad_21_e2206_o1 → if → random_owned_province,G101,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2206 → option ad_21_e2206_o2,G102,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2207 → option ad_21_e2207_o0 → if → random_owned_province,G103,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2207 → option ad_21_e2207_o1 → if → random_owned_province,G104,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2207 → option ad_21_e2207_o2,G105,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2208 → option ad_21_e2208_o0 → if → random_owned_province,G106,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2208 → option ad_21_e2208_o1 → if → random_owned_province,G107,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2208 → option ad_21_e2208_o2,G108,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2209 → option ad_21_e2209_o0 → if → random_owned_province,G109,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2209 → option ad_21_e2209_o1 → if → random_owned_province,G110,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2209 → option ad_21_e2209_o2,G111,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2210 → option ad_21_e2210_o0 → if → random_owned_province,G112,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2210 → option ad_21_e2210_o1 → if → random_owned_province,G113,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2210 → option ad_21_e2210_o2,G114,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2211 → option ad_21_e2211_o0 → if → random_owned_province,G115,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2211 → option ad_21_e2211_o1 → if → random_owned_province,G116,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2211 → option ad_21_e2211_o2,G117,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2212 → option ad_21_e2212_o0 → if → random_owned_province,G118,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2212 → option ad_21_e2212_o1 → if → random_owned_province,G119,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2212 → option ad_21_e2212_o2,G120,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2213 → option ad_21_e2213_o0 → if → random_owned_province,G121,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2213 → option ad_21_e2213_o1 → if → random_owned_province,G122,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2213 → option ad_21_e2213_o2,G123,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2214 → option ad_21_e2214_o0 → if → random_owned_province,G124,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2214 → option ad_21_e2214_o1 → if → random_owned_province,G125,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2214 → option ad_21_e2214_o2,G126,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2215 → option ad_21_e2215_o0 → if → random_owned_province,G127,один ответ за вызов,events/ad_21.txt
+ad_21_college,local_unrest,-0.5,провинция,временный,3650,american_destiny.2215 → option ad_21_e2215_o1 → if → random_owned_province,G128,один ответ за вызов,events/ad_21.txt
+ad_21_exclusion,global_unrest,0.5,страна,временный,730,american_destiny.2215 → option ad_21_e2215_o2,G129,один ответ за вызов,events/ad_21.txt
+ad_21_sound_trade,local_defensiveness,0.05,провинция,временный,3650,american_destiny.2300 → option ad_21_e2300_o0 → if → random_owned_province,G130,один ответ за вызов,events/ad_21.txt
+ad_21_sound_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2300 → option ad_21_e2300_o1 → if → random_owned_province,G130,один ответ за вызов,events/ad_21.txt
+ad_21_hudson_trade,local_tax_modifier,0.05,провинция,временный,3650,american_destiny.2301 → option ad_21_e2301_o0 → if → random_owned_province,G131,один ответ за вызов,events/ad_21.txt
+ad_21_hudson_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2301 → option ad_21_e2301_o1 → if → random_owned_province,G131,один ответ за вызов,events/ad_21.txt
+ad_21_bay_trade,local_tax_modifier,0.05,провинция,временный,3650,american_destiny.2302 → option ad_21_e2302_o0 → if → random_owned_province,G132,один ответ за вызов,events/ad_21.txt
+ad_21_bay_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2302 → option ad_21_e2302_o1 → if → random_owned_province,G132,один ответ за вызов,events/ad_21.txt
+ad_21_coast_trade,local_defensiveness,0.05,провинция,временный,3650,american_destiny.2303 → option ad_21_e2303_o0 → if → random_owned_province,G133,один ответ за вызов,events/ad_21.txt
+ad_21_coast_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2303 → option ad_21_e2303_o1 → if → random_owned_province,G133,один ответ за вызов,events/ad_21.txt
+ad_21_lakes_trade,local_production_efficiency,0.04,провинция,временный,3650,american_destiny.2304 → option ad_21_e2304_o0 → if → random_owned_province,G134,один ответ за вызов,events/ad_21.txt
+ad_21_lakes_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2304 → option ad_21_e2304_o1 → if → random_owned_province,G134,один ответ за вызов,events/ad_21.txt
+ad_21_valley_trade,local_tax_modifier,0.05,провинция,временный,3650,american_destiny.2305 → option ad_21_e2305_o0 → if → random_owned_province,G135,один ответ за вызов,events/ad_21.txt
+ad_21_valley_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2305 → option ad_21_e2305_o1 → if → random_owned_province,G135,один ответ за вызов,events/ad_21.txt
+ad_21_delta_trade,local_tax_modifier,0.05,провинция,временный,3650,american_destiny.2306 → option ad_21_e2306_o0 → if → random_owned_province,G136,один ответ за вызов,events/ad_21.txt
+ad_21_delta_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2306 → option ad_21_e2306_o1 → if → random_owned_province,G136,один ответ за вызов,events/ad_21.txt
+ad_21_prairie_trade,local_production_efficiency,0.04,провинция,временный,3650,american_destiny.2307 → option ad_21_e2307_o0 → if → random_owned_province,G137,один ответ за вызов,events/ad_21.txt
+ad_21_prairie_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2307 → option ad_21_e2307_o1 → if → random_owned_province,G137,один ответ за вызов,events/ad_21.txt
+ad_21_divide_trade,local_production_efficiency,0.04,провинция,временный,3650,american_destiny.2308 → option ad_21_e2308_o0 → if → random_owned_province,G138,один ответ за вызов,events/ad_21.txt
+ad_21_divide_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2308 → option ad_21_e2308_o1 → if → random_owned_province,G138,один ответ за вызов,events/ad_21.txt
+ad_21_desert_trade,local_production_efficiency,0.04,провинция,временный,3650,american_destiny.2309 → option ad_21_e2309_o0 → if → random_owned_province,G139,один ответ за вызов,events/ad_21.txt
+ad_21_desert_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2309 → option ad_21_e2309_o1 → if → random_owned_province,G139,один ответ за вызов,events/ad_21.txt
+ad_21_pacific_trade,local_defensiveness,0.05,провинция,временный,3650,american_destiny.2310 → option ad_21_e2310_o0 → if → random_owned_province,G140,один ответ за вызов,events/ad_21.txt
+ad_21_pacific_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2310 → option ad_21_e2310_o1 → if → random_owned_province,G140,один ответ за вызов,events/ad_21.txt
+ad_21_islands_trade,local_defensiveness,0.05,провинция,временный,3650,american_destiny.2311 → option ad_21_e2311_o0 → if → random_owned_province,G141,один ответ за вызов,events/ad_21.txt
+ad_21_islands_county,local_unrest,-0.5,провинция,временный,3650,american_destiny.2311 → option ad_21_e2311_o1 → if → random_owned_province,G141,один ответ за вызов,events/ad_21.txt
+ad_21_receivership,interest,0.25,страна,временный,730,american_destiny.2400 → option ad_21_e2400_o0 → if,G142,один ответ за вызов,events/ad_21.txt
+ad_exp_company_fur_cooldown,marker,0,страна,временный,365,american_destiny.2400 → option ad_21_e2400_o1 → if,G143,один ответ за вызов,events/ad_21.txt
+ad_21_receivership,interest,0.25,страна,временный,730,american_destiny.2401 → option ad_21_e2401_o0 → if,G144,один ответ за вызов,events/ad_21.txt
+ad_exp_company_steel_cooldown,marker,0,страна,временный,365,american_destiny.2401 → option ad_21_e2401_o1 → if,G145,один ответ за вызов,events/ad_21.txt
+ad_21_receivership,interest,0.25,страна,временный,730,american_destiny.2402 → option ad_21_e2402_o0 → if,G146,один ответ за вызов,events/ad_21.txt
+ad_exp_company_ford_cooldown,marker,0,страна,временный,365,american_destiny.2402 → option ad_21_e2402_o1 → if,G147,один ответ за вызов,events/ad_21.txt
+ad_21_receivership,interest,0.25,страна,временный,730,american_destiny.2403 → option ad_21_e2403_o0 → if,G148,один ответ за вызов,events/ad_21.txt
+ad_exp_company_standard_cooldown,marker,0,страна,временный,365,american_destiny.2403 → option ad_21_e2403_o1 → if,G149,один ответ за вызов,events/ad_21.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 932,G150,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 932,G150,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 2542,G151,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 2542,G151,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 2537,G152,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 2537,G152,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 2538,G153,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 2538,G153,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 2540,G154,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,730,american_destiny.5110 → option ad_g11_e5110_0 → if → if → 2540,G154,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 932,G155,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 932,G155,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 2542,G156,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 2542,G156,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 2537,G157,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 2537,G157,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 2538,G158,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 2538,G158,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_tax_modifier,-0.10,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 2540,G159,один ответ за вызов,events/ad_g11.txt
+ad_g11_survey,local_unrest,1,провинция,временный,1095,american_destiny.5110 → option ad_g11_e5110_1 → if → if → 2540,G159,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_unrest,3,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 932,G160,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_production_efficiency,-0.10,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 932,G160,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_unrest,3,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 2542,G161,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_production_efficiency,-0.10,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 2542,G161,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_unrest,3,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 2537,G162,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_production_efficiency,-0.10,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 2537,G162,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_unrest,3,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 2538,G163,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_production_efficiency,-0.10,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 2538,G163,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_unrest,3,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 2540,G164,один ответ за вызов,events/ad_g11.txt
+ad_g11_codes,local_production_efficiency,-0.10,провинция,временный,2190,american_destiny.5110 → option ad_g11_e5110_2 → if → if → 2540,G164,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,3650,american_destiny.5111 → option ad_g11_e5111_0 → if → if → 932,G165,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,3650,american_destiny.5111 → option ad_g11_e5111_0 → if → if → 2542,G166,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,3650,american_destiny.5111 → option ad_g11_e5111_0 → if → if → 2537,G167,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,3650,american_destiny.5111 → option ad_g11_e5111_0 → if → if → 2538,G168,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,3650,american_destiny.5111 → option ad_g11_e5111_0 → if → if → 2540,G169,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_1 → if → if → 932,G170,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_1 → if → if → 2542,G171,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_1 → if → if → 2537,G172,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_1 → if → if → 2538,G173,один ответ за вызов,events/ad_g11.txt
+ad_g11_protection,local_unrest,-1,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_1 → if → if → 2540,G174,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_unrest,2,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 932,G175,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_tax_modifier,-0.10,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 932,G175,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_unrest,2,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 2542,G176,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_tax_modifier,-0.10,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 2542,G176,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_unrest,2,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 2537,G177,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_tax_modifier,-0.10,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 2537,G177,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_unrest,2,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 2538,G178,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_tax_modifier,-0.10,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 2538,G178,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_unrest,2,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 2540,G179,один ответ за вызов,events/ad_g11.txt
+ad_g11_withdrawal,local_tax_modifier,-0.10,провинция,временный,1825,american_destiny.5111 → option ad_g11_e5111_2 → if → if → 2540,G179,один ответ за вызов,events/ad_g11.txt
+ad_v2_customs,global_tax_modifier,0.05,страна,временный,3650,american_destiny.1 → option ad_g2_constitution_option,G180,один ответ за вызов,events/ad_g2_events.txt
+ad_v2_customs,stability_cost_modifier,0.03,страна,временный,3650,american_destiny.1 → option ad_g2_constitution_option,G180,один ответ за вызов,events/ad_g2_events.txt
+ad_v2_deputies,global_unrest,-0.15,страна,временный,3650,american_destiny.1 → option ad_v2_collectors,G180,один ответ за вызов,events/ad_g2_events.txt
+ad_v2_deputies,global_tax_modifier,-0.02,страна,временный,3650,american_destiny.1 → option ad_v2_collectors,G180,один ответ за вызов,events/ad_g2_events.txt
+ad_project_de_bonus,local_production_efficiency,0.15,провинция,временный,3650,american_destiny.182 → option ad_lab_182_opt0 → 957,G181,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.182 → option ad_lab_182_opt1 → 957,G181,один ответ за вызов,events/ad_lab.txt
+ad_project_pa_bonus,local_production_efficiency,0.20,провинция,временный,3650,american_destiny.490 → option ad_lab_490_opt0 → 955,G182,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.490 → option ad_lab_490_opt1 → 955,G182,один ответ за вызов,events/ad_lab.txt
+ad_project_nj_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.447 → option ad_lab_447_opt0 → 2639,G183,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.447 → option ad_lab_447_opt1 → 2639,G183,один ответ за вызов,events/ad_lab.txt
+ad_project_ga_bonus,local_development_cost,-0.05,провинция,временный,3650,american_destiny.256 → option ad_lab_256_opt0 → 2537,G184,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.256 → option ad_lab_256_opt1 → 2537,G184,один ответ за вызов,events/ad_lab.txt
+ad_project_ct_bonus,local_production_efficiency,0.20,провинция,временный,3650,american_destiny.171 → option ad_lab_171_opt0 → 2010,G185,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.171 → option ad_lab_171_opt1 → 2010,G185,один ответ за вызов,events/ad_lab.txt
+ad_project_ma_bonus,local_tax_modifier,0.15,провинция,временный,3650,american_destiny.412 → option ad_lab_412_opt0 → 968,G186,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.412 → option ad_lab_412_opt1 → 968,G186,один ответ за вызов,events/ad_lab.txt
+ad_project_md_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.415 → option ad_lab_415_opt0 → 953,G187,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.415 → option ad_lab_415_opt1 → 953,G187,один ответ за вызов,events/ad_lab.txt
+ad_project_sc_bonus,local_production_efficiency,0.15,провинция,временный,3650,american_destiny.570 → option ad_lab_570_opt0 → 932,G188,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.570 → option ad_lab_570_opt1 → 932,G188,один ответ за вызов,events/ad_lab.txt
+ad_project_nh_bonus,local_tax_modifier,0.15,провинция,временный,3650,american_destiny.445 → option ad_lab_445_opt0 → 970,G189,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.445 → option ad_lab_445_opt1 → 970,G189,один ответ за вызов,events/ad_lab.txt
+ad_project_va_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.646 → option ad_lab_646_opt0 → 950,G190,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.646 → option ad_lab_646_opt1 → 950,G190,один ответ за вызов,events/ad_lab.txt
+ad_project_ny_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.462 → option ad_lab_462_opt0 → 965,G191,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.462 → option ad_lab_462_opt1 → 965,G191,один ответ за вызов,events/ad_lab.txt
+ad_project_nc_bonus,local_tax_modifier,0.15,провинция,временный,3650,american_destiny.440 → option ad_lab_440_opt0 → 937,G192,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.440 → option ad_lab_440_opt1 → 937,G192,один ответ за вызов,events/ad_lab.txt
+ad_project_ri_bonus,local_production_efficiency,0.15,провинция,временный,3650,american_destiny.550 → option ad_lab_550_opt0 → 967,G193,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.550 → option ad_lab_550_opt1 → 967,G193,один ответ за вызов,events/ad_lab.txt
+ad_project_vt_bonus,local_development_cost,-0.05,провинция,временный,3650,american_destiny.665 → option ad_lab_665_opt0 → 2563,G194,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.665 → option ad_lab_665_opt1 → 2563,G194,один ответ за вызов,events/ad_lab.txt
+ad_project_ky_bonus,local_manpower_modifier,0.15,провинция,временный,3650,american_destiny.384 → option ad_lab_384_opt0 → 940,G195,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.384 → option ad_lab_384_opt1 → 940,G195,один ответ за вызов,events/ad_lab.txt
+ad_project_tn_bonus,local_manpower_modifier,0.15,провинция,временный,3650,american_destiny.607 → option ad_lab_607_opt0 → 918,G196,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.607 → option ad_lab_607_opt1 → 918,G196,один ответ за вызов,events/ad_lab.txt
+ad_project_oh_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.471 → option ad_lab_471_opt0 → 948,G197,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.471 → option ad_lab_471_opt1 → 948,G197,один ответ за вызов,events/ad_lab.txt
+ad_project_la_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.386 → option ad_lab_386_opt0 → 893,G198,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.386 → option ad_lab_386_opt1 → 893,G198,один ответ за вызов,events/ad_lab.txt
+ad_project_in_bonus,local_production_efficiency,0.15,провинция,временный,3650,american_destiny.321 → option ad_lab_321_opt0 → 943,G199,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.321 → option ad_lab_321_opt1 → 943,G199,один ответ за вызов,events/ad_lab.txt
+ad_project_ms_bonus,local_production_efficiency,0.15,провинция,временный,3650,american_destiny.430 → option ad_lab_430_opt0 → 2528,G200,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.430 → option ad_lab_430_opt1 → 2528,G200,один ответ за вызов,events/ad_lab.txt
+ad_project_il_bonus,local_production_efficiency,0.15,провинция,временный,3650,american_destiny.319 → option ad_lab_319_opt0 → 915,G201,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.319 → option ad_lab_319_opt1 → 915,G201,один ответ за вызов,events/ad_lab.txt
+ad_project_al_bonus,local_production_efficiency,0.20,провинция,временный,3650,american_destiny.111 → option ad_lab_111_opt0 → 924,G202,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.111 → option ad_lab_111_opt1 → 924,G202,один ответ за вызов,events/ad_lab.txt
+ad_project_me_bonus,local_tax_modifier,0.15,провинция,временный,3650,american_destiny.416 → option ad_lab_416_opt0 → 2013,G203,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.416 → option ad_lab_416_opt1 → 2013,G203,один ответ за вызов,events/ad_lab.txt
+ad_project_mo_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.426 → option ad_lab_426_opt0 → 902,G204,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.426 → option ad_lab_426_opt1 → 902,G204,один ответ за вызов,events/ad_lab.txt
+ad_project_ar_bonus,local_development_cost,-0.05,провинция,временный,3650,american_destiny.117 → option ad_lab_117_opt0 → 895,G205,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.117 → option ad_lab_117_opt1 → 895,G205,один ответ за вызов,events/ad_lab.txt
+ad_project_mi_bonus,local_production_efficiency,0.20,провинция,временный,3650,american_destiny.420 → option ad_lab_420_opt0 → 945,G206,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.420 → option ad_lab_420_opt1 → 945,G206,один ответ за вызов,events/ad_lab.txt
+ad_project_fl_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.241 → option ad_lab_241_opt0 → 926,G207,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.241 → option ad_lab_241_opt1 → 926,G207,один ответ за вызов,events/ad_lab.txt
+ad_project_tx_bonus,local_manpower_modifier,0.15,провинция,временный,3650,american_destiny.617 → option ad_lab_617_opt0 → 884,G208,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.617 → option ad_lab_617_opt1 → 884,G208,один ответ за вызов,events/ad_lab.txt
+ad_project_ia_bonus,local_development_cost,-0.05,провинция,временный,3650,american_destiny.308 → option ad_lab_308_opt0 → 905,G209,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.308 → option ad_lab_308_opt1 → 905,G209,один ответ за вызов,events/ad_lab.txt
+ad_project_wi_bonus,local_production_efficiency,0.15,провинция,временный,3650,american_destiny.680 → option ad_lab_680_opt0 → 912,G210,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.680 → option ad_lab_680_opt1 → 912,G210,один ответ за вызов,events/ad_lab.txt
+ad_project_ca_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.152 → option ad_lab_152_opt0 → 868,G211,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.152 → option ad_lab_152_opt1 → 868,G211,один ответ за вызов,events/ad_lab.txt
+ad_project_mn_bonus,local_production_efficiency,0.15,провинция,временный,3650,american_destiny.425 → option ad_lab_425_opt0 → 908,G212,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.425 → option ad_lab_425_opt1 → 908,G212,один ответ за вызов,events/ad_lab.txt
+ad_project_or_bonus,local_tax_modifier,0.15,провинция,временный,3650,american_destiny.481 → option ad_lab_481_opt0 → 872,G213,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.481 → option ad_lab_481_opt1 → 872,G213,один ответ за вызов,events/ad_lab.txt
+ad_project_ks_bonus,local_development_cost,-0.05,провинция,временный,3650,american_destiny.378 → option ad_lab_378_opt0 → 898,G214,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.378 → option ad_lab_378_opt1 → 898,G214,один ответ за вызов,events/ad_lab.txt
+ad_project_wv_bonus,local_production_efficiency,0.20,провинция,временный,3650,american_destiny.693 → option ad_lab_693_opt0 → 951,G215,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.693 → option ad_lab_693_opt1 → 951,G215,один ответ за вызов,events/ad_lab.txt
+ad_project_nv_bonus,local_tax_modifier,0.10,провинция,временный,3650,american_destiny.459 → option ad_lab_459_opt0 → 2489,G216,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,5475,american_destiny.459 → option ad_lab_459_opt1 → 2489,G216,один ответ за вызов,events/ad_lab.txt
+ad_project_ne_bonus,local_manpower_modifier,0.15,провинция,временный,3650,american_destiny.442 → option ad_lab_442_opt0 → 901,G217,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.442 → option ad_lab_442_opt1 → 901,G217,один ответ за вызов,events/ad_lab.txt
+ad_project_co_bonus,local_tax_modifier,0.10,провинция,временный,3650,american_destiny.166 → option ad_lab_166_opt0 → 889,G218,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,5475,american_destiny.166 → option ad_lab_166_opt1 → 889,G218,один ответ за вызов,events/ad_lab.txt
+ad_project_nd_bonus,local_development_cost,-0.05,провинция,временный,3650,american_destiny.441 → option ad_lab_441_opt0 → 909,G219,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.441 → option ad_lab_441_opt1 → 909,G219,один ответ за вызов,events/ad_lab.txt
+ad_project_sd_bonus,local_development_cost,-0.05,провинция,временный,3650,american_destiny.571 → option ad_lab_571_opt0 → 907,G220,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.571 → option ad_lab_571_opt1 → 907,G220,один ответ за вызов,events/ad_lab.txt
+ad_project_mt_bonus,local_production_efficiency,0.20,провинция,временный,3650,american_destiny.431 → option ad_lab_431_opt0 → 2501,G221,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.431 → option ad_lab_431_opt1 → 2501,G221,один ответ за вызов,events/ad_lab.txt
+ad_project_wa_bonus,local_tax_modifier,0.15,провинция,временный,3650,american_destiny.672 → option ad_lab_672_opt0 → 874,G222,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.672 → option ad_lab_672_opt1 → 874,G222,один ответ за вызов,events/ad_lab.txt
+ad_project_id_bonus,local_tax_modifier,0.10,провинция,временный,3650,american_destiny.311 → option ad_lab_311_opt0 → 2019,G223,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,5475,american_destiny.311 → option ad_lab_311_opt1 → 2019,G223,один ответ за вызов,events/ad_lab.txt
+ad_project_wy_bonus,local_manpower_modifier,0.15,провинция,временный,3650,american_destiny.696 → option ad_lab_696_opt0 → 2504,G224,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.696 → option ad_lab_696_opt1 → 2504,G224,один ответ за вызов,events/ad_lab.txt
+ad_project_ut_bonus,local_development_cost,-0.05,провинция,временный,3650,american_destiny.639 → option ad_lab_639_opt0 → 2490,G225,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.639 → option ad_lab_639_opt1 → 2490,G225,один ответ за вызов,events/ad_lab.txt
+ad_project_ok_bonus,local_manpower_modifier,0.15,провинция,временный,3650,american_destiny.474 → option ad_lab_474_opt0 → 892,G226,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.474 → option ad_lab_474_opt1 → 892,G226,один ответ за вызов,events/ad_lab.txt
+ad_project_nm_bonus,local_development_cost,-0.05,провинция,временный,3650,american_destiny.450 → option ad_lab_450_opt0 → 880,G227,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.450 → option ad_lab_450_opt1 → 880,G227,один ответ за вызов,events/ad_lab.txt
+ad_project_az_bonus,local_production_efficiency,0.20,провинция,временный,3650,american_destiny.125 → option ad_lab_125_opt0 → 877,G228,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.125 → option ad_lab_125_opt1 → 877,G228,один ответ за вызов,events/ad_lab.txt
+ad_project_ak_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.110 → option ad_lab_110_opt0 → 978,G229,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.110 → option ad_lab_110_opt1 → 978,G229,один ответ за вызов,events/ad_lab.txt
+ad_project_hi_bonus,province_trade_power_modifier,0.15,провинция,временный,3650,american_destiny.290 → option ad_lab_290_opt0 → 1240,G230,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.290 → option ad_lab_290_opt1 → 1240,G230,один ответ за вызов,events/ad_lab.txt
+ad_project_dc_bonus,local_tax_modifier,0.05,провинция,временный,3650,american_destiny.180 → option ad_lab_180_opt0 → capital_scope,G231,один ответ за вызов,events/ad_lab.txt
+ad_local_council,local_unrest,-1,провинция,временный,1825,american_destiny.180 → option ad_lab_180_opt1 → capital_scope,G231,один ответ за вызов,events/ad_lab.txt
+ad_german_centre,local_production_efficiency,0.05,провинция,временный,3650,american_destiny.21 → option ad_lab_21_opt0 → 955,G232,один ответ за вызов,events/ad_lab.txt
+ad_pacific_centre,province_trade_power_modifier,0.10,провинция,временный,3650,american_destiny.22 → option ad_lab_22_opt0 → 868,G233,один ответ за вызов,events/ad_lab.txt
+ad_priority_0,build_cost,-0.025,страна,временный,3650,american_destiny.23 → option ad_lab_23_opt0,G180,один ответ за вызов,events/ad_lab.txt
+ad_priority_1,advisor_cost,-0.025,страна,временный,3650,american_destiny.23 → option ad_lab_23_opt1,G180,один ответ за вызов,events/ad_lab.txt
+ad_priority_2,manpower_recovery_speed,0.05,страна,временный,3650,american_destiny.23 → option ad_lab_23_opt2,G180,один ответ за вызов,events/ad_lab.txt
+ad_v2_collection,prestige,0.25,страна,временный,3650,american_destiny.31 → option ad_lab_31_opt0,G180,один ответ за вызов,events/ad_lab.txt
+ad_v2_exchange,improve_relation_modifier,0.05,страна,временный,3650,american_destiny.31 → option ad_lab_31_opt1,G180,один ответ за вызов,events/ad_lab.txt
+ad_v2_injunction,trade_steering,0.04,страна,временный,3650,american_destiny.32 → option ad_lab_32_opt0,G180,один ответ за вызов,events/ad_lab.txt
+ad_v2_injunction,global_tax_modifier,-0.02,страна,временный,3650,american_destiny.32 → option ad_lab_32_opt0,G180,один ответ за вызов,events/ad_lab.txt
+ad_v2_licensing,global_tax_modifier,0.01,страна,временный,3650,american_destiny.32 → option ad_lab_32_opt1,G180,один ответ за вызов,events/ad_lab.txt
+ad_v04_integration,local_unrest,-1,провинция,временный,730,ad_lab_v04.1 → option ad_v04_migration_existing → 965,G234,один ответ за вызов,events/ad_v04_events.txt
+ad_v04_integration,local_unrest,-1,провинция,временный,365,ad_lab_v04.1 → option ad_v04_migration_fallback → if → 965,G235,один ответ за вызов,events/ad_v04_events.txt
+ad_v2_delay,global_autonomy,0.04,страна,временный,1825,ad_lab_v04.3 → option ad_v04_union_peace,G236,один ответ за вызов,events/ad_v04_events.txt
+ad_v2_delay,diplomatic_reputation,-1,страна,временный,1825,ad_lab_v04.3 → option ad_v04_union_peace,G236,один ответ за вызов,events/ad_v04_events.txt
+ad_v04_union_pressure,global_unrest,2,страна,временный,730,ad_lab_v04.3 → option ad_v04_union_crisis_choice,G237,один ответ за вызов,events/ad_v04_events.txt
+ad_v2_delay,global_autonomy,0.04,страна,временный,3650,ad_lab_v04.3 → option ad_12_concede → if,G238,один ответ за вызов,events/ad_v04_events.txt
+ad_v2_delay,diplomatic_reputation,-1,страна,временный,3650,ad_lab_v04.3 → option ad_12_concede → if,G238,один ответ за вызов,events/ad_v04_events.txt
+ad_12_concession,global_unrest,2,страна,временный,3650,ad_lab_v04.3 → option ad_12_concede → if,G238,один ответ за вызов,events/ad_v04_events.txt
+ad_12_concession,global_tax_modifier,-0.15,страна,временный,3650,ad_lab_v04.3 → option ad_12_concede → if,G238,один ответ за вызов,events/ad_v04_events.txt
+ad_12_concession,production_efficiency,-0.10,страна,временный,3650,ad_lab_v04.3 → option ad_12_concede → if,G238,один ответ за вызов,events/ad_v04_events.txt
+ad_v04_reconstruction_b,global_unrest,-0.15,страна,временный,730,ad_lab_v04.4 → option ad_v04_reconstruction_finish,G239,один ответ за вызов,events/ad_v04_events.txt
+ad_v2_classrooms,advisor_cost,-0.025,страна,временный,1825,ad_lab_v04.4 → option ad_v2_teachers,G239,один ответ за вызов,events/ad_v04_events.txt
+ad_v2_classrooms,global_tax_modifier,-0.02,страна,временный,1825,ad_lab_v04.4 → option ad_v2_teachers,G239,один ответ за вызов,events/ad_v04_events.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_english,G240,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_scots,G241,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_irish,G242,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_german,G243,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_french,G244,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_dutch,G245,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_spanish,G246,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_italian,G247,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_chinese,G248,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_nordic,G249,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_polish,G250,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_jewish,G251,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_japanese,G252,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_freed,G253,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_native,G254,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_arrival,global_tax_modifier,-0.02,страна,временный,730,ad_21_petition_ocean,G255,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_graduate,local_tax_modifier,0.03,провинция,временный,3650,ad_21_network → every_owned_province,G256,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_accounts,trade_steering,0.03,страна,временный,1825,ad_21_accounts,G257,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_accounts,state_maintenance_modifier,-0.02,страна,временный,1825,ad_21_accounts,G257,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_depots,local_unrest,-0.5,провинция,временный,3650,ad_21_stagecoach → 872,G258,не суммировать повторы ID,decisions/ad_21.txt
+ad_21_express,movement_speed,0.03,страна,временный,3650,ad_21_junction,G259,не суммировать повторы ID,decisions/ad_21.txt
+ad_g2_chesapeake_integration,local_unrest,-1,провинция,временный,365,ad_g2_virginia_pilot → 950,G260,не суммировать повторы ID,decisions/ad_g2_decisions.txt
+ad_g2_chesapeake_integration,local_unrest,-1,провинция,временный,365,ad_g2_virginia_pilot → 952,G260,не суммировать повторы ID,decisions/ad_g2_decisions.txt
+ad_g2_chesapeake_integration,local_unrest,-1,провинция,временный,365,ad_g2_virginia_pilot → 2549,G260,не суммировать повторы ID,decisions/ad_g2_decisions.txt
+ad_g2_chesapeake_integration,local_unrest,-1,провинция,временный,365,ad_g2_virginia_pilot → 2550,G260,не суммировать повторы ID,decisions/ad_g2_decisions.txt
+ad_g2_chesapeake_integration,local_unrest,-1,провинция,временный,365,ad_g2_virginia_pilot → 4877,G260,не суммировать повторы ID,decisions/ad_g2_decisions.txt
+ad_exp_company_fur_cooldown,marker,0,страна,временный,365,ad_exp_company_fur_cancel,G261,не суммировать повторы ID,decisions/ad_institutions.txt
+ad_exp_company_steel_cooldown,marker,0,страна,временный,365,ad_exp_company_steel_cancel,G262,не суммировать повторы ID,decisions/ad_institutions.txt
+ad_exp_company_ford_cooldown,marker,0,страна,временный,365,ad_exp_company_ford_cancel,G263,не суммировать повторы ID,decisions/ad_institutions.txt
+ad_exp_company_standard_cooldown,marker,0,страна,временный,365,ad_exp_company_standard_cancel,G264,не суммировать повторы ID,decisions/ad_institutions.txt
+ad_circuit_term,state_maintenance_modifier,-0.05,страна,временный,1825,ad_circuit,G265,не суммировать повторы ID,decisions/ad_lab.txt
+ad_county_term,global_unrest,-0.15,страна,временный,1825,ad_county,G266,не суммировать повторы ID,decisions/ad_lab.txt
+ad_route_depot,local_defensiveness,0.10,провинция,временный,1825,ad_survey → 872,G267,не суммировать повторы ID,decisions/ad_lab.txt
+ad_mediators,global_unrest,-0.15,страна,временный,730,ad_mediation,G268,не суммировать повторы ID,decisions/ad_lab.txt
+ad_legal_aid,global_unrest,-0.15,страна,временный,1095,ad_freedmen,G269,не суммировать повторы ID,decisions/ad_lab.txt
+ad_v04_settlement,local_unrest,-1,провинция,временный,730,ad_v04_frontier_settlement → 948,G270,не суммировать повторы ID,decisions/ad_v04_frontier.txt
+ad_v2_jury,global_unrest,-0.15,страна,временный,3650,ad_v2_appeals,G271,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_jury,advisor_cost,0.03,страна,временный,3650,ad_v2_appeals,G271,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_specie,inflation_reduction,0.025,страна,временный,3650,ad_v2_mint,G272,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_homesteads,development_cost,-0.02,страна,временный,3650,ad_v2_land,G273,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_atlantic_compact,global_trade_power,0.015,страна,временный,3650,ad_v2_atlantic,G274,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_interior_compact,production_efficiency,0.01,страна,временный,3650,ad_v2_interior,G275,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_west_compact,movement_speed,0.05,страна,временный,3650,ad_v2_west,G276,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_harbour_centre,local_unrest,-1,провинция,временный,3650,ad_v2_harbour → random_owned_province,G277,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_intake,global_tax_modifier,-0.02,страна,временный,1095,ad_v2_harbour,G278,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_artisans_centre,local_production_efficiency,0.05,провинция,временный,3650,ad_v2_artisans → random_owned_province,G279,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_intake,global_tax_modifier,-0.02,страна,временный,1095,ad_v2_artisans,G280,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_press_centre,local_development_cost,-0.05,провинция,временный,3650,ad_v2_press → random_owned_province,G281,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_v2_intake,global_tax_modifier,-0.02,страна,временный,1095,ad_v2_press,G282,не суммировать повторы ID,decisions/ad_v2_domestic.txt
+ad_g11_ruin,local_tax_modifier,-0.20,провинция,временный,1825,ad_12_recover → if → if → 932,G283,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_production_efficiency,-0.25,провинция,временный,1825,ad_12_recover → if → if → 932,G283,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_unrest,3,провинция,временный,1825,ad_12_recover → if → if → 932,G283,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_tax_modifier,-0.20,провинция,временный,1825,ad_12_recover → if → if → 2542,G284,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_production_efficiency,-0.25,провинция,временный,1825,ad_12_recover → if → if → 2542,G284,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_unrest,3,провинция,временный,1825,ad_12_recover → if → if → 2542,G284,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_tax_modifier,-0.20,провинция,временный,1825,ad_12_recover → if → if → 2537,G285,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_production_efficiency,-0.25,провинция,временный,1825,ad_12_recover → if → if → 2537,G285,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_unrest,3,провинция,временный,1825,ad_12_recover → if → if → 2537,G285,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_tax_modifier,-0.20,провинция,временный,1825,ad_12_recover → if → if → 2538,G286,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_production_efficiency,-0.25,провинция,временный,1825,ad_12_recover → if → if → 2538,G286,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_unrest,3,провинция,временный,1825,ad_12_recover → if → if → 2538,G286,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_tax_modifier,-0.20,провинция,временный,1825,ad_12_recover → if → if → 2540,G287,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_production_efficiency,-0.25,провинция,временный,1825,ad_12_recover → if → if → 2540,G287,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_ruin,local_unrest,3,провинция,временный,1825,ad_12_recover → if → if → 2540,G287,не суммировать повторы ID,common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 932,G288,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,730,ad_12_do_district_command → if → if → 932,G288,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 932,G288,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 2542,G289,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,730,ad_12_do_district_command → if → if → 2542,G289,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 2542,G289,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 2537,G290,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,730,ad_12_do_district_command → if → if → 2537,G290,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 2537,G290,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 2538,G291,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,730,ad_12_do_district_command → if → if → 2538,G291,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 2538,G291,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 2540,G292,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,730,ad_12_do_district_command → if → if → 2540,G292,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,730,ad_12_do_district_command → if → if → 2540,G292,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_production_efficiency,-0.15,провинция,временный,1460,ad_12_do_state_courts → if → if → 932,G293,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_unrest,2,провинция,временный,1460,ad_12_do_state_courts → if → if → 932,G293,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_production_efficiency,-0.15,провинция,временный,1460,ad_12_do_state_courts → if → if → 2542,G294,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_unrest,2,провинция,временный,1460,ad_12_do_state_courts → if → if → 2542,G294,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_production_efficiency,-0.15,провинция,временный,1460,ad_12_do_state_courts → if → if → 2537,G295,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_unrest,2,провинция,временный,1460,ad_12_do_state_courts → if → if → 2537,G295,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_production_efficiency,-0.15,провинция,временный,1460,ad_12_do_state_courts → if → if → 2538,G296,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_unrest,2,провинция,временный,1460,ad_12_do_state_courts → if → if → 2538,G296,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_production_efficiency,-0.15,провинция,временный,1460,ad_12_do_state_courts → if → if → 2540,G297,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_devolution,local_unrest,2,провинция,временный,1460,ad_12_do_state_courts → if → if → 2540,G297,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,365,ad_12_do_works_sc → if → if → 932,G298,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,365,ad_12_do_works_sc → if → if → 932,G298,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,365,ad_12_do_works_sc → if → if → 932,G298,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,365,ad_12_do_works_sc → if → if → 2542,G299,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,365,ad_12_do_works_sc → if → if → 2542,G299,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,365,ad_12_do_works_sc → if → if → 2542,G299,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,365,ad_12_do_works_ga → if → if → 2537,G300,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,365,ad_12_do_works_ga → if → if → 2537,G300,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,365,ad_12_do_works_ga → if → if → 2537,G300,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,365,ad_12_do_works_ga → if → if → 2538,G301,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,365,ad_12_do_works_ga → if → if → 2538,G301,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,365,ad_12_do_works_ga → if → if → 2538,G301,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_tax_modifier,-0.10,провинция,временный,365,ad_12_do_works_ga → if → if → 2540,G302,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_unrest,1,провинция,временный,365,ad_12_do_works_ga → if → if → 2540,G302,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_g11_garrison,local_production_efficiency,-0.10,провинция,временный,365,ad_12_do_works_ga → if → if → 2540,G302,"мера своего округа, администрация по выбору",common/scripted_effects/ad_12.txt
+ad_21_bond,build_time,-0.05,страна,программа P3,1825,ad_24_do_bond → if,G303,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_bond,interest,0.25,страна,программа P3,1825,ad_24_do_bond → if,G303,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_compact,movement_speed,0.04,страна,программа P3,1825,ad_24_do_compact → if,G304,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_compact,global_tax_modifier,-0.02,страна,программа P3,1825,ad_24_do_compact → if,G304,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_0 → if,G305,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_1 → if,G306,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_2 → if,G307,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_3 → if,G308,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_4 → if,G309,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_exp_law_federal,global_unrest,-0.15,страна,программа P3,365,ad_24_do_federal → if,G310,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_exp_law_commercial,trade_efficiency,0.025,страна,программа P3,365,ad_24_do_commercial → if,G311,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_federalist,interest,-0.25,страна,программа P3,3650,ad_24_do_federalist → if,G312,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_federalist,global_unrest,0.5,страна,программа P3,3650,ad_24_do_federalist → if,G312,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_republican,global_tax_modifier,-0.04,страна,программа P3,3650,ad_24_do_republican → if,G313,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_republican,global_unrest,-0.15,страна,программа P3,3650,ad_24_do_republican → if,G313,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_mandate,stability_cost_modifier,-0.06,страна,программа P3,1825,ad_24_do_union_settlement → if,G314,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v04_emancipation_transition,global_unrest,1,страна,программа P3,730,ad_24_do_emancipation → if,G315,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v04_reconstruction_a,global_unrest,-0.2,страна,программа P3,730,ad_24_do_reconstruction → if,G316,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v04_rights,global_unrest,-0.15,страна,программа P3,730,ad_24_do_rights → if,G317,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v04_integration,local_unrest,-1,провинция,программа P3,730,ad_24_do_migration_expand → if → 965,G318,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_exp_company_fur,global_trade_power,0.025,страна,программа P3,365,ad_24_do_charter_fur → if,G319,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_21_works_fur,trade_steering,0.025,страна,программа P3,365,ad_24_do_charter_fur → if → if,G320,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_exp_company_steel,production_efficiency,0.01,страна,программа P3,365,ad_24_do_charter_steel → if,G321,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_21_works_steel,global_ship_cost,-0.025,страна,программа P3,365,ad_24_do_charter_steel → if → if,G322,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_exp_company_ford,production_efficiency,0.01,страна,программа P3,365,ad_24_do_charter_ford → if,G323,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_21_works_ford,build_time,-0.03,страна,программа P3,365,ad_24_do_charter_ford → if → if,G324,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_exp_company_standard,trade_efficiency,0.025,страна,программа P3,365,ad_24_do_charter_standard → if,G325,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_21_works_standard,naval_maintenance_modifier,-0.025,страна,программа P3,365,ad_24_do_charter_standard → if → if,G326,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_fur → if → if,G327,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_fur → if → if,G327,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_fur_capital,trade_steering,0.05,страна,программа P3,3650,ad_24_do_invest_fur → if → else,G328,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_steel → if → if,G329,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_steel → if → if,G329,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_steel_capital,build_cost,-0.01,страна,программа P3,3650,ad_24_do_invest_steel → if → else,G330,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_ford → if → if,G331,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_ford → if → if,G331,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_ford_capital,production_efficiency,0.01,страна,программа P3,3650,ad_24_do_invest_ford → if → else,G332,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_standard → if → if,G333,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_standard → if → if,G333,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_standard_capital,naval_maintenance_modifier,-0.05,страна,программа P3,3650,ad_24_do_invest_standard → if → else,G334,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
