@@ -1,0 +1,55 @@
+{
+  "batches": {
+    "concede": {
+      "exit_code": 0,
+      "results": {
+        "concede_0": "pass",
+        "concede_1": "pass",
+        "concede_10": "pass",
+        "concede_11": "pass",
+        "concede_12": "pass",
+        "concede_13": "pass",
+        "concede_14": "pass",
+        "concede_15": "pass",
+        "concede_16": "pass",
+        "concede_17": "pass",
+        "concede_18": "pass",
+        "concede_19": "pass",
+        "concede_2": "pass",
+        "concede_3": "pass",
+        "concede_4": "pass",
+        "concede_5": "pass",
+        "concede_6": "pass",
+        "concede_7": "pass",
+        "concede_8": "pass",
+        "concede_9": "pass"
+      },
+      "tests_sha256": "913f643e5ad9a526664a41b5deeab3e148deb749255a798d2f3c4dfd09860c18"
+    },
+    "settle": {
+      "exit_code": 0,
+      "results": {
+        "settle_0": "pass",
+        "settle_1": "pass",
+        "settle_10": "pass",
+        "settle_11": "pass",
+        "settle_12": "pass",
+        "settle_13": "pass",
+        "settle_14": "pass",
+        "settle_15": "pass",
+        "settle_2": "pass",
+        "settle_3": "pass",
+        "settle_4": "pass",
+        "settle_5": "pass",
+        "settle_6": "pass",
+        "settle_7": "pass",
+        "settle_8": "pass",
+        "settle_9": "pass"
+      },
+      "tests_sha256": "67ce6d308ed1038053f75357f095a167d74e0764a0b7330afab557a2dcdd8696"
+    }
+  },
+  "binary_sha256": "d8164b4cf8cc1051d314af59c40cb8e199810e1a7a1bd5a0bc877da018a6ddfb",
+  "layer": "offline",
+  "tool": "foch-cli 0.0.3\ncwt-schema 65c982ce6fb8940ae2c10e244c22ba0bc67943b58ebfe6b7e2057ba7b161b5bf (embedded)"
+}
