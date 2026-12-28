@@ -1,3 +1,7 @@
+# G10 на проверке · 28.12.2026
+
+Ветка feature/g10-advanced-government. [Изолированные кандидаты A–E](g10/REPORT.md) от dev1, [испытания](g10/TESTS.md), [результаты](../g10/receipt.json). Открыты UI в EU4/GEKS, баланс и территориальная война. G09 в работе. В dist изменений нет.
+
 # v2.4 dev1 · 27.12.2026 · G09 в работе
 
 [Контрольная точка и команды](WORK-CHECKPOINT.md) · [Отчёт](v24/REPORT.md) · [Задачи DOT](v24/DOT.md) · [Проверка хранения](v24/STORAGE.md). Ветка feature/v24-government-overhaul. Проверены четыре ZIP, исходники и кворум. 244 STATIC PASS, 102 SIMULATION PASS, 0 FAIL, 60 UNSUPPORTED, 22 BLOCKED, 5 NOT TESTED. Следующий шаг — проверка потери поставщика и пояснения по хартиям. Игровая приёмка, GEKS и H11 открыты. G09 не закрыт.

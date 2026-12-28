@@ -1,3 +1,5 @@
+**[G10 · экспериментальная ветка государственного управления](docs/g10/REPORT.md)** · [Интерфейс](g10/preview.svg) · [Проверки](docs/g10/TESTS.md). В dist остаётся v2.4 dev1.
+
 # American Destiny
 
 Национальное расширение США для Europa Universalis IV 1.37.5. Рабочая ветка **v2.4 Government Overhaul dev1** (промежуточная сборка, игровая приёмка открыта).

@@ -1,3 +1,7 @@
+# G10 · 28.12.2026
+
+[Контрольная точка](docs/WORK-CHECKPOINT.md) · [Результат A–E](docs/g10/REPORT.md) · [Адаптер](g10/README.md) · [Тесты](docs/g10/TESTS.md). Для этой ветки сначала читать G10, затем исходные контракты G09.
+
 # American Destiny · v2.4 dev1 · feature/v24-government-overhaul
 
 1. [AGENTS](AGENTS.md), [статус](docs/STATUS.md), [контрольная точка](docs/WORK-CHECKPOINT.md), [трекер](progress/README.md).
