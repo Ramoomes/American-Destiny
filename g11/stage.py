@@ -91,7 +91,7 @@ if __name__=='__main__':
     p.add_argument('--expected')
     for key,default in [('width',1280),('height',720),('x',535),('y',64),('scale',1.0)]:
         p.add_argument('--'+key,type=type(default),default=default)
-    p.add_argument('--extra',choices=['civic','ports','institutions','privileges','split'])
+    p.add_argument('--extra',choices=['civic','ports','institutions','privileges','scaled','split','federal','mercantile'])
     a=p.parse_args()
     if bool(a.layout)!=bool(a.expected):p.error('provide both --layout and --expected (SHA-256)')
     stage(**vars(a))
