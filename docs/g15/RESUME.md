@@ -18,3 +18,14 @@ STATIC PASS · четыре SHA G13 и 8 тестов python -B -m unittest disc
 
 Предыдущий подтверждённый SHA [142bbe46](https://github.com/Ramoomes/American-Destiny/commit/142bbe468fa0b6eee1891bc229d46ec6dfadaff5). Дальше — проверить имена и размеры через selection.json и задать геометрию G15.
 
+
+## CP1 · PARTIAL
+
+Геометрия и реестр 30 ссылок и 13 авторских ресурсов. Лист 00-components сгенерирован локально. Подключение Drive включено владельцем, пока нет доступных файловых операций.
+
+STATIC PASS · python -B g15/style.py и python -B g15/proof.py ../private. Размеры 13 DDS совпадают. ENGINE и VISUAL NOT TESTED.
+
+Изменены docs/g15/ASSET_PROVENANCE.csv, docs/g15/DESIGN_SYSTEM.md, g15/proof.py, g15/style.py. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [649f23ce](https://github.com/Ramoomes/American-Destiny/commit/649f23ceea888c5ecda56dbb04e753ab05e5dfbf). Дальше — собрать окно и подключить единые действия.
+
