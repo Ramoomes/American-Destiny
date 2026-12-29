@@ -62,6 +62,8 @@ def pages(layers):
     economy(add,layers)
     from lands15 import lands
     lands(add,layers)
+    from civil15 import civil
+    civil(add,layers)
     # EXTENSIONS
     return book
 def choices(items):
