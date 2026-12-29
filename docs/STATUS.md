@@ -1,5 +1,8 @@
 # Статус разработки
 
+## 29.12.2026 · G4-D / M09: библиотека интерфейса EU4
+[Как найти оригинал](EU4_ASSET_LIBRARY.md). Поиск по трём каталогам проверен в облаке. Это инструмент разработки, не новая сборка мода. Для игровой разработки см. [текущую контрольную точку G13](https://github.com/Ramoomes/American-Destiny/blob/f6f9042941c62c1aaed91becd8c316d94df315d6/docs/WORK-CHECKPOINT.md). Отображение и взаимодействие в EU4/GEKS не проверялись.
+
 ## 26.12.2026 · American Destiny 1.7 LAB
 [Контрольная точка](https://github.com/Ramoomes/American-Destiny/blob/dev/g2-static/docs/WORK-CHECKPOINT.md) · [Версия 3c83919](https://github.com/Ramoomes/American-Destiny/tree/3c839190ee5768a0438c316a15844073cdf0d0de) · [Сборки](https://github.com/Ramoomes/American-Destiny/tree/3c839190ee5768a0438c316a15844073cdf0d0de/releases/lab) · [Испытания](https://github.com/Ramoomes/American-Destiny/blob/3c839190ee5768a0438c316a15844073cdf0d0de/docs/LAB-17.md) · [Бюджет](https://github.com/Ramoomes/American-Destiny/blob/3c839190ee5768a0438c316a15844073cdf0d0de/data/ad_bounds.csv)
 

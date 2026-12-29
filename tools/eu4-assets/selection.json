@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "controls",
+    "title": "Кнопки и навигация",
+    "cards": [
+      {
+        "sprite": "GFX_button_straight_87_32",
+        "label": "Назад / действие",
+        "source": "base",
+        "texture": "gfx/interface/button_straight_87_32.dds",
+        "definition": "interface/general_stuff.gfx",
+        "line": 1856,
+        "preview": "preview/002784.png",
+        "width": "87",
+        "height": "32",
+        "frames": "",
+        "sha256_raw": "9505190661ba7d4819147948724412d78940d19fe9da063e792459bf27cd7dd0"
+      },
+      {
+        "sprite": "GFX_standard_button_105",
+        "label": "Текстовая кнопка",
+        "source": "base",
+        "texture": "gfx/interface/standard_button_105.dds",
+        "definition": "interface/general_stuff.gfx",
+        "line": 1929,
+        "preview": "preview/008383.png",
+        "width": "105",
+        "height": "31",
+        "frames": "",
+        "sha256_raw": "9b2c937d1cc87a5d8c5c354b8e0c9992557114a6eab197fe84d067ee377ad930"
+      },
+      {
+        "sprite": "GFX_checkbox_gold_24",
+        "label": "Флажок",
+        "source": "base",
+        "texture": "gfx/interface/checkbox_gold_24.dds",
+        "definition": "interface/general_stuff.gfx",
+        "line": 36,
+        "preview": "preview/002900.png",
+        "width": "48",
+        "height": "24",
+        "frames": "2",
+        "sha256_raw": "a5e4b1ba60bada6feeee5379202c368004c1add6c81ec6afab47b4a631efc011"
+      },
+      {
+        "sprite": "GFX_arrow_left_small",
+        "label": "Стрелка назад",
+        "source": "base",
+        "texture": "gfx/interface/arrow_left_small.dds",
+        "definition": "interface/general_stuff.gfx",
+        "line": 1985,
+        "preview": "preview/002175.png",
+        "width": "24",
+        "height": "24",
+        "frames": "",
+        "sha256_raw": "08723324ffe18cee48aef75bd15e6ca71c9c542df6a4a439da509baf5c327eae"
+      },
+      {
+        "sprite": "GFX_scroll_drager",
+        "label": "Ползунок прокрутки",
+        "source": "base",
+        "texture": "gfx/interface/scroll_drager.dds",
+        "definition": "interface/general_stuff.gfx",
+        "line": 2043,
+        "preview": "preview/008092.png",
+        "width": "16",
+        "height": "16",
+        "frames": "",
+        "sha256_raw": "7c807d8f7dd619d8b66a311b2b2920acb7ca33e0cab9b0c947f73438fb40aeaf"
+      },
+      {
+        "sprite": "GFX_tab_domestic_government",
+        "label": "Вкладка правительства",
+        "source": "base",
+        "texture": "gfx/interface/tab_domestic_government.dds",
+        "definition": "interface/general_stuff.gfx",
+        "line": 1235,
+        "preview": "preview/008505.png",
+        "width": "90",
+        "height": "47",
+        "frames": "2",
+        "sha256_raw": "12fd53a54cbc665acbdfa2617df55f2e4415dcad61f0475ce0dc64e5936fed8d"
+      }
+    ]
+  },
+  {
+    "slug": "frames",
+    "title": "Панели, рамки и фон",
+    "cards": [
+      {
+        "sprite": "GFX_achievements_bg",
+        "label": "Фон панели",
+        "source": "base",
+        "texture": "gfx/interface/modifier_bg.dds",
+        "definition": "interface/achievements.gfx",
+        "line": 3,
+        "preview": "preview/007476.png",
+        "width": "795",
+        "height": "605",
+        "frames": "",
+        "sha256_raw": "9a993d478791bc780a09208fe8fc735b4f29ae01798e82f2c65cd0ca91778a76"
+      },
+      {
+        "sprite": "GFX_country_government_view_bg",
+        "label": "Окно правительства",
+        "source": "base",
+        "texture": "gfx/interface/country_government_view_bg.dds",
+        "definition": "interface/countrystabilityview.gfx",
+        "line": 464,
+        "preview": "preview/003070.png",
+        "width": "576",
+        "height": "590",
+        "frames": "",
+        "sha256_raw": "421ca1a3279270fea6dbd94c2f459329b86c65680008730cc132734b5b8ed68d"
+      },
+      {
+        "sprite": "GFX_policy_icon_frame",
+        "label": "Рамка политики",
+        "source": "base",
+        "texture": "gfx/interface/policy_icon_frame.dds",
+        "definition": "interface/countrydecisionsview.gfx",
+        "line": 32,
+        "preview": "preview/007677.png",
+        "width": "100",
+        "height": "49",
+        "frames": "",
+        "sha256_raw": "25cb225b55bbef88a284ccdbb0e2323f26c170071e102a2aa7f734fcfea3b6b5"
+      },
+      {
+        "sprite": "GFX_country_modifier_frame",
+        "label": "Рамка модификатора",
+        "source": "base",
+        "texture": "gfx/interface/country_modifier_frame.dds",
+        "definition": "interface/countrycourtview.gfx",
+        "line": 113,
+        "preview": "preview/003094.png",
+        "width": "31",
+        "height": "31",
+        "frames": "",
+        "sha256_raw": "5bb46643c4ae5712d9eeb738b9cc676b6b33d839d700b322a7a1ede6109b4ae6"
+      },
+      {
+        "sprite": "GFX_age_frame_addon_golden",
+        "label": "Золотой орнамент",
+        "source": "base",
+        "texture": "gfx/interface/ages/age_frame_addon_golden.dds",
+        "definition": "interface/ages_view.gfx",
+        "line": 162,
+        "preview": "preview/002054.png",
+        "width": "63",
+        "height": "61",
+        "frames": "",
+        "sha256_raw": "aa62d3c1fbce251fa71654ab032c5d08832f82bc8134ed79b370f657190f4a47"
+      },
+      {
+        "sprite": "GFX_institution_progress_frame",
+        "label": "Рамка прогресса",
+        "source": "base",
+        "texture": "gfx/interface/institutions/institution_progress_frame.dds",
+        "definition": "interface/countrytechnologyview.gfx",
+        "line": 357,
+        "preview": "preview/005553.png",
+        "width": "328",
+        "height": "28",
+        "frames": "",
+        "sha256_raw": "3f3cc5a1ac1976313fce4145e5ccdce4ec5a31d0d234ba35c480cd6977d0eaf0"
+      }
+    ]
+  },
+  {
+    "slug": "missions",
+    "title": "Дерево миссий",
+    "cards": [
+      {
+        "sprite": "GFX_mission_icons_frame",
+        "label": "Обычная рамка",
+        "source": "base",
+        "texture": "gfx/interface/missions/mission_icons_frame.dds",
+        "definition": "interface/countrymissionsview.gfx",
+        "line": 123,
+        "preview": "preview/007401.png",
+        "width": "103",
+        "height": "123",
+        "frames": "",
+        "sha256_raw": "1d08fc44bac7a4ad16246ff27907aa29be76c3a6f783d4d85a11ab6a52f013ac"
+      },
+      {
+        "sprite": "GFX_mission_icons_frame_locked",
+        "label": "Закрытая миссия",
+        "source": "base",
+        "texture": "gfx/interface/missions/mission_icons_frame_locked.dds",
+        "definition": "interface/countrymissionsview.gfx",
+        "line": 128,
+        "preview": "preview/007403.png",
+        "width": "103",
+        "height": "123",
+        "frames": "",
+        "sha256_raw": "9cb9a33454e325a4c477afa7b8560ce6b8d13ed552924851411862d6f9b2cb83"
+      },
+      {
+        "sprite": "GFX_mission_icons_frame_complete",
+        "label": "Выполненная миссия",
+        "source": "base",
+        "texture": "gfx/interface/missions/mission_icons_frame_complete.dds",
+        "definition": "interface/countrymissionsview.gfx",
+        "line": 133,
+        "preview": "preview/007402.png",
+        "width": "103",
+        "height": "123",
+        "frames": "",
+        "sha256_raw": "2b1b4917ed339e30ed77d97a1097dfdce24a0aba9e7e8482dac1c73416786997"
+      },
+      {
+        "sprite": "gfx_arrow_right_out",
+        "label": "Ветка вправо",
+        "source": "base",
+        "texture": "gfx/interface/missions/arrow_right_out.dds",
+        "definition": "interface/countrymissionsview.gfx",
+        "line": 105,
+        "preview": "preview/005917.png",
+        "width": "39",
+        "height": "16",
+        "frames": "",
+        "sha256_raw": "b26a31536b56f6c6b1c63a9c91459786beab7feddc3e8635138ab2e1b7a35b5e"
+      },
+      {
+        "sprite": "GFX_mission_entry_conditions",
+        "label": "Условия",
+        "source": "base",
+        "texture": "gfx/interface/mission_entry_conditions.dds",
+        "definition": "interface/countrymissionsview.gfx",
+        "line": 10,
+        "preview": "preview/005906.png",
+        "width": "29",
+        "height": "29",
+        "frames": "",
+        "sha256_raw": "6eea50b595ce1c788cb70e9ef5c598b593528c541ce7ae476eb207ab88ee5e03"
+      },
+      {
+        "sprite": "GFX_mission_entry_rewards",
+        "label": "Награды",
+        "source": "base",
+        "texture": "gfx/interface/mission_entry_rewards.dds",
+        "definition": "interface/countrymissionsview.gfx",
+        "line": 17,
+        "preview": "preview/005908.png",
+        "width": "29",
+        "height": "29",
+        "frames": "",
+        "sha256_raw": "c7f0a91d119054ab62e148eb56d8edc6b37ccdb150ff63d8712e8c928070b7a9"
+      }
+    ]
+  },
+  {
+    "slug": "government",
+    "title": "Конгресс и правительство",
+    "cards": [
+      {
+        "sprite": "GFX_parliament_bg",
+        "label": "Окно парламента",
+        "source": "base",
+        "texture": "gfx/interface/parliament_bg.dds",
+        "definition": "interface/parliament.gfx",
+        "line": 16,
+        "preview": "preview/007636.png",
+        "width": "548",
+        "height": "694",
+        "frames": "",
+        "sha256_raw": "03e9adcad77db70890ff96f4fdb401adfcb15aba3af4f03483bc63c3757aae8e"
+      },
+      {
+        "sprite": "GFX_parliament_active_debate_slot",
+        "label": "Действующие дебаты",
+        "source": "base",
+        "texture": "gfx/interface/parliament_active_debate_slot.dds",
+        "definition": "interface/parliament.gfx",
+        "line": 22,
+        "preview": "preview/007635.png",
+        "width": "518",
+        "height": "166",
+        "frames": "",
+        "sha256_raw": "3ffd0c32f9523f7e1dbc4f7c27024b9d4f3e0973ac2f1ffdc03f93c6ddfdeecd"
+      },
+      {
+        "sprite": "GFX_parliament_previous_debate_slot",
+        "label": "Завершённые дебаты",
+        "source": "base",
+        "texture": "gfx/interface/parliament_previous_debate_slot.dds",
+        "definition": "interface/parliament.gfx",
+        "line": 28,
+        "preview": "preview/007637.png",
+        "width": "518",
+        "height": "144",
+        "frames": "",
+        "sha256_raw": "7f2f9f0efc770c8d26ac7394b9c5ca7be439e9753afe34fa2674347db8eb8362"
+      },
+      {
+        "sprite": "government_reform_constitution",
+        "label": "Конституция",
+        "source": "base",
+        "texture": "gfx/interface/government_reform_icons/constitution.dds",
+        "definition": "interface/governmentreformicons.gfx",
+        "line": 162,
+        "preview": "preview/003680.png",
+        "width": "57",
+        "height": "57",
+        "frames": "",
+        "sha256_raw": "04b8206846e22eddfcdf92437262c329fa3d16f2cbf6e38ad9dd7f422a39dc9d"
+      },
+      {
+        "sprite": "government_reform_governing_senate",
+        "label": "Сенат",
+        "source": "base",
+        "texture": "gfx/interface/government_reform_icons/dlc/domination/governing_senate.dds",
+        "definition": "interface/governmentreformicons.gfx",
+        "line": 1306,
+        "preview": "preview/003719.png",
+        "width": "57",
+        "height": "57",
+        "frames": "",
+        "sha256_raw": "e0dbd850dc0b94e7345a5a941d3f0212ecd0b4698dde60ddab1cb7f226fe4b8a"
+      },
+      {
+        "sprite": "GFX_mapmode_parliament_seats",
+        "label": "Парламентские места",
+        "source": "base",
+        "texture": "gfx/interface/mapmode_parliament_seats.dds",
+        "definition": "interface/menubar.gfx",
+        "line": 789,
+        "preview": "preview/005796.png",
+        "width": "83",
+        "height": "32",
+        "frames": "2",
+        "sha256_raw": "378d926b8c6bcd13905b7059e149ead3fd9632e1261c9bdfe4eead88fc7c98f8"
+      }
+    ]
+  },
+  {
+    "slug": "icons",
+    "title": "Иконки и показатели",
+    "cards": [
+      {
+        "sprite": "GFX_icon_colonist",
+        "label": "Колонист",
+        "source": "base",
+        "texture": "gfx/interface/icon_colonist.dds",
+        "definition": "interface/general_stuff.gfx",
+        "line": 56,
+        "preview": "preview/004278.png",
+        "width": "46",
+        "height": "46",
+        "frames": "",
+        "sha256_raw": "7017879b160652cc4c496407041b94bfa07a5c497971d3af7248e9ee62dd29b6"
+      },
+      {
+        "sprite": "GFX_text_diplomats",
+        "label": "Дипломаты",
+        "source": "base",
+        "texture": "gfx/interface/ideas_EU4/diplomats.dds",
+        "definition": "interface/texticons.gfx",
+        "line": 243,
+        "preview": "preview/004771.png",
+        "width": "64",
+        "height": "64",
+        "frames": "",
+        "sha256_raw": "13a47ad27dac206daad487d769e848f10afda61659e7efffd7ef0707ead484b7"
+      },
+      {
+        "sprite": "GFX_text_prestige",
+        "label": "Престиж",
+        "source": "base",
+        "texture": "gfx/interface/ideas_EU4/prestige.dds",
+        "definition": "interface/texticons.gfx",
+        "line": 253,
+        "preview": "preview/005299.png",
+        "width": "64",
+        "height": "64",
+        "frames": "",
+        "sha256_raw": "abe21dea6e45af5dd9ce72f660088f6b949dac1bf7414fec069542188883d92e"
+      },
+      {
+        "sprite": "GFX_text_stability",
+        "label": "Стабильность",
+        "source": "base",
+        "texture": "gfx/interface/icon_stability.dds",
+        "definition": "interface/texticons.gfx",
+        "line": 23,
+        "preview": "preview/004477.png",
+        "width": "27",
+        "height": "27",
+        "frames": "",
+        "sha256_raw": "5209960a2f6e04d2bba50b8b4825e28ceb716ef7e5fbf24bf2c46042e23d0e67"
+      },
+      {
+        "sprite": "GFX_text_legitimacy",
+        "label": "Легитимность",
+        "source": "base",
+        "texture": "gfx/interface/ideas_EU4/legitimacy.dds",
+        "definition": "interface/texticons.gfx",
+        "line": 268,
+        "preview": "preview/004986.png",
+        "width": "64",
+        "height": "64",
+        "frames": "",
+        "sha256_raw": "d85b16c4813dec847c592b3c5d14b88eea4549c543c058cba035a7a06740a82a"
+      },
+      {
+        "sprite": "GFX_diplomatic_reputation_icon",
+        "label": "Дипломатическая репутация",
+        "source": "base",
+        "texture": "gfx/interface/diplomatic_reputation_icon.dds",
+        "definition": "interface/countrydiplomacyview.gfx",
+        "line": 470,
+        "preview": "preview/003263.png",
+        "width": "46",
+        "height": "42",
+        "frames": "",
+        "sha256_raw": "e9c1b4ac926f7b6f974339cae524e290b1297cf53af02bd0b94440dc990bb63c"
+      }
+    ]
+  }
+]
