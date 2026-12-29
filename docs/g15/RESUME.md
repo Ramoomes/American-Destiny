@@ -106,3 +106,14 @@ STATIC PASS · python -B g15/layout_test.py и python -B g15/gallery.py ../priva
 
 Предыдущий подтверждённый SHA [f5093ed4](https://github.com/Ramoomes/American-Destiny/commit/f5093ed42994005fc15aac3d85255d5a0d904cb2). Дальше — включить конфигурации и откат в одном помощнике.
 
+
+## CP9a · IN_PROGRESS
+
+Единый сборщик G15 проверяет закреплённый manifest, версии, слои, коллизии и итоговые хеши. T1 включается отдельно, Safe отвергает надстройки.
+
+STATIC PASS · python -B g15/stage15.py --help. Обе Safe по 327 событий, обе Full по 601 на синтетическом стенде, EN и GEKS round trip. Установку ещё не проверяли.
+
+Изменены g15/stage15.py. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [5677d856](https://github.com/Ramoomes/American-Destiny/commit/5677d856fa9456f35c69bf447d0c5fa30e30843b). Дальше — добавить Test.cmd и проверяемый откат через отдельную пару G15.
+
