@@ -1,0 +1,16 @@
+name,profile,requires,excludes,entry,disable
+American_Destiny_2.4_IP1_EN_Experimental,base,EU4 1.37.5 + archive SHA,other AD,congress,fresh pair
+American_Destiny_2.4_IP1_EN_Safe,base,EU4 1.37.5 + archive SHA,other AD,congress,fresh pair
+American_Destiny_2.4_IP1_RU_GEKS_Experimental,base,EU4 1.37.5 + archive SHA,other AD,congress,fresh pair
+American_Destiny_2.4_IP1_RU_GEKS_Safe,base,EU4 1.37.5 + archive SHA,other AD,congress,fresh pair
+law,Experimental,verified republic tree,other reform hosts,state delegation,omit law
+estate,Experimental,local estate files,other estate patches,privileges,omit estate
+war,Experimental,ADS free,south,5 districts,omit war + province
+south,Experimental,ADS free and eligible register,war,up to 33 districts,replace with war
+civic,Experimental,P3,Safe,6000,omit civic and GUI
+foreign,Experimental,credit and P3,Safe,6260–6300,omit foreign and GUI
+gui,Experimental,civic foreign + exact hosts,other government UI,ad_15_panel,omit gui and province
+province,Experimental,gui and war or south,other province UI,provinceview/province_window,omit province
+Full,Experimental,law estate south civic foreign gui province,war,--full,use explicit --layers
+t1,Experimental,Node 24 + exact source,other trade maps,Chesapeake,omit t1 and rebuild
+ideas,deferred,owner choice of 2 + 7 + 1,automatic selection,NATIONAL_IDEAS.csv,unchanged

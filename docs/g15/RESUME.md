@@ -161,3 +161,14 @@ STATIC PASS и SIMULATION PASS · python -B g15/check15.py, g15/layout_test.py, 
 
 Предыдущий подтверждённый SHA [d81341ed](https://github.com/Ramoomes/American-Destiny/commit/d81341ed103231d7a38e950306ad7d07715a5aba). Дальше — сохранить матрицы и трекер, проверить финальный архив с нуля.
 
+
+## CP10d · COMPLETED
+
+Обновлены трекер и матрицы интерфейса и компонентов. Для каждой кнопки записаны оба языка, условия, цена или предложение и путь к событию.
+
+STATIC PASS · python -B g15/matrix15.py. 716 кнопок государственной панели и 66 провинциальных во всех состояниях. Сверка XML с публичными CSV подтвердила 29 задач, 67 записей журнала и 35 формул без личных метаданных или внешних ссылок.
+
+Изменены docs/g15/COMPONENT_MATRIX.csv, docs/g15/UI_IMPLEMENTATION_MATRIX.csv, g15/matrix15.py, progress/American_Destiny_Progress.xlsx, progress/CHANGE_LOG.csv, progress/PROGRESS.csv. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [43be2083](https://github.com/Ramoomes/American-Destiny/commit/43be20831f35d59c669f5df2b1b544ab0aaa0a43). Дальше — зафиксировать сценарии приёмки и 35 вариантов идей, повторно проверить переносимую сборку.
+
