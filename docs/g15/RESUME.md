@@ -1,0 +1,20 @@
+# G15 Complete Test Candidate · восстановление работы
+
+Рабочая ветка feature/g15-native-ui-final-integration. База G14 [142bbe46](https://github.com/Ramoomes/American-Destiny/commit/142bbe468fa0b6eee1891bc229d46ec6dfadaff5). Цель — встроенные панели, завершение механик, автономные проверки и установка в отдельный профиль EU4 1.37.5. Работать от текущего HEAD этой ветки. Последняя запись ниже соответствует коммиту, содержащему её. Точный SHA текущей точки даёт git log -1 -- docs/g15/RESUME.md. Ссылки в записях указывают на подтверждённого предшественника. Старые «дальше» заменяются следующей записью.
+
+## Исходный план
+
+CP0 подготовка. CP1 компоненты. CP2 навигация и Конгресс. CP3 деньги и хартии. CP4 территории. CP5 общество и дипломатия. CP6 провинции и достижения. CP7 механики. CP8 закрытые превью. CP9 сборщик и помощник. CP10 автономная приёмка. До появления записи этап NOT_STARTED. Реализация и автономные испытания отражаются отдельно ниже. Для всех этапов EU4 и игровая визуальная приёмка ENGINE_VERIFICATION_REQUIRED. Не запрашивать промежуточных прогонов.
+
+Исходные зависимости — Python 3.11+, базовые архивы g13/dist, существующие сценарии g14, установленная игра для частного профиля. Использованы встроенные GitHub, терминал, Python. Ни CI, ни внешних платных ресурсов. Исходники и обезличенные реестры в Git. Каталог LosPolos, оригиналы и превью не помещать в Git. Приватные материалы передавать только владельцу. См. [инструкцию](../EU4_ASSET_LIBRARY.md). Полный контракт и исходный реестр действий в [G14](../g14/REPORT.md).
+
+## CP0 · COMPLETED
+
+Проверена G14 и перенесены справочники и средства поиска из main 9429ad7. LosPolos BLOCKED, доступного соединения нет. Визуальные файлы ещё не созданы.
+
+STATIC PASS · четыре SHA G13 и 8 тестов python -B -m unittest discover -s tools/eu4-assets/tests.
+
+Изменены docs/EU4_ASSET_BUTTON_DEMO.md, docs/EU4_ASSET_LIBRARY.md, docs/EU4_ASSET_LIBRARY_REPORT.md, tools/eu4-assets/CONTACTS.md, tools/eu4-assets/README.md, tools/eu4-assets/asset_find.py, tools/eu4-assets/contact_sheets.py, tools/eu4-assets/selection.json, tools/eu4-assets/tests/test_assets.py, tools/eu4-assets/visual-receipt.json. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [142bbe46](https://github.com/Ramoomes/American-Destiny/commit/142bbe468fa0b6eee1891bc229d46ec6dfadaff5). Дальше — проверить имена и размеры через selection.json и задать геометрию G15.
+

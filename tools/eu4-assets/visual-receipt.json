@@ -1,0 +1,180 @@
+{
+  "source_raw_compared_to_catalog": [
+    {
+      "game_path": "common/custom_gui/example.txt",
+      "bytes": 4551,
+      "sha256": "e58a487b50516fb8bd38ff3b9ef71f1b28f6255b9a50ff94dff12c3875961618"
+    },
+    {
+      "game_path": "common/custom_gui/mission_previews.txt",
+      "bytes": 16775,
+      "sha256": "8b5c160b6936c3806c5073c02f58d514c066ed92e247bdc38adf4ef4c44788d4"
+    },
+    {
+      "game_path": "interface/countrydecisionsview.gui",
+      "bytes": 16865,
+      "sha256": "c8501f741a20b7b46020ae5fde330a656f1dbf2331398b43db98c89b7f3cf715"
+    },
+    {
+      "game_path": "interface/general_stuff.gfx",
+      "bytes": 52770,
+      "sha256": "1620da4be0e49e405cf8a8c21a254028587bb515f1838cf9af3360b0ff12210f"
+    },
+    {
+      "game_path": "gfx/interface/button_straight_87_32.dds",
+      "bytes": 11264,
+      "sha256": "9505190661ba7d4819147948724412d78940d19fe9da063e792459bf27cd7dd0"
+    }
+  ],
+  "selected_previews_not_exhaustive": [
+    {
+      "preview": "preview/002784.png",
+      "sha256_preview_observed": "e09468526c32550e35d4e003df3bb9e5150b1285d1bbca4d5ac909207ed9c6b7"
+    },
+    {
+      "preview": "preview/008383.png",
+      "sha256_preview_observed": "0f036a4fb5ee06eab68891b994814cb2daaba9e6753d5f32daab5270a82f5e9c"
+    },
+    {
+      "preview": "preview/002900.png",
+      "sha256_preview_observed": "bedccc7a5d600111bb4ce4099ba8e905876aa24164ecb7fa47f7513196a41a71"
+    },
+    {
+      "preview": "preview/002175.png",
+      "sha256_preview_observed": "1939b2ea6ae549d1807220873be963b33e495a7ea0c280a0b3679629ff03a930"
+    },
+    {
+      "preview": "preview/008092.png",
+      "sha256_preview_observed": "9ad6b01a858c90b564a9ba3ca63afc04341a2c77f69160d82c2994a05b86619d"
+    },
+    {
+      "preview": "preview/008505.png",
+      "sha256_preview_observed": "45c01d894438aea0bd28177f2354e58b1b76c428cae7f6832ad3800138791ccd"
+    },
+    {
+      "preview": "preview/007476.png",
+      "sha256_preview_observed": "5c7d8300009f5514addc6121452fcd208929924c27f50e05eb5f7848bd793900"
+    },
+    {
+      "preview": "preview/003070.png",
+      "sha256_preview_observed": "bbc82fa297fb2695adb4c3930ba9ab7a3fa1b5b234e91a04d462bca4a9944068"
+    },
+    {
+      "preview": "preview/007677.png",
+      "sha256_preview_observed": "968c8ccca91bf61ad762b04f3e6794832c7591da97bf6e8b357ec7a47014a8e8"
+    },
+    {
+      "preview": "preview/003094.png",
+      "sha256_preview_observed": "81c55adc83d62bfb85102ef6a23b1f990e757fe28c1c925dff38074a0686896c"
+    },
+    {
+      "preview": "preview/002054.png",
+      "sha256_preview_observed": "ea577681e0950367691a0f7a3720d5c1c6416f62135110f92c37a9aed0c97ee5"
+    },
+    {
+      "preview": "preview/005553.png",
+      "sha256_preview_observed": "7c550db1b6750fc470a43e1bc76ce3d5341d69e68e7271b8dbad0e33b0efd8be"
+    },
+    {
+      "preview": "preview/007401.png",
+      "sha256_preview_observed": "6d5f39d596705033b02179e82fda6cf86932979922e805b4ebe900986cd5b192"
+    },
+    {
+      "preview": "preview/007403.png",
+      "sha256_preview_observed": "1a8ceeba638bbb8d9d863049550494911404ab6163322d20140d015b8880f122"
+    },
+    {
+      "preview": "preview/007402.png",
+      "sha256_preview_observed": "a8db2d2bfe7dba039f4d7d0853466f182b1bcbcb7aaf146e61a2de53c10620ca"
+    },
+    {
+      "preview": "preview/005917.png",
+      "sha256_preview_observed": "b35f6222fbf286f2c687b76565960c34c752d459ef81a5a456820376d4bf0bbf"
+    },
+    {
+      "preview": "preview/005906.png",
+      "sha256_preview_observed": "421c0cade8ed08bab9ff9242aed63f12d6a5a9d9d4a51bd59ec748a20b6306f1"
+    },
+    {
+      "preview": "preview/005908.png",
+      "sha256_preview_observed": "9aabb74561211da61a897e3eb5c9b414a436e37a09afd420fa97de44941cef1b"
+    },
+    {
+      "preview": "preview/007636.png",
+      "sha256_preview_observed": "6a3d33f46274ca7c8b6fe686eeba95f68b544be6f473b18c7e70578f8294c788"
+    },
+    {
+      "preview": "preview/007635.png",
+      "sha256_preview_observed": "e5790d2feae60ffd9066c4cf8f80b30e3edbc53e9600f58b41502c5175e398e2"
+    },
+    {
+      "preview": "preview/007637.png",
+      "sha256_preview_observed": "ef4b30281f5d3501bf834d685cb0d958a4add1366c081dd24a879c28d4a1e20f"
+    },
+    {
+      "preview": "preview/003680.png",
+      "sha256_preview_observed": "edda045cf47ce5d7e4cdb68b1e5cf220481f55c5c4593e105a012de00b355e0f"
+    },
+    {
+      "preview": "preview/003719.png",
+      "sha256_preview_observed": "62521a1090da123c200b28cc2097238406b25bfdbd55f4e5c782cc9dcfc203bc"
+    },
+    {
+      "preview": "preview/005796.png",
+      "sha256_preview_observed": "fe65dc4c3bc79f2213f2214c2f857a9a20309f1f491fe451c4f5e4d6012ab870"
+    },
+    {
+      "preview": "preview/004278.png",
+      "sha256_preview_observed": "c345a460f60889154a05b467112fc7a8c50870eebd80d1c0d4c59cd56d875ef7"
+    },
+    {
+      "preview": "preview/004771.png",
+      "sha256_preview_observed": "aa9eb5cb7763361d08d867dbf78055f3f2bc4116fd5efb8b21e876b568b2cb6c"
+    },
+    {
+      "preview": "preview/005299.png",
+      "sha256_preview_observed": "c3d446b68458484e373b7b9aa1cf00a3325b32e72fe2cc5435c37260847034b9"
+    },
+    {
+      "preview": "preview/004477.png",
+      "sha256_preview_observed": "b9dbc8c33d79310fb64c4d68d60b397d332626b22dd7f9516479dea0b005e8af"
+    },
+    {
+      "preview": "preview/004986.png",
+      "sha256_preview_observed": "4f669d87bc25bfc6a9c86df0e424cea61bf3b1bc89395e2c31bbc608213547a1"
+    },
+    {
+      "preview": "preview/003263.png",
+      "sha256_preview_observed": "f9be81a9cd1e8f8f299bae4cfd5ee146b625036f8bc972a533278ca3de548472"
+    }
+  ],
+  "sheets": [
+    {
+      "filename": "01-controls.png",
+      "sha256": "6b3edc7f33c9dc25c510e667c095b01b1201bf893e0f4fed003e4c77e85fa8e4",
+      "bytes": 69970
+    },
+    {
+      "filename": "02-frames.png",
+      "sha256": "ecf70061ad710882a04a7b15880b7ee97d0360e8826a774dd1870950c4deb78a",
+      "bytes": 92395
+    },
+    {
+      "filename": "03-missions.png",
+      "sha256": "eced80d3d8e298d6a8ef27af5887c575d7ad19632a196575e644549c3a01f8ab",
+      "bytes": 75826
+    },
+    {
+      "filename": "04-government.png",
+      "sha256": "eb5ee8c7efefc71ba06feb789b465648e3e8c3bb464da03d61c73ae95800c21c",
+      "bytes": 113885
+    },
+    {
+      "filename": "05-icons.png",
+      "sha256": "ec436587ea47823dbc52cb1ecffb95be5e6cbb598eebf2ce3a66aac75bed1945",
+      "bytes": 59536
+    }
+  ],
+  "native_engine_test": false,
+  "first_preview_rgba_matches_original_dds": true
+}
