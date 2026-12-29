@@ -1,0 +1,13 @@
+component,profile,requires,excludes,entry,disable,acceptance
+base,Safe + Experimental,G13 SHA and local missions,other AD versions,ad_24_congress,rebuild clean pair,formation and five columns
+law,Experimental,local republic host,other reform patches,government tiers,omit law,nine reforms plus reserve and judicial gates
+estate,Experimental,local estates,other estate hosts,privileges,omit estate,ten grants and revocation
+war,Experimental,free ADS and G13 hooks,south,automatic crisis,omit war,five-district control
+south,Experimental,free ADS and 11 anchor sets,war,automatic crisis,replace with war,partial roster and bilateral terms
+civic,Experimental,P3,,4000 to 6000,omit civic and GUI,one ledger and one session
+foreign,Experimental,P3 and export credit,,4000 to 6000,omit foreign,consent and settlement
+combined,Experimental,law estate south civic foreign,war,--combined,explicit --layers,all constituents
+gui,Experimental,civic and countrygovernmentview.gui,other government GUI,ad_14_panel,omit gui,event navigation and bond
+province,Experimental,civic and war or south and provinceview.gui,other province GUI,province_window,omit province,exact school ID and payment
+trade,standalone,verified vanilla SHA,other trade maps,tools/patch_trade_t1.mjs,remove separate overlay,observer comparison from 1444
+ideas,deferred,owner selection,automatic selection,g12 catalogue,absent,35 variants preserved

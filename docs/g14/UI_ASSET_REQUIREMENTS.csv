@@ -1,0 +1,14 @@
+section,host,base_candidate,more_assets,data_and_state,layout
+Congress,countrygovernmentview,GFX_button_150_24,2 scales 5 positions each,house rift and first failed bond test,320x150 test at 535 72
+Federalism,4500,GFX_button_straight_87_32,state list and status marks,anchor and registration,paginate
+Corporations,4030,GFX_button_150_24,three slots and supplier marks,contract cost and expiry,three columns
+Treasury,6000,GFX_button_150_24,bond and debt icons,reserve audit and recovery,avoid overlapping ledger
+Loans,6000,GFX_button_150_24,country shield coin calendar,principal payable late and termination,one active note
+Diplomacy,6000,GFX_button_150_24,shield treaty seal port,consent relationship and end,one active pact
+Communities,4031,GFX_button_straight_87_32,centre and school markers,petition centre services,paginate 16
+Infrastructure,4012,GFX_button_150_24,route and site markers,survey purchase and execution,show district ID
+Reconstruction,5202,GFX_button_150_24,garrison courthouse rights and damage,participation and payment receipts,11 states with district detail
+Province,province_window,GFX_button_150_24,school and lock,visible eligible paid lost control,one position 15 95
+Worship,6000,GFX_button_150_24,legal document and court,conscience and oath,share policy tab
+Education and defence,6000,GFX_button_150_24,college arsenal convoy,facility and programme term,share appropriations tab
+Honours,6000,GFX_button_straight_87_32,empty and completed seal,0/2 1/2 2/2,group by category
