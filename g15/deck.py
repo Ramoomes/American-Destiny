@@ -64,6 +64,11 @@ def pages(layers):
     lands(add,layers)
     from civil15 import civil
     civil(add,layers)
+    from district15 import awards
+    awards(add,layers)
+    book['home'][2][3].target='history'
+    book['home'][2][3].title='Distinctions|Достижения'
+    book['home'][2][3].tip='History and alternatives|История и альтернативы'
     # EXTENSIONS
     return book
 def choices(items):
@@ -81,6 +86,9 @@ class Panel:
         self.labels={};self.rules={};self.effects={};self.matrix=[];self.boxes=[]
         self.gui=[];self.province=[];self.host='countrygovernmentview'
         self.build()
+        if 'province' in layers:
+            from district15 import provincial
+            provincial(self,layers)
     def put(self,k,kind,x,y,w,h,test,label='',sprite='',gate='',action='',tip='',cost='0',fallback=4000):
         key='ad_15_'+k
         assert key not in self.rules,key
@@ -136,13 +144,18 @@ class Panel:
             self.put(p+'_title','text_box',84,12,312,21,YES,title)
             for i,r in enumerate(rows):
                 k=p+'_r'+str(i);y=ROWS[i]
-                self.put(k+'_title','text_box',20,y+4,290,21,YES,r.title)
+                badge=p in ('history','alternate')
+                if badge:
+                    self.put(k+'_frame','icon',22,y+10,31,31,YES,sprite=FRAME)
+                    self.put(k+'_badge','icon',24,y+12,27,27,YES,sprite=STAR)
+                x=54 if badge else 20
+                self.put(k+'_title','text_box',x,y+4,310-x,21,YES,r.title)
                 modes=list(r.status)
                 if str(r.target).startswith('!'):
                     gate=TX[r.target[1:]]['guard']+' = yes'
                     modes.append((gate,'Ready|Доступно'))
                     if r.cost.isdecimal() and int(r.cost)>0:modes.append((no('treasury = '+r.cost),'Insufficient treasury|Мало денег'))
-                self.line(k+'_desc',20,y+28,290,modes+[(YES,r.tip)])
+                self.line(k+'_desc',x,y+28,310-x,modes+[(YES,r.tip)])
                 self.button(k,316,y+11,r.button,vis,r.target,r.tip,r.cost,r.menu)
             group=[k for k,(t,*_) in self.book.items() if tab==t]
             idx=group.index(p)
@@ -171,7 +184,7 @@ class Panel:
         (root/'common/scripted_effects/ad_15.txt').write_text(''.join(k+' = { '+v+' }\n' for k,v in self.effects.items()),encoding='ascii')
         (root/'localisation/ad_15_l_english.yml').write_bytes(loc(self.labels,lang))
 if __name__=='__main__':
-    panel=Panel(set(prior.COMBINED))
+    panel=Panel(set(prior.COMBINED)|{'province'})
     for part in [panel.gui,panel.province,list(panel.rules.values())]:parse('\n'.join(part))
     for lang in ('RU','EN'):assert loc(panel.labels,lang)
     print(len(panel.book),len(panel.matrix),len(panel.rules),len(panel.labels))

@@ -73,3 +73,14 @@ STATIC PASS · python -B g15/deck.py. 105 страниц, 692 кнопки с н
 
 Предыдущий подтверждённый SHA [43612e6a](https://github.com/Ramoomes/American-Destiny/commit/43612e6a0aef459f3f8240b6ccff9686963ec08f). Дальше — добавить контекст округов и награды.
 
+
+## CP6 · ENGINE_VERIFICATION_REQUIRED
+
+Шесть наград и два разнесённых действия province_window в 33 округах. Школа стоит 35, восстановление всей подходящей группы 50.
+
+STATIC PASS · g14.check14.exercise на синтетических хостах EN Combined после Panel.write. 577 событий, 112 действий G14, 2926 привязок, 51 PASS и 52 UNSUPPORTED. Воспроизведение будет включено в CP10.
+
+Изменены g15/deck.py, g15/district15.py. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [947fb0ac](https://github.com/Ramoomes/American-Destiny/commit/947fb0acfc236ea18206e4551c5cfdfea329b58f). Дальше — расширить портфель и изолировать повторное заключение от старых таймеров.
+
