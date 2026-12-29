@@ -135,7 +135,7 @@ def credit(a):
 
 def intelligence(a):
     for t in ('GBR','SPA'):
-        cond=allof(PEACE,exists(t,'is_subject = no'),f'spy_network_in = {{ who = {t} value = 40 }}',no(has('m_agents')))
+        cond=allof(PEACE,exists(t,'is_subject = no'),f'has_spy_network_in = {{ who = {t} value = 40 }}',no(has('m_agents')))
         outcome='random_list = { 65 = { add_dip_power = 12 } 35 = { add_prestige = -8 } }'
         a.action(PORT,'spy_'+t,f'{t} · Obtain workshop plans|{t} · Разведать устройство мастерских',cond,
             allof(f'add_spy_network_in = {{ who = {t} value = -40 }}',a.mod('agents','Agents recalled|Агенты отозваны','spy_offence = -0.05',1825),outcome),50,False)
