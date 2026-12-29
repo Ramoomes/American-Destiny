@@ -29,3 +29,14 @@ STATIC PASS · python -B g15/style.py и python -B g15/proof.py ../private. Ра
 
 Предыдущий подтверждённый SHA [649f23ce](https://github.com/Ramoomes/American-Destiny/commit/649f23ceea888c5ecda56dbb04e753ab05e5dfbf). Дальше — собрать окно и подключить единые действия.
 
+
+## CP2 · ENGINE_VERIFICATION_REQUIRED
+
+Собраны панель Конгресса и пять политических страниц. Навигация меняет только ad_15_view, проверка страницы повторяется при клике. Временные переходы незаполненных вкладок ведут к повестке.
+
+STATIC PASS · python -B g15/deck.py. Парсер принял 153 правила, 38 кнопок, локализация RU/EN.
+
+Изменены g15/deck.py. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [96d1e40e](https://github.com/Ramoomes/American-Destiny/commit/96d1e40e7b5c6a9efaf41a923941ae53d7a28c1b). Дальше — добавить экономические страницы и проверить цены по G14.
+
