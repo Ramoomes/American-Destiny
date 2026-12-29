@@ -117,3 +117,14 @@ STATIC PASS · python -B g15/stage15.py --help. Обе Safe по 327 событ�
 
 Предыдущий подтверждённый SHA [5677d856](https://github.com/Ramoomes/American-Destiny/commit/5677d856fa9456f35c69bf447d0c5fa30e30843b). Дальше — добавить Test.cmd и проверяемый откат через отдельную пару G15.
 
+
+## CP9 · ENGINE_VERIFICATION_REQUIRED
+
+Готовы Test.cmd, диагностика, резервирование и откат пары G15. Автономный комплект сверяет реестр штатов с включёнными G13 вместо старых ZIP 2.3.
+
+STATIC PASS · python -B g15/bundle15.py ../G15_Test_Helper.zip. Проверены CRC, полное извлечение и сборка с 601 событием из отдельного каталога. SIMULATION PASS · две установки Safe, возврат первой по хешам. CMD на Windows не запускался.
+
+Изменены g15/README.md, g15/Test.cmd, g15/bundle15.py, g15/helper15.py, g15/lands15.py. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [35476693](https://github.com/Ramoomes/American-Destiny/commit/35476693cd13793daa68e6314178050bb0b5ac84). Дальше — прогнать полную матрицу, оформить отчёт и трекер.
+

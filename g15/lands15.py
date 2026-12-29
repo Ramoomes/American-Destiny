@@ -1,7 +1,34 @@
 from deck import *
 from territory import REG,NAMES,joined
 from union import REGIONS,SPLIT,REUNION,TREATY,marked,holds
-from v24.states import _inputs
+from v24.states import INDEX
+import zipfile
+def _inputs():
+    def rows(path):
+        return [s.split('|') for s in (ROOT / path).read_text(encoding='utf8').splitlines()]
+
+    states = json.loads((ROOT / 'data/state-anchors-v03.json').read_text(encoding='utf8'))['states']
+    anchors = {x['postal'].lower(): tuple(map(str, x['anchor_ids'])) for x in states}
+    names = {x['postal'].lower(): (x['name'], x['name_ru']) for x in states}
+    names['dc'] = ('Federal District', 'Федеральный округ')
+    projects = {s.lower(): (en, ru) for s, _, en, ru in rows('data/ad_projects.psv')[1:]}
+    corridors = {k: (codes.split(), en, ru) for k, codes, _, en, ru, *_ in rows('v21/corridors.tsv')}
+    keys = [s for _, _, areas in INDEX for _, _, groups in areas for group in groups for s in group.split()]
+    if len(keys) != 51 or set(keys) != names.keys() or names.keys() != projects.keys():
+        raise ValueError('Expected each of the 50 states and DC exactly once')
+    # Draft geography must exactly match the four frozen deliveries. Stop on drift.
+    for lang in ('EN', 'RU_GEKS'):
+        for edition in ('Safe', 'Experimental'):
+            stem = f'American_Destiny_2.4_IP1_{lang}_{edition}'
+            with zipfile.ZipFile(ROOT / 'g13/dist' / (stem + '.zip')) as z:
+                source = z.read(stem + '/american_destiny_g13/common/scripted_triggers/ad_21_states.txt').decode('utf-8-sig')
+            shipped = {s: tuple(re.findall(r'owns_core_province\s*=\s*(\d+)', body))
+                       for s, body in re.findall(r'ad_21_member_(\w+) = \{ has_country_flag = ad_v2_integrated_\1 ([^}]+)\}', source)}
+            pairs = {k: re.findall(r'ad_21_member_(\w+) = yes', body)
+                     for k, body in re.findall(r'^ad_21_pair_(\w+) = (.*)$', source, re.M)}
+            if shipped != anchors or pairs != {k: v[0] for k, v in corridors.items()}:
+                raise ValueError(f'{stem}: state list, integration, anchors or corridor mismatch')
+    return anchors, names, projects, corridors
 def regions(layers):return REG if 'south' in layers else REGIONS if 'war' in layers else {}
 def damaged(p):
     return f'{p} = {{ OR = {{ has_province_modifier = ad_g11_ruin has_province_modifier = ad_g11_devolution }} }}'
