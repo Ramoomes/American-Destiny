@@ -1,4 +1,7 @@
 """Single source for scripted gui, bindings and the private layout proofs."""
+if __name__=="__main__":
+    import sys
+    sys.modules["deck"]=sys.modules[__name__]
 from style import *
 import sys,shutil
 from dataclasses import dataclass
@@ -55,6 +58,8 @@ def pages(layers):
         act('union_convention','Convention|Конвент','Risk of secession at high strain|При расколе возможна сецессия',4000,((CONV,'Convened|Созван'),)),
         act('union_settlement','Settlement|Соглашение','Seek a peaceful settlement|Искать мирное решение',4000,((DONE,'Resolved|Урегулировано'),)),
         link('Record of proceedings|Протоколы','Return to legislative business|Рассмотреть законопроекты',4000))
+    from money15 import economy
+    economy(add,layers)
     # EXTENSIONS
     return book
 def choices(items):
