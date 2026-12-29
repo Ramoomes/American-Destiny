@@ -1,0 +1,34 @@
+state,name,district,owner,control,participation,damage,works,school,route
+ga,Джорджия,2537,2537.owner,2537.controller,ad_14_join_2537,ad_g11_roll_2537,ad_13_works_2537,ad_14_school_2537,ad_12_do_works_ga
+ga,Джорджия,2538,2538.owner,2538.controller,ad_14_join_2538,ad_g11_roll_2538,ad_13_works_2538,ad_14_school_2538,ad_12_do_works_ga
+ga,Джорджия,2540,2540.owner,2540.controller,ad_14_join_2540,ad_g11_roll_2540,ad_13_works_2540,ad_14_school_2540,ad_12_do_works_ga
+sc,Южная Каролина,932,932.owner,932.controller,ad_14_join_932,ad_g11_roll_932,ad_13_works_932,ad_14_school_932,ad_12_do_works_sc
+sc,Южная Каролина,2542,2542.owner,2542.controller,ad_14_join_2542,ad_g11_roll_2542,ad_13_works_2542,ad_14_school_2542,ad_12_do_works_sc
+va,Вирджиния,950,950.owner,950.controller,ad_14_join_950,ad_g11_roll_950,ad_13_works_950,ad_14_school_950,ad_12_do_works_va
+va,Вирджиния,952,952.owner,952.controller,ad_14_join_952,ad_g11_roll_952,ad_13_works_952,ad_14_school_952,ad_12_do_works_va
+va,Вирджиния,949,949.owner,949.controller,ad_14_join_949,ad_g11_roll_949,ad_13_works_949,ad_14_school_949,ad_12_do_works_va
+va,Вирджиния,2011,2011.owner,2011.controller,ad_14_join_2011,ad_g11_roll_2011,ad_13_works_2011,ad_14_school_2011,ad_12_do_works_va
+va,Вирджиния,4877,4877.owner,4877.controller,ad_14_join_4877,ad_g11_roll_4877,ad_13_works_4877,ad_14_school_4877,ad_12_do_works_va
+nc,Северная Каролина,937,937.owner,937.controller,ad_14_join_937,ad_g11_roll_937,ad_13_works_937,ad_14_school_937,ad_12_do_works_nc
+nc,Северная Каролина,938,938.owner,938.controller,ad_14_join_938,ad_g11_roll_938,ad_13_works_938,ad_14_school_938,ad_12_do_works_nc
+nc,Северная Каролина,2547,2547.owner,2547.controller,ad_14_join_2547,ad_g11_roll_2547,ad_13_works_2547,ad_14_school_2547,ad_12_do_works_nc
+tn,Теннесси,918,918.owner,918.controller,ad_14_join_918,ad_g11_roll_918,ad_13_works_918,ad_14_school_918,ad_12_do_works_tn
+tn,Теннесси,2527,2527.owner,2527.controller,ad_14_join_2527,ad_g11_roll_2527,ad_13_works_2527,ad_14_school_2527,ad_12_do_works_tn
+la,Луизиана,893,893.owner,893.controller,ad_14_join_893,ad_g11_roll_893,ad_13_works_893,ad_14_school_893,ad_12_do_works_la
+la,Луизиана,2014,2014.owner,2014.controller,ad_14_join_2014,ad_g11_roll_2014,ad_13_works_2014,ad_14_school_2014,ad_12_do_works_la
+ms,Миссисипи,2528,2528.owner,2528.controller,ad_14_join_2528,ad_g11_roll_2528,ad_13_works_2528,ad_14_school_2528,ad_12_do_works_ms
+ms,Миссисипи,2529,2529.owner,2529.controller,ad_14_join_2529,ad_g11_roll_2529,ad_13_works_2529,ad_14_school_2529,ad_12_do_works_ms
+al,Алабама,924,924.owner,924.controller,ad_14_join_924,ad_g11_roll_924,ad_13_works_924,ad_14_school_924,ad_12_do_works_al
+al,Алабама,925,925.owner,925.controller,ad_14_join_925,ad_g11_roll_925,ad_13_works_925,ad_14_school_925,ad_12_do_works_al
+al,Алабама,922,922.owner,922.controller,ad_14_join_922,ad_g11_roll_922,ad_13_works_922,ad_14_school_922,ad_12_do_works_al
+ar,Арканзас,895,895.owner,895.controller,ad_14_join_895,ad_g11_roll_895,ad_13_works_895,ad_14_school_895,ad_12_do_works_ar
+ar,Арканзас,897,897.owner,897.controller,ad_14_join_897,ad_g11_roll_897,ad_13_works_897,ad_14_school_897,ad_12_do_works_ar
+fl,Флорида,926,926.owner,926.controller,ad_14_join_926,ad_g11_roll_926,ad_13_works_926,ad_14_school_926,ad_12_do_works_fl
+fl,Флорида,2535,2535.owner,2535.controller,ad_14_join_2535,ad_g11_roll_2535,ad_13_works_2535,ad_14_school_2535,ad_12_do_works_fl
+fl,Флорида,2536,2536.owner,2536.controller,ad_14_join_2536,ad_g11_roll_2536,ad_13_works_2536,ad_14_school_2536,ad_12_do_works_fl
+fl,Флорида,927,927.owner,927.controller,ad_14_join_927,ad_g11_roll_927,ad_13_works_927,ad_14_school_927,ad_12_do_works_fl
+fl,Флорида,923,923.owner,923.controller,ad_14_join_923,ad_g11_roll_923,ad_13_works_923,ad_14_school_923,ad_12_do_works_fl
+tx,Техас,884,884.owner,884.controller,ad_14_join_884,ad_g11_roll_884,ad_13_works_884,ad_14_school_884,ad_12_do_works_tx
+tx,Техас,887,887.owner,887.controller,ad_14_join_887,ad_g11_roll_887,ad_13_works_887,ad_14_school_887,ad_12_do_works_tx
+tx,Техас,886,886.owner,886.controller,ad_14_join_886,ad_g11_roll_886,ad_13_works_886,ad_14_school_886,ad_12_do_works_tx
+tx,Техас,2669,2669.owner,2669.controller,ad_14_join_2669,ad_g11_roll_2669,ad_13_works_2669,ad_14_school_2669,ad_12_do_works_tx

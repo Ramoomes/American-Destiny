@@ -1,0 +1,409 @@
+{
+  "status": [
+    "STATIC PASS",
+    "SIMULATION PASS"
+  ],
+  "engine": "NOT TESTED",
+  "visual": "NOT TESTED",
+  "fixtures": [
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [],
+      "events": 340,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 5,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "war"
+      ],
+      "events": 346,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "south"
+      ],
+      "events": 346,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "civic"
+      ],
+      "events": 359,
+      "actions": 36,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "foreign"
+      ],
+      "events": 421,
+      "actions": 43,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 44,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 39,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "civic",
+        "gui"
+      ],
+      "events": 359,
+      "actions": 36,
+      "bindings": 21,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "civic",
+        "war",
+        "province"
+      ],
+      "events": 366,
+      "actions": 41,
+      "bindings": 5,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign"
+      ],
+      "events": 451,
+      "actions": 112,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 45,
+        "STATIC PASS": 51
+      },
+      "unsupported": {
+        "event.hidden_without_option": 39,
+        "literal.trigger": 3,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign",
+        "gui",
+        "province"
+      ],
+      "events": 451,
+      "actions": 112,
+      "bindings": 54,
+      "static": {
+        "UNSUPPORTED": 45,
+        "STATIC PASS": 51
+      },
+      "unsupported": {
+        "event.hidden_without_option": 39,
+        "literal.trigger": 3,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Safe",
+      "layers": [],
+      "events": 327,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 4
+      },
+      "unsupported": {
+        "literal.trigger": 3,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [],
+      "events": 340,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 5,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "war"
+      ],
+      "events": 346,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "south"
+      ],
+      "events": 346,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "civic"
+      ],
+      "events": 359,
+      "actions": 36,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "foreign"
+      ],
+      "events": 421,
+      "actions": 43,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 44,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 39,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "civic",
+        "gui"
+      ],
+      "events": 359,
+      "actions": 36,
+      "bindings": 21,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "civic",
+        "war",
+        "province"
+      ],
+      "events": 366,
+      "actions": 41,
+      "bindings": 5,
+      "static": {
+        "UNSUPPORTED": 6,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.trigger": 3,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign"
+      ],
+      "events": 451,
+      "actions": 112,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 45,
+        "STATIC PASS": 51
+      },
+      "unsupported": {
+        "event.hidden_without_option": 39,
+        "literal.trigger": 3,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign",
+        "gui",
+        "province"
+      ],
+      "events": 451,
+      "actions": 112,
+      "bindings": 54,
+      "static": {
+        "UNSUPPORTED": 45,
+        "STATIC PASS": 51
+      },
+      "unsupported": {
+        "event.hidden_without_option": 39,
+        "literal.trigger": 3,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      }
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Safe",
+      "layers": [],
+      "events": 327,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 4
+      },
+      "unsupported": {
+        "literal.trigger": 3,
+        "engine.semantics": 1
+      }
+    }
+  ],
+  "scenarios": [
+    "G13 controls and late payments",
+    "33 districts plus omission of each, quarantine, capital, occupation, registration, cores",
+    "two peace gates x 8 cases",
+    "12 bilateral loan paths",
+    "9 negative builds/hosts"
+  ]
+}

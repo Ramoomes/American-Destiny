@@ -1,0 +1,20 @@
+stat,negative_floor,positive_ceiling,unique_sources
+advisor_cost,-0.09,0,ad_14_m_college ad_14_m_lecturers
+build_time,-0.04,0,ad_14_m_tools
+diplomatic_reputation,0,1.0,ad_14_m_envoys
+global_regiment_cost,-0.04,0,ad_14_m_armaments
+global_tax_modifier,-0.29,0,ad_14_m_shays ad_14_m_whiskey ad_14_m_quiet ad_14_m_slump ad_14_m_appeal ad_14_m_reserve ad_14_m_audit ad_14_m_armaments ad_14_m_yards ad_14_m_warehouse ad_14_m_tools ad_14_m_wave
+global_trade_power,0,0.025,ad_14_m_warehouse
+global_unrest,-0.5,5.5,ad_14_m_shays ad_14_m_whiskey ad_14_m_slump ad_14_m_frontier ad_14_m_appeal ad_14_m_recovery
+improve_relation_modifier,0,0.05,ad_14_m_summit
+interest,-0.1,0,ad_14_m_reserve
+land_maintenance_modifier,0,0.02,ad_14_m_depot
+manpower_recovery_speed,0,0.04,ad_14_m_depot
+naval_maintenance_modifier,-0.065,0.03,ad_14_m_patrol ad_14_m_yards ad_14_m_ports
+production_efficiency,-0.19,0,ad_14_m_slump ad_14_m_recovery
+spy_offence,-0.05,0,ad_14_m_agents
+state_maintenance_modifier,-0.04,0,ad_14_m_staff
+tolerance_heathen,0,1.0,ad_14_m_liberty
+tolerance_heretic,0,1.0,ad_14_m_liberty
+trade_efficiency,0,0.05,ad_14_m_pact ad_14_m_patrol
+trade_steering,0,0.065,ad_14_m_pilots ad_14_m_canal
