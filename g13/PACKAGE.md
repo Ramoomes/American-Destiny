@@ -1,0 +1,7 @@
+# American Destiny v2.4 — Integrated Preview 1
+
+Нативная база G09/dev1 + G13: 28 обработчиков P3 и 26 (Safe) / 27 (Experimental) дополнительно защищённых исходных действий, государственный реестр, живые пояснения к условиям, 16 миграционных направлений. Safe и Experimental сохраняют исходное различие; территориальная война, реформы G12, привилегии и выбранные идеи подключаются только отдельным локальным адаптером G13. Их нет в этом базовом ZIP. H11 и декоративный GUI не подключены. EU4 1.37.5, новая не-Ironman кампания; для RU нужен GEKS LITE. ENGINE/VISUAL PASS нет; не RC1.
+
+Извлеките один ZIP. Python 3.11+: `py -3 install.py "<путь к EU4>" "<Documents>/Paradox Interactive/Europa Universalis IV/mod"`. Пара `american_destiny_g13` независима от dev1. Установщик не перезапишет существующую пару. Отключите другие AD (включая dev1), не используйте основной сейв. Если версия не определена по локальным метаданным, сначала проверьте 1.37.5 в меню EU4 и передайте `--confirmed-version 1.37.5`. Для проверки версии, установки с резервной копией и комбинированного стенда используйте G13 Test Helper из репозитория. Не распространяйте файлы, которые получены из установленной игры. Откат: при закрытой игре переместить только пару G13 из mod, вернуть предыдущий playset.
+
+English: Extract one archive and run `python install.py GAME_DIR USER_MOD_DIR`. Use a fresh non-Ironman campaign; disable other AD versions. G13 uses its own mod pair. No real EU4/GEKS validation. For opt-in Experimental layers use repository G13 Test Helper, not the legacy reforms switch.
