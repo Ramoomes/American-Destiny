@@ -1,3 +1,7 @@
+# G14 · 29.12.2026 · Functional Complete Candidate · в работе
+
+[Результат](docs/g14/REPORT.md) · [Сборка](g14/README.md) · [Визуальная передача](docs/g14/DESIGN_HANDOFF.md) · [Интеграция](docs/g14/INTEGRATION_HANDOFF.md). Контрольный G13 сохранён. Приёмка EU4 и GEKS следует после G15.
+
 # G13 · 29.12.2026 · Integrated Preview 1 на проверке
 
 [Отчёт](docs/g13/REPORT.md) · [Сборки](g13/dist/) · [Helper](g13/README.md) · [Тесты](docs/g13/TESTS.md) · [Игровая матрица](docs/g13/LOCAL_ACCEPTANCE.md) · [Astra handoff](docs/g13/ASTRA_HANDOFF.md). Сначала читать G13. Safe сохраняет базовый событийный путь; war/law/estate/ideas — локальные opt-in. Не RC1.

@@ -21,6 +21,7 @@ python -B g14/build.py American_Destiny_2.4_IP1_EN_Experimental "$game" "$stage/
 
 ~~~sh
 python -B g14/check14.py
+python -B g14/policy_test.py
 node tools/patch_trade_t1.mjs --self-test
 ~~~
 

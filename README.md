@@ -1,3 +1,5 @@
+**[American Destiny G14 · функциональный кандидат](docs/g14/REPORT.md)** · [Сборка профиля](g14/README.md) · [Карта интерфейса](docs/g14/UI_WINDOW_MAP.md). Игровая приёмка открыта.
+
 **[G13 · Integrated Preview 1](docs/g13/REPORT.md)** · [четыре базовых ZIP](g13/dist/) · [единый локальный Test Helper](g13/README.md) · [приёмка](docs/g13/LOCAL_ACCEPTANCE.md). Ветка G13, на проверке; исторические dev1 и 2.3 сохранены.
 
 **[G12 · Сецессия, региональная Реконструкция и исторические институты](docs/g12/REPORT.md)** · [35 идей](docs/g12/ideas.xlsx) · [Статус тестов](docs/g12/TESTS.md) · [Лаборатория](g12/README.md). Рабочая ветка, без изменений основной сборки.

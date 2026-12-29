@@ -1,3 +1,7 @@
+# G14 · 29.12.2026 · Functional Complete Candidate · в работе
+
+[Отчёт](g14/REPORT.md) · [Архитектура](g14/FUNCTIONAL_ARCHITECTURE.md) · [Контракт GUI](g14/UI_FUNCTIONAL_CONTRACT.md) · [Проверки](g14/tests.json) · [G15](g14/INTEGRATION_HANDOFF.md).
+
 # G13 · [Отчёт](g13/REPORT.md) · [Матрица](g13/COMPONENT_MATRIX.csv) · [Тесты](g13/TESTS.md) · [Установка](../g13/README.md) · [Приёмка](g13/LOCAL_ACCEPTANCE.md) · [Astra](g13/ASTRA_HANDOFF.md)
 
 # G12 · [Отчёт](g12/REPORT.md) · [События](g12/events.csv) · [Исторические идеи](g12/ideas.xlsx) · [Реформы](g12/reforms.csv) · [Привилегии](g12/estates.csv) · [Реестр](g12/sources.csv) · [Сравнение](g12/campaign.csv) · [Тесты](g12/TESTS.md)
