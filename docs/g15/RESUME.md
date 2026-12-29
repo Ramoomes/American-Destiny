@@ -150,3 +150,14 @@ STATIC PASS · 36 SHA оригиналов и 25 записей привязок
 
 Предыдущий подтверждённый SHA [0efd4727](https://github.com/Ramoomes/American-Destiny/commit/0efd4727de1d9443eb43708d0e4a71a0c007fd2e). Дальше — пересобрать закрытый альбом на исходных PNG, выполнить полный регресс и обновить реестры.
 
+
+## CP10c · ENGINE_VERIFICATION_REQUIRED
+
+Нативные макеты и SVG сохранены в закрытой папке владельца. Подтверждены SHA-256 и отсутствие общего доступа. См. DESIGN_SYSTEM.md. Повторно проверены сборки после адаптации.
+
+STATIC PASS и SIMULATION PASS · python -B g15/check15.py, g15/layout_test.py, g15/host_test.py. 12 прогонов, Full содержит 3246 правил, 782 кнопки с навигацией. 222 статических PNG. VISUAL NOT TESTED.
+
+Изменены docs/g15/DESIGN_SYSTEM.md, docs/g15/UI_PREVIEW_MANIFEST.csv, docs/g15/tests.json, g15/check15.py, g15/deck.py, g15/gallery.py, g15/lands15.py, g15/proof.py. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [d81341ed](https://github.com/Ramoomes/American-Destiny/commit/d81341ed103231d7a38e950306ad7d07715a5aba). Дальше — сохранить матрицы и трекер, проверить финальный архив с нуля.
+

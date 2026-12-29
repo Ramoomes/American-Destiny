@@ -58,7 +58,7 @@
       ],
       "events": 568,
       "actions": 97,
-      "bindings": 2427,
+      "bindings": 2591,
       "static": {
         "UNSUPPORTED": 52,
         "STATIC PASS": 45
@@ -114,7 +114,7 @@
       ],
       "events": 601,
       "actions": 125,
-      "bindings": 3045,
+      "bindings": 3246,
       "static": {
         "UNSUPPORTED": 52,
         "STATIC PASS": 51
@@ -203,7 +203,7 @@
       ],
       "events": 568,
       "actions": 97,
-      "bindings": 2427,
+      "bindings": 2591,
       "static": {
         "UNSUPPORTED": 52,
         "STATIC PASS": 45
@@ -259,7 +259,7 @@
       ],
       "events": 601,
       "actions": 125,
-      "bindings": 3045,
+      "bindings": 3246,
       "static": {
         "UNSUPPORTED": 52,
         "STATIC PASS": 51

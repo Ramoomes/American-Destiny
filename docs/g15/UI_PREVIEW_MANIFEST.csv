@@ -1,223 +1,223 @@
 filename,page,type,art,engine,sha256
-RU-home.png,home,static mockup,G11 + substitute tabs and font,NOT TESTED,dc63ce7c6cbc2c88f12501939ef8d44539ef7670c7535de1f9d8ddf58fdc7c25
-RU-congress.png,congress,static mockup,G11 + substitute tabs and font,NOT TESTED,067fb578717c9cd8a7b07ae1880dba38f8a0ffa26058020a82fec63f2d7a4436
-RU-platform.png,platform,static mockup,G11 + substitute tabs and font,NOT TESTED,9fa33774a5e8de22dde889b98161b746fb6e9de7bd572ce3d9c9f01b62ad5e43
-RU-bench.png,bench,static mockup,G11 + substitute tabs and font,NOT TESTED,5416a53279509eb7f756cba0198d68d21da560655719d9f759237e4fc9e915f5
-RU-union.png,union,static mockup,G11 + substitute tabs and font,NOT TESTED,d704ee8b4bc43b422ae66c34f563a427943d062ce89ffd9fbfe86dea771097b1
-RU-economy.png,economy,static mockup,G11 + substitute tabs and font,NOT TESTED,809a2e2b4577710e3a864806e2a21838a13d27944c1a60c20bdc65719e61d007
-RU-slots.png,slots,static mockup,G11 + substitute tabs and font,NOT TESTED,586bf934e0c84ecc6ae2845e9ee5fcedde446ee08de9addb858f55cdb293a9dd
-RU-companies.png,companies,static mockup,G11 + substitute tabs and font,NOT TESTED,fb17c3a2be02e8aa801cc42ed0642eede6b2334e376bfb3433ea9d782983f561
-RU-firm_fur.png,firm_fur,static mockup,G11 + substitute tabs and font,NOT TESTED,75ff0f4cb3e26db2cbe2bd385fc41d6a9ff7f24c0558274b9cf56a50523e54da
-RU-firm_steel.png,firm_steel,static mockup,G11 + substitute tabs and font,NOT TESTED,fddd239596abbb63b8f7955aaf782f2209577616cb3bda8e83ede1ac6d811afd
-RU-firm_ford.png,firm_ford,static mockup,G11 + substitute tabs and font,NOT TESTED,d5baca2984cd1c5b70e338a28bd7855961d0e81c45c6923149dcad6aa9ed73e9
-RU-firm_standard.png,firm_standard,static mockup,G11 + substitute tabs and font,NOT TESTED,93d59937bf46324848be3f62f15c1a08ecfd8fd0d5164c92cd5e14d34e283ae3
-RU-industry.png,industry,static mockup,G11 + substitute tabs and font,NOT TESTED,44d7e6d18fd329857e341e19ff86f9d9e9597d9664c00c8c8e3d77d9ee8a18d0
-RU-bank.png,bank,static mockup,G11 + substitute tabs and font,NOT TESTED,5bb51466717602e95d63f3654411c229e369b263ad0b68ce632383f37ea398af
-RU-notes.png,notes,static mockup,G11 + substitute tabs and font,NOT TESTED,fcc8c91177c40d64d9b8419a29522cf3d3dc34aa21a08f47d3f190f7e3b4f29e
-RU-debt_GBR.png,debt_GBR,static mockup,G11 + substitute tabs and font,NOT TESTED,48531ff23ca67056067f07effabafd7e889d3460ce1083facbb2cb8f7797444c
-RU-debt_SPA.png,debt_SPA,static mockup,G11 + substitute tabs and font,NOT TESTED,3735307523586b73f8ee5eb5c4b75f1d077c1bd7984072a53daaaed62d8c06ca
-RU-debt_NED.png,debt_NED,static mockup,G11 + substitute tabs and font,NOT TESTED,bb448b9b0e27c8d98ab2696bfccd055012228a2cf5c1bf7f824990329c33a235
-RU-debt_JAP.png,debt_JAP,static mockup,G11 + substitute tabs and font,NOT TESTED,01823ae37e6d16ffa911af3096dc7bea1abfa5bb6b51e3a2f478d2d6b6041ae1
-RU-debt_MEX.png,debt_MEX,static mockup,G11 + substitute tabs and font,NOT TESTED,dd6a94a8a2c9286684cf9a7a1e49c982267656097a09b456bf689de427710a71
-RU-debt_BRA.png,debt_BRA,static mockup,G11 + substitute tabs and font,NOT TESTED,74372ab99375f7e392fd146fa367bdfdacb727893843adda91d8fe326019b52a
-RU-debt_POR.png,debt_POR,static mockup,G11 + substitute tabs and font,NOT TESTED,d2dff37392effb57f77ae380b04c5eb271eb195a0eab3d3b987a9a3dead7b7e9
-RU-lands.png,lands,static mockup,G11 + substitute tabs and font,NOT TESTED,7529fb7a7fc68249fbf06f7e875d4d0e5a1c760ce6c3a22967b8e5d5ddbd273f
-RU-west.png,west,static mockup,G11 + substitute tabs and font,NOT TESTED,792064e002ba116d7cf2c7b593a582e648141978ad5edaba56718201d2f277c4
-RU-mail.png,mail,static mockup,G11 + substitute tabs and font,NOT TESTED,f033b79f184848ec57b819263d49aca65c5add357dc304e69cb91bba89f5144e
-RU-deals.png,deals,static mockup,G11 + substitute tabs and font,NOT TESTED,12cff25e3ef4f7a0b8aa96e1b7da6ec8267bf191279176ec2e243f41d2107cf2
-RU-states_0.png,states_0,static mockup,G11 + substitute tabs and font,NOT TESTED,08ed1398b9a7dfba8f925de85dcabc93d052df2a0f4c63a0f0af1cf5d1111b2b
-RU-states_4.png,states_4,static mockup,G11 + substitute tabs and font,NOT TESTED,7a232791df111f0b318aafdaced08f9e31919a9b53c5f468a1741b800515953b
-RU-states_8.png,states_8,static mockup,G11 + substitute tabs and font,NOT TESTED,1e0be85f2b26de36d74d81a268c5279d99243f5e63ccce67a0181e7bcbdb7c34
-RU-states_12.png,states_12,static mockup,G11 + substitute tabs and font,NOT TESTED,3633a8aff0f870c7fd03e478cf50488586a99ac8b7b7d138a5324dbf9aa859ad
-RU-states_16.png,states_16,static mockup,G11 + substitute tabs and font,NOT TESTED,64bba65fceff9afd65d4a66235cf2b24942557a5c49a658b7f1a7ebc7f9e8578
-RU-states_20.png,states_20,static mockup,G11 + substitute tabs and font,NOT TESTED,460c3c1aa7768f6b3cd9f300b60881a5a8d3cef2f1a84bdaf569a05ecad1e777
-RU-states_24.png,states_24,static mockup,G11 + substitute tabs and font,NOT TESTED,2e6703aac12c810b344943a851c5cb26f9b80cad3dd9591e50da4e725f4741db
-RU-states_28.png,states_28,static mockup,G11 + substitute tabs and font,NOT TESTED,fc44a4faab2ac10175e6477259202458442a0c4824b3454858b605484b2e8219
-RU-states_32.png,states_32,static mockup,G11 + substitute tabs and font,NOT TESTED,6647bb88f6d03eaa9782a82c21cfcad3efc8f47e2da1796c030779df54aec30f
-RU-states_36.png,states_36,static mockup,G11 + substitute tabs and font,NOT TESTED,d3d32f2e036e61cd0049a479a55abee339c3814627845420236dd5044e23945c
-RU-states_40.png,states_40,static mockup,G11 + substitute tabs and font,NOT TESTED,19d6290102c15d11486fb51a3d7021c7f12d92ad8bf26568254a0df59f6ea91b
-RU-states_44.png,states_44,static mockup,G11 + substitute tabs and font,NOT TESTED,18f0567d9acb989678e8f84abaf4e048022aac95a520da7ee88a05890fc95c5f
-RU-states_48.png,states_48,static mockup,G11 + substitute tabs and font,NOT TESTED,fe670676153899f39745f703b3e8db4268ed56916f3c7537c3c58cdc854e294a
-RU-routes_0.png,routes_0,static mockup,G11 + substitute tabs and font,NOT TESTED,242b8b3b7c4e32ed87482cd1739d930ae06a84115cee7384075c56948c832b77
-RU-routes_4.png,routes_4,static mockup,G11 + substitute tabs and font,NOT TESTED,c1cc029dedeb4e10c1fea65154f91591cfb17fa962b08f0f0ed9cb7606f7caae
-RU-routes_8.png,routes_8,static mockup,G11 + substitute tabs and font,NOT TESTED,d401e2c5dc8c4eaa964a0b17d20b13690438b425201ffc95609e95b2fd78dba8
-RU-recovery.png,recovery,static mockup,G11 + substitute tabs and font,NOT TESTED,ecbe4b754ad7e9ecbdbcf8dc4ec951ec781b499a5d4d080544da016ec87a2fd2
-RU-peace.png,peace,static mockup,G11 + substitute tabs and font,NOT TESTED,12ccb8426f55f3ddf0abdf2f5854cabeb5b8599be65b6077b9bfaca6936ca297
-RU-repair_ga.png,repair_ga,static mockup,G11 + substitute tabs and font,NOT TESTED,c744b2d5b897f1138a718f41c9d0af3de0dbdf6be4285096349e083c0ee80d3f
-RU-schools_ga.png,schools_ga,static mockup,G11 + substitute tabs and font,NOT TESTED,c9c1393301413db97cf07a9c337172e89ef348aeba5783c1a44d486e6536b852
-RU-repair_sc.png,repair_sc,static mockup,G11 + substitute tabs and font,NOT TESTED,af823062194d8de54c32c1103dca03bce7a8a14f88df6251552c8d01603c683c
-RU-schools_sc.png,schools_sc,static mockup,G11 + substitute tabs and font,NOT TESTED,edab551a71e5d95df73c6c661a0554216565a9a54b40fec94087e42db1586570
-RU-repair_va.png,repair_va,static mockup,G11 + substitute tabs and font,NOT TESTED,0ca6547139034dc3481d22268443445827710288d87f0b312144c263514fa970
-RU-schools_va.png,schools_va,static mockup,G11 + substitute tabs and font,NOT TESTED,7f33274f2ecd6eaafd9b8ed1711f88890f763dc799d2c774b51c0a388a95e32d
-RU-schools_va4.png,schools_va4,static mockup,G11 + substitute tabs and font,NOT TESTED,374fd6a3498ed40ab09f16a14327858a81b9c2ab63cd8a07ea98922971bafed3
-RU-repair_nc.png,repair_nc,static mockup,G11 + substitute tabs and font,NOT TESTED,aa1aaeeac8e6f2e297ccea7aefc759f369c7bd7b044e37e5d47f101d0a7287e4
-RU-schools_nc.png,schools_nc,static mockup,G11 + substitute tabs and font,NOT TESTED,ab65d7911789f2fb4fd416418d0f50da996e330f90e77ae211dd72c1ca79af37
-RU-repair_tn.png,repair_tn,static mockup,G11 + substitute tabs and font,NOT TESTED,5cfc51ebda1ba3bac291701efca51dcd482491e3691aaa16801e589c370be276
-RU-schools_tn.png,schools_tn,static mockup,G11 + substitute tabs and font,NOT TESTED,da435fa7926d13ef937ccbcaabcfaf06e9825d599886b24dd8212380916a9f55
-RU-repair_la.png,repair_la,static mockup,G11 + substitute tabs and font,NOT TESTED,519c3218264d449075d1eac6230aefc8dc73feba22cdd9771d55b9d921079fb7
-RU-schools_la.png,schools_la,static mockup,G11 + substitute tabs and font,NOT TESTED,2ef54f1154ca11bf0b6dcd6c31c255fbb20b99093022c4f8487d7e42c948efc8
-RU-repair_ms.png,repair_ms,static mockup,G11 + substitute tabs and font,NOT TESTED,c4f5d95991c7f56a42ae67b075448866d6bc4adbfba511ccce91f45ae5a9fb18
-RU-schools_ms.png,schools_ms,static mockup,G11 + substitute tabs and font,NOT TESTED,1461f95a2a2be7ac77d1f0e9dd33e148ff15ba9d8d7684f5857823aa630d6e3c
-RU-repair_al.png,repair_al,static mockup,G11 + substitute tabs and font,NOT TESTED,1345b19704f6beb3245e9a8d74eb1fc5e289f12b0edefd88c29af3bd46e9b19d
-RU-schools_al.png,schools_al,static mockup,G11 + substitute tabs and font,NOT TESTED,9ae5fe6c2cd4d3bed1022f765689d38f5869e74d97a0d1d18737a7a1e7cb53cd
-RU-repair_ar.png,repair_ar,static mockup,G11 + substitute tabs and font,NOT TESTED,b3732558a47e20efd35851cf049c037ddcd00ae157b3f3bcb5d3c87b07cb273c
-RU-schools_ar.png,schools_ar,static mockup,G11 + substitute tabs and font,NOT TESTED,4d9041b882ba6fba1b424b83d743c102594f72823054f05e50f5a1e0b6679c80
-RU-repair_fl.png,repair_fl,static mockup,G11 + substitute tabs and font,NOT TESTED,ea913f2b93933b98aaa52181187e5ec871d28f0fb720f64d3feb2e4bb157f820
-RU-schools_fl.png,schools_fl,static mockup,G11 + substitute tabs and font,NOT TESTED,9e2dc6e05c65f68f8f12583f3011692e670c33610e47259e1a7e92b32f3cb793
-RU-schools_fl4.png,schools_fl4,static mockup,G11 + substitute tabs and font,NOT TESTED,3aa3e0fdd93c54fb32b1dc40b01fc135fb449e98cb30391701ccb2e08921d99a
-RU-repair_tx.png,repair_tx,static mockup,G11 + substitute tabs and font,NOT TESTED,d501f2f8354d91b7f70290d81d56833af5dbe60ae67a91f43704f4ba4797793f
-RU-schools_tx.png,schools_tx,static mockup,G11 + substitute tabs and font,NOT TESTED,07f6bef1059e6a676994f48cffb0ce2d172ed94df6bd554b065f8d3dbc12c03a
-RU-society.png,society,static mockup,G11 + substitute tabs and font,NOT TESTED,e24d31e5bb5e781aff70814d06361086f59cd0a4cc3d0e2f4914445fd2e33d7f
-RU-migration.png,migration,static mockup,G11 + substitute tabs and font,NOT TESTED,0be669c2b703df9703f844cf014b2f9d4036204c2a806a61c501dc9fa5b9e242
-RU-group_english.png,group_english,static mockup,G11 + substitute tabs and font,NOT TESTED,b827246f7aa4a2a957535f49a5213dee6a84e88eb805a99e53e64d346b257282
-RU-group_irish.png,group_irish,static mockup,G11 + substitute tabs and font,NOT TESTED,5e58e6c03599ff20acfc40c82f6c1c2f79ccd622673bc3669c2d02a33ca2e1ad
-RU-group_scots.png,group_scots,static mockup,G11 + substitute tabs and font,NOT TESTED,671bba389e735f7d07c400a9c232df7a5f621e8f455bbd3a7de563f7568f6d9f
-RU-group_german.png,group_german,static mockup,G11 + substitute tabs and font,NOT TESTED,46b51c3035765d0e2fbc4724f7b11243873f7bcae94c2e96c011454901dbc3ed
-RU-group_french.png,group_french,static mockup,G11 + substitute tabs and font,NOT TESTED,7aaede7ff58ba0f4454ed2446d6ec72dc528b11c3e72933d942bfd8615773c06
-RU-group_dutch.png,group_dutch,static mockup,G11 + substitute tabs and font,NOT TESTED,51dcb97f028a512606f41ee99b55b30125de8d1a4086a4e4ab2b91e89a20972d
-RU-group_spanish.png,group_spanish,static mockup,G11 + substitute tabs and font,NOT TESTED,a05e099d632d090a35a70d118ad8033bc37b75c266d5283109cd9d9051bf3bfd
-RU-group_italian.png,group_italian,static mockup,G11 + substitute tabs and font,NOT TESTED,feb540afe7a6063233523d23af524b0478efe2b240c92098d82db991efdc7c5d
-RU-group_polish.png,group_polish,static mockup,G11 + substitute tabs and font,NOT TESTED,dd68c0cd65af688b48e1d904238ac5e709de253b4a3563f6ea1a09a28b025cd4
-RU-group_jewish.png,group_jewish,static mockup,G11 + substitute tabs and font,NOT TESTED,177a8b480b78cf1b5a3d233ae4d8b265495c57d050b8de64fc7a777ef6de0206
-RU-group_japanese.png,group_japanese,static mockup,G11 + substitute tabs and font,NOT TESTED,1ccd355ed77b5291c3654c822e348e14840dab3084105385893115c0dcf1a752
-RU-group_chinese.png,group_chinese,static mockup,G11 + substitute tabs and font,NOT TESTED,d33952dd3a964437d9162ec03c63d84dfbd45f84e20d60ecf44573e819c3d93b
-RU-group_ocean.png,group_ocean,static mockup,G11 + substitute tabs and font,NOT TESTED,42eb0b34c6c51ad911b19284761442a77d11a515e9f897e358d6d0d94ed1652d
-RU-group_nordic.png,group_nordic,static mockup,G11 + substitute tabs and font,NOT TESTED,1d0953015fa0bb4384c03cb087c5dc32e1215f07785bf57ae6073fcfcf95c3fc
-RU-group_freed.png,group_freed,static mockup,G11 + substitute tabs and font,NOT TESTED,1afc9c88ef1f78fc76088d43f110216b4198c56df01ef41460e135900b681b42
-RU-group_native.png,group_native,static mockup,G11 + substitute tabs and font,NOT TESTED,f035d95ae17f29956dc2fc41b7adac68355933c0f5e5f57459dcc4526c33b88b
-RU-groups_0.png,groups_0,static mockup,G11 + substitute tabs and font,NOT TESTED,d1be370a91e26cca092a3abb2eef26598d27a091092c4c1f0edb05e9a18778bd
-RU-groups_4.png,groups_4,static mockup,G11 + substitute tabs and font,NOT TESTED,54c2e06921473f36670581e3529d19430983b4b287a9fb9b3ca86be9ad16154b
-RU-groups_8.png,groups_8,static mockup,G11 + substitute tabs and font,NOT TESTED,bdcec91cc3ac4659bed7a9638e91dbe9d53bcd0af015fc0ff3c7ecdfb30603ba
-RU-groups_12.png,groups_12,static mockup,G11 + substitute tabs and font,NOT TESTED,3ccb7393794344ae2c644c0068f270c058d9146a882578553f8caf1da5bbfec0
-RU-education.png,education,static mockup,G11 + substitute tabs and font,NOT TESTED,8e177f04356a64fafba01f4ae2f524ce9d45b99b6d31238055b186e8f49247c2
-RU-belief.png,belief,static mockup,G11 + substitute tabs and font,NOT TESTED,f0f92d8644cd20a2a0b4fdde37fe266dedd3bdb69df2295665e7c17373d20ff8
-RU-defence.png,defence,static mockup,G11 + substitute tabs and font,NOT TESTED,e26e70384add91879c7e71431f48c50ccf145668c39860ca1f7908b09f42a0ce
-RU-embassy.png,embassy,static mockup,G11 + substitute tabs and font,NOT TESTED,ea851155993932c59325803d4e7338595c87a85297a954a654afdbd3129b29a7
-RU-partners.png,partners,static mockup,G11 + substitute tabs and font,NOT TESTED,285d765ac5a97bd742272d768ea3da80c2d83f697fdbe54a2a86986e67e322da
-RU-partners2.png,partners2,static mockup,G11 + substitute tabs and font,NOT TESTED,2ed3dddffbc5bef50d5e279365f241c6bffacbb92c937649456220897e8daad0
-RU-partner_GBR.png,partner_GBR,static mockup,G11 + substitute tabs and font,NOT TESTED,96b66aec697b89c9c750b111a90861565843530eb5124ad74a02abaa08d388c6
-RU-partner_SPA.png,partner_SPA,static mockup,G11 + substitute tabs and font,NOT TESTED,7cea62ecd1cf378038c02123cc47e38002b3ffa340a46c85df6c17c9c249b008
-RU-partner_NED.png,partner_NED,static mockup,G11 + substitute tabs and font,NOT TESTED,31cfe1ec81ff76db354944f7ee46c190bbcb865455b9c05dc45095edb5ca82be
-RU-partner_JAP.png,partner_JAP,static mockup,G11 + substitute tabs and font,NOT TESTED,c2f99f241f9fe39a500571b441d786805523f01769c00aef141f33ddd01bd967
-RU-partner_MEX.png,partner_MEX,static mockup,G11 + substitute tabs and font,NOT TESTED,b6f4bfff2c14ed05f7b56b91e976c1bf300887709cbeed41c52ca7c71573032a
-RU-partner_BRA.png,partner_BRA,static mockup,G11 + substitute tabs and font,NOT TESTED,24c416df36dd8344bd2b84252acae8c1fd395abc24fc66fe372ffbc8713ca361
-RU-partner_POR.png,partner_POR,static mockup,G11 + substitute tabs and font,NOT TESTED,bac9e69598854b04b2038ba66aa2b4538d76d3dd3f7aee1af52452363f171b79
-RU-summit.png,summit,static mockup,G11 + substitute tabs and font,NOT TESTED,4c09388c50e48cd09d4cff000db1f1f93482b1fdbb5de01d62a919fe7048ffa8
-RU-intel.png,intel,static mockup,G11 + substitute tabs and font,NOT TESTED,2c1f07ab5fbfbee14c220cd6ab8bab407e613f5917a23193bc7be52ef288dc15
-RU-intel_GBR.png,intel_GBR,static mockup,G11 + substitute tabs and font,NOT TESTED,ef0c5d6fd23c5defe6b805d97ec8391878873b034e9cf14216b1ff872b4d1da8
-RU-intel_SPA.png,intel_SPA,static mockup,G11 + substitute tabs and font,NOT TESTED,fa3ecdd4068fee14b5010a5416725cbb6d77a1c8882b0bef12186fd9ff6b181d
-RU-history.png,history,static mockup,G11 + substitute tabs and font,NOT TESTED,8da720663d5c6320a92075d6d3994711815983260e0709c6c541aa6b5bb28cac
-RU-alternate.png,alternate,static mockup,G11 + substitute tabs and font,NOT TESTED,586be4f77c37270f7937ba556ecb3aee9ef16e94829bfd497bdd2d75c9a40a63
-RU-province.png,province,static mockup,G11 + substitute tabs and font,NOT TESTED,3f047c200efb9dcad694c0f929ca09d401cf2138b2510adbdb9827c95e6da8bb
-EN-home.png,home,static mockup,G11 + substitute tabs and font,NOT TESTED,6de6be030642f06f752ddd7b6ad6df19f44cf2f9e4556075b9bfa650646b9345
-EN-congress.png,congress,static mockup,G11 + substitute tabs and font,NOT TESTED,0176dc3280162f44d575079ac2a624e91fab36bd4189c20a3680753161179273
-EN-platform.png,platform,static mockup,G11 + substitute tabs and font,NOT TESTED,2578e2bdb188c341ec83b42bbfeb533e104ba86918cc703115c48fd5547126fd
-EN-bench.png,bench,static mockup,G11 + substitute tabs and font,NOT TESTED,bafc783859eeea3e2365bbfc50a919134c954afadce1272751659194e4969fd7
-EN-union.png,union,static mockup,G11 + substitute tabs and font,NOT TESTED,24cf12cf62de66eaf60f5b2eaecfe43bbe4b967ad4093c7ed052ace8ecefe454
-EN-economy.png,economy,static mockup,G11 + substitute tabs and font,NOT TESTED,a0618249e775ee4436a398174936ca6a48f8db13d650474e7e4cfd6cd1119888
-EN-slots.png,slots,static mockup,G11 + substitute tabs and font,NOT TESTED,0094dc2c6ca5ba86bf241d0369c5c72be1aa085edcf4d05ff1507d1611706614
-EN-companies.png,companies,static mockup,G11 + substitute tabs and font,NOT TESTED,9cf7e40d9d903efa8da47afa8a3a528f70189b1ac86fa4ebe26351aa63bce9e5
-EN-firm_fur.png,firm_fur,static mockup,G11 + substitute tabs and font,NOT TESTED,1158bc9e8b11005dc4e65aa250fd8004f7adfa786d88ecbbdbcbd447df2a1781
-EN-firm_steel.png,firm_steel,static mockup,G11 + substitute tabs and font,NOT TESTED,29b3a713c20d62a57622c06841356f81b931c93793296666b1b25b64baf37ee0
-EN-firm_ford.png,firm_ford,static mockup,G11 + substitute tabs and font,NOT TESTED,90f3ae8a853b1d9f02f5d40b6c42d7bdf377cb7eec3192d963917413c7460562
-EN-firm_standard.png,firm_standard,static mockup,G11 + substitute tabs and font,NOT TESTED,75bf60c58a9d70500c746ddb91696819c29489ef3eb2839de1c78409cbd8dd44
-EN-industry.png,industry,static mockup,G11 + substitute tabs and font,NOT TESTED,17bfa3bbb601d2ae6d2ac1facb663124ac3b6f79c7bf8fdf310ee739af8883c8
-EN-bank.png,bank,static mockup,G11 + substitute tabs and font,NOT TESTED,cb1b51c1c0e7a3d94246c56033a1f2f03708d8717b10398df33171f519b04cc3
-EN-notes.png,notes,static mockup,G11 + substitute tabs and font,NOT TESTED,8f37a03bf522d3fcf8e91bdefa9371a1a7af522f7197457c46ed245d243b12c7
-EN-debt_GBR.png,debt_GBR,static mockup,G11 + substitute tabs and font,NOT TESTED,3a1c67dff7c03272a4f030e7e0fa6ab143ab16d1ec0db4fd5950f935fc052613
-EN-debt_SPA.png,debt_SPA,static mockup,G11 + substitute tabs and font,NOT TESTED,6d2c278fb060cdb94087ca1fe68dc886ca7a75c033c6b14801c70c898dc549c3
-EN-debt_NED.png,debt_NED,static mockup,G11 + substitute tabs and font,NOT TESTED,3553033410182f3cfa37fa965c55ca5cf9f8b5bd34c90014e3b195f240938ebb
-EN-debt_JAP.png,debt_JAP,static mockup,G11 + substitute tabs and font,NOT TESTED,a46cc00d2132aa69a8b51ebbdbd7e8ca38294f9b112d2810030aa00b54512974
-EN-debt_MEX.png,debt_MEX,static mockup,G11 + substitute tabs and font,NOT TESTED,5efa2abb7691dd83b344a014fdb658841bdd0ce96fa89c840383f94669140786
-EN-debt_BRA.png,debt_BRA,static mockup,G11 + substitute tabs and font,NOT TESTED,9ccdbbc507eaed9da703ddb63c067c71ef8341ba7eec00ce11b01ff03364889a
-EN-debt_POR.png,debt_POR,static mockup,G11 + substitute tabs and font,NOT TESTED,f4e28058a2aac0599b076f1b9839c1f57508e897dab713dd4a31ec6b0407f106
-EN-lands.png,lands,static mockup,G11 + substitute tabs and font,NOT TESTED,6910fd371992746ee56cb0aa1c39e3e555e9ab6fca82bc50903affb70b7e506a
-EN-west.png,west,static mockup,G11 + substitute tabs and font,NOT TESTED,756a4c2bad818ee8052a18a3e03b92fc37fd1ed355c0f6e727fde5d1d29cc4b0
-EN-mail.png,mail,static mockup,G11 + substitute tabs and font,NOT TESTED,ee25c9ad2002c75ae6134a65f1a581d3b4a893657405482d5b2b20f7db1677d5
-EN-deals.png,deals,static mockup,G11 + substitute tabs and font,NOT TESTED,5613f99e9eb9fe25a85041f90d8ca71ca1fde2f8062d1662b8388eaf0aaf868f
-EN-states_0.png,states_0,static mockup,G11 + substitute tabs and font,NOT TESTED,a25c3bdcc9e5f066de5ba4927243d435989fab1b7abf35e6dddefa67b86e2cdd
-EN-states_4.png,states_4,static mockup,G11 + substitute tabs and font,NOT TESTED,f49872c3f851c1940a7cfa1e9fc300e2b6dd262b3e226e150baa571584deddb2
-EN-states_8.png,states_8,static mockup,G11 + substitute tabs and font,NOT TESTED,70402442dfe2857042a5771016103ea99661145cd956e44b03cdf755dda63d3a
-EN-states_12.png,states_12,static mockup,G11 + substitute tabs and font,NOT TESTED,3957f8cf015cac35193eeae3ea2e9fc3491a22348b9da593230868f9d4f75f11
-EN-states_16.png,states_16,static mockup,G11 + substitute tabs and font,NOT TESTED,224111bde82be506f0e1cb49644326c480783683ed3fc98d2e0ef89d51271b59
-EN-states_20.png,states_20,static mockup,G11 + substitute tabs and font,NOT TESTED,e284c31d5a89dff7eef7793faa05a5dcd016c893e5f6192475f559d2004e0966
-EN-states_24.png,states_24,static mockup,G11 + substitute tabs and font,NOT TESTED,f9a1a21a482273afd044abbcec957705e01a41e7316e7ebd05c9245a2d07eb50
-EN-states_28.png,states_28,static mockup,G11 + substitute tabs and font,NOT TESTED,0825ac16855f38a96eb0651600c92372e0a4a6d298e0602cfd2b83ddce18d34c
-EN-states_32.png,states_32,static mockup,G11 + substitute tabs and font,NOT TESTED,7e32309ecc333a58feb42b97d04f7b06e061826c1695bceb0176f9a3fd432a31
-EN-states_36.png,states_36,static mockup,G11 + substitute tabs and font,NOT TESTED,b3b2bb2e118fc796e66b3443679ff835097b05bb23938db1cb504f42bbf37273
-EN-states_40.png,states_40,static mockup,G11 + substitute tabs and font,NOT TESTED,49cd226899959bc9dd5142273d5c43967e905ef21f2cbb38e5b05719431df134
-EN-states_44.png,states_44,static mockup,G11 + substitute tabs and font,NOT TESTED,058b826ac2c2c9fd671fd419d1cfa0c00c4dca49dd93c603edb25cb5bf7c3224
-EN-states_48.png,states_48,static mockup,G11 + substitute tabs and font,NOT TESTED,741cec5b6856f5a762a28c141eb9148bd4de424de873d252f5367621eee5baf2
-EN-routes_0.png,routes_0,static mockup,G11 + substitute tabs and font,NOT TESTED,65408cb88f3827bb57cf25afa981e0251cfb3f34f7038405a163348d89a44ba0
-EN-routes_4.png,routes_4,static mockup,G11 + substitute tabs and font,NOT TESTED,9aeae3334b80ebc6aae9f761fe1091a75b8032f5cc0c78f3d6dfaafd9b176ebe
-EN-routes_8.png,routes_8,static mockup,G11 + substitute tabs and font,NOT TESTED,35b37cb4332f77071fd690702b6387458033dc43a9def3796592111250fdd83d
-EN-recovery.png,recovery,static mockup,G11 + substitute tabs and font,NOT TESTED,8896a5a1ffc6fd0778a52ff72a9bfa54e2cd28139ee6f9697550a99cc6a83823
-EN-peace.png,peace,static mockup,G11 + substitute tabs and font,NOT TESTED,86603853db960c6da69cc8c925aeef887e04eb687a5d2ca9192770fb5a61a289
-EN-repair_ga.png,repair_ga,static mockup,G11 + substitute tabs and font,NOT TESTED,8fbffcfcf563b76c352b12051f73c906442783d3275a2be3bb6d7b973cb52cff
-EN-schools_ga.png,schools_ga,static mockup,G11 + substitute tabs and font,NOT TESTED,d1fd36a0b503f979b797ce180c5acae9d7a47c0f6a3d376cb8529af3196786d9
-EN-repair_sc.png,repair_sc,static mockup,G11 + substitute tabs and font,NOT TESTED,e85c6a7c703bc476913aba305b4ea2f6745b0b63b9ed87a0a225cbcfcfd5c351
-EN-schools_sc.png,schools_sc,static mockup,G11 + substitute tabs and font,NOT TESTED,2a3c6346541b1f58b1b332ab1b22210387ea1bf66194de04d608a4b6344660c7
-EN-repair_va.png,repair_va,static mockup,G11 + substitute tabs and font,NOT TESTED,e816170b5ed33cb55a64272c4158578247c1a40db7450ea4888704957b495a7d
-EN-schools_va.png,schools_va,static mockup,G11 + substitute tabs and font,NOT TESTED,ab290ff199338580ff86f5dd709595507a47cbc44d64e598bcba046aae783ffe
-EN-schools_va4.png,schools_va4,static mockup,G11 + substitute tabs and font,NOT TESTED,8e14aa5dc3404bef0cde607aeafc7d4eb6d0ac4890ca903ca676450f0c43bb4a
-EN-repair_nc.png,repair_nc,static mockup,G11 + substitute tabs and font,NOT TESTED,638fbcbc1e0f2e45fc120b26695bfe307ed9e39e495dae79adecb7875fd8ca9d
-EN-schools_nc.png,schools_nc,static mockup,G11 + substitute tabs and font,NOT TESTED,ef573afe8b9bd76abc53ab8516b428b76733e95e8a620328c2fadef1cf10887c
-EN-repair_tn.png,repair_tn,static mockup,G11 + substitute tabs and font,NOT TESTED,c2e876d2967e021fe96d3396c6a0cfe27f1e6044773ab7a959ff5b9e7674989b
-EN-schools_tn.png,schools_tn,static mockup,G11 + substitute tabs and font,NOT TESTED,77b32a43513b488a655c222e8cbab7fbc68ac08ecc7470d0c4b6bf36ad736dd8
-EN-repair_la.png,repair_la,static mockup,G11 + substitute tabs and font,NOT TESTED,f09750d2d320b4e2cb0d41692d3ddcd9527242f6c4ded4ea40d3d2b6acaa2877
-EN-schools_la.png,schools_la,static mockup,G11 + substitute tabs and font,NOT TESTED,ad6946895f615c1b4dcc18f830a6773ebb05e4e6c34bc4decf2c266089d37614
-EN-repair_ms.png,repair_ms,static mockup,G11 + substitute tabs and font,NOT TESTED,afac606291a27952320b2c0eda78bd789ee017e853c6e1a68c916db551a3058d
-EN-schools_ms.png,schools_ms,static mockup,G11 + substitute tabs and font,NOT TESTED,11255d9de24c923e7b9f0855801c2ed17808623834cae75166627093e9d9c72c
-EN-repair_al.png,repair_al,static mockup,G11 + substitute tabs and font,NOT TESTED,a28fb7d87468e06594f24132980858383bd63c888e381b20394077d2c8c521fd
-EN-schools_al.png,schools_al,static mockup,G11 + substitute tabs and font,NOT TESTED,b269cc943c278827e6d34cb80333510d67d4d3779af583f8351aa9304de72314
-EN-repair_ar.png,repair_ar,static mockup,G11 + substitute tabs and font,NOT TESTED,1591694607299b6a8dbafc5371c5b62a8bed039c9850f81fbc64c8b95c49a2dc
-EN-schools_ar.png,schools_ar,static mockup,G11 + substitute tabs and font,NOT TESTED,0700e65149d2bc391297d9dc5f7bd6d101d29bb679036270ad05760636b9ccef
-EN-repair_fl.png,repair_fl,static mockup,G11 + substitute tabs and font,NOT TESTED,c1bb4669fa6bf395ffe83ea3cf1c81e5dbccba42266a40367cf5731be8be0581
-EN-schools_fl.png,schools_fl,static mockup,G11 + substitute tabs and font,NOT TESTED,270322da45fe7392f56feb69ddeecaf12bab1ad8f32dafe50ee9c7170a41dcf3
-EN-schools_fl4.png,schools_fl4,static mockup,G11 + substitute tabs and font,NOT TESTED,4147c85253b53c969c69dd6bb66c6f853ab53ecadf08c35a93a866f7120f525d
-EN-repair_tx.png,repair_tx,static mockup,G11 + substitute tabs and font,NOT TESTED,3fef64f4018c32c50004b0269f58678aea980b765763990723eb2703e3171ec5
-EN-schools_tx.png,schools_tx,static mockup,G11 + substitute tabs and font,NOT TESTED,f3fe0d7ddf44e02bbde746eedb76e83f0b9734fc523347df5d6f3dba78c77c47
-EN-society.png,society,static mockup,G11 + substitute tabs and font,NOT TESTED,369a206c3fe79470e13c0fe9742a9731be0571e42d4201a43df57080d0c3fc22
-EN-migration.png,migration,static mockup,G11 + substitute tabs and font,NOT TESTED,59c38344c2955cc161c22d25e9842c8e9ded2f323deb8b6169ae8da8fbe9eee1
-EN-group_english.png,group_english,static mockup,G11 + substitute tabs and font,NOT TESTED,48b024be69e115c0ce9860483b870bb831879851de1211aabc6217e2e14405a6
-EN-group_irish.png,group_irish,static mockup,G11 + substitute tabs and font,NOT TESTED,0fb203f16efa1aac6b8a51a4c422fe918e12413d7d0ac7aced8caf24f0deccf6
-EN-group_scots.png,group_scots,static mockup,G11 + substitute tabs and font,NOT TESTED,e5b8241c9b3a491351e5d53a80f3fd45923fbc96b824e0acdbed772db143f3fd
-EN-group_german.png,group_german,static mockup,G11 + substitute tabs and font,NOT TESTED,898dc44257d6a03ee383d4f4c44b6a77deb1c0ea7fc3901080cdf28e5afe2f59
-EN-group_french.png,group_french,static mockup,G11 + substitute tabs and font,NOT TESTED,2b7aa9f1eb2d82b7eb4527d926adff4dfa7906d2ba47308ae1b2ce2c81d0c797
-EN-group_dutch.png,group_dutch,static mockup,G11 + substitute tabs and font,NOT TESTED,795901a40c245407b5e0716227f0410b1085579823a175dcae9461d92773fb63
-EN-group_spanish.png,group_spanish,static mockup,G11 + substitute tabs and font,NOT TESTED,d896f6787f393a013899650bbaa7527941bf4b1a5f29e0a8c81fa831d9b4e9be
-EN-group_italian.png,group_italian,static mockup,G11 + substitute tabs and font,NOT TESTED,bf703e0a2776c2dc4efea90e11fb26cf337c395dcbfc962daf2bdcb6f5b5a6f5
-EN-group_polish.png,group_polish,static mockup,G11 + substitute tabs and font,NOT TESTED,e94af0cd1e1b1da882bb8c84ed1bf74fb68e5aead6703e81ab577772f38bcdae
-EN-group_jewish.png,group_jewish,static mockup,G11 + substitute tabs and font,NOT TESTED,f2616fb494d59031d919bf1e4d02bf9a73311c34512f35fb613275328b9d0385
-EN-group_japanese.png,group_japanese,static mockup,G11 + substitute tabs and font,NOT TESTED,2a26950997d4fc3979845687fb1ae21e21f065433acda8c35d657c355cd2091d
-EN-group_chinese.png,group_chinese,static mockup,G11 + substitute tabs and font,NOT TESTED,9207eb2d8af1e7541b692e3336e521513f65a86eed13dc63102b569e0a6616e2
-EN-group_ocean.png,group_ocean,static mockup,G11 + substitute tabs and font,NOT TESTED,52c67c2e87d69ebea67ef83dd81feea7f1777336e45d5659fe33396926158ee9
-EN-group_nordic.png,group_nordic,static mockup,G11 + substitute tabs and font,NOT TESTED,6cb94d31c3a608972afd8ce281021bfe0a79d3a68a329581c37bb51e87d11ba7
-EN-group_freed.png,group_freed,static mockup,G11 + substitute tabs and font,NOT TESTED,e72246080691a8fa7f54962bdc95949831a570ca7a7bc0e0eeda138b495baf4b
-EN-group_native.png,group_native,static mockup,G11 + substitute tabs and font,NOT TESTED,0a0cdae68681c10f7f7e7a7291e142d8c3540d3355838099ca63b21151aee5bd
-EN-groups_0.png,groups_0,static mockup,G11 + substitute tabs and font,NOT TESTED,1e34e7a83a04b92427babefefaa48e8ea671c7d69a46b0584fbf7afe70fdaad3
-EN-groups_4.png,groups_4,static mockup,G11 + substitute tabs and font,NOT TESTED,65923b6258ffa8ea076e154b4dff1e1eb2cb33a1d5487469624c97b4abc115f8
-EN-groups_8.png,groups_8,static mockup,G11 + substitute tabs and font,NOT TESTED,1b035384aa420be08daaab3208deb12c6fdbdf1580bdfa4bc2d156d54dfd12ea
-EN-groups_12.png,groups_12,static mockup,G11 + substitute tabs and font,NOT TESTED,42382da4470c26b61fb48a44194e8de32d43e138a29bf6a1938bf0a95a64df7f
-EN-education.png,education,static mockup,G11 + substitute tabs and font,NOT TESTED,72217d6e04ab47d7f229df39fa8c5fd950a6fb8c639b4326725228357c4ba92f
-EN-belief.png,belief,static mockup,G11 + substitute tabs and font,NOT TESTED,c4f300c9def75f7675b23092d09bd651cd6417097d6d56f5c24497d1ae73af34
-EN-defence.png,defence,static mockup,G11 + substitute tabs and font,NOT TESTED,f0790f2fa3f28ee4b9e0125cdc3a86159091d0f1745ffba3d99a5ce853b98cdb
-EN-embassy.png,embassy,static mockup,G11 + substitute tabs and font,NOT TESTED,48fb80f9d235dcc87109a3b6d06f9b00b2c01858e40ac748da43da792a09206f
-EN-partners.png,partners,static mockup,G11 + substitute tabs and font,NOT TESTED,8f6fc54f05b8f00eb0f6e272133af6c21cad243875565b51fa5301e5cdb974eb
-EN-partners2.png,partners2,static mockup,G11 + substitute tabs and font,NOT TESTED,69d0f059928908b6ae89dbb3a35d43cffed76250c47321b8c29042db05dd0d67
-EN-partner_GBR.png,partner_GBR,static mockup,G11 + substitute tabs and font,NOT TESTED,aa1b273e2446eea744f6ff38e6ff33679ea17df39664c1906ba23d83a58d52a9
-EN-partner_SPA.png,partner_SPA,static mockup,G11 + substitute tabs and font,NOT TESTED,f3e7801cadc8e47ebcaf0e754779f2d0a6c001cee28ed4c3583fbec87aa0b5a4
-EN-partner_NED.png,partner_NED,static mockup,G11 + substitute tabs and font,NOT TESTED,bbb1512fcae3c916efd2ebf6fe5fb7880996c5fe28610f46f438d76fabdeb92c
-EN-partner_JAP.png,partner_JAP,static mockup,G11 + substitute tabs and font,NOT TESTED,83d0f5edab9e7c3520f1b4eba69ab26c6c1f118e234d58506ab4e1ad87feca72
-EN-partner_MEX.png,partner_MEX,static mockup,G11 + substitute tabs and font,NOT TESTED,bd38b1b2cecdfbaa49f1c7bb2cb0f39347c547eb926ea2511ce3a16ab3f29b94
-EN-partner_BRA.png,partner_BRA,static mockup,G11 + substitute tabs and font,NOT TESTED,e44a5478d45d3a397c281b1d6b80675a4a79cebc3eb706926a93235aa89456da
-EN-partner_POR.png,partner_POR,static mockup,G11 + substitute tabs and font,NOT TESTED,eae14a8e2fee22e46cd6dc6196da7e8403e148ae768b986b284699f3a1a63992
-EN-summit.png,summit,static mockup,G11 + substitute tabs and font,NOT TESTED,29c3b957d81840fff03730e9a29d46c9d6f1deb0e6cf3800b0094dc2c48244ff
-EN-intel.png,intel,static mockup,G11 + substitute tabs and font,NOT TESTED,cb32bf4751b6e72eb0130070db4c4b482ef3863094f67300ce789d769e58efe6
-EN-intel_GBR.png,intel_GBR,static mockup,G11 + substitute tabs and font,NOT TESTED,f441a580d056ee4c2a750d22a18e5f84d54be67301bca3cb490a3c6efd47cfea
-EN-intel_SPA.png,intel_SPA,static mockup,G11 + substitute tabs and font,NOT TESTED,80c00695be112ba9948a853dde24b89383252a8570767dc8dd9e47a5e8185ead
-EN-history.png,history,static mockup,G11 + substitute tabs and font,NOT TESTED,e9e09c09fd993cb998aba1059dc256223fdae0c1cc23799ed833190ca343e1c4
-EN-alternate.png,alternate,static mockup,G11 + substitute tabs and font,NOT TESTED,2f8042189ea63f45e6da0bd8ab1f4b5696a728ba3d0ac502152890770349d3c0
-EN-province.png,province,static mockup,G11 + substitute tabs and font,NOT TESTED,cfae1d5cb66d18059af7d0dac196d563733be8386e14c63f853a133d69000367
-00-components.png,00-components,static sheet,G11,NOT TESTED,39b18b2e3ae7d2ac7b4a7438a19dcfadc425c8a51a5cd626b698a669b2b7292d
-G15_Overview.png,G15_Overview,static sheet,G11,NOT TESTED,e7a49bf33b119c56b2dde03a6d9fb025d5ae43dfedbcebf265f2f146627ee300
+RU-home.png,home,static mockup,EU4 PNG + substitute font,NOT TESTED,b5d321e4d5ce4281883470bcd538f1291fd96bb03bbf657c5234c9773438733f
+RU-congress.png,congress,static mockup,EU4 PNG + substitute font,NOT TESTED,2efc9fa7b859b679f6675f09856f1e7ebe3667da673cd25183170131c726e06e
+RU-platform.png,platform,static mockup,EU4 PNG + substitute font,NOT TESTED,73871965042ccfce799c5449b9ae9610b824d45a91b69080fbd92de02fd25494
+RU-bench.png,bench,static mockup,EU4 PNG + substitute font,NOT TESTED,116fc2a7d883d7a2d1423b45165611b6ecc60129b3b0c3042d5a70e61fbacef8
+RU-union.png,union,static mockup,EU4 PNG + substitute font,NOT TESTED,954c7597ab9a58b9b2bbabd0a391b640427a110731b210be90db49fa711caab1
+RU-economy.png,economy,static mockup,EU4 PNG + substitute font,NOT TESTED,802934b742d1cd4f770ffe913223ea7ffdb1b32b267a24626f5e005ee2ff5eaf
+RU-slots.png,slots,static mockup,EU4 PNG + substitute font,NOT TESTED,d219e1be9937d0b9a3b69ee95732a0718c95e28ffb21eeec17be78f848633fab
+RU-companies.png,companies,static mockup,EU4 PNG + substitute font,NOT TESTED,54fcd723a30c87c1e1d3d829adb6afe0d5541c25268567faaaeaa5c79fbb9163
+RU-firm_fur.png,firm_fur,static mockup,EU4 PNG + substitute font,NOT TESTED,44938c7ef9914af0d5f706903d35abe17011b0852d889af64a394ae6b7cbe5a2
+RU-firm_steel.png,firm_steel,static mockup,EU4 PNG + substitute font,NOT TESTED,65b1956516b7fffbd6a709b4f066784a4aea147a90a02b84f01b60c02e6263f7
+RU-firm_ford.png,firm_ford,static mockup,EU4 PNG + substitute font,NOT TESTED,77d0614955e4c8290bd4ab1b7cb4541dda9b192f0c93b3d0a1eceb4420e4954a
+RU-firm_standard.png,firm_standard,static mockup,EU4 PNG + substitute font,NOT TESTED,aceea321b478a77f822f3be255b0a7e1d3dc54141b66d2fffb6f328b3e229d5f
+RU-industry.png,industry,static mockup,EU4 PNG + substitute font,NOT TESTED,1f98adc95acd73ffc31d1849567f2300c90d109195c57887264445a08d57acd3
+RU-bank.png,bank,static mockup,EU4 PNG + substitute font,NOT TESTED,62eb54c36ac6d03baa153f437dfe23ee4d4be7e0ddd2734dd446d6ea96a55a5b
+RU-notes.png,notes,static mockup,EU4 PNG + substitute font,NOT TESTED,9b3726df6491874f677080d964e37e443afece83745bd7691b7706663c7b8238
+RU-debt_GBR.png,debt_GBR,static mockup,EU4 PNG + substitute font,NOT TESTED,63cd911ec0417e7a81c0c4d2bd064ff75ef9abd3987851fdfa8515cda5721d98
+RU-debt_SPA.png,debt_SPA,static mockup,EU4 PNG + substitute font,NOT TESTED,cfc010d3e259a4cfcef680cbdec9a00b1d7414811299352f9d8d24fe759af7f4
+RU-debt_NED.png,debt_NED,static mockup,EU4 PNG + substitute font,NOT TESTED,a13ef687a9abc793e4f4d81211ba562f0d7ab70bb337bfd58bd58b13f0fa8c6b
+RU-debt_JAP.png,debt_JAP,static mockup,EU4 PNG + substitute font,NOT TESTED,307fe6ef9f7b4bca9935d11ce276868ef4b5ee84ab693b152656e2b9a82a4dd7
+RU-debt_MEX.png,debt_MEX,static mockup,EU4 PNG + substitute font,NOT TESTED,73a1bbbfacd8b4bb8b5a048c97d16845cae87e979ea7bc3bd013ca99134f24c3
+RU-debt_BRA.png,debt_BRA,static mockup,EU4 PNG + substitute font,NOT TESTED,3a63eb9f95cde936857a5aba9350e5b84c19c5378f8e7d507b094831554eb40a
+RU-debt_POR.png,debt_POR,static mockup,EU4 PNG + substitute font,NOT TESTED,8f6ebf735421cbb01ea2846704d8a6aebe0f48b31895f3be6bbb1b62cb22c4dc
+RU-lands.png,lands,static mockup,EU4 PNG + substitute font,NOT TESTED,c66bb294f0b7b6630c3fa7447f1a4ee641808911162376c5496fe41bc44ca95a
+RU-west.png,west,static mockup,EU4 PNG + substitute font,NOT TESTED,d05d372ce0e5fab2cd6e26787c47baaffbf09914108fc98c0dd6b8187694818a
+RU-mail.png,mail,static mockup,EU4 PNG + substitute font,NOT TESTED,90cc1c1addf95f6a317f813a24b6d03ee33a0f56f4e55ffa90fc5e0505c5cd80
+RU-deals.png,deals,static mockup,EU4 PNG + substitute font,NOT TESTED,fa4cef166d92d1a97930e5dc3b71a91fa074d98d1a1aae523fe97d81b6fff714
+RU-states_0.png,states_0,static mockup,EU4 PNG + substitute font,NOT TESTED,308fa9c09b0c687d4c5e295498f2c33ee6c3fd0e4266e3f10edeeea370c1fd86
+RU-states_4.png,states_4,static mockup,EU4 PNG + substitute font,NOT TESTED,a062c35d71b56e103079f0752c22a53555588f66a48582e423cfb153ffc46639
+RU-states_8.png,states_8,static mockup,EU4 PNG + substitute font,NOT TESTED,8fc7d8c388abd060da9996cd45dd2463a223af1781b4f29f517c3151efc66284
+RU-states_12.png,states_12,static mockup,EU4 PNG + substitute font,NOT TESTED,4022f8ea15ce7211be339851af758d7ed9a15afe3b4aacc1e5181e27b93bdc08
+RU-states_16.png,states_16,static mockup,EU4 PNG + substitute font,NOT TESTED,325637b08d84e6113f21a3581b0707f4f8b10e48fcbcf27a3c0e7480271b96bf
+RU-states_20.png,states_20,static mockup,EU4 PNG + substitute font,NOT TESTED,05eb7527caf757dc4d763550a29e2077cc31eada996d4be0c6a601a589cd8d2d
+RU-states_24.png,states_24,static mockup,EU4 PNG + substitute font,NOT TESTED,9da39bda946447578d91f17a72e097683027fa649942f0f7aade0192d5b440aa
+RU-states_28.png,states_28,static mockup,EU4 PNG + substitute font,NOT TESTED,07adcc6da218f7c9b8666f30ab76058a58b733942ba9458e26dc7c9600b07b36
+RU-states_32.png,states_32,static mockup,EU4 PNG + substitute font,NOT TESTED,8fabab5937e3672b96e5a1487738a5096708654c60a3bec99219d064b1cbf9c5
+RU-states_36.png,states_36,static mockup,EU4 PNG + substitute font,NOT TESTED,d4bd8aa5b88e7fb0bb0c0dc186e8efbadb4510af2dbc097411bf9e62250bf1f1
+RU-states_40.png,states_40,static mockup,EU4 PNG + substitute font,NOT TESTED,cfb3cb830720d9129373b606b94c9564158fb480ea9226d16eb50a0c6c004694
+RU-states_44.png,states_44,static mockup,EU4 PNG + substitute font,NOT TESTED,3e1c003756b6d21fed9a7742794d02169116615100f7f19c181f02c0bef37f87
+RU-states_48.png,states_48,static mockup,EU4 PNG + substitute font,NOT TESTED,295f543d7abfb6a3467e061a4982ac79015b870890727b9bddf825e41e1d2247
+RU-routes_0.png,routes_0,static mockup,EU4 PNG + substitute font,NOT TESTED,b09ce788790dfb4871f82bc5c0833f5ffec9f2547fbff5aa3c0b053e2b0e478a
+RU-routes_4.png,routes_4,static mockup,EU4 PNG + substitute font,NOT TESTED,401f0b2a83edebf17dd5d3497b2b9ccaabbd61b12883483cd2e9f60f3778f96a
+RU-routes_8.png,routes_8,static mockup,EU4 PNG + substitute font,NOT TESTED,11771a527330371314b6cedd85899a239e5ebd128541a82c564b31e896323f38
+RU-recovery.png,recovery,static mockup,EU4 PNG + substitute font,NOT TESTED,490a9765ee1e5c7d1f28f91290d2ae306a874afbd0abe78884015f4838b2f3a7
+RU-peace.png,peace,static mockup,EU4 PNG + substitute font,NOT TESTED,7d6ea296743038fade5b917f789a86f79fe7273b4a1beb6ce78c3e6080b35750
+RU-repair_ga.png,repair_ga,static mockup,EU4 PNG + substitute font,NOT TESTED,577210cf0170ceafb79aaecabd7dc07178ae9faa1fa22d2ffeeadfd991d4b60f
+RU-schools_ga.png,schools_ga,static mockup,EU4 PNG + substitute font,NOT TESTED,8bea55bd61533f71a4111ab0e35dfd5b3403d3864947448b588f92e66b73aef5
+RU-repair_sc.png,repair_sc,static mockup,EU4 PNG + substitute font,NOT TESTED,7b0efd7dedff6e7b2ce9b3bf30f591eb57ed6357e3debe25e2bd02899474bf03
+RU-schools_sc.png,schools_sc,static mockup,EU4 PNG + substitute font,NOT TESTED,a719de6a15b99489502aa269481c548fab4cec6049e366923c5627616716afc9
+RU-repair_va.png,repair_va,static mockup,EU4 PNG + substitute font,NOT TESTED,dad1d937bf1473382681bb64c5886280a85a6ac13b00672f5568c66c343b4803
+RU-schools_va.png,schools_va,static mockup,EU4 PNG + substitute font,NOT TESTED,9aae17179c3aaa1b558c80da14940e7b4e2571c61c05715d1667514ee31097f0
+RU-schools_va4.png,schools_va4,static mockup,EU4 PNG + substitute font,NOT TESTED,8ade4341da9b169f76db61fd969fa3f0bc421bd6695f8243b79c9f0c2e3d55af
+RU-repair_nc.png,repair_nc,static mockup,EU4 PNG + substitute font,NOT TESTED,b4155fbd4543bc9cc76675704dafaab5501c789ec8fdfffa8bad50b54e12f0a6
+RU-schools_nc.png,schools_nc,static mockup,EU4 PNG + substitute font,NOT TESTED,b0303241caa601236e1dafc6ed09164902dc030119d76f16675f383b4f814fc2
+RU-repair_tn.png,repair_tn,static mockup,EU4 PNG + substitute font,NOT TESTED,aad063ffe8978daaf93e7ac514ae2aae92aae568b2b8c88863790817ec5bcf53
+RU-schools_tn.png,schools_tn,static mockup,EU4 PNG + substitute font,NOT TESTED,b147b021fe94ded2ba4a7a745dcd5e2a35840ac9340afbb14842796bf93dc327
+RU-repair_la.png,repair_la,static mockup,EU4 PNG + substitute font,NOT TESTED,e5af9cd7a7de09c35ba968b288ce10097623f6160d5798c0edb3a0a965207091
+RU-schools_la.png,schools_la,static mockup,EU4 PNG + substitute font,NOT TESTED,f3e5ff4d76585e54e8f1c37ffecab2ca9149f25417a088a12a35df8ec784740e
+RU-repair_ms.png,repair_ms,static mockup,EU4 PNG + substitute font,NOT TESTED,b185084c8de3bed19639fdeddcefe01fdc7208519887aa971b07d87b6d96c85d
+RU-schools_ms.png,schools_ms,static mockup,EU4 PNG + substitute font,NOT TESTED,9907ec7ee31c2c99277cbc089e5df8e2bac0393c68cd1b97163a95143c38d7a2
+RU-repair_al.png,repair_al,static mockup,EU4 PNG + substitute font,NOT TESTED,e08a670f265e0590aaff99879193ed35b784555d290fa27ca73d7a3a0c194111
+RU-schools_al.png,schools_al,static mockup,EU4 PNG + substitute font,NOT TESTED,2d9496318d30d515fb553d04033b5b8ad276da27295b911011e4a169b356e6c6
+RU-repair_ar.png,repair_ar,static mockup,EU4 PNG + substitute font,NOT TESTED,c3ca56a16c8f4bb07dc5129ede08fd5a2791f1073562ffb0c9c302148613850d
+RU-schools_ar.png,schools_ar,static mockup,EU4 PNG + substitute font,NOT TESTED,1e6c6a0fc688573a07ae120d878a8b052129f9cf35d897150b61c4ac42f15f03
+RU-repair_fl.png,repair_fl,static mockup,EU4 PNG + substitute font,NOT TESTED,3f7670a259abfef3b68377502ad2dcf5f6a4550561f0ded5d44ab052c2a87624
+RU-schools_fl.png,schools_fl,static mockup,EU4 PNG + substitute font,NOT TESTED,f91c2f7f8b41b73effd5b824535a3c91033dac511900e80afd8b7f1fd28e90c7
+RU-schools_fl4.png,schools_fl4,static mockup,EU4 PNG + substitute font,NOT TESTED,2ca1c7e177c4436de15d5ec02beb66efb71e363420afafc209512671968497c6
+RU-repair_tx.png,repair_tx,static mockup,EU4 PNG + substitute font,NOT TESTED,2e586b5ea3022d158e894dcf81db5b276478e6dc4f73d6ca3e5833a1593d51fd
+RU-schools_tx.png,schools_tx,static mockup,EU4 PNG + substitute font,NOT TESTED,bb3dc39083e5af0c1d2667bca37c628eab43d649865583177b5f3f63b67e1a7b
+RU-society.png,society,static mockup,EU4 PNG + substitute font,NOT TESTED,d636fe4f779c2dfce7ce75e0e0aa4f3fb50a5cf211610acd16b7debccc8ded93
+RU-migration.png,migration,static mockup,EU4 PNG + substitute font,NOT TESTED,88278b2f32da0f368b314f6d440a7c27299aa7ce6cbff314db8aef15a2e0eaa6
+RU-group_english.png,group_english,static mockup,EU4 PNG + substitute font,NOT TESTED,12dd8bf03241b798374ede9351aba496dd74fb5242e90d69403b31a659e3f5dc
+RU-group_irish.png,group_irish,static mockup,EU4 PNG + substitute font,NOT TESTED,7bb40450b5d5201891a91b22ab93e2e098dcb129ea1b0e01a1c6fa85a89da921
+RU-group_scots.png,group_scots,static mockup,EU4 PNG + substitute font,NOT TESTED,c39300cd9b800f8870cd57e4302eb37b6446455043751ad79e80fdbf65d1ad7c
+RU-group_german.png,group_german,static mockup,EU4 PNG + substitute font,NOT TESTED,7809a7c2f56839a49a874d51c0d5a87ea08d398e341a0dc0f428d2bcedd403fd
+RU-group_french.png,group_french,static mockup,EU4 PNG + substitute font,NOT TESTED,05a05124b9556fa67e6ab2752853dfa910f05a15f268d2580d15fd497714b590
+RU-group_dutch.png,group_dutch,static mockup,EU4 PNG + substitute font,NOT TESTED,bf331b75e8ddd38b761a9c86bcdf8049ae7425cbac76cd800cbf05825fa38c04
+RU-group_spanish.png,group_spanish,static mockup,EU4 PNG + substitute font,NOT TESTED,b4b16ff1259b9f29af2340f476577667b61c72a79a03b1aaa11b17e54f9dd07d
+RU-group_italian.png,group_italian,static mockup,EU4 PNG + substitute font,NOT TESTED,d17cfeff66d675d90ae5aacecfb4140b9be6d24430df01e2dc6cd0387a34127e
+RU-group_polish.png,group_polish,static mockup,EU4 PNG + substitute font,NOT TESTED,d53589e482052606af1f0e148a8bee8322d7bf26d70c47bf0ee5c80bdfe29eb1
+RU-group_jewish.png,group_jewish,static mockup,EU4 PNG + substitute font,NOT TESTED,ff2050a9d1bd99ef9618cc07a86e4ae553c2f66151357275e1898b625ca201ef
+RU-group_japanese.png,group_japanese,static mockup,EU4 PNG + substitute font,NOT TESTED,412b015dc8975d91ecc8d0ce1bcfb42ef06e91a440e6ca7547225e338a41b27f
+RU-group_chinese.png,group_chinese,static mockup,EU4 PNG + substitute font,NOT TESTED,4ca750771dadfe9d79fa165e31faa19b42683d3ab91449dd5ce99997011ad759
+RU-group_ocean.png,group_ocean,static mockup,EU4 PNG + substitute font,NOT TESTED,449bfd3678dc4d64ef9a2ab3d3d8ccbfed1b97d0861878f532741190ebfc5211
+RU-group_nordic.png,group_nordic,static mockup,EU4 PNG + substitute font,NOT TESTED,c1dad68e0c5a1bd11a5ab123817d23d68f01736ec89bd7efb2530cdd331f32fa
+RU-group_freed.png,group_freed,static mockup,EU4 PNG + substitute font,NOT TESTED,9b79123ca263089b2b30ccd8fdeb20f0be5a55d6ac2a250333777d7ea02c8508
+RU-group_native.png,group_native,static mockup,EU4 PNG + substitute font,NOT TESTED,47a5eaebf2242c6f16d7fd2cc0a9bac4b3ab904e172535f91a684d2c6b54468b
+RU-groups_0.png,groups_0,static mockup,EU4 PNG + substitute font,NOT TESTED,7c992e577792519b41cf9c97511fe7c8318fa1c085ee7186ab8ce456f9518c36
+RU-groups_4.png,groups_4,static mockup,EU4 PNG + substitute font,NOT TESTED,25e29aacbab79fff01bed0c003a4a3119fec4165d0037a9fee80c5f2fc15abff
+RU-groups_8.png,groups_8,static mockup,EU4 PNG + substitute font,NOT TESTED,f3347e337637764beda1e56712864d4102d156180bd8b4f73e90aa5d3cc2ccc7
+RU-groups_12.png,groups_12,static mockup,EU4 PNG + substitute font,NOT TESTED,9b5aadc62876ae20991bb954c949575c222acf952b06c7db5cc64747d9419ca7
+RU-education.png,education,static mockup,EU4 PNG + substitute font,NOT TESTED,2e32b402001fd7ff0c4485b699931d2fe408b2bcd17bf008a46e8afca0cd7d3a
+RU-belief.png,belief,static mockup,EU4 PNG + substitute font,NOT TESTED,f8764a45ad8776537d73d4aa91314ec06016e6421581bb72bd157e223ef0d1f4
+RU-defence.png,defence,static mockup,EU4 PNG + substitute font,NOT TESTED,e7104e10d27115725935b3c758a2d44c5ce2b306e1cf9f93c9cc49415d8d715b
+RU-embassy.png,embassy,static mockup,EU4 PNG + substitute font,NOT TESTED,2ca832d793a073823050f83fd026a8fa74d037fda46fbb17831fa20e2116ef09
+RU-partners.png,partners,static mockup,EU4 PNG + substitute font,NOT TESTED,5bf3f3b66ec8e2f9dcb0520003d9c748a5944374f3cf39b1362012a359fb4378
+RU-partners2.png,partners2,static mockup,EU4 PNG + substitute font,NOT TESTED,621d9a5b49652a4ceb95e6d3979786c2bff517a735736b26de0ffe99d03b05ff
+RU-partner_GBR.png,partner_GBR,static mockup,EU4 PNG + substitute font,NOT TESTED,bc12dd6c8f52528c16d351575027161a636a5d734fda2a66b5b1ae768bdeeacf
+RU-partner_SPA.png,partner_SPA,static mockup,EU4 PNG + substitute font,NOT TESTED,3187a4fa1d5f46cabf8243b64472d13ac5b756c92f9257bb4cb12535ea7f0469
+RU-partner_NED.png,partner_NED,static mockup,EU4 PNG + substitute font,NOT TESTED,b58adea4ecf6e8345572a920aef10257a18b6fab17ecf47436fc79cc90501844
+RU-partner_JAP.png,partner_JAP,static mockup,EU4 PNG + substitute font,NOT TESTED,da7ee710ae1b7113afe28ba30106135cc49b26f3060d9a615624c5f86daa6f30
+RU-partner_MEX.png,partner_MEX,static mockup,EU4 PNG + substitute font,NOT TESTED,2e80628be21884c24ae915a12f88411ccc9d471a28fc6e08ca91aef2d0b96f89
+RU-partner_BRA.png,partner_BRA,static mockup,EU4 PNG + substitute font,NOT TESTED,a66334323d2c1eb426524772f17ca1f16659fea9e8eeda452d896ba9f68783d4
+RU-partner_POR.png,partner_POR,static mockup,EU4 PNG + substitute font,NOT TESTED,2058285495acea8230c6e2ae84619d87adfa2bfcc1c1c11ce82c92aea5d27453
+RU-summit.png,summit,static mockup,EU4 PNG + substitute font,NOT TESTED,0ffcfc91c9710d120ab317d8a441925a052e0bc57d56c79e6710327912d317e1
+RU-intel.png,intel,static mockup,EU4 PNG + substitute font,NOT TESTED,2393092720d3216053d98b3fb5ed70732725b4a6acc0e03fa065308d31762350
+RU-intel_GBR.png,intel_GBR,static mockup,EU4 PNG + substitute font,NOT TESTED,67303d4213579097cfb0e9735f66b9dc2c89b8574f9d5a4b76a83348ed4b6384
+RU-intel_SPA.png,intel_SPA,static mockup,EU4 PNG + substitute font,NOT TESTED,7f1743c681213caf182d4f4eadab84f0ca65cc4184078ef113ab44b342e9f9d3
+RU-history.png,history,static mockup,EU4 PNG + substitute font,NOT TESTED,18c00b02ecd1e6ac1fca0069b7c84a5b45759642732b291af3d0ba36349bce28
+RU-alternate.png,alternate,static mockup,EU4 PNG + substitute font,NOT TESTED,55b429a036bb35588c2ae8bb5a9f456bb06b6bc0d1341ee919c79844ba8aa986
+RU-province.png,province,static mockup,EU4 PNG + substitute font,NOT TESTED,2301305784795c2621f0bf831aa8b828f063275487b6af02d36ad94dd4cc25f6
+EN-home.png,home,static mockup,EU4 PNG + substitute font,NOT TESTED,b46c83692d4230cb21d4e0084cd9cb575ad8b477199250302459ae87257c033d
+EN-congress.png,congress,static mockup,EU4 PNG + substitute font,NOT TESTED,94e914e5e91eb98333c5fa2da7da42533909b7939ec7a95efb840ebf1dc0ecd4
+EN-platform.png,platform,static mockup,EU4 PNG + substitute font,NOT TESTED,b442d5d7c43bc8885976a3e71e6c0c76119dc14b7f5a727e5c856c8b7c6b8853
+EN-bench.png,bench,static mockup,EU4 PNG + substitute font,NOT TESTED,281babb8043c017dbbadd316aac642d2c55202a84b1b1c81d42b4e74c561c350
+EN-union.png,union,static mockup,EU4 PNG + substitute font,NOT TESTED,d14ede97691cdec40d44993f104562d972470d9853e7322b22e03c9787530043
+EN-economy.png,economy,static mockup,EU4 PNG + substitute font,NOT TESTED,721269dfc59ded2862922744a82a711a214db26060e82af85902624de1bd3189
+EN-slots.png,slots,static mockup,EU4 PNG + substitute font,NOT TESTED,7dc6b213b75bf196be4384d5f97e8562458602dfa50a7c92f87e099164123ef2
+EN-companies.png,companies,static mockup,EU4 PNG + substitute font,NOT TESTED,0708f222347ce1eb4019d5eba918faf222cf234eda17b60609676aa599cd925c
+EN-firm_fur.png,firm_fur,static mockup,EU4 PNG + substitute font,NOT TESTED,932cbce0f7dc04125ccca5f2a7684f4da3a3f65e8aacc6ce80a670b210e4092b
+EN-firm_steel.png,firm_steel,static mockup,EU4 PNG + substitute font,NOT TESTED,33d729a5133f9393c3a79c71a33f56b47646e268336b1a2643fe77d7f8885f5b
+EN-firm_ford.png,firm_ford,static mockup,EU4 PNG + substitute font,NOT TESTED,4afee4d4ab0491dcd44628aef5b3880748c08df51cd8dafa320d94949c4b5621
+EN-firm_standard.png,firm_standard,static mockup,EU4 PNG + substitute font,NOT TESTED,6367ebe82162a08790462dadfc485f4e0e91d5d1b4a719ed9eff8722395074f2
+EN-industry.png,industry,static mockup,EU4 PNG + substitute font,NOT TESTED,262ec450268010d07a872bc584ac7bd296f2428325104bac60bae7753bfa3f9f
+EN-bank.png,bank,static mockup,EU4 PNG + substitute font,NOT TESTED,d22e0248c43ad62730b0d77148ff45b929f6fdd917519a45e14d40f8a62dae9b
+EN-notes.png,notes,static mockup,EU4 PNG + substitute font,NOT TESTED,92eaa5656962f1c0c70b058a73765a996d79f9e80e899a1d20c10196faa94519
+EN-debt_GBR.png,debt_GBR,static mockup,EU4 PNG + substitute font,NOT TESTED,d012c313b138cc3784bc080e026d45959855d052690eb80f78f0c782aa214d8f
+EN-debt_SPA.png,debt_SPA,static mockup,EU4 PNG + substitute font,NOT TESTED,4fabdc1b46fadf2b8c60fb285448ebd1efdbe654d8210f380aa083dc77d77d34
+EN-debt_NED.png,debt_NED,static mockup,EU4 PNG + substitute font,NOT TESTED,78efba8111cf8aec8e870cf59c8f36267c7313ed7ccc9ddeec98d7d049d09ef8
+EN-debt_JAP.png,debt_JAP,static mockup,EU4 PNG + substitute font,NOT TESTED,8f215c130792b91baf461826476e47158991cc2b1b08ec598bc5ee056d85f716
+EN-debt_MEX.png,debt_MEX,static mockup,EU4 PNG + substitute font,NOT TESTED,4165a7aadc1329a50e360ce69b80c1dd8d885ca7249763d69a6d16b946783c1d
+EN-debt_BRA.png,debt_BRA,static mockup,EU4 PNG + substitute font,NOT TESTED,cd468e836f43996e24cb90974f29e270741d76659864f66c25135ba5c8ed7df3
+EN-debt_POR.png,debt_POR,static mockup,EU4 PNG + substitute font,NOT TESTED,5cf1bedd183570a149166633a229c4530962d7efda109812fd4405372d822b4d
+EN-lands.png,lands,static mockup,EU4 PNG + substitute font,NOT TESTED,737d7f14d00a105fc6c583b17a55c5750838bcbbbc103c2309812bef3a229096
+EN-west.png,west,static mockup,EU4 PNG + substitute font,NOT TESTED,4f97ec000a4a005e64c56a0d5215b24cbebe68ef9206bd89f5df687d9e2acb1e
+EN-mail.png,mail,static mockup,EU4 PNG + substitute font,NOT TESTED,b969907c0c6c20379269e3bb94dfb6d84b102a654ed53df48f8893779adb9cd2
+EN-deals.png,deals,static mockup,EU4 PNG + substitute font,NOT TESTED,df7ec30d32b7821f09bd9062472c9d000e13cf04c0c64db8ca0436f4d71dbd12
+EN-states_0.png,states_0,static mockup,EU4 PNG + substitute font,NOT TESTED,5218d9a7c7dde5bb702241b9e23a0937555fe4b3bc582a8869ec652ff5eaf6e0
+EN-states_4.png,states_4,static mockup,EU4 PNG + substitute font,NOT TESTED,8026ade650ddb593e47f769ec4d2610059e5250a90538d8fa8acf6d1b552d3be
+EN-states_8.png,states_8,static mockup,EU4 PNG + substitute font,NOT TESTED,a60a85081e897e01a2ad649f959d3b50855949cbf8c52f5120c5970a089ef57f
+EN-states_12.png,states_12,static mockup,EU4 PNG + substitute font,NOT TESTED,8575f67f054ad8e16ab9c998a32247e4a3e9cb0fa0b6509543f1d1f5a67684f0
+EN-states_16.png,states_16,static mockup,EU4 PNG + substitute font,NOT TESTED,3ec66ec40fba8a2f35ec25b86581c1427e4364a5a3b619f884a6cd1f90d31c98
+EN-states_20.png,states_20,static mockup,EU4 PNG + substitute font,NOT TESTED,50da0e740acbc877fd23a8f5b9db7e7efb08df4f09e0c001caf58b315413c2f1
+EN-states_24.png,states_24,static mockup,EU4 PNG + substitute font,NOT TESTED,f4f7f73a065ef4de75f884cb65eedab08104a6e66f1171e18b4a5a0ab70498ae
+EN-states_28.png,states_28,static mockup,EU4 PNG + substitute font,NOT TESTED,3abd58ff4d4003d39582d6f4b965b9633dab18e5dcbe443a71320f2b8b37a618
+EN-states_32.png,states_32,static mockup,EU4 PNG + substitute font,NOT TESTED,af033569c4bced2c4a5e1bd7aecfd510f5e50a65df759550f995714275a0f7f0
+EN-states_36.png,states_36,static mockup,EU4 PNG + substitute font,NOT TESTED,ede96006b5bb23e60fe9f4963fd83e14492909b5e1d99a8d6e74b085319efafe
+EN-states_40.png,states_40,static mockup,EU4 PNG + substitute font,NOT TESTED,7487ccefca40f4389faaec66a90460b4b6f0090c6f43f7134e56feeb4bb336f6
+EN-states_44.png,states_44,static mockup,EU4 PNG + substitute font,NOT TESTED,e6e3b9cc85dfe5f984f850811686b8d942c99602ee7c1a4ed83358d6cef7c134
+EN-states_48.png,states_48,static mockup,EU4 PNG + substitute font,NOT TESTED,a0737df73bb44975e1459a55aea0372b26913a289cc1f3ed31613f27f2b5d194
+EN-routes_0.png,routes_0,static mockup,EU4 PNG + substitute font,NOT TESTED,ffadc243aa0a92a1e80c28993b003ee832b3f91a79d4a4ead1b516e39252086f
+EN-routes_4.png,routes_4,static mockup,EU4 PNG + substitute font,NOT TESTED,7610eb9c8e0c693ed5d8bee861dc2363f663b20819583b4a68ff538cd7559d01
+EN-routes_8.png,routes_8,static mockup,EU4 PNG + substitute font,NOT TESTED,556dbf23f40c0761db98646e7a76ccdd4ceadcf3a601d5d07169887327a25faf
+EN-recovery.png,recovery,static mockup,EU4 PNG + substitute font,NOT TESTED,513fa39d20cb72458fcacbb13eb9cabf649c53d627bd6c6d65af0a4e1a1628ae
+EN-peace.png,peace,static mockup,EU4 PNG + substitute font,NOT TESTED,ceb3d4847eb72a240b4046bf82c5741ce1d76565b1bdbbd77951a608901e4db1
+EN-repair_ga.png,repair_ga,static mockup,EU4 PNG + substitute font,NOT TESTED,9b343f121df2423f1e8aae5dbc8647cbda82d75ad0bb26f314c668d916a80b19
+EN-schools_ga.png,schools_ga,static mockup,EU4 PNG + substitute font,NOT TESTED,244f4e4f06d6e7762778ac8e4cfc0c316764ce9f2f6761ff6bbb696699f581e0
+EN-repair_sc.png,repair_sc,static mockup,EU4 PNG + substitute font,NOT TESTED,6a1de793f0371ae88c7bce6a142dd12caf4012f24ff140b400297dcc8433289e
+EN-schools_sc.png,schools_sc,static mockup,EU4 PNG + substitute font,NOT TESTED,95ecc5d5a95389382654b2b16fdfcde00c42bd069dde993ef9d37e52efae75de
+EN-repair_va.png,repair_va,static mockup,EU4 PNG + substitute font,NOT TESTED,a41eaac586fd801516351a2cc878b2b8d30af41cf6eb7d1b654219aaee4294d7
+EN-schools_va.png,schools_va,static mockup,EU4 PNG + substitute font,NOT TESTED,a8004524f2e230786e0191fc42f5df9ba168dc0e568c53cf448a92797a949b67
+EN-schools_va4.png,schools_va4,static mockup,EU4 PNG + substitute font,NOT TESTED,390449e931083665e35ba998c2c9e3bce3e1ac5b3f63206325f976f454402b73
+EN-repair_nc.png,repair_nc,static mockup,EU4 PNG + substitute font,NOT TESTED,f9fbf0a3cfc0583234804a02769908287146c43032c6b7ad9b702b1113864f4b
+EN-schools_nc.png,schools_nc,static mockup,EU4 PNG + substitute font,NOT TESTED,3015e3ebee7e5172229612a8d70976e61dc26851d485db8ea95e411e64659836
+EN-repair_tn.png,repair_tn,static mockup,EU4 PNG + substitute font,NOT TESTED,ea8ff31aaeebbc1ce44207a712a62fff898e803ff0861e0215c80ac6d829da72
+EN-schools_tn.png,schools_tn,static mockup,EU4 PNG + substitute font,NOT TESTED,a1808593f1b959bd8fccd0ba566ca8a9960d64447a9679dde55438840d1fad8d
+EN-repair_la.png,repair_la,static mockup,EU4 PNG + substitute font,NOT TESTED,f8c144fd2a6160ba14d4e9bf4ff10b5c0528a675ecdbfbb928e7326d2c9e9e03
+EN-schools_la.png,schools_la,static mockup,EU4 PNG + substitute font,NOT TESTED,81336cc13d3b8b8b36a77ada6ab1c17a214c2e7456986d42a16f26aad3377163
+EN-repair_ms.png,repair_ms,static mockup,EU4 PNG + substitute font,NOT TESTED,57b7d706b9a2bdbae906ae869992cf34cfc9685c987c4717a975080c22739543
+EN-schools_ms.png,schools_ms,static mockup,EU4 PNG + substitute font,NOT TESTED,d51cbf5eadff967621eacb3e46b949f62472d5e3df79a17cb529f3e1adbda313
+EN-repair_al.png,repair_al,static mockup,EU4 PNG + substitute font,NOT TESTED,33d6dd1818ef81b20bcad353d9808488e4a6a1f358ed31c5a1f467544f7087d4
+EN-schools_al.png,schools_al,static mockup,EU4 PNG + substitute font,NOT TESTED,559318e688b6cfad07593d70a538cee73293a4f0e3f2457e341eb6a42bed455d
+EN-repair_ar.png,repair_ar,static mockup,EU4 PNG + substitute font,NOT TESTED,7d5eb24d8277d38ecf82548e1cb4eb68f93c7f780051a4470eed582cd152af53
+EN-schools_ar.png,schools_ar,static mockup,EU4 PNG + substitute font,NOT TESTED,0929a8129ca5894594b901b8c1e1249fc73b59c56373d5547f376f33c681abf0
+EN-repair_fl.png,repair_fl,static mockup,EU4 PNG + substitute font,NOT TESTED,abe98692ec3f26fb54997f577d2063d765a1a9e27e82ef209d314ff7352803d1
+EN-schools_fl.png,schools_fl,static mockup,EU4 PNG + substitute font,NOT TESTED,0a2b597de09e564262c8a803b75ff475d30fc82c98906e157877f3bf89609562
+EN-schools_fl4.png,schools_fl4,static mockup,EU4 PNG + substitute font,NOT TESTED,be5b966fed0ab60e4b80d024860deff8b0301735bac11a49e8147e8cfff2b4d1
+EN-repair_tx.png,repair_tx,static mockup,EU4 PNG + substitute font,NOT TESTED,7a9b3ab8294a717101a5265da27862d17cef093366360998b452616909b23b8a
+EN-schools_tx.png,schools_tx,static mockup,EU4 PNG + substitute font,NOT TESTED,8d3afd97a01f33fdb00d72dc996ee9181e05d3f95b6884d0e3f0a887504678de
+EN-society.png,society,static mockup,EU4 PNG + substitute font,NOT TESTED,8cc795281f804035fd53f4d0aca7c5515c197827c7bcfd59363e78699b61d288
+EN-migration.png,migration,static mockup,EU4 PNG + substitute font,NOT TESTED,f5c691c99c03ff2227d4fa19994da47c7d753a5582ab0d0464cc312b2ebf523b
+EN-group_english.png,group_english,static mockup,EU4 PNG + substitute font,NOT TESTED,261384ccd29aa4bb141b868ac1f65505aaa4e8ba5b7f09881568c4dc6d165d08
+EN-group_irish.png,group_irish,static mockup,EU4 PNG + substitute font,NOT TESTED,cad8adc44ce3c60107afb5842065641df541cf1475bca326baa6aff0ab19c0ff
+EN-group_scots.png,group_scots,static mockup,EU4 PNG + substitute font,NOT TESTED,07b9d2abc93bf5c2d5bb9d982da66cd491b7d1f6e170dce3216093ac1418ea69
+EN-group_german.png,group_german,static mockup,EU4 PNG + substitute font,NOT TESTED,02ca9b34d1f2657cb4292000eedbe13e71cf33fb8cb830073af1b326d02af803
+EN-group_french.png,group_french,static mockup,EU4 PNG + substitute font,NOT TESTED,0c4d6b952ddb850efd06cf4cbed91fa876b290f6094a5fc11be939610b1a579f
+EN-group_dutch.png,group_dutch,static mockup,EU4 PNG + substitute font,NOT TESTED,ab3c0c3416abd17539b60a2d6920c6e68a7aa8a5800e75cbe7dce099251598be
+EN-group_spanish.png,group_spanish,static mockup,EU4 PNG + substitute font,NOT TESTED,f45019fe6784c1530a21e05d8cad2ddb306c2cb5750e29c78db3a77e7d45c3e7
+EN-group_italian.png,group_italian,static mockup,EU4 PNG + substitute font,NOT TESTED,da1abd3046324eae6dae8104602132e261630fec9cf5c62ad347420417859513
+EN-group_polish.png,group_polish,static mockup,EU4 PNG + substitute font,NOT TESTED,017f6d98e0893ea7dd934776de781d4df6b92d9fe8ba61ade6ecbe2c214ce41f
+EN-group_jewish.png,group_jewish,static mockup,EU4 PNG + substitute font,NOT TESTED,14145c03a8f830d27644e8a0bddfdf5d6256bd91fc3b53863c78f7f9e9ee7633
+EN-group_japanese.png,group_japanese,static mockup,EU4 PNG + substitute font,NOT TESTED,9f2184d0bd86db1530b593adb8b8d26a68c115c975f42ee62ecca0b9db148d21
+EN-group_chinese.png,group_chinese,static mockup,EU4 PNG + substitute font,NOT TESTED,f510b38f9084bf83c8044d1e78c87095614e90ad71173bb9abd98e60f9dac3d5
+EN-group_ocean.png,group_ocean,static mockup,EU4 PNG + substitute font,NOT TESTED,073f87a24cbcb668b57ade5bd4923b1bd7f400f655e187e0afb4eab1401734fb
+EN-group_nordic.png,group_nordic,static mockup,EU4 PNG + substitute font,NOT TESTED,28bec82cb42a46862ab90a0c9c9407a69e17a34cbea36bf77ddb4d5b6d9c78f5
+EN-group_freed.png,group_freed,static mockup,EU4 PNG + substitute font,NOT TESTED,ba193122bc6aab9e4a461615c86f0b045469c68f2e9c1518878ea805579407a3
+EN-group_native.png,group_native,static mockup,EU4 PNG + substitute font,NOT TESTED,a2377c977d31cb97963fb9bb597b0e067a7ebc97e4638bfcfab4ebd791f8b4d0
+EN-groups_0.png,groups_0,static mockup,EU4 PNG + substitute font,NOT TESTED,2a8086cbf65f4457bed9c1614619ba7b0fbeab5d471752781052101200d12c07
+EN-groups_4.png,groups_4,static mockup,EU4 PNG + substitute font,NOT TESTED,c362c8975a5c3f5f4cd4717bc1c9b5b1b42ab4c9eb575c133100ba589f46ea16
+EN-groups_8.png,groups_8,static mockup,EU4 PNG + substitute font,NOT TESTED,53e97cc4900846ee1fc7a1644ac7eac6034a67da5961b51a736ce10be748d382
+EN-groups_12.png,groups_12,static mockup,EU4 PNG + substitute font,NOT TESTED,edfd96c03149bc4e372674f7d6a7ab72996d2b925f59bed84236007c8cbe2533
+EN-education.png,education,static mockup,EU4 PNG + substitute font,NOT TESTED,c834e8854036bc5e87f7e2471e9268131e2823f69b21a07f59af4c1398e31508
+EN-belief.png,belief,static mockup,EU4 PNG + substitute font,NOT TESTED,6be55d761adf44f563336a0b083e223c12b5a458d05e6afe7c2ed384b9a359a6
+EN-defence.png,defence,static mockup,EU4 PNG + substitute font,NOT TESTED,c5ebda266b2f365d904e3ad846ae4c4a2692db433414fb0fd711b7d78d49786f
+EN-embassy.png,embassy,static mockup,EU4 PNG + substitute font,NOT TESTED,bc2fb7b957477443b6e5550d41f670ef9ec5660a1acb8b1e4451050f8b1f6b1d
+EN-partners.png,partners,static mockup,EU4 PNG + substitute font,NOT TESTED,44c5822d3e96d0b44129130fbf8f0f8949b95f9866495d6673c0a18ac440a4ff
+EN-partners2.png,partners2,static mockup,EU4 PNG + substitute font,NOT TESTED,7e0ff67c4cf30d32551a380d33429b43f72192f6fcd6fec0d094047e7473c9ac
+EN-partner_GBR.png,partner_GBR,static mockup,EU4 PNG + substitute font,NOT TESTED,e108976f2fe28ab448166e614ee6e581cdd70480b1c468f466d770303f9c7257
+EN-partner_SPA.png,partner_SPA,static mockup,EU4 PNG + substitute font,NOT TESTED,db31c0f79051dfacb8a376c8eecb223fe007edf7958542adfcc794f4c586c2b6
+EN-partner_NED.png,partner_NED,static mockup,EU4 PNG + substitute font,NOT TESTED,6cc666d5d524db2f52ceadae37485a8d49ec356c29b48515ab591dd2ee0ff698
+EN-partner_JAP.png,partner_JAP,static mockup,EU4 PNG + substitute font,NOT TESTED,a016ee7f06708432501f0c7bf0bb5dd80e02bd61a1dac24db13388de4f96fa8d
+EN-partner_MEX.png,partner_MEX,static mockup,EU4 PNG + substitute font,NOT TESTED,757902fde518e04182386352aa71bfe86dbda4a9d1fb996f80c849c41afc8fa4
+EN-partner_BRA.png,partner_BRA,static mockup,EU4 PNG + substitute font,NOT TESTED,eab7ea4857689527a4541d710a549d561166dc831965508e4cb2b1b147e8c88d
+EN-partner_POR.png,partner_POR,static mockup,EU4 PNG + substitute font,NOT TESTED,046a77226596291a4e1c90de4ba6e556e2acb6425a491c4ba7f714683e01f192
+EN-summit.png,summit,static mockup,EU4 PNG + substitute font,NOT TESTED,88e4526af568f0f887212208de44eec0065bffdc1d84e1584ac8122252c49d5a
+EN-intel.png,intel,static mockup,EU4 PNG + substitute font,NOT TESTED,e34378d6d62ad1828f2d45e3f0a841806cdfa3044dfbe9464e5a54caf045ac6a
+EN-intel_GBR.png,intel_GBR,static mockup,EU4 PNG + substitute font,NOT TESTED,08c965a494a2114dc40ded2e25b4c40b31ff1b0e6e8abfefe3433198ae54c52c
+EN-intel_SPA.png,intel_SPA,static mockup,EU4 PNG + substitute font,NOT TESTED,02ed14f847a450102e75f6b89f685cb472a9b4b4a25bd2035f328af2df4f7a8a
+EN-history.png,history,static mockup,EU4 PNG + substitute font,NOT TESTED,f3ed6432c5f305bf1763dfeaa343bf45a26f2420d02f1fc8e3945125d64aa8b9
+EN-alternate.png,alternate,static mockup,EU4 PNG + substitute font,NOT TESTED,546e1b97ac06426755b808394e3a89ddfa28832a165a9340f94be2467808afc4
+EN-province.png,province,static mockup,EU4 PNG + substitute font,NOT TESTED,2c6932fac0887ba4e345741c5b3f03a484f5113b276e917466aa70d00df0258e
+00-components.png,00-components,static sheet,EU4 PNG,NOT TESTED,abcec83824c064bd20a28806adbaab0955d9bc5a7cb5acf8258dd30c7d093bb5
+G15_Native_Overview.png,G15_Native_Overview,static sheet,EU4 PNG,NOT TESTED,b469f2200c6a62eff52078eeb6c306f04eac41f9379ceea3699e9e27fac15187

@@ -60,6 +60,20 @@ def bindings(root,layers,lang):
             if kind!='button' or page not in ('*',p) or (p=='province' and not key.endswith('_932')):continue
             assert all(x+w<=a or a+c<=x or y+h<=b or b+d<=y for a,b,c,d in seen),(p,key)
             seen.append((x,y,w,h))
+    assert all((row[2]=='province') == (row[1]=='province_window') for row in panel.matrix)
+    # Every nonempty navigation path must be reachable from a top-level tab.
+    reachable={'*'}
+    for _ in range(len(panel.book)):
+        reachable.update(row[7][9:-6] for row in panel.matrix if row[2] in reachable and row[7].startswith('ad_15_go_'))
+    assert set(panel.book)<=reachable,set(panel.book)-reachable
+    for k in panel.book:
+        for i in range(4):
+            for kind in ('_title','_desc_0'):
+                key=k+'_r'+str(i)+kind
+                if i<len(panel.book[k][2]):assert 'ad_15_'+key in panel.labels
+    for scale in [100,125,150]:
+        assert fits(1920,1080,scale)
+        assert fits(1280,720,scale)==(scale==100)
     return len(panel.matrix)
 def installs(tmp,game):
     mods=tmp/'tests/mod'

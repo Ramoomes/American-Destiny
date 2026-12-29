@@ -106,7 +106,9 @@ class Panel:
             tag=k.split('_')[-1]
             rule+=f' global_event_target = ad_15_partner_{tag} open_country = no trigger = {{ always = no }}'
             obj=f'guiButtonType = {{ {name} quadTextureSprite = "{sprite}" }}'
-        elif kind=='icon':obj=f'iconType = {{ {name} spriteType = "{sprite}" }}'
+        elif kind=='icon':
+            scale=' scale = 0.94' if k.endswith(('_rim','_bar')) else ''
+            obj=f'iconType = {{ {name} spriteType = "{sprite}"{scale} }}'
         else:obj=f'instantTextBoxType = {{ {name} font = "vic_18" text = "{key}" maxWidth = {w} maxHeight = {h} format = centre }}'
         self.rules[key]=rule+' }'
         (self.gui if self.host=='countrygovernmentview' else self.province).append(obj)
@@ -133,14 +135,15 @@ class Panel:
         self.rules['ad_15_panel']='custom_window = { name = ad_15_panel potential = { '+GATE+' } }'
         self.gui.append('windowType = { name = "ad_15_panel" scripted = yes position = { x = %d y = %d } size = { x = 500 y = 492 }'%ORIGIN)
         self.put('board','icon',0,0,500,492,YES,sprite=BG)
-        for k,x,e,en,ru in [('house',3,HOUSE,'Federal power','Влияние центра'),('rift',250,RIFT,'Union strain','Раскол Союза')]:
-            self.put(k+'_bar','icon',x+33,105,180,12,YES,sprite='GFX_piety_bar_bg')
-            self.put(k+'_rim','icon',x,91,247,40,YES,sprite='GFX_statist_vs_orangist_frame')
+        for k,x,e,en,ru in [('house',14,HOUSE,'Federal power','Влияние центра'),('rift',254,RIFT,'Union strain','Раскол Союза')]:
+            self.put(k+'_bar','icon',x+31,105,169,11,YES,sprite='GFX_piety_bar_bg')
+            self.put(k+'_rim','icon',x,92,232,38,YES,sprite='GFX_statist_vs_orangist_frame')
             self.put(k+'_left','icon',x+9,101,20,20,YES,sprite='GFX_text_adm' if k=='house' else 'GFX_text_dip')
-            self.put(k+'_right','icon',x+218,101,20,20,YES,sprite='GFX_text_dip' if k=='house' else 'GFX_text_mil')
+            self.put(k+'_right','icon',x+204,101,20,20,YES,sprite='GFX_text_dip' if k=='house' else 'GFX_text_mil')
             for i in range(5):
-                self.put(k+str(i),'icon',x+33+32*i,98,52,27,exact(e,i),sprite='GFX_war_overview_indicator')
-                self.put(k+'v'+str(i),'text_box',x+15,74,216,21,exact(e,i),f'{en}  {i}/4|{ru}  {i}/4')
+                self.put(k+str(i),'icon',x+31+29*i,98,52,27,exact(e,i),sprite='GFX_war_overview_indicator')
+                self.put(k+'num'+str(i),'text_box',x+41+29*i,101,32,21,exact(e,i),f'{i}|{i}')
+                self.put(k+'v'+str(i),'text_box',x+8,74,216,21,exact(e,i),f'{en}  {i}/4|{ru}  {i}/4')
         self.line('program',20,124,216,[(FED,'Federalists|Федералисты'),(REP,'Republicans|Республиканцы'),(YES,'No programme|Нет программы')])
         self.line('law',264,124,216,[(MARS,'Federal marshals|Маршалы'),(PORT,'Duties|Пошлины'),(YES,'No annual law|Нет годового акта')])
         self.line('alert',220,410,260,[(DONE,'Union settlement|Кризис урегулирован'),(CRISIS,'Union in crisis|Кризис Союза'),(RIFT%3,'Risk of secession|Угроза отделения'),(YES,'Federal register|Федеральный регистр')])

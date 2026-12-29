@@ -60,7 +60,7 @@ def lands(add,layers):
             modes.extend([(join(*(joined_here(p)+f' {p} = {{ owned_by = ADS }}' for p in pp)),'Seceded districts|Есть отделившиеся округа'),
                 (join(*(eligible(p) for p in pp)),'Repairs pending|Идёт восстановление'),
                 (join(*(receipt(p) for p in pp)),'Repairs recorded|Есть квитанции работ')])
-        modes.extend([(no(flag('ad_v09_anchor_'+s)),'Unregistered|Нет регистрации'),(no(complete),'Incomplete control or cores|Не все под контролем или нац.'),(flag('ad_v2_integrated_'+s),'Integrated · full control|Интеграция · полный контроль')])
+        modes.extend([(no(flag('ad_v09_anchor_'+s)),'Unregistered|Нет регистрации'),(no(complete),'Incomplete control or cores|Нет контроля или прав на земли'),(flag('ad_v2_integrated_'+s),'Integrated · full control|Интеграция · полный контроль')])
         cards.append(link('|'.join(names[s]),'Registered · full control|В реестре · полный контроль',4550+i,'Record|Дело',modes))
     assert len(cards)==50
     for i in range(0,50,4):add(2,'states_'+str(i),'States|Штаты',*cards[i:i+4])
