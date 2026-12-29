@@ -75,7 +75,7 @@ def choices(items):
     previous=[]
     for test,label in items:
         yield allof(test,*previous),label
-        previous.append(no(test))
+        previous.append(no('AND = { '+test+' }'))
 def pair(label):
     parts=tuple(label.split('|'))
     assert len(parts)==2 and all(parts),label

@@ -35,12 +35,12 @@ def economy(add,layers):
         act('works','Recovery payroll|Антикризисные работы','Slump, peace, influence 1|Спад, мир, влияние 1',6120,((has('m_recovery'),'Recovering · 2 years|Восстановление · 2 года'),(f('panic'),'Bank run|Паника'))))
     if not foreign:return
     add(1,'notes','Foreign notes|Внешние займы',
-        link('Export portfolio|Экспортный портфель','One reservation · 200|Один договор · 200','debt_GBR',states=((join(*(f('note_'+t+'_due') for t in TAGS)),'Advanced · 200|Выдано · 200'),)),
+        link('Export portfolio|Экспортный портфель','Limit 2 · principal 0|Лимит 2 · выдано 0','debt_GBR',states=(('ad_15_capital400 = yes','Limit 2 · principal 400|Лимит 2 · выдано 400'),(join(*(f('note_'+t+'_due') for t in TAGS)),'Limit 2 · principal 200|Лимит 2 · выдано 200'),)),
         *[link(' / '.join(tags)+'|'+' / '.join(tags),'Select an ally · peace|Союзник · требуется мир','debt_'+tags[0]) for tags in (TAGS[:3],TAGS[3:5],TAGS[5:])])
     for t in TAGS:
         key='note_'+t
         add(1,'debt_'+t,'Export credit · '+t+'|Внешний заём · '+t,
-            act('offer_'+t,'Three years · 5% total|Три года · всего 5%','Ally · treasury 600 · peace|Союз · казна 600 · мир',6300,((f(key+'_late'),'Extended · 365 days|Отсрочка · 365 дней'),(f(key+'_due'),'Receivable · 210|К возврату · 210'),(f(key+'_open'),'Awaiting consent|Ожидается согласие')),button='Offer|Предложить',price=200),
+            act('offer_'+t,'Three years · 5% total|Три года · всего 5%','Ally · treasury 600 · peace|Союз · казна 600 · мир',6300,((f(key+'_late'),'Extended · 365 days|Отсрочка · 365 дней'),(f(key+'_due'),'Receivable · 210|К возврату · 210'),(f(key+'_open'),'Awaiting consent|Ожидается согласие'),(f(key+'_paid'),'Repaid · 210|Возвращено · 210'),(f(key+'_loss'),'Default or write-off|Дефолт или списание'),(f('offer_'+t),'Refused or expired|Отказ или истечение'),('ad_15_full = yes','Two slots taken|Заняты оба места')),button='Offer|Предложить',price=200),
             link('Maturity|Погашение','Default or one extension|Дефолт или одна отсрочка',6300),
             act('forgive_'+t,'Write off principal|Списание долга','Lose the entire principal|Потеря всей суммы',6300,button='Write off|Списать'),
             link('Portfolio|Портфель','Other borrowers|Другие заёмщики','notes'))

@@ -42,21 +42,31 @@ def civil(add,layers):
         act('pilots','Merchant pilots|Торговый флот','Port with a market|Порт с рынком',6160),
         link('Naval contracts|Заказы верфей','Shipbuilding and supplies|Суда и припасы','industry'))
     if 'foreign' not in layers:return
+    from extensions import add_tx
+    for t in TAGS:add_tx('council_'+t,85)
     add(3,'embassy','Foreign affairs|Дипломатия',
         link('Commercial treaties|Торговые договоры','One active partner|Один действующий партнёр','partners'),
         link('Maritime policy|Морская политика','Logistics and arbitration|Снабжение и арбитраж','summit'),
         link('Export finance|Внешний кредит','Bilateral notes|Двусторонние займы','notes'),
         link('Intelligence|Разведка','Agents and workshops|Агенты и мастерские','intel'))
     for i in (0,4):
-        add(3,'partners'+('2' if i else ''),'Treaty partners|Партнёры',*[link(t+'|'+t,'Trade and naval stores|Торговля и снабжение','partner_'+t,states=((f('partner_'+t),'Treaty in force|Договор в силе'),(f('proposal_'+t),'Awaiting reply|Ожидание ответа'),(no('exists = '+t),'Absent|Страна отсутствует'))) for t in TAGS[i:i+4]])
+        add(3,'partners'+('2' if i else ''),'Treaty partners|Партнёры',*[link(t+'|'+t,'Trade and naval stores|Торговля и снабжение','partner_'+t,states=((f('partner_'+t),'Treaty in force|Договор в силе'),(f('proposal_'+t),'Awaiting reply|Ожидание ответа'),(f('declined_'+t),'Refused|Отказ'),(has('m_term_'+t),'Cooling off|Срок ожидания'),(no('exists = '+t),'Absent|Страна отсутствует'))) for t in TAGS[i:i+4]])
     for t in TAGS:
         add(3,'partner_'+t,'Relations · '+t+'|Отношения · '+t,
-            act('invite_'+t,'Trade convention|Торговая конвенция','Consent · opinion 50 · peace|Согласие · мнение 50 · мир',6260,((f('partner_'+t),'Trade +2.5% · 5 years|Торговля +2,5% · 5 лет'),(f('proposal_'+t),'Awaiting reply|Ожидание ответа')),'Propose|Заявка',70),
+            act('invite_'+t,'Trade convention|Торговая конвенция','Consent · opinion 50 · peace|Согласие · мнение 50 · мир',6260,((f('partner_'+t),'Trade +2.5% · 5 years|Торговля +2,5% · 5 лет'),(f('proposal_'+t),'Awaiting reply|Ожидание ответа'),(f('declined_'+t),'Refused|Отказ'),(has('m_term_'+t),'Cooling off|Срок ожидания')),'Propose|Заявка',70),
             act('port_'+t,'Naval stores|Морские склады','Treaty and port · 3 years|Договор и порт · 3 года',6280),
             act('end_'+t,'End the convention|Расторгнуть договор','Both sides lose benefits|Обе стороны теряют льготы',6260,button='End pact|Разорвать'),
-            link('Financial cooperation|Кредитование','Separate loan agreement|Отдельный договор займа','debt_'+t))
+            act('council_'+t,'Strategic consultations|Совет союзников','Alliance, treaty, opinion 75|Союз, договор, мнение 75',6280))
     add(3,'summit','Maritime policy|Морская политика',
         act('summit','Regional summit|Встреча стран Америки','Treaty with MEX or BRA|Договор с MEX или BRA',6280),
         act('maritime_congress','Maritime congress|Морской конгресс','Active partner and markets|Партнёр и рынки',6280),
         act('canal','Panama pilots|Лоцманы Панамы','Partner and canal|Партнёр и канал',6280))
     add(3,'intel','Intelligence|Разведка',*[act('spy_'+t,t+' · Workshops|'+t+' · Мастерские','Network 40 · risk of discovery|Сеть 40 · риск раскрытия',6280,((has('m_agents'),'Recalled · 5 years|Отзыв · 5 лет'),)) for t in ('GBR','SPA')])
+
+    for t in ('GBR','SPA'):
+        cards=[]
+        for k,title in [('counter','Counterintelligence|Контрразведка'),('pressure','Trade pressure|Торговое давление'),('delegates','Support delegates|Поддержать делегатов')]:
+            key=k+'_'+t
+            add_tx(key,50)
+            cards.append(act(key,title,'Network 40 · exposure 35%|Сеть 40 · риск 35%',6280,((has('m_agents'),'Recalled · 5 years|Отзыв · 5 лет'),)))
+        add(3,'intel_'+t,'Agents · '+t+'|Агенты · '+t,*cards)
