@@ -128,3 +128,14 @@ STATIC PASS · python -B g15/bundle15.py ../G15_Test_Helper.zip. Провере�
 
 Предыдущий подтверждённый SHA [35476693](https://github.com/Ramoomes/American-Destiny/commit/35476693cd13793daa68e6314178050bb0b5ac84). Дальше — прогнать полную матрицу, оформить отчёт и трекер.
 
+
+## CP10a · IN_PROGRESS
+
+Зафиксирован первый полный прогон и исправлен порядок проверки союзного совета. Появился подтверждённый закрытый доступ к библиотеке владельца. Начата сверка исходников.
+
+STATIC PASS и SIMULATION PASS · python -B g15/check15.py, 12 конфигураций. В каждой 78 миссий, 5 колонок, 87 зависимостей. Подробности в tests.json.
+
+Изменены docs/g15/tests.json, g15/check15.py, g15/extensions.py. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [f3f8b07f](https://github.com/Ramoomes/American-Destiny/commit/f3f8b07fe6b0425f0b5940194af59104b9338921). Дальше — проверить настоящие GUI/GFX и повторить проверки после адаптации.
+

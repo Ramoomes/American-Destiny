@@ -39,7 +39,7 @@ def portfolio(a):
     for cond,en,ru in [('ad_15_capital400 = yes','Principal 400','Выдано 400'),(allof(no('ad_15_capital400 = yes'),join(*(f('note_'+t+'_due') for t in TAGS))),'Principal 200','Выдано 200'),('ad_15_full = yes','Two reservations','Заняты оба места')]:
         a.pages[CREDIT].insert(0,a.option(a.label('summary_'+str(len(a.pages[CREDIT])),en+'|'+ru),cond,event(6000)))
 def diplomacy(a):
-    a.tick.insert(0,guard(allof(has('m_council'),no(join(*(allof(f('partner_'+t),'alliance_with = '+t,no('war_with = '+t)) for t in TAGS)))),drop('m_council')))
+    a.tick.append(guard(allof(has('m_council'),no(join(*(allof(f('partner_'+t),'alliance_with = '+t,no('war_with = '+t)) for t in TAGS)))),drop('m_council')))
     for i,t in enumerate(TAGS):
         # Maximum life of former proposal + treaty. Old timeout cannot close a renewed pact.
         k='invite_'+t
