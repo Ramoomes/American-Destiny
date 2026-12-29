@@ -37,7 +37,7 @@ def lands(add,layers):
         cards.append(link('|'.join(names[s]),'Registered · full control|В реестре · полный контроль',4550+i,'Record|Дело',modes))
     assert len(cards)==50
     for i in range(0,50,4):add(2,'states_'+str(i),'States|Штаты',*cards[i:i+4])
-    cards=[link(en+'|'+ru,'Review route quorum|Проверить кворум',4660+i) for i,(_,en,ru) in enumerate(routes.values())]
+    cards=[link(en+'|'+ru.replace('Треугольник тихоокеанского снабжения','Тихоокеанское снабжение'),'Review route quorum|Проверить кворум',4660+i) for i,(_,en,ru) in enumerate(routes.values())]
     for i in range(0,len(cards),4):add(2,'routes_'+str(i),'Corridors|Коридоры',*cards[i:i+4])
     if not reg:return
     add(2,'recovery','Reconstruction|Реконструкция',

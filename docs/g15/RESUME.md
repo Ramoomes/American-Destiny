@@ -95,3 +95,14 @@ STATIC PASS · 601 событие, 125 действий повестки и 3045
 
 Предыдущий подтверждённый SHA [3921281e](https://github.com/Ramoomes/American-Destiny/commit/3921281e307298cefc4ba46e089b3cf9979d3f67). Дальше — выпустить макеты из геометрии панели и проверить ширину строк.
 
+
+## CP8 · PARTIAL
+
+Собраны 222 частных PNG и SVG, включая лист G15_Overview.png. Манифест хранит имена и SHA. G15_UI_Previews.zip передаётся владельцу в чате. Закрытый Drive не подтверждён.
+
+STATIC PASS · python -B g15/layout_test.py и python -B g15/gallery.py ../private. 5 из 6 сочетаний вмещают панель от начала координат. На 720p при 150% нужен событийный режим. VISUAL NOT TESTED.
+
+Изменены docs/g15/DESIGN_SYSTEM.md, docs/g15/UI_PREVIEW_MANIFEST.csv, g15/gallery.py, g15/lands15.py, g15/layout_test.py, g15/money15.py. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [f5093ed4](https://github.com/Ramoomes/American-Destiny/commit/f5093ed42994005fc15aac3d85255d5a0d904cb2). Дальше — включить конфигурации и откат в одном помощнике.
+

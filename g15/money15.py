@@ -40,7 +40,7 @@ def economy(add,layers):
     for t in TAGS:
         key='note_'+t
         add(1,'debt_'+t,'Export credit · '+t+'|Внешний заём · '+t,
-            act('offer_'+t,'Three years · 5% total|Три года · всего 5%','Ally · treasury 600 · peace|Союз · казна 600 · мир',6300,((f(key+'_late'),'Extended · 365 days|Отсрочка · 365 дней'),(f(key+'_due'),'Receivable · 210|К возврату · 210'),(f(key+'_open'),'Awaiting consent|Ожидается согласие'),(f(key+'_paid'),'Repaid · 210|Возвращено · 210'),(f(key+'_loss'),'Default or write-off|Дефолт или списание'),(f('offer_'+t),'Refused or expired|Отказ или истечение'),('ad_15_full = yes','Two slots taken|Заняты оба места')),button='Offer|Предложить',price=200),
+            act('offer_'+t,'Three years · 5% total|Три года · всего 5%','Ally · treasury 600 · peace|Союз · казна 600 · мир',6300,((f(key+'_late'),'Extended · 365 days|Отсрочка · 365 дней'),(f(key+'_due'),'Receivable · 210|К возврату · 210'),(f(key+'_open'),'Awaiting consent|Ожидается согласие'),(f(key+'_paid'),'Repaid · 210|Возвращено · 210'),(f(key+'_loss'),'Default or write-off|Дефолт или списание'),(f('offer_'+t),'Refused or expired|Отказ или истечение'),('ad_15_full = yes','Two slots taken|Заняты оба места')),button='Offer|Заявка',price=200),
             link('Maturity|Погашение','Default or one extension|Дефолт или одна отсрочка',6300),
             act('forgive_'+t,'Write off principal|Списание долга','Lose the entire principal|Потеря всей суммы',6300,button='Write off|Списать'),
             link('Portfolio|Портфель','Other borrowers|Другие заёмщики','notes'))
