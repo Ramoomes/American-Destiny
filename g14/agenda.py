@@ -74,18 +74,24 @@ class Agenda:
         self.pages[page].append(self.option(self.label(k,title(text,cost)),check+' = yes',do+' = yes'))
     def menus(self):
         home=[]
-        for ix,(page,options) in enumerate(self.pages.items()):
+        for page,options in self.pages.items():
+            ix=SECTIONS.index(pair(page)[0])
             start=6100+ix*20
             name=self.label('section_'+str(ix),page)
             home.append(self.option(name,YES,event(start)))
             for index in range(0,len(options),6):
                 n=start+index//6
                 assert n<start+20
-                rows=options[index:index+6]
+                rows=[]
+                for offset,opt in enumerate(options[index:index+6]):
+                    rows.append(opt)
+                    action=next((key for key in self.effects if key.startswith('ad_14_do_') and ' '+key+' = yes' in opt),None)
+                    if action:
+                        rows.append(diagnostic(self,action,7000+ix*100+index+offset,n))
                 if index:rows.append(self.option('ad_14_back',YES,event(n-1)))
                 if index+6<len(options):rows.append(self.option('ad_14_next',YES,event(n+1)))
                 rows.extend([self.option('ad_14_home',YES,event(6000)),self.option('ad_14_close',YES,'')])
-                self.render(n,page,'Available actions reflect current conditions. Prices are in ducats. Review the effects before voting.|Доступные действия зависят от текущих условий. Цены в дукатах. Перед голосованием изучите последствия.',ENTRY,rows)
+                self.render(n,page,'Prices in ducats. A question mark explains a blocked action without spending.|Цены в дукатах. Знак вопроса открывает причину отказа без списания.',ENTRY,rows)
         for i in range(0,len(home),6):
             n=6000+i//6
             opts=home[i:i+6]
@@ -127,3 +133,47 @@ def compose(root,game,lang,layers):
         import controls
         controls.apply(a,game)
     a.write(lang)
+
+# Fixed even when an entire opt-in section is absent.
+SECTIONS=['Constitution and rights','Bank and recovery','Frontier and land','Colleges and defence',
+          'Industrial contracts','District services','Communities','Distinctions','Partner agreements',
+          'Ports and envoys','Export notes']
+def diagnostic(a,action,index,back):
+    """Read-only explanation, generated from the ordered executable guard."""
+    from static import parse
+    def flatten(node):
+        return node.key+" = "+("{ "+" ".join(map(flatten,node.children()))+" }" if node.group else node.value)
+    k=action.removeprefix('ad_14_do_')
+    check='ad_14_can_'+k
+    messages={
+        'treasury':'Insufficient treasury|Недостаточно денег',
+        'is_at_war':'Peace required|Требуется мир',
+        'is_subject':'Independence required|Нужна независимость',
+        'government':'Republic required|Нужна республика',
+        'stability':'Raise stability to one|Нужна стабильность 1',
+        'any_owned_province':'No eligible city, supplier or centre|Нет подходящего города, поставщика или центра',
+        'has_country_flag':'Complete the prerequisite first|Выполните предыдущее условие',
+        'has_country_modifier':'Required programme inactive|Нужная программа не действует',
+        'exists':'Counterparty does not exist|Страна отсутствует',
+        'owns':'District not owned|Округ утрачен',
+        'controls':'District not controlled|Нет контроля над округом',
+        'ad_13_can_export_credit':'Check credit history, allies and 600 reserve|Проверьте кредит, союз и резерв 600',
+        'is_bankrupt':'Bankruptcy|Банкротство',
+        'has_spy_network_in':'Need a network of 40|Нужна сеть 40',
+        'NOT':'Already used or incompatible state|Уже использовано или действует ограничение',
+        'check_variable':'Insufficient federal power|Мало влияния центра',
+        'OR':'No qualifying alternative|Не выполнено ни одно из условий'}
+    prev=[]
+    rows=[]
+    for i,node in enumerate(parse(a.triggers[check]).children()):
+        clause=flatten(node)
+        reason=messages.get(node.key,'Check territory or diplomatic conditions|Проверьте территорию или отношения')
+        if clause==no(f(k)):reason='Already completed|Уже выполнено'
+        if node.key not in ('tag','ai'):
+            rows.append(a.option(a.label(f'why_{index}_{i}',reason),allof(*prev,no(clause)),event(back)))
+        prev.append(clause)
+    rows.append(a.option('ad_14_back',YES,event(back)))
+    label=a.labels['ad_14_'+k]
+    a.render(index,'|'.join(label),'First unmet requirement. Return to refresh availability.|Первое невыполненное условие. Вернитесь для обновления.',ENTRY,rows)
+    blocked=a.label('blocked_'+k,'|'.join('? '+v for v in label))
+    return a.option(blocked,no(check+' = yes'),event(index))

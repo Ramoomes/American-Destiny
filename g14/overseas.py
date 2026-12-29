@@ -49,7 +49,7 @@ def market(a):
         owner=allof(PEER,relation('USA'),no('tag = USA'),join(seller,'tag = MEX') if k!='hawaii' else seller)
         land='is_city = yes is_capital = no NOT = { development = 25 }'
         pending='offer_'+k
-        eligible=allof(PEER,'treasury = '+str(price),reward('western_expeditions'),province(p,land+' owner = { '+owner+' }'))
+        eligible=allof(PEER,'treasury = '+str(price),reward('western_expeditions'),province(p,land+' owner = { '+owner+' controls = '+str(p)+' }'))
         a.action(WEST,'buy_'+k,'Offer '+str(price)+' for '+text.split('|')[0]+' '+str(p)+'|Предложить '+str(price)+' за округ '+str(p)+' · '+text.split('|')[1],eligible,
             allof(setf(pending),province(p,scope('owner',event(n))),delay(n+10,180)))
         clear_offer=guard(exists('USA',f(pending)),scope('USA',clear(pending)))
@@ -61,6 +61,9 @@ def market(a):
 
 def agreements(a):
     busy=join(*(f('partner_'+t) for t in TAGS))
+    def contact(t):
+        return allof(f('partner_'+t),no('war_with = '+t),exists(t,allof(f('partner_'+t),relation('USA',0),'is_subject = no')))
+    current=join(*(contact(t) for t in TAGS))
     name='Reciprocal port access|Взаимный доступ к торговле'
     benefit=a.mod('pact',name,'trade_efficiency = 0.025',1825)
     for i,t in enumerate(TAGS):
@@ -73,21 +76,22 @@ def agreements(a):
         a.action(TRADE,'invite_'+t,f'{t} · Trade offer (70)|{t} · Торговый договор (70)',gate,
                  allof(setf('negotiating'),setf(pending),scope(t,event(n)),delay(n+10,180)))
         release=allof(clear('negotiating'),clear(pending))
-        valid=allof('tag = '+t,PEER,relation('USA'),exists('USA',allof(ENTRY,PEER,'treasury = 70',f(pending),no(busy))))
-        accept=allof(scope('USA',allof(release,setf(partner),setf(sign),'add_treasury = -70',benefit,delay(n+20,1825))),setf(partner),benefit)
+        valid=allof('tag = '+t,PEER,relation('USA'),exists('USA',allof(ENTRY,PEER,'treasury = 70',f(pending),no(busy),reward('recognition'),reward('pacific_commerce') if t=='JAP' else '')))
+        accept=allof(scope('USA',allof(release,setf(partner),setf(sign),'add_treasury = -70',benefit,delay(n+20,1825))),setf(partner),benefit,delay(n+30,1825))
         a.story(n,'Commercial convention|Торговая конвенция','Both markets gain 2.5 percent trade efficiency for five years. Washington funds the consulates. No military obligations.|Обе стороны получают 2,5 процента эффективности торговли на пять лет. США оплачивают консульства. Военных обязательств нет.',
                 exists('USA',f(pending)),[('Ratify|Ратифицировать',valid,accept,60),('Decline|Отклонить',YES,scope('USA',release),40)])
         timer(a,n+10,f(pending),release)
         stop=allof(clear(partner),drop('m_pact'),drop('m_ports'),guard(exists(t,f(partner)),scope(t,allof(clear(partner),drop('m_pact'),drop('m_ports')))))
-        timer(a,n+20,'tag = USA '+f(partner),stop)
+        timer(a,n+20,f(partner),stop)
+        timer(a,n+30,f(partner),allof(clear(partner),drop('m_pact'),drop('m_ports')))
         a.action(TRADE,'end_'+t,f'End pact with {t}|Расторгнуть договор с {t}',f(partner),stop,once=False)
         live=allof('tag = USA',no('war_with = '+t),exists(t,allof(f(partner),relation('USA',0),'is_subject = no')))
         a.tick.append(guard(allof(f(partner),exclude(live)),stop))
         a.action(PORT,'port_'+t,f'{t} · Naval stores|{t} · Морские склады',allof(live,PEER,f(partner),reward('naval_foundations'),scope(t,'any_owned_province = { has_port = yes }')),
             allof(a.mod('ports','Consular depots|Консульские склады','naval_maintenance_modifier = -0.025',1095),scope(t,a.mod('ports','Consular depots|Консульские склады','naval_maintenance_modifier = -0.025',1095))),60)
-    a.action(PORT,'summit','Pan-American meeting|Панамериканская встреча',allof(PEER,reward('hemisphere_policy'),join(f('partner_MEX'),f('partner_BRA'))),a.mod('summit','Regional mediation|Региональное посредничество','improve_relation_modifier = 0.05',1825),90)
-    a.action(PORT,'maritime_congress','Congress of maritime powers|Конгресс морских держав',allof(PEER,reward('global_competition'),reward('global_markets'),busy),a.mod('envoys','Maritime arbitration|Морской арбитраж','diplomatic_reputation = 1',1095),160)
-    a.action(PORT,'canal','Panama pilot service|Лоцманы Панамы',allof(PEER,reward('interoceanic_link'),busy),a.mod('canal','Isthmus pilot service|Лоцманы перешейка','trade_steering = 0.025',1825),75)
+    a.action(PORT,'summit','Pan-American meeting|Панамериканская встреча',allof(PEER,reward('hemisphere_policy'),join(contact('MEX'),contact('BRA'))),a.mod('summit','Regional mediation|Региональное посредничество','improve_relation_modifier = 0.05',1825),90)
+    a.action(PORT,'maritime_congress','Congress of maritime powers|Конгресс морских держав',allof(PEER,reward('global_competition'),reward('global_markets'),current),a.mod('envoys','Maritime arbitration|Морской арбитраж','diplomatic_reputation = 1',1095),160)
+    a.action(PORT,'canal','Panama pilot service|Лоцманы Панамы',allof(PEER,reward('interoceanic_link'),current),a.mod('canal','Isthmus pilot service|Лоцманы перешейка','trade_steering = 0.025',1825),75)
 
 def credit(a):
     # Share the G13 export reservation. The historical Paris note is separate (100).
@@ -111,14 +115,14 @@ def credit(a):
             exists('USA',f(pending)),[('Sign|Подписать',valid,accept,60),('Refuse|Отказаться',YES,scope('USA',clear(pending)),40)])
         timer(a,n+1,f(pending),clear(pending))
         debt=allof(f(borrower),exists('USA',f(due)))
-        repay=allof('tag = '+t,'treasury = 210',SOLVENT,no('war_with = USA'))
+        repay=allof('tag = '+t,'treasury = 210',SOLVENT,no('war_with = USA'),scope('USA',ENTRY))
         close=allof(clear(due),clear(late))
         pay=allof(clear(borrower),'add_treasury = -210',scope('USA',allof(close,'add_treasury = 210 set_country_flag = ad_v2_export_paid')))
         loss=allof(clear(borrower),'add_prestige = -8',scope('USA',allof(close,'set_country_flag = ad_v2_export_loss')))
         for step in (2,3):
             choices=[('Pay 210|Вернуть 210',repay,pay,85)]
             if step==2:
-                choices.append(('Request 365 days|Продлить на 365 дней',allof('tag = '+t,base,scope('USA',no(f(late)))),
+                choices.append(('Request 365 days|Продлить на 365 дней',allof('tag = '+t,base,scope('USA',allof(ENTRY,no(f(late))))),
                     allof(scope('USA',setf(late)),'add_prestige = -3',delay(n+3,365)),12))
             choices.append(('Default|Объявить дефолт',YES,loss,3))
             a.story(n+step,'Note due|Срок платежа','War suspends payment. Loss of the alliance blocks extension. Default costs eight prestige.|Война блокирует платёж. После разрыва союза отсрочка недоступна. Дефолт стоит восемь престижа.',

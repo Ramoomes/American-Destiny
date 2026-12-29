@@ -84,6 +84,12 @@ def exercise(root,lang,layers):
                     calls.add(child.key)
     assert calls=={k for k in defs if k.startswith('ad_14_do_')}
     for k in calls:
+        key=k.replace('_do_','_blocked_')
+        opts=[opt for e in events.values() for opt in e.children('option') if opt.scalar('name')==key]
+        assert len(opts)==1 and opts[0].first('trigger').first('NOT').scalar(k.replace('_do_','_can_'))=='yes'
+        why=events[opts[0].first('country_event').scalar('id')]
+        assert not why.first('immediate') and all({x.key for x in opt.children()}<={'name','trigger','country_event'} for opt in why.children('option'))
+        assert len(why.children('option'))>=2
         fx=defs[k]
         assert len(fx.children())==1 and fx.first('if').first('limit').scalar(k.replace('_do_','_can_'))=='yes'
         assert defs[k.replace('_do_','_can_')].scalar('tag')=='USA'
@@ -91,6 +97,11 @@ def exercise(root,lang,layers):
         imm=events[f'american_destiny.{i}'].first('immediate')
         assert len(imm.children('ad_14_session'))==int(bool(layers&{'civic','foreign'}))
         assert len(imm.children('ad_12_tick'))==int(bool(layers&{'war','south'}))
+    if 'civic' in layers:
+        for i in range(5440,5447):
+            accept=events['american_destiny.'+str(i)].first('option')
+            assert len([c for c in accept.first('if').children() if c.key.startswith('ad_13_do_petition_')])==1
+            assert 'add_treasury' not in registry.flatten(accept)
     if 'foreign' in layers:
         for i in [*range(2010,2014),*range(2500,2504)]:
             assert 'continent = europe' in registry.flatten(events['american_destiny.'+str(i)].first('option').first('if').first('limit'))

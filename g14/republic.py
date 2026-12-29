@@ -113,6 +113,19 @@ def communities(a):
     titles=dict(english='Английская',irish='Ирландская',scots='Шотландская',german='Немецкая',french='Французская',dutch='Нидерландская',spanish='Испанская',italian='Итальянская',polish='Польская',jewish='Еврейская',japanese='Японская',chinese='Китайская',ocean='Островная',nordic='Скандинавская',freed='Вольноотпущенники',native='Коренные народы')
     assert set(groups)==titles.keys()
     raw=(a.root/'events/ad_21.txt').read_text()
+    calls=[]
+    for group in ('irish','german','scots','english','french','dutch','spanish'):
+        n=5440+len(calls)
+        open_gate=allof(ENTRY,'stability = 1','ad_13_can_petition_'+group+' = yes',no(has('m_invitation')),no(f('invite_wave_'+group)))
+        offer=a.mod('invitation','Passage petitions|Прошения о переезде','global_tax_modifier = -0.005',365)
+        a.tick.append(guard(no(has('m_invitation')),clear('invite_wave_'+group)))
+        calls.append(('else_' if calls else '')+guard(open_gate,allof(setf('invite_wave_'+group),offer,event(n))))
+        a.story(n,group.title()+' petition|Прошение о переезде · '+titles[group],
+            'Passage agents have found room for families. An existing petition can fund their reception. The offer lasts one year.|Нашлись места на судах для семей. Используйте действующую петицию для оплаты приёма. Предложение действует год.',
+            allof(ENTRY,has('m_invitation'),f('invite_wave_'+group)),[
+            ('Sponsor passage (75)|Оплатить переезд (75)','stability = 1 ad_13_can_petition_'+group+' = yes',allof(clear('invite_wave_'+group),drop('m_invitation'),'ad_13_do_petition_'+group+' = yes')),
+            ('Defer|Отложить',YES,allof(clear('invite_wave_'+group),drop('m_invitation')))])
+    a.tick.append(chance(allof(ENTRY,PEACE,'stability = 1',no(has('m_wave')),no('has_country_modifier = ad_21_arrival')),25,' '.join(calls)))
     for g in groups:
         assert 'set_province_flag = ad_21_'+g+' ' in raw,g
         # Freedpeople and Indigenous communities have legal programmes, never immigration waves.
