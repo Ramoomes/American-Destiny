@@ -172,3 +172,18 @@ STATIC PASS · python -B g15/matrix15.py. 716 кнопок государств�
 
 Предыдущий подтверждённый SHA [43be2083](https://github.com/Ramoomes/American-Destiny/commit/43be20831f35d59c669f5df2b1b544ab0aaa0a43). Дальше — зафиксировать сценарии приёмки и 35 вариантов идей, повторно проверить переносимую сборку.
 
+
+## Сводка после получения оригиналов
+
+CP0, CP8 (статические материалы), CP9 (переносимый комплект) и CP10 (автономная проверка) подготовлены. CP1–CP7 интегрированы экспериментально, игровая и визуальная проверка ENGINE_VERIFICATION_REQUIRED. CP1 и CP8 получили актуальные штатные ресурсы в CP10b–c. Прежние пометки BLOCKED о соединении и описания старого размера макета больше не применяются. Отдельные ограничения механик в FEATURE_COMPLETENESS.csv и KNOWN_ISSUES.md. Выбор идей и баланса OWNER_APPROVAL_REQUIRED. Игровые испытания NOT_STARTED. При продолжении восстановить ветку целиком, не смешивать с архивами предыдущих поколений. Все исходные скрипты, четыре пакета и данные доступны из Git. Для готового помощника выполнить python -B g15/bundle15.py ../G15_Test_Helper.zip. Для регрессии python -B g15/check15.py. Приватный путь к актуальным изображениям указан по имени подпапки в DESIGN_SYSTEM.md. Права доступа не менялись.
+
+## CP10 · COMPLETED
+
+Автономная приёмка и отчёт G15 сохранены. Игровая проверка, визуальное утверждение и баланс остаются открытыми. Исходные 27 сценариев сохранены и добавлены 19.
+
+STATIC PASS и SIMULATION PASS · 12 конфигураций, отдельная установка Full EN и RU из распакованного помощника с подлинными файлами интерфейса и синтетическим окружением. Проверены резерв, откат и SHA. Итоги и неподдержанные проверки в REPORT.md, tests.json и KNOWN_ISSUES.md.
+
+Изменены README.md, START_HERE.md, docs/INDEX.md, docs/STATUS.md, docs/WORK-CHECKPOINT.md, docs/g15/ENGINE_ACCEPTANCE_MATRIX.csv, docs/g15/FEATURE_COMPLETENESS.csv, docs/g15/KNOWN_ISSUES.md, docs/g15/LOCAL_ACCEPTANCE.md, docs/g15/NATIONAL_IDEAS.csv, docs/g15/REPORT.md, progress/README.md. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [bca3d3ed](https://github.com/Ramoomes/American-Destiny/commit/bca3d3edd215b95146cbac905d04b94a569e6fd9). Дальше — при продолжении использовать эту ветку и сверить G15_Native_Overview.png в закрытой библиотеке с пожеланиями владельца. Не объявлять релиз до комплексной приёмки.
+

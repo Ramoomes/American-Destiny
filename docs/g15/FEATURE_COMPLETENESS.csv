@@ -1,0 +1,47 @@
+ID,Требование,Привязка,Объём,Статус,EU4,Критерий
+A01,78 миссий и пять колонок,missions/ad_v2,78 миссий,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,те же ID
+B01,Федеральное устройство и представительство,deck.py,Конгресс и программа,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,один созыв за 730 дней
+B02,Назначения и независимый суд,bench,Назначения и апелляции,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,цена и выбор
+B03,Реформы и права,extensions.py,Ротация в республике,OWNER_APPROVAL_REQUIRED,NOT TESTED,без второго ресурса
+B04,Кредит и национальный банк,bank,Резерв и надзор,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,снижение риска
+C01,Шейс,5402,Судебные слушания,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,последствия выбора
+C02,Виски,5403,Реакция на акциз,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,учесть компромисс
+C03,Паника и спад,5410,Антикризисные работы,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,предотвратимый риск и выход
+C04,Рабство и аболиционисты,5200,Слушания и освобождение,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,до раскола
+D01,Сецессия и выбор стороны,territory.py,Автоматический состав,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,чужая земля исключена
+D02,Частичный мир и новая война,5202,Частичный возврат,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,повторная война после мира
+D03,Полная победа обеих сторон,territory.victory,Два условия победы,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,столица и счёт и контроль
+D04,Кампания ADS,ADS,Отдельное DLC вне объёма,EXCLUDED,NOT APPLICABLE,без дерева
+E01,Ущерб и дороги,repair_*,Групповые квитанции,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,поздний возврат
+E02,Суды и гарнизоны,recovery,Суды либо гарнизон,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,только возвращённые
+E03,Бюро образование и права,schools_*,Школы и права,PARTIAL,NOT TESTED,оплата один раз
+E04,Вывод войск,peace,Вывод войск,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,без активных ограничений
+F01,Льюис и Кларк,5420,Дневники и проводники,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,исследованная карта допустима
+F02,Луизиана Флорида Орегон Аляска,ad_v2_external,Прежние территориальные сделки,PARTIAL,NOT TESTED,нет автоматической уступки
+F03,Техас Калифорния Гавайи,deals,Предложение владельцу,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,согласие и цена
+F04,Земля и золото,mail,Наделы и пробирная палата,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,без колоний из воздуха
+F05,Трансконтинентальная связь,routes_*,12 маршрутов,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,есть два берега
+G01,16 общин,groups_*,16 общин и 14 приглашений,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,ограниченный срок
+H01,Свобода совести,belief,Свобода совести,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,без смены веры
+I01,Конечный узел,patch_trade_t1.mjs,Только по выбору,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,DAG
+I02,Порты и торговый флот,pilots,Лоцманы торгового флота,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,сеть без override
+J01,Слоты и четыре компании,companies,Четыре компании три места,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,максимум три
+J02,Облигации,bank,Облигации США,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,оплата один раз
+K01,Выдача и возврат,notes,Два договора по 200,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,равная сумма сторон
+K02,Просрочка и реструктуризация,debt_*,Одно продление списание возврат,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,без двойной выплаты
+L01,Двусторонние соглашения,partner_*,7 партнёров и советы,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,расторжение
+L02,Япония и морское присутствие,partner_JAP,Снабжение без баз,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,без аннексии
+L03,Панама и нейтралитет,summit,Лоцманы без гарантии нейтралитета,PARTIAL,NOT TESTED,без подмены канала
+M01,Патенты колледжи наука,education,Колледж служба лекторы,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,условия и срок
+M02,Ополчение и армия,defence,Склады гвардии и заказы,PARTIAL,NOT TESTED,цена и срок
+M03,Флот и охрана,patrol,Патруль и флот,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,цена и срок
+N01,Континентальное и мировое лидерство,summit,Конгресс и арбитраж,PARTIAL,NOT TESTED,нет claims
+N02,Достижения,history,6 внутренних наград,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,повтор без эффекта
+O01,Разведка,intel_*,Сеть 40 и перерыв,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,риск и пауза
+O02,Производства,industry,Контракты без новых типов зданий,PARTIAL,NOT TESTED,без глобальных технологий
+O03,Продление,firm_*,Новая хартия после истечения,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,база без изменений
+P01,Государственная кнопка,countrygovernmentview,109 страниц,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,общий эффект
+P02,Провинциальная кнопка,province_window,Школа и группа ремонта,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,проверка округа
+Q01,Контракты и ресурсы,UI_IMPLEMENTATION_MATRIX.csv,Реестр кнопок,COMPLETED,NOT TESTED,обработчики и состояния
+T01,Комбинации,stage15.py,Слои профилей,ENGINE_VERIFICATION_REQUIRED,NOT TESTED,контрольный Safe
+T02,Автопроверки,check15.py,12 прогонов,COMPLETED,NOT TESTED,отдельные статусы
