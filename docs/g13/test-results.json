@@ -1,0 +1,6734 @@
+{
+  "base_profiles": 4,
+  "engine": "NOT TESTED",
+  "foch": "BLOCKED: executable not provided; do not claim Foch pass",
+  "geks_live": "BLOCKED",
+  "helper": "STATIC/SIMULATION PASS on synthetic Linux folders; Windows UI/launcher NOT TESTED",
+  "model_checks": {
+    "American_Destiny_2.4_IP1_EN_Experimental charter": 1760,
+    "American_Destiny_2.4_IP1_EN_Experimental lifecycle": 39,
+    "American_Destiny_2.4_IP1_EN_Safe charter": 1760,
+    "American_Destiny_2.4_IP1_EN_Safe lifecycle": 39,
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental charter": 1760,
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental lifecycle": 39,
+    "American_Destiny_2.4_IP1_RU_GEKS_Safe charter": 1760,
+    "American_Destiny_2.4_IP1_RU_GEKS_Safe lifecycle": 39,
+    "EN G12 scenarios": "SIMULATION PASS; existing scenario function",
+    "EN late regional": 25,
+    "RU G12 scenarios": "SIMULATION PASS; existing scenario function",
+    "RU late regional": 25
+  },
+  "negative_controls_passed": 37,
+  "original_inputs_unchanged": true,
+  "private_fixture_profiles": 22,
+  "profiles": {
+    "American_Destiny_2.4_IP1_EN_Experimental base": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2226,
+          "passed": 2226
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1257,
+          "passed": 1257
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 40,
+          "passed": 40
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 762,
+          "passed": 762
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 163,
+      "locale_keys": 2329,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Experimental estate": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2226,
+          "passed": 2226
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1257,
+          "passed": 1257
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 42,
+          "passed": 42
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 776,
+          "passed": 776
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 166,
+      "locale_keys": 2349,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Experimental ideas": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2226,
+          "passed": 2226
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1257,
+          "passed": 1257
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 764,
+          "passed": 764
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 165,
+      "locale_keys": 2345,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Experimental law": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2247,
+          "passed": 2247
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1266,
+          "passed": 1266
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 42,
+          "passed": 42
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 773,
+          "passed": 773
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 167,
+      "locale_keys": 2342,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Experimental law+estate": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2247,
+          "passed": 2247
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1266,
+          "passed": 1266
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 44,
+          "passed": 44
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 787,
+          "passed": 787
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 170,
+      "locale_keys": 2362,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Experimental war": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2691,
+          "passed": 2691
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1292,
+          "passed": 1292
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 54,
+          "passed": 54
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 813,
+          "passed": 813
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 181,
+      "locale_keys": 2432,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Experimental war+estate": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2691,
+          "passed": 2691
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1292,
+          "passed": 1292
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 56,
+          "passed": 56
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 827,
+          "passed": 827
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 184,
+      "locale_keys": 2452,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Experimental war+law": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2712,
+          "passed": 2712
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1301,
+          "passed": 1301
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 56,
+          "passed": 56
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 824,
+          "passed": 824
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 185,
+      "locale_keys": 2445,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Experimental war+law+estate": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2712,
+          "passed": 2712
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1301,
+          "passed": 1301
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 58,
+          "passed": 58
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 838,
+          "passed": 838
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 188,
+      "locale_keys": 2465,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Experimental war+law+estate+ideas": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2712,
+          "passed": 2712
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1301,
+          "passed": 1301
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 59,
+          "passed": 59
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 840,
+          "passed": 840
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 190,
+      "locale_keys": 2481,
+      "package_sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_EN_Safe base": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 216,
+          "passed": 216
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 216,
+          "passed": 216
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 216,
+          "passed": 216
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 54,
+          "passed": 54
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 131,
+          "passed": 131
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 216,
+          "passed": 216
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 54,
+          "passed": 54
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 327,
+          "passed": 327
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 131,
+          "passed": 131
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 327,
+          "passed": 327
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 327,
+          "passed": 327
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 327,
+          "passed": 327
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1575,
+          "passed": 1575
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 82,
+          "passed": 82
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 702,
+          "passed": 702
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 930,
+          "passed": 930
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 757,
+          "passed": 757
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 161,
+          "passed": 161
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 42,
+          "passed": 42
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2116,
+          "passed": 2116
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 515,
+          "passed": 515
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1205,
+          "passed": 1205
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 482,
+          "passed": 482
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 38,
+          "passed": 38
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 745,
+          "passed": 745
+        }
+      ],
+      "diagnostic_actions": 54,
+      "events": 327,
+      "file_count": 161,
+      "locale_keys": 2270,
+      "package_sha256": "812a8b4b98be50f25eb0cfc42bfec3208d531a30cb82f2e436fc50a4b0cf5efe",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 4
+      },
+      "unsupported": [
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental base": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2226,
+          "passed": 2226
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1257,
+          "passed": 1257
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 40,
+          "passed": 40
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 762,
+          "passed": 762
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 163,
+      "locale_keys": 2329,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental estate": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2226,
+          "passed": 2226
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1257,
+          "passed": 1257
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 42,
+          "passed": 42
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 776,
+          "passed": 776
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 166,
+      "locale_keys": 2349,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental ideas": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2226,
+          "passed": 2226
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1257,
+          "passed": 1257
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 764,
+          "passed": 764
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 165,
+      "locale_keys": 2345,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental law": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2247,
+          "passed": 2247
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1266,
+          "passed": 1266
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 42,
+          "passed": 42
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 773,
+          "passed": 773
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 167,
+      "locale_keys": 2342,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental law+estate": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 225,
+          "passed": 225
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 55,
+          "passed": 55
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 132,
+          "passed": 132
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 339,
+          "passed": 339
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 340,
+          "passed": 340
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1609,
+          "passed": 1609
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 83,
+          "passed": 83
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 715,
+          "passed": 715
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 940,
+          "passed": 940
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 758,
+          "passed": 758
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 10,
+          "passed": 10
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 181,
+          "passed": 181
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 72,
+          "passed": 72
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2247,
+          "passed": 2247
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 541,
+          "passed": 541
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1266,
+          "passed": 1266
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 516,
+          "passed": 516
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 44,
+          "passed": 44
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 787,
+          "passed": 787
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 340,
+      "file_count": 170,
+      "locale_keys": 2362,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 5
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental war": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2691,
+          "passed": 2691
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1292,
+          "passed": 1292
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 54,
+          "passed": 54
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 813,
+          "passed": 813
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 181,
+      "locale_keys": 2432,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental war+estate": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2691,
+          "passed": 2691
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1292,
+          "passed": 1292
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 56,
+          "passed": 56
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 827,
+          "passed": 827
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 184,
+      "locale_keys": 2452,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental war+law": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2712,
+          "passed": 2712
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1301,
+          "passed": 1301
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 56,
+          "passed": 56
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 824,
+          "passed": 824
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 185,
+      "locale_keys": 2445,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental war+law+estate": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2712,
+          "passed": 2712
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1301,
+          "passed": 1301
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 58,
+          "passed": 58
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 838,
+          "passed": 838
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 188,
+      "locale_keys": 2465,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental war+law+estate+ideas": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "block.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 226,
+          "passed": 226
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 69,
+          "passed": 69
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 212,
+          "passed": 212
+        },
+        {
+          "category": "definitions",
+          "check": "unique.reform",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 141,
+          "passed": 141
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 345,
+          "passed": 345
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 346,
+          "passed": 346
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1638,
+          "passed": 1638
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 103,
+          "passed": 103
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 722,
+          "passed": 722
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 1093,
+          "passed": 1093
+        },
+        {
+          "category": "references",
+          "check": "resolve.reform",
+          "instances": 41,
+          "passed": 41
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 798,
+          "passed": 798
+        },
+        {
+          "category": "reforms",
+          "check": "shape.modifiers",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.potential",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "reforms",
+          "check": "shape.trigger",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 11,
+          "passed": 11
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 188,
+          "passed": 188
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 75,
+          "passed": 75
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2712,
+          "passed": 2712
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 563,
+          "passed": 563
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1301,
+          "passed": 1301
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 528,
+          "passed": 528
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 59,
+          "passed": 59
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 840,
+          "passed": 840
+        }
+      ],
+      "diagnostic_actions": 55,
+      "events": 346,
+      "file_count": 190,
+      "locale_keys": 2481,
+      "package_sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4",
+      "static": {
+        "STATIC PASS": 51,
+        "UNSUPPORTED": 6
+      },
+      "unsupported": [
+        {
+          "check": "event.hidden_without_option",
+          "message": "american_destiny.2033: hidden = yes; visible option requirement is inapplicable, hidden event runtime semantics not verified"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.effect",
+          "message": "random; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Safe base": {
+      "checks": [
+        {
+          "category": "decisions",
+          "check": "shape.allow",
+          "instances": 216,
+          "passed": 216
+        },
+        {
+          "category": "decisions",
+          "check": "shape.effect",
+          "instances": 216,
+          "passed": 216
+        },
+        {
+          "category": "decisions",
+          "check": "shape.potential",
+          "instances": 216,
+          "passed": 216
+        },
+        {
+          "category": "definitions",
+          "check": "block.effect",
+          "instances": 54,
+          "passed": 54
+        },
+        {
+          "category": "definitions",
+          "check": "block.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "block.trigger",
+          "instances": 131,
+          "passed": 131
+        },
+        {
+          "category": "definitions",
+          "check": "unique.decision",
+          "instances": 216,
+          "passed": 216
+        },
+        {
+          "category": "definitions",
+          "check": "unique.effect",
+          "instances": 54,
+          "passed": 54
+        },
+        {
+          "category": "definitions",
+          "check": "unique.event",
+          "instances": 327,
+          "passed": 327
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "definitions",
+          "check": "unique.mission_series",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "definitions",
+          "check": "unique.modifier",
+          "instances": 204,
+          "passed": 204
+        },
+        {
+          "category": "definitions",
+          "check": "unique.trigger",
+          "instances": 131,
+          "passed": 131
+        },
+        {
+          "category": "events",
+          "check": "event.namespace",
+          "instances": 327,
+          "passed": 327
+        },
+        {
+          "category": "events",
+          "check": "event.option",
+          "instances": 327,
+          "passed": 327
+        },
+        {
+          "category": "events",
+          "check": "shape.id",
+          "instances": 327,
+          "passed": 327
+        },
+        {
+          "category": "events",
+          "check": "shape.name",
+          "instances": 1575,
+          "passed": 1575
+        },
+        {
+          "category": "missions",
+          "check": "dependency.acyclic",
+          "instances": 1,
+          "passed": 1
+        },
+        {
+          "category": "missions",
+          "check": "dependency.exists",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.literal",
+          "instances": 87,
+          "passed": 87
+        },
+        {
+          "category": "missions",
+          "check": "dependency.root_path",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "grid.column",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "grid.overlap",
+          "instances": 8,
+          "passed": 8
+        },
+        {
+          "category": "missions",
+          "check": "grid.row",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.effect",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.position",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.required_missions",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "missions",
+          "check": "shape.slot",
+          "instances": 7,
+          "passed": 7
+        },
+        {
+          "category": "missions",
+          "check": "shape.trigger",
+          "instances": 78,
+          "passed": 78
+        },
+        {
+          "category": "references",
+          "check": "resolve.effect",
+          "instances": 82,
+          "passed": 82
+        },
+        {
+          "category": "references",
+          "check": "resolve.event",
+          "instances": 702,
+          "passed": 702
+        },
+        {
+          "category": "references",
+          "check": "resolve.modifier",
+          "instances": 930,
+          "passed": 930
+        },
+        {
+          "category": "references",
+          "check": "resolve.trigger",
+          "instances": 757,
+          "passed": 757
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_prestige",
+          "instances": 9,
+          "passed": 9
+        },
+        {
+          "category": "scope",
+          "check": "country_only.add_treasury",
+          "instances": 161,
+          "passed": 161
+        },
+        {
+          "category": "scope",
+          "check": "country_only.clr_country_flag",
+          "instances": 42,
+          "passed": 42
+        },
+        {
+          "category": "scope",
+          "check": "country_only.has_country_flag",
+          "instances": 2116,
+          "passed": 2116
+        },
+        {
+          "category": "scope",
+          "check": "country_only.set_country_flag",
+          "instances": 515,
+          "passed": 515
+        },
+        {
+          "category": "scope",
+          "check": "country_only.tag",
+          "instances": 1205,
+          "passed": 1205
+        },
+        {
+          "category": "scope",
+          "check": "country_only.treasury",
+          "instances": 482,
+          "passed": 482
+        },
+        {
+          "category": "syntax",
+          "check": "lexical.structure",
+          "instances": 38,
+          "passed": 38
+        },
+        {
+          "category": "syntax",
+          "check": "top.assignment",
+          "instances": 745,
+          "passed": 745
+        }
+      ],
+      "diagnostic_actions": 54,
+      "events": 327,
+      "file_count": 161,
+      "locale_keys": 2270,
+      "package_sha256": "e80fea271bc963e0877b0d5276dbc3a29156f593799dfdeefd0f6ab2bceda9b0",
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 4
+      },
+      "unsupported": [
+        {
+          "check": "literal.trigger",
+          "message": "canton; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "nippon; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "literal.trigger",
+          "message": "philippines; not resolved by this partial static registry; not proof of an engine error"
+        },
+        {
+          "check": "engine.semantics",
+          "message": "Unknown/dynamic scopes and builtins, gameplay readiness, reward delivery/repetition and notifications are not executed; root_path is graph-only."
+        }
+      ]
+    }
+  },
+  "status": "STATIC PASS / bounded SIMULATION PASS",
+  "visual": "NOT TESTED"
+}

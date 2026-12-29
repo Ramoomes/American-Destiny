@@ -1,3 +1,7 @@
+# G13 · 29.12.2026 · feature/g13-integrated-preview
+
+База `32e63c5f5b9a828e23983a063cc509398d8e4429`. Новые исходники и ZIP: [g13](../g13/), [манифест](../g13/dist/manifest.json), [SHA](../g13/dist/SHA256SUMS), [результат](g13/REPORT.md), [Autonomous](g13/TESTS.md). Источники dev1 закреплены в `v24/SHA256SUMS`; не менять предыдущие дистрибутивы. Профили EN/RU Safe и Experimental; локальные `war law estate ideas` только Experimental, без H11. В `g13/README.md` единая установка и откат, `g13/verify13.py` автономные проверки, `g13/registry13.py` реестр. Следующее: реальная EU4 1.37.5, Safe EN затем RU GEKS; отдельно war-only обычный и специальный мир, два сейва, ядра и поздние округа, затем law/estate/stack. Не объявлять RC1 или полноценную победу ADS без доказательств. [Known issues](g13/KNOWN_ISSUES.md) · [Astra handoff](g13/ASTRA_HANDOFF.md).
+
 # G12 · feature/g12-historical-mechanics-and-reconstruction · 28.12.2026
 
 База ff5b143, G10 и DOT входят в историю. Война 14fef27, каталог b410a0d, реестр 8c64460, ядра и события 40eb736. [Отчёт и ссылки на коммиты](g12/REPORT.md) · [матрица приёмки](g12/TESTS.md) · [команды](../g12/README.md). Сначала отдельные новые партии war EN и RU GEKS. Приоритет — независимость ADS после release, смена игрока, обе стороны мира, момент передачи и сохранения. Затем law и estate, инвентарь DLC и сравнение цен. Выбор NI в [пустом конструкторе](g12/ideas.xlsx) остаётся владельцу. Civic и Ports только для сравнения. Не смешивать стенды. Основные сборки и оформление не изменялись.

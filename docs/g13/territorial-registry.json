@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "scope": "five districts only; inactive anchors are unapproved planning data",
+  "states": [
+    {
+      "state": "GA",
+      "name": "Georgia",
+      "candidate_anchors": [
+        2537,
+        2538,
+        2540
+      ],
+      "active_districts": [
+        2537,
+        2538,
+        2540
+      ],
+      "enabled": true,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "SC",
+      "name": "South Carolina",
+      "candidate_anchors": [
+        932,
+        2542
+      ],
+      "active_districts": [
+        932,
+        2542
+      ],
+      "enabled": true,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "VA",
+      "name": "Virginia",
+      "candidate_anchors": [
+        950,
+        952,
+        949,
+        2011,
+        4877
+      ],
+      "active_districts": [],
+      "enabled": false,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "NC",
+      "name": "North Carolina",
+      "candidate_anchors": [
+        937,
+        938,
+        2547
+      ],
+      "active_districts": [],
+      "enabled": false,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "TN",
+      "name": "Tennessee",
+      "candidate_anchors": [
+        918,
+        2527
+      ],
+      "active_districts": [],
+      "enabled": false,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "LA",
+      "name": "Louisiana",
+      "candidate_anchors": [
+        893,
+        2014
+      ],
+      "active_districts": [],
+      "enabled": false,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "MS",
+      "name": "Mississippi",
+      "candidate_anchors": [
+        2528,
+        2529
+      ],
+      "active_districts": [],
+      "enabled": false,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "AL",
+      "name": "Alabama",
+      "candidate_anchors": [
+        924,
+        925,
+        922
+      ],
+      "active_districts": [],
+      "enabled": false,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "AR",
+      "name": "Arkansas",
+      "candidate_anchors": [
+        895,
+        897
+      ],
+      "active_districts": [],
+      "enabled": false,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "candidate_anchors": [
+        926,
+        2535,
+        2536,
+        927,
+        923
+      ],
+      "active_districts": [],
+      "enabled": false,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    },
+    {
+      "state": "TX",
+      "name": "Texas",
+      "candidate_anchors": [
+        884,
+        887,
+        886,
+        2669
+      ],
+      "active_districts": [],
+      "enabled": false,
+      "gate": "registered state; owned, controlled USA core city; not capital; no third-party annexation; real engine acceptance required for expansion"
+    }
+  ]
+}

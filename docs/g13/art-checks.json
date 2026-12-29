@@ -1,0 +1,239 @@
+{
+  "American_Destiny_2.4_IP1_EN_Experimental base": {
+    "counts": {
+      "BLOCKED": 1,
+      "STATIC PASS": 4
+    },
+    "metrics": {
+      "common/event_modifiers_files": 8,
+      "decisions_files": 15,
+      "event.picture_references": 339,
+      "events": 340,
+      "events_files": 9,
+      "events_without_explicit_picture": 1,
+      "image_files": 119,
+      "images_decoded": 119,
+      "interface_files": 1,
+      "loc_refs_checked": 3141,
+      "loc_refs_resolved": 3141,
+      "localization_entries": 2329,
+      "localization_files": 2,
+      "mission.icon_references": 78,
+      "missions": 78,
+      "missions_files": 2,
+      "sprite_definitions": 119,
+      "sprite_refs_resolved": 417,
+      "texture_paths": 119,
+      "texture_paths_resolved": 119,
+      "unique_localization_keys": 2329
+    },
+    "nonpasses": [
+      {
+        "category": "compatibility",
+        "check": "external.engine_sources",
+        "file": "",
+        "line": 0,
+        "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+        "status": "BLOCKED"
+      }
+    ]
+  },
+  "American_Destiny_2.4_IP1_EN_Experimental war+law+estate": {
+    "counts": {
+      "BLOCKED": 1,
+      "STATIC PASS": 4
+    },
+    "metrics": {
+      "common/event_modifiers_files": 10,
+      "common/government_reforms_files": 1,
+      "decisions_files": 16,
+      "event.picture_references": 345,
+      "events": 346,
+      "events_files": 11,
+      "events_without_explicit_picture": 1,
+      "image_files": 120,
+      "images_decoded": 120,
+      "interface_files": 1,
+      "loc_refs_checked": 3210,
+      "loc_refs_resolved": 3210,
+      "localization_entries": 2465,
+      "localization_files": 7,
+      "mission.icon_references": 78,
+      "missions": 78,
+      "missions_files": 2,
+      "sprite_definitions": 119,
+      "sprite_refs_resolved": 423,
+      "texture_paths": 119,
+      "texture_paths_resolved": 119,
+      "unique_localization_keys": 2465
+    },
+    "nonpasses": [
+      {
+        "category": "compatibility",
+        "check": "external.engine_sources",
+        "file": "",
+        "line": 0,
+        "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+        "status": "BLOCKED"
+      }
+    ]
+  },
+  "American_Destiny_2.4_IP1_EN_Safe base": {
+    "counts": {
+      "BLOCKED": 1,
+      "STATIC PASS": 4
+    },
+    "metrics": {
+      "common/event_modifiers_files": 8,
+      "decisions_files": 14,
+      "event.picture_references": 327,
+      "events": 327,
+      "events_files": 8,
+      "image_files": 119,
+      "images_decoded": 119,
+      "interface_files": 1,
+      "loc_refs_checked": 3063,
+      "loc_refs_resolved": 3063,
+      "localization_entries": 2270,
+      "localization_files": 2,
+      "mission.icon_references": 78,
+      "missions": 78,
+      "missions_files": 2,
+      "sprite_definitions": 119,
+      "sprite_refs_resolved": 405,
+      "texture_paths": 119,
+      "texture_paths_resolved": 119,
+      "unique_localization_keys": 2270
+    },
+    "nonpasses": [
+      {
+        "category": "compatibility",
+        "check": "external.engine_sources",
+        "file": "",
+        "line": 0,
+        "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+        "status": "BLOCKED"
+      }
+    ]
+  },
+  "American_Destiny_2.4_IP1_RU_GEKS_Experimental base": {
+    "counts": {
+      "BLOCKED": 1,
+      "STATIC PASS": 4
+    },
+    "metrics": {
+      "common/event_modifiers_files": 8,
+      "decisions_files": 15,
+      "entries_with_geks_glyphs": 2311,
+      "event.picture_references": 339,
+      "events": 340,
+      "events_files": 9,
+      "events_without_explicit_picture": 1,
+      "image_files": 119,
+      "images_decoded": 119,
+      "interface_files": 1,
+      "loc_refs_checked": 3141,
+      "loc_refs_resolved": 3141,
+      "localization_entries": 2329,
+      "localization_files": 2,
+      "mission.icon_references": 78,
+      "missions": 78,
+      "missions_files": 2,
+      "sprite_definitions": 119,
+      "sprite_refs_resolved": 417,
+      "texture_paths": 119,
+      "texture_paths_resolved": 119,
+      "unique_localization_keys": 2329
+    },
+    "nonpasses": [
+      {
+        "category": "compatibility",
+        "check": "external.engine_sources",
+        "file": "",
+        "line": 0,
+        "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+        "status": "BLOCKED"
+      }
+    ]
+  },
+  "American_Destiny_2.4_IP1_RU_GEKS_Experimental war+law+estate": {
+    "counts": {
+      "BLOCKED": 1,
+      "STATIC PASS": 4
+    },
+    "metrics": {
+      "common/event_modifiers_files": 10,
+      "common/government_reforms_files": 1,
+      "decisions_files": 16,
+      "entries_with_geks_glyphs": 2447,
+      "event.picture_references": 345,
+      "events": 346,
+      "events_files": 11,
+      "events_without_explicit_picture": 1,
+      "image_files": 120,
+      "images_decoded": 120,
+      "interface_files": 1,
+      "loc_refs_checked": 3210,
+      "loc_refs_resolved": 3210,
+      "localization_entries": 2465,
+      "localization_files": 7,
+      "mission.icon_references": 78,
+      "missions": 78,
+      "missions_files": 2,
+      "sprite_definitions": 119,
+      "sprite_refs_resolved": 423,
+      "texture_paths": 119,
+      "texture_paths_resolved": 119,
+      "unique_localization_keys": 2465
+    },
+    "nonpasses": [
+      {
+        "category": "compatibility",
+        "check": "external.engine_sources",
+        "file": "",
+        "line": 0,
+        "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+        "status": "BLOCKED"
+      }
+    ]
+  },
+  "American_Destiny_2.4_IP1_RU_GEKS_Safe base": {
+    "counts": {
+      "BLOCKED": 1,
+      "STATIC PASS": 4
+    },
+    "metrics": {
+      "common/event_modifiers_files": 8,
+      "decisions_files": 14,
+      "entries_with_geks_glyphs": 2252,
+      "event.picture_references": 327,
+      "events": 327,
+      "events_files": 8,
+      "image_files": 119,
+      "images_decoded": 119,
+      "interface_files": 1,
+      "loc_refs_checked": 3063,
+      "loc_refs_resolved": 3063,
+      "localization_entries": 2270,
+      "localization_files": 2,
+      "mission.icon_references": 78,
+      "missions": 78,
+      "missions_files": 2,
+      "sprite_definitions": 119,
+      "sprite_refs_resolved": 405,
+      "texture_paths": 119,
+      "texture_paths_resolved": 119,
+      "unique_localization_keys": 2270
+    },
+    "nonpasses": [
+      {
+        "category": "compatibility",
+        "check": "external.engine_sources",
+        "file": "",
+        "line": 0,
+        "message": "EU4 1.37.5 and installed GEKS files, fonts, load order and runtime not established. No rendering or compatibility claim.",
+        "status": "BLOCKED"
+      }
+    ]
+  }
+}

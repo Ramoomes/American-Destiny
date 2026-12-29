@@ -1,3 +1,7 @@
+# G13 · 29.12.2026 · Integrated Preview 1 на проверке
+
+[Отчёт](docs/g13/REPORT.md) · [Сборки](g13/dist/) · [Helper](g13/README.md) · [Тесты](docs/g13/TESTS.md) · [Игровая матрица](docs/g13/LOCAL_ACCEPTANCE.md) · [Astra handoff](docs/g13/ASTRA_HANDOFF.md). Сначала читать G13. Safe сохраняет базовый событийный путь; war/law/estate/ideas — локальные opt-in. Не RC1.
+
 # G12 · 28.12.2026 · на проверке
 
 [Отчёт](docs/g12/REPORT.md) · [Конструктор](docs/g12/ideas.xlsx) · [Испытания](docs/g12/TESTS.md) · [Запуск](g12/README.md). Сначала читать G12. Выбор идей отложен. Графика G10/G11 сохранена.

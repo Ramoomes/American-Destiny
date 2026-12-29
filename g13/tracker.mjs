@@ -1,0 +1,20 @@
+import fs from 'node:fs/promises';
+import { FileBlob, SpreadsheetFile } from '@oai/artifact-tool';
+const [input, data, output, preview]=process.argv.slice(2);
+const rows=JSON.parse(await fs.readFile(data,'utf8'));
+const wb=await SpreadsheetFile.importXlsx(await FileBlob.load(input));
+const core=wb.worksheets.getItem('Ядро'), log=wb.worksheets.getItem('Журнал'), summary=wb.worksheets.getItem('Обзор');
+const coreRows=rows.tasks.filter(r=>r[1]==='Ядро').map(r=>[r[0],...r.slice(2)]);
+if(coreRows.length!==18 || coreRows.at(-1)[0]!=='G13')throw Error('unexpected public tracker shape');
+const nine=coreRows.findIndex(r=>r[0]==='G09')+5;
+core.getRange(`D${nine}`).values=[['На проверке']];core.getRange(`G${nine}`).values=[[coreRows[nine-5][6]]];
+core.getRange('A22:G22').copyFrom(core.getRange('A21:G21'),'all');core.getRange('A22:G22').format.rowHeight=120;
+const row=coreRows.at(-1);core.getRange('A22:D22').values=[row.slice(0,4)];core.getRange('F22:G22').values=[row.slice(5)];core.getRange('E22').formulas=[['=IF(D22="Выполнено","✓","")']];
+core.getRange('D22').dataValidation={rule:{type:'list',values:['Не начато','В работе','На проверке','Выполнено','Блокировано','Исключено']}};
+core.getRange('D22:E22').conditionalFormats.addCustom('=$D22="Выполнено"',{fill:'#DCFCE7'});core.getRange('D22:E22').conditionalFormats.addCustom('=$D22="На проверке"',{fill:'#FEF3C7'});
+const j=rows.log.length+4;log.getRange(`A${j}:F${j}`).copyFrom(log.getRange(`A${j-1}:F${j-1}`),'all');log.getRange(`A${j}:F${j}`).format.rowHeight=120;log.getRange(`A${j}:F${j}`).values=[rows.log.at(-1)];
+summary.getRange('A2').values=[['29.12.2026 • G13 Integrated Preview 1 на проверке • игровая приёмка открыта']];
+summary.getRange('B5:D5').formulas=[["=COUNTA('Ядро'!A5:A22)","=COUNTIF('Ядро'!D5:D22,\"Выполнено\")","=IFERROR(C5/(B5-COUNTIF('Ядро'!D5:D22,\"Исключено\")),0)"]];
+wb.recalculate();console.log('overview',JSON.stringify(summary.getRange('B5:D5').values));
+if(preview){const img=await wb.render({sheetName:'Ядро',range:'A18:G22',scale:0.8,format:'png'});await fs.writeFile(preview,new Uint8Array(await img.arrayBuffer()));}
+const x=await SpreadsheetFile.exportXlsx(wb);await x.save(output);
