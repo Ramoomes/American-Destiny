@@ -65,7 +65,7 @@
       "layers": [
         "civic"
       ],
-      "events": 359,
+      "events": 402,
       "actions": 36,
       "bindings": 0,
       "static": {
@@ -84,15 +84,15 @@
       "layers": [
         "foreign"
       ],
-      "events": 421,
+      "events": 471,
       "actions": 43,
       "bindings": 0,
       "static": {
-        "UNSUPPORTED": 44,
+        "UNSUPPORTED": 51,
         "STATIC PASS": 45
       },
       "unsupported": {
-        "event.hidden_without_option": 39,
+        "event.hidden_without_option": 46,
         "literal.trigger": 3,
         "literal.effect": 1,
         "engine.semantics": 1
@@ -104,7 +104,7 @@
         "civic",
         "gui"
       ],
-      "events": 359,
+      "events": 402,
       "actions": 36,
       "bindings": 21,
       "static": {
@@ -125,7 +125,7 @@
         "war",
         "province"
       ],
-      "events": 366,
+      "events": 414,
       "actions": 41,
       "bindings": 5,
       "static": {
@@ -148,15 +148,15 @@
         "civic",
         "foreign"
       ],
-      "events": 451,
+      "events": 577,
       "actions": 112,
       "bindings": 0,
       "static": {
-        "UNSUPPORTED": 45,
+        "UNSUPPORTED": 52,
         "STATIC PASS": 51
       },
       "unsupported": {
-        "event.hidden_without_option": 39,
+        "event.hidden_without_option": 46,
         "literal.trigger": 3,
         "literal.effect": 2,
         "engine.semantics": 1
@@ -173,15 +173,15 @@
         "gui",
         "province"
       ],
-      "events": 451,
+      "events": 577,
       "actions": 112,
       "bindings": 54,
       "static": {
-        "UNSUPPORTED": 45,
+        "UNSUPPORTED": 52,
         "STATIC PASS": 51
       },
       "unsupported": {
-        "event.hidden_without_option": 39,
+        "event.hidden_without_option": 46,
         "literal.trigger": 3,
         "literal.effect": 2,
         "engine.semantics": 1
@@ -261,7 +261,7 @@
       "layers": [
         "civic"
       ],
-      "events": 359,
+      "events": 402,
       "actions": 36,
       "bindings": 0,
       "static": {
@@ -280,15 +280,15 @@
       "layers": [
         "foreign"
       ],
-      "events": 421,
+      "events": 471,
       "actions": 43,
       "bindings": 0,
       "static": {
-        "UNSUPPORTED": 44,
+        "UNSUPPORTED": 51,
         "STATIC PASS": 45
       },
       "unsupported": {
-        "event.hidden_without_option": 39,
+        "event.hidden_without_option": 46,
         "literal.trigger": 3,
         "literal.effect": 1,
         "engine.semantics": 1
@@ -300,7 +300,7 @@
         "civic",
         "gui"
       ],
-      "events": 359,
+      "events": 402,
       "actions": 36,
       "bindings": 21,
       "static": {
@@ -321,7 +321,7 @@
         "war",
         "province"
       ],
-      "events": 366,
+      "events": 414,
       "actions": 41,
       "bindings": 5,
       "static": {
@@ -344,15 +344,15 @@
         "civic",
         "foreign"
       ],
-      "events": 451,
+      "events": 577,
       "actions": 112,
       "bindings": 0,
       "static": {
-        "UNSUPPORTED": 45,
+        "UNSUPPORTED": 52,
         "STATIC PASS": 51
       },
       "unsupported": {
-        "event.hidden_without_option": 39,
+        "event.hidden_without_option": 46,
         "literal.trigger": 3,
         "literal.effect": 2,
         "engine.semantics": 1
@@ -369,15 +369,15 @@
         "gui",
         "province"
       ],
-      "events": 451,
+      "events": 577,
       "actions": 112,
       "bindings": 54,
       "static": {
-        "UNSUPPORTED": 45,
+        "UNSUPPORTED": 52,
         "STATIC PASS": 51
       },
       "unsupported": {
-        "event.hidden_without_option": 39,
+        "event.hidden_without_option": 46,
         "literal.trigger": 3,
         "literal.effect": 2,
         "engine.semantics": 1

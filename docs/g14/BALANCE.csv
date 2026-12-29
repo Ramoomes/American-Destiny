@@ -3,7 +3,7 @@ advisor_cost,-0.09,0,ad_14_m_college ad_14_m_lecturers
 build_time,-0.04,0,ad_14_m_tools
 diplomatic_reputation,0,1.0,ad_14_m_envoys
 global_regiment_cost,-0.04,0,ad_14_m_armaments
-global_tax_modifier,-0.29,0,ad_14_m_shays ad_14_m_whiskey ad_14_m_quiet ad_14_m_slump ad_14_m_appeal ad_14_m_reserve ad_14_m_audit ad_14_m_armaments ad_14_m_yards ad_14_m_warehouse ad_14_m_tools ad_14_m_wave
+global_tax_modifier,-0.295,0,ad_14_m_shays ad_14_m_whiskey ad_14_m_quiet ad_14_m_slump ad_14_m_appeal ad_14_m_reserve ad_14_m_audit ad_14_m_armaments ad_14_m_yards ad_14_m_warehouse ad_14_m_tools ad_14_m_wave ad_14_m_invitation
 global_trade_power,0,0.025,ad_14_m_warehouse
 global_unrest,-0.5,5.5,ad_14_m_shays ad_14_m_whiskey ad_14_m_slump ad_14_m_frontier ad_14_m_appeal ad_14_m_recovery
 improve_relation_modifier,0,0.05,ad_14_m_summit

@@ -1241,43 +1241,50 @@ ad_14_m_agents,spy_offence,-0.05,страна,временный,1825,ad_14_do_s
 ad_14_m_recovery,production_efficiency,-0.04,страна,временный,730,ad_14_session → if → if,G697,не суммировать повторы ID,common/scripted_effects/ad_14.txt
 ad_14_m_recovery,global_unrest,0.5,страна,временный,730,ad_14_session → if → if,G697,не суммировать повторы ID,common/scripted_effects/ad_14.txt
 ad_14_m_quiet,global_tax_modifier,-0.01,страна,временный,2190,ad_14_session → if → if,G697,не суммировать повторы ID,common/scripted_effects/ad_14.txt
-ad_21_bond,build_time,-0.05,страна,программа P3,1825,ad_24_do_bond → if,G698,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_21_bond,interest,0.25,страна,программа P3,1825,ad_24_do_bond → if,G698,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_21_compact,movement_speed,0.04,страна,программа P3,1825,ad_24_do_compact → if,G699,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_21_compact,global_tax_modifier,-0.02,страна,программа P3,1825,ad_24_do_compact → if,G699,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_0 → if,G700,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_1 → if,G701,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_2 → if,G702,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_3 → if,G703,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_4 → if,G704,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_exp_law_federal,global_unrest,-0.15,страна,программа P3,365,ad_24_do_federal → if,G705,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_exp_law_commercial,trade_efficiency,0.025,страна,программа P3,365,ad_24_do_commercial → if,G706,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_v2_federalist,interest,-0.25,страна,программа P3,3650,ad_24_do_federalist → if,G707,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_v2_federalist,global_unrest,0.5,страна,программа P3,3650,ad_24_do_federalist → if,G707,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_v2_republican,global_tax_modifier,-0.04,страна,программа P3,3650,ad_24_do_republican → if,G708,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_v2_republican,global_unrest,-0.15,страна,программа P3,3650,ad_24_do_republican → if,G708,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_v2_mandate,stability_cost_modifier,-0.06,страна,программа P3,1825,ad_24_do_union_settlement → if,G709,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_v04_emancipation_transition,global_unrest,1,страна,программа P3,730,ad_24_do_emancipation → if,G710,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_v04_reconstruction_a,global_unrest,-0.2,страна,программа P3,730,ad_24_do_reconstruction → if,G711,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_v04_rights,global_unrest,-0.15,страна,программа P3,730,ad_24_do_rights → if,G712,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_v04_integration,local_unrest,-1,провинция,программа P3,730,ad_24_do_migration_expand → if → 965,G713,не суммировать повторы ID,common/scripted_effects/ad_24.txt
-ad_exp_company_fur,global_trade_power,0.025,страна,программа P3,365,ad_24_do_charter_fur → if,G714,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
-ad_21_works_fur,trade_steering,0.025,страна,программа P3,365,ad_24_do_charter_fur → if → if,G715,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
-ad_exp_company_steel,production_efficiency,0.01,страна,программа P3,365,ad_24_do_charter_steel → if,G716,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
-ad_21_works_steel,global_ship_cost,-0.025,страна,программа P3,365,ad_24_do_charter_steel → if → if,G717,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
-ad_exp_company_ford,production_efficiency,0.01,страна,программа P3,365,ad_24_do_charter_ford → if,G718,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
-ad_21_works_ford,build_time,-0.03,страна,программа P3,365,ad_24_do_charter_ford → if → if,G719,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
-ad_exp_company_standard,trade_efficiency,0.025,страна,программа P3,365,ad_24_do_charter_standard → if,G720,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
-ad_21_works_standard,naval_maintenance_modifier,-0.025,страна,программа P3,365,ad_24_do_charter_standard → if → if,G721,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
-ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_fur → if → if,G722,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_fur → if → if,G722,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_fur_capital,trade_steering,0.05,страна,программа P3,3650,ad_24_do_invest_fur → if → else,G723,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_steel → if → if,G724,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_steel → if → if,G724,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_steel_capital,build_cost,-0.01,страна,программа P3,3650,ad_24_do_invest_steel → if → else,G725,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_ford → if → if,G726,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_ford → if → if,G726,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_ford_capital,production_efficiency,0.01,страна,программа P3,3650,ad_24_do_invest_ford → if → else,G727,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_standard → if → if,G728,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_standard → if → if,G728,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
-ad_v2_standard_capital,naval_maintenance_modifier,-0.05,страна,программа P3,3650,ad_24_do_invest_standard → if → else,G729,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_14_m_invitation,global_tax_modifier,-0.005,страна,временный,365,ad_14_session → if → if → random → if,G698,не суммировать повторы ID,common/scripted_effects/ad_14.txt
+ad_14_m_invitation,global_tax_modifier,-0.005,страна,временный,365,ad_14_session → if → if → random → else_if,G699,не суммировать повторы ID,common/scripted_effects/ad_14.txt
+ad_14_m_invitation,global_tax_modifier,-0.005,страна,временный,365,ad_14_session → if → if → random → else_if,G700,не суммировать повторы ID,common/scripted_effects/ad_14.txt
+ad_14_m_invitation,global_tax_modifier,-0.005,страна,временный,365,ad_14_session → if → if → random → else_if,G701,не суммировать повторы ID,common/scripted_effects/ad_14.txt
+ad_14_m_invitation,global_tax_modifier,-0.005,страна,временный,365,ad_14_session → if → if → random → else_if,G702,не суммировать повторы ID,common/scripted_effects/ad_14.txt
+ad_14_m_invitation,global_tax_modifier,-0.005,страна,временный,365,ad_14_session → if → if → random → else_if,G703,не суммировать повторы ID,common/scripted_effects/ad_14.txt
+ad_14_m_invitation,global_tax_modifier,-0.005,страна,временный,365,ad_14_session → if → if → random → else_if,G704,не суммировать повторы ID,common/scripted_effects/ad_14.txt
+ad_21_bond,build_time,-0.05,страна,программа P3,1825,ad_24_do_bond → if,G705,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_bond,interest,0.25,страна,программа P3,1825,ad_24_do_bond → if,G705,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_compact,movement_speed,0.04,страна,программа P3,1825,ad_24_do_compact → if,G706,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_compact,global_tax_modifier,-0.02,страна,программа P3,1825,ad_24_do_compact → if,G706,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_0 → if,G707,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_1 → if,G708,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_2 → if,G709,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_3 → if,G710,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_21_conference,global_tax_modifier,-0.01,страна,программа P3,1825,ad_24_do_caucus_4 → if,G711,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_exp_law_federal,global_unrest,-0.15,страна,программа P3,365,ad_24_do_federal → if,G712,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_exp_law_commercial,trade_efficiency,0.025,страна,программа P3,365,ad_24_do_commercial → if,G713,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_federalist,interest,-0.25,страна,программа P3,3650,ad_24_do_federalist → if,G714,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_federalist,global_unrest,0.5,страна,программа P3,3650,ad_24_do_federalist → if,G714,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_republican,global_tax_modifier,-0.04,страна,программа P3,3650,ad_24_do_republican → if,G715,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_republican,global_unrest,-0.15,страна,программа P3,3650,ad_24_do_republican → if,G715,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v2_mandate,stability_cost_modifier,-0.06,страна,программа P3,1825,ad_24_do_union_settlement → if,G716,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v04_emancipation_transition,global_unrest,1,страна,программа P3,730,ad_24_do_emancipation → if,G717,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v04_reconstruction_a,global_unrest,-0.2,страна,программа P3,730,ad_24_do_reconstruction → if,G718,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v04_rights,global_unrest,-0.15,страна,программа P3,730,ad_24_do_rights → if,G719,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_v04_integration,local_unrest,-1,провинция,программа P3,730,ad_24_do_migration_expand → if → 965,G720,не суммировать повторы ID,common/scripted_effects/ad_24.txt
+ad_exp_company_fur,global_trade_power,0.025,страна,программа P3,365,ad_24_do_charter_fur → if,G721,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_21_works_fur,trade_steering,0.025,страна,программа P3,365,ad_24_do_charter_fur → if → if,G722,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_exp_company_steel,production_efficiency,0.01,страна,программа P3,365,ad_24_do_charter_steel → if,G723,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_21_works_steel,global_ship_cost,-0.025,страна,программа P3,365,ad_24_do_charter_steel → if → if,G724,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_exp_company_ford,production_efficiency,0.01,страна,программа P3,365,ad_24_do_charter_ford → if,G725,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_21_works_ford,build_time,-0.03,страна,программа P3,365,ad_24_do_charter_ford → if → if,G726,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_exp_company_standard,trade_efficiency,0.025,страна,программа P3,365,ad_24_do_charter_standard → if,G727,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_21_works_standard,naval_maintenance_modifier,-0.025,страна,программа P3,365,ad_24_do_charter_standard → if → if,G728,"слоты 1/2/3, ресурс и откат",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_fur → if → if,G729,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_fur → if → if,G729,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_fur_capital,trade_steering,0.05,страна,программа P3,3650,ad_24_do_invest_fur → if → else,G730,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_steel → if → if,G731,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_steel → if → if,G731,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_steel_capital,build_cost,-0.01,страна,программа P3,3650,ad_24_do_invest_steel → if → else,G732,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_ford → if → if,G733,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_ford → if → if,G733,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_ford_capital,production_efficiency,0.01,страна,программа P3,3650,ad_24_do_invest_ford → if → else,G734,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,interest,0.5,страна,программа P3,1095,ad_24_do_invest_standard → if → if,G735,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_squeeze,inflation_reduction,-0.05,страна,программа P3,1095,ad_24_do_invest_standard → if → if,G735,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
+ad_v2_standard_capital,naval_maintenance_modifier,-0.05,страна,программа P3,3650,ad_24_do_invest_standard → if → else,G736,"одна гарантия, при 3+ займах только squeeze",common/scripted_effects/ad_24.txt
