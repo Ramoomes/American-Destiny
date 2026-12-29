@@ -1,0 +1,98 @@
+{
+  "default_components": [],
+  "game_version": "1.37.5",
+  "opt_in": [
+    "war",
+    "law",
+    "estate",
+    "ideas"
+  ],
+  "profiles": {
+    "American_Destiny_2.4_IP1_EN_Experimental": {
+      "base": "dist/American_Destiny_2.4_EN_Experimental.zip",
+      "base_sha256": "b9001cd636565bf9d75df0f271b9c72c1119b26e817c73690739f195cda65abf",
+      "bytes": 2301374,
+      "changed": {
+        "common/scripted_effects/ad_13_actions.txt": "2b6c7f417c6dad228b7325c8f05d575e038dfec5ce5059a469f5a4cb6953c262",
+        "common/scripted_triggers/ad_13_actions.txt": "6fcbcf3bb1fd7c33725e4fc212d7485827d4ada47b28f725dbb580c7950a42ca",
+        "decisions/ad_21.txt": "f9a69b73b08662f589a709a43be1d3dfe607c43def104aef2c2ce85e37afc7f7",
+        "decisions/ad_institutions.txt": "5df6c94d2e12d5a24f4cb84dfce8ac9c7a6e093a388abf0fcec690370c1ff119",
+        "decisions/ad_v2_credit.txt": "1213112727681f3def24eff608eee27d283c32b1684b7c74ac4e8b90f6078d91",
+        "descriptor.mod": "2b70cdba6fb1c3b45c55150a5282ba2f1f117f1bf4105b0d44c023e97daecbbe",
+        "events/ad_13_explain.txt": "6d3414fa083bf244786e7235f1fed8cafe9c4673c82a56bb0175c41be2f3aa15",
+        "events/ad_21.txt": "8c9f52426831752c632e69780c4c1f718b9f327059b797d9c0dc8c2305dad587",
+        "events/ad_24.txt": "ecca2f44b9d1e89d5864f033d9ffbdb4a8a2da6461ea9458d144c6e81084bdda",
+        "localisation/ad_13_explain_l_english.yml": "06ccc4b5ad5724131e895d38b31f578da10b59fde183b9443891feb506002f9d"
+      },
+      "diagnostic_actions": 55,
+      "files": 162,
+      "guarded_native_actions": 27,
+      "sha256": "12e994f445c067d49063753c51f1447cc9450f120cc8af5a3495db9441f07c61"
+    },
+    "American_Destiny_2.4_IP1_EN_Safe": {
+      "base": "dist/American_Destiny_2.4_EN_Safe.zip",
+      "base_sha256": "6a432128dbe4525b1381136417adee1af9886449dccdee2b3c0682327a22d463",
+      "bytes": 2293896,
+      "changed": {
+        "common/scripted_effects/ad_13_actions.txt": "8169eb27dbee68a1768dc52dba3a81a514e8c08c7a727a7839ab07e3ae9c9d11",
+        "common/scripted_triggers/ad_13_actions.txt": "0eae3ea8a965388f48034516268e8fcef735b8cbd14ad7242a0d73e23d5b219c",
+        "decisions/ad_21.txt": "1943e26fa205c756dacd866d6af6d5ecb527d057149ca26d904b9a118e2a55c5",
+        "decisions/ad_institutions.txt": "5df6c94d2e12d5a24f4cb84dfce8ac9c7a6e093a388abf0fcec690370c1ff119",
+        "descriptor.mod": "0ed0a72681af611b1445424661e75db208812178bcf8afb4a9fc771bb65ad0f2",
+        "events/ad_13_explain.txt": "9d7ed8d6ddc74467421b7f434385029086612c5dba94cb69a857b33ee0c3b9d4",
+        "events/ad_21.txt": "9ca747967859b805b2608a380e734631b5d811a259aeef868c0f447cccd6957b",
+        "events/ad_24.txt": "230ef02d8ce0aa0bf14c79b773b0f9a8c961d1bae7c4f18ec0d8d7e4514237d0",
+        "localisation/ad_13_explain_l_english.yml": "b442208c41ea8ab1f6a7f2a8e1f8e476f97a2cd9b0fce2816fcb129ea71ed49e"
+      },
+      "diagnostic_actions": 54,
+      "files": 160,
+      "guarded_native_actions": 26,
+      "sha256": "812a8b4b98be50f25eb0cfc42bfec3208d531a30cb82f2e436fc50a4b0cf5efe"
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Experimental": {
+      "base": "dist/American_Destiny_2.4_RU_GEKS_Experimental.zip",
+      "base_sha256": "a106d0d38e12fd25a1d125ded902a5c69b561a5f7f2a313fd23e1cc5460d59fd",
+      "bytes": 2311954,
+      "changed": {
+        "common/scripted_effects/ad_13_actions.txt": "2b6c7f417c6dad228b7325c8f05d575e038dfec5ce5059a469f5a4cb6953c262",
+        "common/scripted_triggers/ad_13_actions.txt": "6fcbcf3bb1fd7c33725e4fc212d7485827d4ada47b28f725dbb580c7950a42ca",
+        "decisions/ad_21.txt": "f9a69b73b08662f589a709a43be1d3dfe607c43def104aef2c2ce85e37afc7f7",
+        "decisions/ad_institutions.txt": "5df6c94d2e12d5a24f4cb84dfce8ac9c7a6e093a388abf0fcec690370c1ff119",
+        "decisions/ad_v2_credit.txt": "1213112727681f3def24eff608eee27d283c32b1684b7c74ac4e8b90f6078d91",
+        "descriptor.mod": "b922d6fa8f4d0a7d056714f3e1cbccc25cbcdfcdbd3422311d05a3d8ae65ce34",
+        "events/ad_13_explain.txt": "6d3414fa083bf244786e7235f1fed8cafe9c4673c82a56bb0175c41be2f3aa15",
+        "events/ad_21.txt": "8c9f52426831752c632e69780c4c1f718b9f327059b797d9c0dc8c2305dad587",
+        "events/ad_24.txt": "ecca2f44b9d1e89d5864f033d9ffbdb4a8a2da6461ea9458d144c6e81084bdda",
+        "localisation/ad_13_explain_l_english.yml": "310ba015e2960717be0d7cbee018e7088165affbe29ac5e044a58d9dc5bf8384"
+      },
+      "diagnostic_actions": 55,
+      "files": 162,
+      "guarded_native_actions": 27,
+      "sha256": "678cef0c632d8f68dc44ec32edda65cddce04f9c8dceea343c562cf429e34fc4"
+    },
+    "American_Destiny_2.4_IP1_RU_GEKS_Safe": {
+      "base": "dist/American_Destiny_2.4_RU_GEKS_Safe.zip",
+      "base_sha256": "e549d67b40aac3ee5444f94ec345788af2781db41110ce6fe39ac2902bab7d52",
+      "bytes": 2304141,
+      "changed": {
+        "common/scripted_effects/ad_13_actions.txt": "8169eb27dbee68a1768dc52dba3a81a514e8c08c7a727a7839ab07e3ae9c9d11",
+        "common/scripted_triggers/ad_13_actions.txt": "0eae3ea8a965388f48034516268e8fcef735b8cbd14ad7242a0d73e23d5b219c",
+        "decisions/ad_21.txt": "1943e26fa205c756dacd866d6af6d5ecb527d057149ca26d904b9a118e2a55c5",
+        "decisions/ad_institutions.txt": "5df6c94d2e12d5a24f4cb84dfce8ac9c7a6e093a388abf0fcec690370c1ff119",
+        "descriptor.mod": "bbe7dfe7903492c912e607f9f14a3bf5cac54bf1be7b0a504655bf9da6312f3b",
+        "events/ad_13_explain.txt": "9d7ed8d6ddc74467421b7f434385029086612c5dba94cb69a857b33ee0c3b9d4",
+        "events/ad_21.txt": "9ca747967859b805b2608a380e734631b5d811a259aeef868c0f447cccd6957b",
+        "events/ad_24.txt": "230ef02d8ce0aa0bf14c79b773b0f9a8c961d1bae7c4f18ec0d8d7e4514237d0",
+        "localisation/ad_13_explain_l_english.yml": "370c0d67acad626726f6533b2147edb80bdfd9fbb6c586a927117be585b4a68e"
+      },
+      "diagnostic_actions": 54,
+      "files": 160,
+      "guarded_native_actions": 26,
+      "sha256": "e80fea271bc963e0877b0d5276dbc3a29156f593799dfdeefd0f6ab2bceda9b0"
+    }
+  },
+  "schema": 1,
+  "source_revision": "32e63c5f5b9a828e23983a063cc509398d8e4429",
+  "status": "offline candidate; no ENGINE/GEKS/VISUAL PASS",
+  "version": "2.4-integrated-preview1"
+}
