@@ -33,8 +33,8 @@ def bindings(root,layers,lang):
         assert convert(convert(s,mapping(),'decode'),mapping(),'encode')==s
     defs={n.key for d in ['scripted_effects','scripted_triggers'] for n in files(root,'common/'+d)}
     events={n.scalar('id') for n in files(root,'events') if n.key=='country_event'}
-    gfx={n.scalar('name') for n in tree(root,'interface/ad_15.gfx').first('spriteTypes').children()}
-    for k in ASSETS:assert sha(root/'gfx/interface/ad_15'/(k+'.dds'))==sha(art(k))
+    gfx=set(USED)
+    assert not (root/'interface/ad_15.gfx').exists()
     for path in (root/'interface').glob('*.gui'):
         for obj in walk(tree(root,path)):
             if obj.scalar('scripted')!='yes':continue
@@ -89,7 +89,7 @@ def main():
     with tempfile.TemporaryDirectory() as work:
         tmp=Path(work)
         game=synthetic(tmp)
-        (game/'interface/provinceview.gui').write_text('guiTypes = { windowType = { name = "province_window" } }')
+        (game/'interface/provinceview.gui').write_text('guiTypes = { windowType = { name = "provinceview" windowType = { name = "province_window" } } }')
         before=snapshot(game)
         exp=sorted(base.PROFILES)[0]
         for layers in [['war','south'],['province'],['gui'],['civic','civic'],['unknown'],['gui','foreign']]:

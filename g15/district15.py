@@ -26,4 +26,4 @@ def provincial(panel,layers):
                 ('works_'+s,'Regional repairs · 50|Ремонт группы · 50','Pays once for all eligible districts in '+s.upper()+'.|Оплачивает все подходящие округа штата '+s.upper()+' за один раз.',50)]):
                 r=TX[k]
                 vis=base+(' owner = { '+eligible(p)+' }' if i else '')
-                panel.put('local_'+k+('_'+str(p) if i else ''),'button',15,95+36*i,216,32,vis,label,'GFX_ad_15_bill','owner = { '+r['guard']+' = yes }','owner = { '+r['handler']+' = yes }',tip,cost,5202 if i else 6200)
+                panel.put('local_'+k+('_'+str(p) if i else ''),'button',966,95+36*i,224,32,vis,label,LOCAL,'owner = { '+r['guard']+' = yes }','owner = { '+r['handler']+' = yes }',tip,cost,5202 if i else 6200)

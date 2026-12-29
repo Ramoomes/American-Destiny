@@ -139,3 +139,14 @@ STATIC PASS и SIMULATION PASS · python -B g15/check15.py, 12 конфигур�
 
 Предыдущий подтверждённый SHA [f3f8b07f](https://github.com/Ramoomes/American-Destiny/commit/f3f8b07fe6b0425f0b5940194af59104b9338921). Дальше — проверить настоящие GUI/GFX и повторить проверки после адаптации.
 
+
+## CP10b · ENGINE_VERIFICATION_REQUIRED
+
+Исходные GUI EU4 подтвердили вложенный province_window и отступ правительства 140. Исправлены адаптер, геометрия, кнопки, щиты и шкалы. Вместо рамок G11 задействованы штатные GFX по имени.
+
+STATIC PASS · 36 SHA оригиналов и 25 записей привязок. python -B g15/refs15.py <частный каталог> --flat и python -B g15/host_test.py <частный каталог> --flat. Обратимая вставка на настоящих GUI для EN и RU. 720p при 125 и 150 процентах переведено на события.
+
+Изменены docs/g15/ASSET_PROVENANCE.csv, g15/adapter.py, g15/bundle15.py, g15/check15.py, g15/deck.py, g15/district15.py, g15/host_test.py, g15/layout_test.py, g15/native.json, g15/refs15.py, g15/style.py. Также обновлён этот журнал.
+
+Предыдущий подтверждённый SHA [0efd4727](https://github.com/Ramoomes/American-Destiny/commit/0efd4727de1d9443eb43708d0e4a71a0c007fd2e). Дальше — пересобрать закрытый альбом на исходных PNG, выполнить полный регресс и обновить реестры.
+

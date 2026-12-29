@@ -12,7 +12,7 @@ def measure(panel):
             if width>w-(8 if kind=='button' else 2):bad.add((t,round(width),w))
     return sorted(bad)
 def fits(width,height,scale):
-    return all((o+s)*scale<=n*100 for o,s,n in zip(ORIGIN,(480,512),(width,height)))
+    return scale>0 and width*100>=1190*scale and height*100>=(140+492)*scale
 if __name__=='__main__':
     p=Panel(set(prior.COMBINED)|{'province'})
     bad=measure(p)

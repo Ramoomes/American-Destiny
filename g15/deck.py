@@ -7,7 +7,7 @@ import sys,shutil
 from dataclasses import dataclass
 sys.path.insert(0,str(ROOT/'g14'))
 import build as prior
-from controls import attach
+from adapter import inject
 from agenda import ENTRY,YES,flag,no,guard,loc,allof,event,join,f,has
 from g10.panel import HOUSE,RIFT,exact,FED,REP,MARS,PORT,DONE,CRISIS,CONV,mod
 from static import parse
@@ -92,7 +92,7 @@ class Panel:
     def put(self,k,kind,x,y,w,h,test,label='',sprite='',gate='',action='',tip='',cost='0',fallback=4000):
         key='ad_15_'+k
         assert key not in self.rules,key
-        assert 0<=x and 0<=y and x+w<=480 and y+h<=512,key
+        assert 0<=x and 0<=y and x+w<=(1200 if self.host=="province_window" else 500) and y+h<=492,key
         self.boxes.append((self.page,k,kind,x,y,w,h,label,sprite))
         name=f'name = "{key}" scripted = yes position = {{ x = {x} y = {y} }}'
         rule=f'custom_{kind} = {{ name = {key} potential = {{ {test} }}'
@@ -102,6 +102,10 @@ class Panel:
             rule+=f' trigger = {{ {gate} }} tooltip = {key}_tip effect = {{ '+guard(allof(test,gate),action)+' }'
             obj=f'guiButtonType = {{ {name} quadTextureSprite = "{sprite}" buttonText = "{key}" buttonFont = "vic_18" }}'
             self.matrix.append([key,self.host,self.page,x,y,test,gate,action,cost,tip,label,fallback])
+        elif kind=='shield':
+            tag=k.split('_')[-1]
+            rule+=f' global_event_target = ad_15_partner_{tag} open_country = no trigger = {{ always = no }}'
+            obj=f'guiButtonType = {{ {name} quadTextureSprite = "{sprite}" }}'
         elif kind=='icon':obj=f'iconType = {{ {name} spriteType = "{sprite}" }}'
         else:obj=f'instantTextBoxType = {{ {name} font = "vic_18" text = "{key}" maxWidth = {w} maxHeight = {h} format = centre }}'
         self.rules[key]=rule+' }'
@@ -117,51 +121,64 @@ class Panel:
         else:
             dest=list(self.book).index(target)
             effect='ad_15_go_'+target
-            self.effects[effect]=guard(ENTRY,'set_variable = { which = ad_15_view value = '+str(dest)+' }')
+            update='set_variable = { which = ad_15_view value = '+str(dest)+' }'
+            if target.startswith(('partner_','debt_')):
+                tag=target.split('_')[-1]
+                update+=' '+guard('exists = '+tag,tag+' = { save_global_event_target_as = ad_15_partner_'+tag+' }')
+            self.effects[effect]=guard(ENTRY,update)
             action=effect+' = yes'
-        self.put(k,'button',x,y,87 if tab else 144,32,vis,label,TAB if tab else 'GFX_ad_15_link',gate,action,tip,price,fallback)
+        self.put(k,'button',x,y,87 if tab else 152,32,vis,label,TAB if tab else BTN,gate,action,tip,price,fallback)
     def build(self):
         self.page='*'
         self.rules['ad_15_panel']='custom_window = { name = ad_15_panel potential = { '+GATE+' } }'
-        self.gui.append('windowType = { name = "ad_15_panel" scripted = yes position = { x = %d y = %d } size = { x = 480 y = 512 }'%ORIGIN)
-        self.put('board','icon',0,0,480,512,YES,sprite='GFX_ad_15_board')
-        for k,x,e,en,ru in [('house',20,HOUSE,'Federal power','Влияние центра'),('rift',244,RIFT,'Union strain','Раскол Союза')]:
+        self.gui.append('windowType = { name = "ad_15_panel" scripted = yes position = { x = %d y = %d } size = { x = 500 y = 492 }'%ORIGIN)
+        self.put('board','icon',0,0,500,492,YES,sprite=BG)
+        for k,x,e,en,ru in [('house',3,HOUSE,'Federal power','Влияние центра'),('rift',250,RIFT,'Union strain','Раскол Союза')]:
+            self.put(k+'_bar','icon',x+33,105,180,12,YES,sprite='GFX_piety_bar_bg')
+            self.put(k+'_rim','icon',x,91,247,40,YES,sprite='GFX_statist_vs_orangist_frame')
+            self.put(k+'_left','icon',x+9,101,20,20,YES,sprite='GFX_text_adm' if k=='house' else 'GFX_text_dip')
+            self.put(k+'_right','icon',x+218,101,20,20,YES,sprite='GFX_text_dip' if k=='house' else 'GFX_text_mil')
             for i in range(5):
-                self.put(k+str(i),'icon',x,69,216,12,exact(e,i),sprite='GFX_ad_15_'+k+str(i))
-                self.put(k+'v'+str(i),'text_box',x,46,216,21,exact(e,i),f'{en}  {i}/4|{ru}  {i}/4')
-        self.line('program',20,85,216,[(FED,'Federalists|Федералисты'),(REP,'Republicans|Республиканцы'),(YES,'No programme|Нет программы')])
-        self.line('law',244,85,216,[(MARS,'Federal marshals|Маршалы'),(PORT,'Duties|Пошлины'),(YES,'No annual law|Нет годового акта')])
-        self.line('alert',34,115,412,[(DONE,'Union settlement|Кризис урегулирован'),(CRISIS,'Union in crisis|Кризис Союза'),(RIFT%3,'Risk of secession|Угроза отделения'),(YES,'Federal register|Федеральный регистр')])
+                self.put(k+str(i),'icon',x+33+32*i,98,52,27,exact(e,i),sprite='GFX_war_overview_indicator')
+                self.put(k+'v'+str(i),'text_box',x+15,74,216,21,exact(e,i),f'{en}  {i}/4|{ru}  {i}/4')
+        self.line('program',20,124,216,[(FED,'Federalists|Федералисты'),(REP,'Republicans|Республиканцы'),(YES,'No programme|Нет программы')])
+        self.line('law',264,124,216,[(MARS,'Federal marshals|Маршалы'),(PORT,'Duties|Пошлины'),(YES,'No annual law|Нет годового акта')])
+        self.line('alert',220,410,260,[(DONE,'Union settlement|Кризис урегулирован'),(CRISIS,'Union in crisis|Кризис Союза'),(RIFT%3,'Risk of secession|Угроза отделения'),(YES,'Federal register|Федеральный регистр')])
         for i,label in enumerate(TABS):
             dest=next((k for k,(tab,*_) in self.book.items() if tab==i),6000)
-            self.button('tab'+str(i),14+91*i,146,label,GATE,dest,label,tab=True)
+            self.button('tab'+str(i),20+93*i,146,label,GATE,dest,label,tab=True)
         for n,(p,(tab,title,rows)) in enumerate(self.book.items()):
             self.page=p
             show=exact(PAGE,n) if n else no(PAGE%1)
             vis=allof(GATE,show)
             self.rules['ad_15_page_'+p]='custom_window = { name = ad_15_page_'+p+' potential = { '+show+' } }'
-            self.gui.append('windowType = { name = "ad_15_page_'+p+'" scripted = yes position = { x = 0 y = 0 } size = { x = 480 y = 512 }')
-            self.put(p+'_title','text_box',84,12,312,21,YES,title)
+            self.gui.append('windowType = { name = "ad_15_page_'+p+'" scripted = yes position = { x = 0 y = 0 } size = { x = 500 y = 492 }')
+            self.put(p+'_title','text_box',94,37,312,21,YES,title)
+            if p.startswith(('partner_','debt_')):
+                tag=p.split('_')[-1]
+                self.put(p+'_shield_'+tag,'shield',26,32,32,32,'exists = '+tag+' exists = event_target:ad_15_partner_'+tag,sprite=SHIELD)
             for i,r in enumerate(rows):
                 k=p+'_r'+str(i);y=ROWS[i]
                 badge=p in ('history','alternate')
                 if badge:
                     self.put(k+'_frame','icon',22,y+10,31,31,YES,sprite=FRAME)
                     self.put(k+'_badge','icon',24,y+12,27,27,YES,sprite=STAR)
-                x=54 if badge else 20
-                self.put(k+'_title','text_box',x,y+4,310-x,21,YES,r.title)
+                paid=r.cost!='0'
+                if paid:self.put(k+'_money','icon',20,y+12,27,27,YES,sprite='GFX_icon_gold_font_medium')
+                x=54 if badge or paid else 20
+                self.put(k+'_title','text_box',x,y+4,326-x,21,YES,r.title)
                 modes=list(r.status)
                 if str(r.target).startswith('!'):
                     gate=TX[r.target[1:]]['guard']+' = yes'
                     modes.append((gate,'Ready|Доступно'))
                     if r.cost.isdecimal() and int(r.cost)>0:modes.append((no('treasury = '+r.cost),'Insufficient treasury|Мало денег'))
-                self.line(k+'_desc',x,y+28,310-x,modes+[(YES,r.tip)])
-                self.button(k,316,y+11,r.button,vis,r.target,r.tip,r.cost,r.menu)
+                self.line(k+'_desc',x,y+28,326-x,modes+[(YES,r.tip)])
+                self.button(k,330,y+11,r.button,vis,r.target,r.tip,r.cost,r.menu)
             group=[k for k,(t,*_) in self.book.items() if tab==t]
             idx=group.index(p)
-            self.put(p+'_count','text_box',30,432,420,21,YES,'|'.join(t+f'    ·    {idx+1} / {len(group)}' for t in pair(TABS[tab])))
+            self.put(p+'_count','text_box',20,410,192,21,YES,'|'.join(t+f'    ·    {idx+1} / {len(group)}' for t in pair(TABS[tab])))
             for j,(label,target) in enumerate([('Previous|Назад',group[idx-1]),('Agenda|Повестка',rows[0].menu),('Next|Далее',group[(idx+1)%len(group)])]):
-                self.button(p+'_nav'+str(j),20+148*j,459,label,vis,target,label)
+                self.button(p+'_nav'+str(j),16+158*j,442,label,vis,target,label)
             self.gui.append('}')
         self.gui.append('}')
     def write(self,root,game,lang,fixture=False):
@@ -172,13 +189,7 @@ class Panel:
             path=root/'interface'/name
             if path.exists() or b'ad_15_' in raw.lower():raise ValueError('occupied '+name)
             path.parent.mkdir(exist_ok=True)
-            path.write_bytes(attach(raw,host,'\n'.join(part)))
-        dest=root/'gfx/interface/ad_15';dest.mkdir(parents=True)
-        gfx=[]
-        for k in ASSETS:
-            shutil.copyfile(art(k),dest/(k+'.dds'))
-            gfx.append(f'spriteType = {{ name = "GFX_ad_15_{k}" texturefile = "gfx/interface/ad_15/{k}.dds" }}')
-        (root/'interface/ad_15.gfx').write_text('spriteTypes = {\n'+'\n'.join(gfx)+'\n}',encoding='ascii')
+            path.write_bytes(inject(raw,host,'\n'.join(part)))
         path=root/'common/custom_gui/ad_15.txt';path.parent.mkdir(exist_ok=True)
         path.write_text('\n'.join(self.rules.values())+'\n',encoding='ascii')
         (root/'common/scripted_effects/ad_15.txt').write_text(''.join(k+' = { '+v+' }\n' for k,v in self.effects.items()),encoding='ascii')
