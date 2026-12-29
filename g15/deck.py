@@ -60,6 +60,8 @@ def pages(layers):
         link('Record of proceedings|Протоколы','Return to legislative business|Рассмотреть законопроекты',4000))
     from money15 import economy
     economy(add,layers)
+    from lands15 import lands
+    lands(add,layers)
     # EXTENSIONS
     return book
 def choices(items):
