@@ -1,3 +1,7 @@
+# G15.1 · 31.12.2026 · стабилизация кандидата
+
+База G15 78fbce0. Устранена лишняя зависимость от ванильного CB при сборке war/Full. 4/4 payload идентичны G15; 8 синтетических сборок и 12 отрицательных проверок. [Отчёт](../docs/g15/stabilization/REPORT.md) · [игровое QA для Codex](../docs/g15/stabilization/CODEX_ENGINE_QA.md). Игра и GEKS не проверены; G15 остаётся «На проверке», ядро 3/20. Новый баланс и игровые механики не вводились.
+
 # G15 · 29.12.2026 · кандидат на проверке
 
 Ветка feature/g15-native-ui-final-integration от G14 142bbe46. [Отчёт](../docs/g15/REPORT.md) · [продолжение](../docs/g15/RESUME.md) · [установка и откат](../g15/README.md) · [приёмка](../docs/g15/ENGINE_ACCEPTANCE_MATRIX.csv).

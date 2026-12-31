@@ -62,6 +62,7 @@ def stage(profile,game,out,layers=(),confirmed=None,display=(1920,1080,100),fixt
             panel.write(root,game,lang,fixture)
             report.update(buttons=len(panel.matrix),pages=len(panel.book),display=display)
         if 't1' in selected:trade(game,root)
+        if selected&{'war','south'}:base.validate_war_replacement(root)
         desc=f'name="American Destiny G15 {lang} {profile.split("_")[-1]}"\nversion="2.4-G15"\nsupported_version="1.37.5"\n'
         (root/'descriptor.mod').write_bytes(desc.encode())
         (stage/(MOD+'.mod')).write_bytes((desc+f'path="mod/{MOD}"\n').encode())

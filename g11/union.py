@@ -119,13 +119,13 @@ def scripts():
         'Через два года после закона о правах решите, как защитить избирателей при выводе войск.',base)
     return 'country_decisions = {\n'+'\n'.join(defs)+'\n}\n',labels
 
-def split(game,root):
+def split(game,root,*,require_vanilla_reconquest=True):
     tags=list((game/'common/country_tags').glob('*.txt'))
     if not tags or any(re.search(rb'(?im)^\s*ADS\s*=',p.read_bytes().removeprefix(b'\xef\xbb\xbf')) for p in tags):
         raise ValueError('missing tag catalogue or ADS reserved')
     if any((game/'history/countries').glob('ADS*')) or (game/'gfx/flags/ADS.tga').exists():
         raise ValueError('ADS assets already exist')
-    if not any(re.search(rb'\bcb_reconquest\s*=\s*\{',p.read_bytes()) for p in (game/'common/cb_types').glob('*.txt')):
+    if require_vanilla_reconquest and not any(re.search(rb'\bcb_reconquest\s*=\s*\{',p.read_bytes()) for p in (game/'common/cb_types').glob('*.txt')):
         raise ValueError('reconquest CB not found')
     anchors=(root/'common/scripted_triggers/ad_v09_state_triggers.txt').read_text()
     for state,ids in REGIONS.items():

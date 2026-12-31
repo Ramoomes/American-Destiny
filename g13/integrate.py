@@ -105,6 +105,19 @@ def validate_game(game,confirmed=None,fixture=False):
     if not actual and confirmed!='1.37.5':raise ValueError('версия не определена; проверьте 1.37.5 в меню игры и передайте --confirmed-version 1.37.5')
     if not any((game/n).is_file() for n in ('eu4.exe','eu4','eu4.app/Contents/MacOS/eu4')):raise ValueError('не найден исполняемый файл EU4')
 
+def validate_war_replacement(root):
+    # No private result depending on the removed legacy CB may leave staging.
+    # Check all generated gameplay text, not the original game files.
+    stale=[p.relative_to(root).as_posix() for p in sorted(root.rglob('*.txt'))
+           if re.search(rb'\bcb_reconquest\b',p.read_bytes())]
+    if stale:raise ValueError('legacy reconquest CB still referenced: '+', '.join(stale))
+    cb=parse((root/'common/cb_types/ad_12.txt').read_text(encoding='utf-8-sig')).first('ad_12_restore')
+    if cb is None or cb.scalar('war_goal')!='ad_12_core':raise ValueError('replacement CB missing or invalid')
+    goal=parse((root/'common/wargoal_types/ad_12.txt').read_text(encoding='utf-8-sig')).first('ad_12_core')
+    if goal is None:raise ValueError('replacement war goal missing')
+    effects=(root/'common/scripted_effects/ad_12.txt').read_text(encoding='utf-8-sig')
+    if not re.search(r'\bcasus_belli\s*=\s*ad_12_restore\b',effects):raise ValueError('replacement war declaration missing')
+
 def stage(profile,game,out,requested=(),book=None,values=None,confirmed=None,packages=None,fixture=False):
     if profile not in PROFILES:raise ValueError('неизвестный профиль')
     chosen=components(profile,requested,book);game=Path(game).resolve(strict=True);out=Path(out)
@@ -128,7 +141,10 @@ def stage(profile,game,out,requested=(),book=None,values=None,confirmed=None,pac
             elif layer=='estate':
                 labels=native.privileges(game,root);native.write(root,'localisation/ad_g10_native_l_english.yml',loc(labels,L));domestic.extend(root,L,'estate');(root/'localisation/ad_12_l_english.yml').rename(root/'localisation/ad_13_estate_l_english.yml')
             elif layer=='war':
-                labels=union.split(game,root);native.write(root,'localisation/ad_g10_native_l_english.yml',loc(labels,L));conflict.labels.clear();old_stage.war(root,L);reconstruction.patch(root)
+                # G12 replaces the G11 war decisions with the mod's own CB.
+                # Keep the historical G11 builder's default fail-closed guard.
+                labels=union.split(game,root,require_vanilla_reconquest=False);native.write(root,'localisation/ad_g10_native_l_english.yml',loc(labels,L));conflict.labels.clear();old_stage.war(root,L);reconstruction.patch(root)
+                validate_war_replacement(root)
             elif layer=='ideas':
                 import ideas
                 ideas.patch(root,game,L,book,values)
