@@ -1,0 +1,264 @@
+{
+  "scope": "synthetic hosts only",
+  "profiles": [
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [],
+      "events": 340,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt"
+      ],
+      "peace_definitions": [],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "war"
+      ],
+      "events": 346,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt"
+      ],
+      "peace_definitions": [
+        "ad_12_independence",
+        "ad_12_union"
+      ],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "civic",
+        "foreign",
+        "war",
+        "gui",
+        "province"
+      ],
+      "events": 568,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt",
+        "localisation/ad_15_l_english.yml"
+      ],
+      "peace_definitions": [
+        "ad_12_independence",
+        "ad_12_union"
+      ],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign"
+      ],
+      "events": 601,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt"
+      ],
+      "peace_definitions": [
+        "ad_12_consolidate",
+        "ad_12_independence",
+        "ad_12_union"
+      ],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign",
+        "gui",
+        "province"
+      ],
+      "events": 601,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt",
+        "localisation/ad_15_l_english.yml"
+      ],
+      "peace_definitions": [
+        "ad_12_consolidate",
+        "ad_12_independence",
+        "ad_12_union"
+      ],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Safe",
+      "layers": [],
+      "events": 327,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt"
+      ],
+      "peace_definitions": [],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [],
+      "events": 340,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt"
+      ],
+      "peace_definitions": [],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "war"
+      ],
+      "events": 346,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt"
+      ],
+      "peace_definitions": [
+        "ad_12_independence",
+        "ad_12_union"
+      ],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "civic",
+        "foreign",
+        "war",
+        "gui",
+        "province"
+      ],
+      "events": 568,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt",
+        "localisation/ad_15_l_english.yml"
+      ],
+      "peace_definitions": [
+        "ad_12_independence",
+        "ad_12_union"
+      ],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign"
+      ],
+      "events": 601,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt"
+      ],
+      "peace_definitions": [
+        "ad_12_consolidate",
+        "ad_12_independence",
+        "ad_12_union"
+      ],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign",
+        "gui",
+        "province"
+      ],
+      "events": 601,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt",
+        "localisation/ad_15_l_english.yml"
+      ],
+      "peace_definitions": [
+        "ad_12_consolidate",
+        "ad_12_independence",
+        "ad_12_union"
+      ],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Safe",
+      "layers": [],
+      "events": 327,
+      "missions": 78,
+      "mission_edges": 87,
+      "allowed_changed_files": [
+        "missions/ad_v2.txt"
+      ],
+      "peace_definitions": [],
+      "parent_compared": true,
+      "unrelated_changes": 0
+    }
+  ],
+  "negative_controls": 65,
+  "static": "PASS",
+  "engine": "NOT TESTED",
+  "visual": "NOT TESTED",
+  "geks_live": "NOT TESTED",
+  "baseline_commit": "f590a5beb1fbae86bb559a2405ce19eb5d49c33a",
+  "previous_cb_regression": {
+    "profiles": 4,
+    "builds": 8,
+    "negative_controls": 12,
+    "status": "PASS"
+  },
+  "prior_engine_diagnostic": {
+    "integrated_candidate_engine": "NOT TESTED",
+    "mission_errors": [
+      3,
+      0
+    ],
+    "peace_errors": [
+      4,
+      0
+    ],
+    "industry_errors": [
+      8,
+      0
+    ]
+  }
+}

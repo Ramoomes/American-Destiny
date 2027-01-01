@@ -1,3 +1,7 @@
+# G15.2 · 01.01.2027 · точечные исправления после игровой диагностики
+
+[Отчёт G15.2](docs/g15/runtime-repairs/REPORT.md) · [квитанция](docs/g15/runtime-repairs/receipt.json) · [матрица](docs/g15/ENGINE_ACCEPTANCE_MATRIX.csv). Три причины, подтверждённые в предыдущих логах EU4, исправлены в сборочной стадии. Новая ветка требует повторной игровой приёмки. Исторические ZIP сохранены.
+
 # G15 · 29.12.2026 · кандидат на проверке
 
 Ветка feature/g15-native-ui-final-integration от G14 142bbe46. [Отчёт](docs/g15/REPORT.md) · [продолжение](docs/g15/RESUME.md) · [установка и откат](g15/README.md) · [приёмка](docs/g15/ENGINE_ACCEPTANCE_MATRIX.csv).

@@ -3,6 +3,7 @@ import argparse,subprocess,tempfile
 from deck import *
 from extensions import extensions
 from layout_test import fits
+from runtime_fixes import apply_runtime_fixes
 base=prior.base
 MOD='american_destiny_g15'
 FULL=prior.COMBINED+['gui','province']
@@ -63,6 +64,7 @@ def stage(profile,game,out,layers=(),confirmed=None,display=(1920,1080,100),fixt
             report.update(buttons=len(panel.matrix),pages=len(panel.book),display=display)
         if 't1' in selected:trade(game,root)
         if selected&{'war','south'}:base.validate_war_replacement(root)
+        report['g15_2_runtime_fixes']=apply_runtime_fixes(root,game,selected,fixture)
         desc=f'name="American Destiny G15 {lang} {profile.split("_")[-1]}"\nversion="2.4-G15"\nsupported_version="1.37.5"\n'
         (root/'descriptor.mod').write_bytes(desc.encode())
         (stage/(MOD+'.mod')).write_bytes((desc+f'path="mod/{MOD}"\n').encode())

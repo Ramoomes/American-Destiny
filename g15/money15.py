@@ -27,7 +27,7 @@ def economy(add,layers):
             act('invest_'+k,'Capital investment|Вложить капитал','Need an active charter|Нужна действующая хартия',n,((flag('ad_v2_invest_'+k+'_done'),'Funded|Оплачено'),)),
             act('scale_'+k,'Expansion|Расширение','Future charters · debt check|При продлении · проверка долга',n,((flag('ad_21_scale_'+k+'_done'),'Expanded|Расширено'),)),
             act('cancel_'+k,'Revoke the charter|Отозвать хартию','No refund · waiting period|Без возврата · перерыв',n,button='Revoke|Закрыть'))
-    add(1,'industry','Industrial orders|Промышленные заказы',*[act(order,name,goods,6180,((has('m_'+order),'5 years · tax −1.5%|5 лет · налог −1,5%'),)) for k,_,goods,order,name in COMPANIES])
+    add(1,'industry','Industrial orders|Промышленные заказы',*[act(order,name,goods,6180,((has('m_'+order),'5 years · tax -1.5%|5 лет · налог -1,5%'),)) for k,_,goods,order,name in COMPANIES])
     add(1,'bank','Domestic finance|Финансы США',
         act('bond','Federal bonds|Облигации США','Credit, laws and influence|Кредит, законы, влияние',4013,((mod('ad_21_bond'),'In force|В силе'),(flag('ad_21_bond_done'),'Issued|Выпущены'))),
         act('reserve','Reserve bank|Резервный банк','Public credit and peace|Госкредит и мир',6120,((has('m_reserve'),'Redemption fund · 10 years|Фонд погашения · 10 лет'),)),

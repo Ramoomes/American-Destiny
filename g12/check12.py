@@ -14,7 +14,15 @@ class World(Districts):
         self.s.update(south=set(),roll=0,score=0,capital=9320,invader='USA',budget=0,troops=[],siege=set())
         self.fx=self.ast('common/scripted_effects/ad_12.txt')
         self.gates=self.ast('common/scripted_triggers/ad_12.txt')
-        self.terms=self.ast('common/peace_treaties/ad_12.txt')
+        # G15.2 splits the same term bodies into single-definition engine files.
+        # Older G12–G15.1 test payloads retain the aggregate.
+        folder=root/'common/peace_treaties'
+        if (folder/'ad_12.txt').is_file():
+            self.terms=self.ast('common/peace_treaties/ad_12.txt')
+        else:
+            paths=sorted(folder.glob('ad_12_*.txt'))
+            assert {p.stem for p in paths} in ({'ad_12_union','ad_12_independence'},{'ad_12_union','ad_12_independence','ad_12_consolidate'})
+            self.terms=parse('\n'.join(p.read_text(encoding='utf-8-sig') for p in paths))
         self.hooks=self.ast('common/on_actions/ad_12.txt')
         for file in ('ad_12','ad_v04_events','ad_21'):
             self.events.update({e.scalar('id'):e for e in self.ast('events/'+file+'.txt').children('country_event')})

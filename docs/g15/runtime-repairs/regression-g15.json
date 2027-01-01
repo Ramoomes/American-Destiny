@@ -1,0 +1,286 @@
+{
+  "static": "STATIC PASS",
+  "simulation": "SIMULATION PASS",
+  "engine": "NOT TESTED",
+  "visual": "NOT TESTED",
+  "fixtures": [
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [],
+      "events": 340,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 2,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "engine.semantics": 1
+      },
+      "buttons": 0,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "war"
+      ],
+      "events": 346,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 3,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      },
+      "buttons": 0,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "civic",
+        "foreign",
+        "war",
+        "gui",
+        "province"
+      ],
+      "events": 568,
+      "actions": 97,
+      "bindings": 2591,
+      "static": {
+        "UNSUPPORTED": 49,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 46,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      },
+      "buttons": 617,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign"
+      ],
+      "events": 601,
+      "actions": 125,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 49,
+        "STATIC PASS": 51
+      },
+      "unsupported": {
+        "event.hidden_without_option": 46,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      },
+      "buttons": 0,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign",
+        "gui",
+        "province"
+      ],
+      "events": 601,
+      "actions": 125,
+      "bindings": 3246,
+      "static": {
+        "UNSUPPORTED": 49,
+        "STATIC PASS": 51
+      },
+      "unsupported": {
+        "event.hidden_without_option": 46,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      },
+      "buttons": 782,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_EN_Safe",
+      "layers": [],
+      "events": 327,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 1
+      },
+      "unsupported": {
+        "engine.semantics": 1
+      },
+      "buttons": 0,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [],
+      "events": 340,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 2,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "engine.semantics": 1
+      },
+      "buttons": 0,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "war"
+      ],
+      "events": 346,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 3,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 1,
+        "literal.effect": 1,
+        "engine.semantics": 1
+      },
+      "buttons": 0,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "civic",
+        "foreign",
+        "war",
+        "gui",
+        "province"
+      ],
+      "events": 568,
+      "actions": 97,
+      "bindings": 2591,
+      "static": {
+        "UNSUPPORTED": 49,
+        "STATIC PASS": 45
+      },
+      "unsupported": {
+        "event.hidden_without_option": 46,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      },
+      "buttons": 617,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign"
+      ],
+      "events": 601,
+      "actions": 125,
+      "bindings": 0,
+      "static": {
+        "UNSUPPORTED": 49,
+        "STATIC PASS": 51
+      },
+      "unsupported": {
+        "event.hidden_without_option": 46,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      },
+      "buttons": 0,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Experimental",
+      "layers": [
+        "law",
+        "estate",
+        "south",
+        "civic",
+        "foreign",
+        "gui",
+        "province"
+      ],
+      "events": 601,
+      "actions": 125,
+      "bindings": 3246,
+      "static": {
+        "UNSUPPORTED": 49,
+        "STATIC PASS": 51
+      },
+      "unsupported": {
+        "event.hidden_without_option": 46,
+        "literal.effect": 2,
+        "engine.semantics": 1
+      },
+      "buttons": 782,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    },
+    {
+      "profile": "American_Destiny_2.4_IP1_RU_GEKS_Safe",
+      "layers": [],
+      "events": 327,
+      "actions": 0,
+      "bindings": 0,
+      "static": {
+        "STATIC PASS": 45,
+        "UNSUPPORTED": 1
+      },
+      "unsupported": {
+        "engine.semantics": 1
+      },
+      "buttons": 0,
+      "mission_edges": 87,
+      "columns": 5,
+      "missions": 78
+    }
+  ]
+}

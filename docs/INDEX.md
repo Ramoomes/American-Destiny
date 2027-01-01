@@ -1,3 +1,7 @@
+# G15.2 · 01.01.2027 · на проверке
+
+[Отчёт](g15/runtime-repairs/REPORT.md) · [сборочные проверки](g15/runtime-repairs/receipt.json) · [автономная регрессия](g15/runtime-repairs/regression-g15.json). Повторная игровая приёмка в EU4 требуется.
+
 # G15 · 29.12.2026 · кандидат на проверке
 
 Ветка feature/g15-native-ui-final-integration от G14 142bbe46. [Отчёт](g15/REPORT.md) · [продолжение](g15/RESUME.md) · [установка и откат](../g15/README.md) · [приёмка](g15/ENGINE_ACCEPTANCE_MATRIX.csv).
